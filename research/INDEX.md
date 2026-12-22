@@ -90,6 +90,7 @@ the historical working archive and are listed here for provenance only.
 | [BOREL_SADDLES.md](BOREL_SADDLES.md) | Finite complex critical values of the Wilson action, exact saddle classifications, and implications for uniform Borel remainders. |
 | [BOREL_WORLDSHEET.md](BOREL_WORLDSHEET.md) | Higher-spin closure, corrected higher-area coefficients, connected subtraction, and full-H2 status for the t=2 Borel singularity. |
 | [ZERO_FREE_BOUNDARIES.md](ZERO_FREE_BOUNDARIES.md) | Sharp zero-free strip and disc for finite tori, sharp Herglotz source-covariance constants, a beta-dependent zero-free transfer toy, and exact block-map Jacobian identities. |
+| [I1_I2_WEIGHTS.md](I1_I2_WEIGHTS.md) | Finite-state weight characterization for weighted conditional expectations in (I1'), no-go for uniform positive or tower-normalized weights, and the exact d_C <= 5 subtraction margin. |
 
 ## See also
 

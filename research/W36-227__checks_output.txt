@@ -1,0 +1,861 @@
+
+== 1. Source locators and quoted anchors ==
+PASS | sec06 anchor: s06:rem:UVL label | bytes=19
+PASS | sec06 anchor: rem:UVL phrase | bytes=60
+PASS | sec06 anchor: density/operator representative | bytes=64
+PASS | sec06 anchor: persistent component not transferable | bytes=69
+PASS | sec06 anchor: averaged UVL label | bytes=28
+PASS | sec06 anchor: averaged only | bytes=70
+PASS | sec06 anchor: eq:joint-size label | bytes=25
+PASS | sec06 history-weighted class definition
+PASS | sec06 varpi definition
+PASS | sec06 births-all Lemma label
+PASS | sec06 conditional expectation contraction label
+PASS | sec06 Markov state/filtration description
+PASS | sec07 anchor: parity-ward label | bytes=27
+PASS | sec07 anchor: rem:IB label | bytes=18
+PASS | sec07 anchor: weight-6 sharpness sentence | bytes=42
+PASS | sec07 anchor: dictionary non-containment | bytes=21
+PASS | sec07 anchor: residual OPE phrase | bytes=42
+PASS | sec07 anchor: weighted order phrase | bytes=14
+PASS | sec07 sigma<2 sentence
+PASS | prior earlier report report present | the working archive
+PASS | prior earlier report report present | the working archive
+PASS | previous refinement model B quote
+PASS | previous sharp correction quote
+
+== 2. Finite-state weight characterization (WPD) ==
+PASS | Model B q=1/2: geometry-fixed WPD constant = wZ/q | C=2
+PASS | Model B q=1/2: state weight w(E)=P(E) has WPD C=1 | C=1, min w=1/2
+PASS | Model B q=1/2: w_state*|E[h|F0]| <= E|h| | max=1, E|h|=1
+PASS | Model B q=1/2: unweighted conditional = eps/q | cond=2
+PASS | Model B q=1/4: geometry-fixed WPD constant = wZ/q | C=4
+PASS | Model B q=1/4: state weight w(E)=P(E) has WPD C=1 | C=1, min w=1/4
+PASS | Model B q=1/4: w_state*|E[h|F0]| <= E|h| | max=1, E|h|=1
+PASS | Model B q=1/4: unweighted conditional = eps/q | cond=4
+PASS | Model B q=1/8: geometry-fixed WPD constant = wZ/q | C=8
+PASS | Model B q=1/8: state weight w(E)=P(E) has WPD C=1 | C=1, min w=1/8
+PASS | Model B q=1/8: w_state*|E[h|F0]| <= E|h| | max=1, E|h|=1
+PASS | Model B q=1/8: unweighted conditional = eps/q | cond=8
+PASS | Model B q=1/16: geometry-fixed WPD constant = wZ/q | C=16
+PASS | Model B q=1/16: state weight w(E)=P(E) has WPD C=1 | C=1, min w=1/16
+PASS | Model B q=1/16: w_state*|E[h|F0]| <= E|h| | max=1, E|h|=1
+PASS | Model B q=1/16: unweighted conditional = eps/q | cond=16
+PASS | Model B q=1/32: geometry-fixed WPD constant = wZ/q | C=32
+PASS | Model B q=1/32: state weight w(E)=P(E) has WPD C=1 | C=1, min w=1/32
+PASS | Model B q=1/32: w_state*|E[h|F0]| <= E|h| | max=1, E|h|=1
+PASS | Model B q=1/32: unweighted conditional = eps/q | cond=32
+PASS | Model B q=1/64: geometry-fixed WPD constant = wZ/q | C=64
+PASS | Model B q=1/64: state weight w(E)=P(E) has WPD C=1 | C=1, min w=1/64
+PASS | Model B q=1/64: w_state*|E[h|F0]| <= E|h| | max=1, E|h|=1
+PASS | Model B q=1/64: unweighted conditional = eps/q | cond=64
+PASS | WPD sufficiency random trial=0 | lhs=64, C*Eabs=6368/35
+PASS | WPD sufficiency random trial=0 | lhs=40, C*Eabs=740/7
+PASS | WPD sufficiency random trial=0 | lhs=14, C*Eabs=2166/35
+PASS | WPD sufficiency random trial=0 | lhs=24, C*Eabs=11672/105
+PASS | WPD sufficiency random trial=0 | lhs=10, C*Eabs=1774/35
+PASS | WPD sufficiency random trial=0 | lhs=12, C*Eabs=3604/35
+PASS | WPD sufficiency random trial=0 | lhs=24, C*Eabs=8936/105
+PASS | WPD sufficiency random trial=0 | lhs=76/3, C*Eabs=3784/35
+PASS | WPD sufficiency random trial=0 | lhs=257/9, C*Eabs=8164/105
+PASS | WPD sufficiency random trial=0 | lhs=29/2, C*Eabs=1914/35
+PASS | WPD sufficiency random trial=1 | lhs=199/54, C*Eabs=37/6
+PASS | WPD sufficiency random trial=1 | lhs=737/108, C*Eabs=887/108
+PASS | WPD sufficiency random trial=1 | lhs=1165/162, C*Eabs=1285/162
+PASS | WPD sufficiency random trial=1 | lhs=385/54, C*Eabs=85/6
+PASS | WPD sufficiency random trial=1 | lhs=709/81, C*Eabs=709/81
+PASS | WPD sufficiency random trial=1 | lhs=5/9, C*Eabs=35/9
+PASS | WPD sufficiency random trial=1 | lhs=515/27, C*Eabs=515/27
+PASS | WPD sufficiency random trial=1 | lhs=131/54, C*Eabs=259/54
+PASS | WPD sufficiency random trial=1 | lhs=55/108, C*Eabs=149/36
+PASS | WPD sufficiency random trial=1 | lhs=6835/324, C*Eabs=7235/324
+PASS | WPD sufficiency random trial=2 | lhs=21, C*Eabs=6927/32
+PASS | WPD sufficiency random trial=2 | lhs=385/16, C*Eabs=2275/16
+PASS | WPD sufficiency random trial=2 | lhs=375/16, C*Eabs=1237/8
+PASS | WPD sufficiency random trial=2 | lhs=101/17, C*Eabs=3409/32
+PASS | WPD sufficiency random trial=2 | lhs=705/8, C*Eabs=2625/16
+PASS | WPD sufficiency random trial=2 | lhs=75/2, C*Eabs=2157/8
+PASS | WPD sufficiency random trial=2 | lhs=217/17, C*Eabs=737/4
+PASS | WPD sufficiency random trial=2 | lhs=56/9, C*Eabs=809/4
+PASS | WPD sufficiency random trial=2 | lhs=1065/32, C*Eabs=1443/16
+PASS | WPD sufficiency random trial=2 | lhs=15, C*Eabs=2955/16
+PASS | WPD sufficiency random trial=3 | lhs=403/1152, C*Eabs=6227/1152
+PASS | WPD sufficiency random trial=3 | lhs=2587/720, C*Eabs=325/72
+PASS | WPD sufficiency random trial=3 | lhs=325/64, C*Eabs=2353/192
+PASS | WPD sufficiency random trial=3 | lhs=6799/2880, C*Eabs=26351/2880
+PASS | WPD sufficiency random trial=3 | lhs=9659/1440, C*Eabs=7163/720
+PASS | WPD sufficiency random trial=3 | lhs=1209/64, C*Eabs=18577/960
+PASS | WPD sufficiency random trial=3 | lhs=8411/1152, C*Eabs=13715/1152
+PASS | WPD sufficiency random trial=3 | lhs=611/90, C*Eabs=1469/90
+PASS | WPD sufficiency random trial=3 | lhs=44369/2880, C*Eabs=55289/2880
+PASS | WPD sufficiency random trial=3 | lhs=403/288, C*Eabs=2249/160
+PASS | WPD sufficiency random trial=4 | lhs=27, C*Eabs=1173/25
+PASS | WPD sufficiency random trial=4 | lhs=27/5, C*Eabs=6919/150
+PASS | WPD sufficiency random trial=4 | lhs=81/2, C*Eabs=7259/100
+PASS | WPD sufficiency random trial=4 | lhs=391/100, C*Eabs=11101/300
+PASS | WPD sufficiency random trial=4 | lhs=72/5, C*Eabs=27047/300
+PASS | WPD sufficiency random trial=4 | lhs=36, C*Eabs=663/10
+PASS | WPD sufficiency random trial=4 | lhs=27, C*Eabs=11101/150
+PASS | WPD sufficiency random trial=4 | lhs=72/5, C*Eabs=14909/225
+PASS | WPD sufficiency random trial=4 | lhs=85/3, C*Eabs=2941/30
+PASS | WPD sufficiency random trial=4 | lhs=119/3, C*Eabs=19091/225
+PASS | WPD sufficiency random trial=5 | lhs=31/8, C*Eabs=1027/88
+PASS | WPD sufficiency random trial=5 | lhs=1313/220, C*Eabs=663/55
+PASS | WPD sufficiency random trial=5 | lhs=193/24, C*Eabs=19253/1320
+PASS | WPD sufficiency random trial=5 | lhs=35/4, C*Eabs=26
+PASS | WPD sufficiency random trial=5 | lhs=52/5, C*Eabs=1703/110
+PASS | WPD sufficiency random trial=5 | lhs=48/5, C*Eabs=4173/220
+PASS | WPD sufficiency random trial=5 | lhs=39/4, C*Eabs=3757/176
+PASS | WPD sufficiency random trial=5 | lhs=169/22, C*Eabs=1053/44
+PASS | WPD sufficiency random trial=5 | lhs=91/12, C*Eabs=533/33
+PASS | WPD sufficiency random trial=5 | lhs=741/44, C*Eabs=4667/176
+PASS | WPD sufficiency random trial=6 | lhs=432/13, C*Eabs=1699/26
+PASS | WPD sufficiency random trial=6 | lhs=248/13, C*Eabs=1424/39
+PASS | WPD sufficiency random trial=6 | lhs=145/36, C*Eabs=1765/13
+PASS | WPD sufficiency random trial=6 | lhs=133/13, C*Eabs=1023/13
+PASS | WPD sufficiency random trial=6 | lhs=164/13, C*Eabs=902/13
+PASS | WPD sufficiency random trial=6 | lhs=365/26, C*Eabs=803/6
+PASS | WPD sufficiency random trial=6 | lhs=100/39, C*Eabs=1783/39
+PASS | WPD sufficiency random trial=6 | lhs=1575/26, C*Eabs=1069/13
+PASS | WPD sufficiency random trial=6 | lhs=1054/39, C*Eabs=2029/39
+PASS | WPD sufficiency random trial=6 | lhs=346/13, C*Eabs=672/13
+PASS | WPD sufficiency random trial=7 | lhs=117/5, C*Eabs=208/5
+PASS | WPD sufficiency random trial=7 | lhs=1261/40, C*Eabs=91/2
+PASS | WPD sufficiency random trial=7 | lhs=169/16, C*Eabs=1807/80
+PASS | WPD sufficiency random trial=7 | lhs=182/5, C*Eabs=182/5
+PASS | WPD sufficiency random trial=7 | lhs=169/20, C*Eabs=117/4
+PASS | WPD sufficiency random trial=7 | lhs=13/16, C*Eabs=2769/80
+PASS | WPD sufficiency random trial=7 | lhs=299/240, C*Eabs=4901/240
+PASS | WPD sufficiency random trial=7 | lhs=377/40, C*Eabs=299/10
+PASS | WPD sufficiency random trial=7 | lhs=13/4, C*Eabs=247/10
+PASS | WPD sufficiency random trial=7 | lhs=793/75, C*Eabs=1612/75
+PASS | WPD sufficiency random trial=8 | lhs=358/7, C*Eabs=1327/14
+PASS | WPD sufficiency random trial=8 | lhs=311/10, C*Eabs=1781/14
+PASS | WPD sufficiency random trial=8 | lhs=272/7, C*Eabs=1431/14
+PASS | WPD sufficiency random trial=8 | lhs=20, C*Eabs=1912/21
+PASS | WPD sufficiency random trial=8 | lhs=220/7, C*Eabs=1671/14
+PASS | WPD sufficiency random trial=8 | lhs=40, C*Eabs=1200/7
+PASS | WPD sufficiency random trial=8 | lhs=117/5, C*Eabs=223/2
+PASS | WPD sufficiency random trial=8 | lhs=160/7, C*Eabs=794/7
+PASS | WPD sufficiency random trial=8 | lhs=20, C*Eabs=907/14
+PASS | WPD sufficiency random trial=8 | lhs=45/2, C*Eabs=1935/14
+PASS | WPD sufficiency random trial=9 | lhs=594/85, C*Eabs=909/85
+PASS | WPD sufficiency random trial=9 | lhs=141/34, C*Eabs=291/34
+PASS | WPD sufficiency random trial=9 | lhs=405/17, C*Eabs=897/17
+PASS | WPD sufficiency random trial=9 | lhs=2007/170, C*Eabs=4473/170
+PASS | WPD sufficiency random trial=9 | lhs=65/6, C*Eabs=1803/85
+PASS | WPD sufficiency random trial=9 | lhs=1017/85, C*Eabs=2367/85
+PASS | WPD sufficiency random trial=9 | lhs=585/68, C*Eabs=981/68
+PASS | WPD sufficiency random trial=9 | lhs=351/17, C*Eabs=3411/85
+PASS | WPD sufficiency random trial=9 | lhs=15, C*Eabs=2319/85
+PASS | WPD sufficiency random trial=9 | lhs=351/16, C*Eabs=13401/340
+PASS | WPD sufficiency random trial=10 | lhs=92/25, C*Eabs=104/5
+PASS | WPD sufficiency random trial=10 | lhs=64/15, C*Eabs=218/15
+PASS | WPD sufficiency random trial=10 | lhs=88/5, C*Eabs=52
+PASS | WPD sufficiency random trial=10 | lhs=16/9, C*Eabs=92/5
+PASS | WPD sufficiency random trial=10 | lhs=20/3, C*Eabs=128/3
+PASS | WPD sufficiency random trial=10 | lhs=69/5, C*Eabs=908/25
+PASS | WPD sufficiency random trial=10 | lhs=8, C*Eabs=209/5
+PASS | WPD sufficiency random trial=10 | lhs=6, C*Eabs=478/25
+PASS | WPD sufficiency random trial=10 | lhs=32/15, C*Eabs=428/15
+PASS | WPD sufficiency random trial=10 | lhs=92/5, C*Eabs=1312/25
+PASS | WPD sufficiency random trial=11 | lhs=748/35, C*Eabs=884/35
+PASS | WPD sufficiency random trial=11 | lhs=1192/35, C*Eabs=1552/35
+PASS | WPD sufficiency random trial=11 | lhs=9, C*Eabs=616/15
+PASS | WPD sufficiency random trial=11 | lhs=220/7, C*Eabs=372/7
+PASS | WPD sufficiency random trial=11 | lhs=3/2, C*Eabs=1178/35
+PASS | WPD sufficiency random trial=11 | lhs=214/21, C*Eabs=554/21
+PASS | WPD sufficiency random trial=11 | lhs=27/2, C*Eabs=426/7
+PASS | WPD sufficiency random trial=11 | lhs=194/15, C*Eabs=446/15
+PASS | WPD sufficiency random trial=11 | lhs=16, C*Eabs=572/7
+PASS | WPD sufficiency random trial=11 | lhs=6, C*Eabs=844/35
+PASS | WPD necessity random trial=0 | max=98, C*=98
+PASS | WPD necessity random trial=1 | max=187/12, C*=187/12
+PASS | WPD necessity random trial=2 | max=7, C*=7
+PASS | WPD necessity random trial=3 | max=11/2, C*=11/2
+PASS | WPD necessity random trial=4 | max=240/13, C*=240/13
+PASS | WPD necessity random trial=5 | max=24, C*=24
+
+== 3. Maximal state-dependent weight and uniform lower-bound no-go ==
+PASS | M=2: uniform lower bound c gives C_WPD=cM | C_min=1/50
+PASS | M=2: expectation-1 constant weight has C=M | C=2
+PASS | M=4: uniform lower bound c gives C_WPD=cM | C_min=1/25
+PASS | M=4: expectation-1 constant weight has C=M | C=4
+PASS | M=8: uniform lower bound c gives C_WPD=cM | C_min=2/25
+PASS | M=8: expectation-1 constant weight has C=M | C=8
+PASS | M=16: uniform lower bound c gives C_WPD=cM | C_min=4/25
+PASS | M=16: expectation-1 constant weight has C=M | C=16
+PASS | M=32: uniform lower bound c gives C_WPD=cM | C_min=8/25
+PASS | M=32: expectation-1 constant weight has C=M | C=32
+PASS | M=64: uniform lower bound c gives C_WPD=cM | C_min=16/25
+PASS | M=64: expectation-1 constant weight has C=M | C=64
+PASS | binary tree n=1, level j=1: C>=1/kappa | C=2, 1/kappa=2
+PASS | binary tree n=1, level j=1: mass weight C=1, E[w]=kappa | C=1, E[w]=1/2
+PASS | binary tree n=2, level j=1: C>=1/kappa | C=2, 1/kappa=2
+PASS | binary tree n=2, level j=1: mass weight C=1, E[w]=kappa | C=1, E[w]=1/2
+PASS | binary tree n=2, level j=2: C>=1/kappa | C=4, 1/kappa=4
+PASS | binary tree n=2, level j=2: mass weight C=1, E[w]=kappa | C=1, E[w]=1/4
+PASS | binary tree n=3, level j=1: C>=1/kappa | C=2, 1/kappa=2
+PASS | binary tree n=3, level j=1: mass weight C=1, E[w]=kappa | C=1, E[w]=1/2
+PASS | binary tree n=3, level j=2: C>=1/kappa | C=4, 1/kappa=4
+PASS | binary tree n=3, level j=2: mass weight C=1, E[w]=kappa | C=1, E[w]=1/4
+PASS | binary tree n=3, level j=3: C>=1/kappa | C=8, 1/kappa=8
+PASS | binary tree n=3, level j=3: mass weight C=1, E[w]=kappa | C=1, E[w]=1/8
+PASS | binary tree n=4, level j=1: C>=1/kappa | C=2, 1/kappa=2
+PASS | binary tree n=4, level j=1: mass weight C=1, E[w]=kappa | C=1, E[w]=1/2
+PASS | binary tree n=4, level j=2: C>=1/kappa | C=4, 1/kappa=4
+PASS | binary tree n=4, level j=2: mass weight C=1, E[w]=kappa | C=1, E[w]=1/4
+PASS | binary tree n=4, level j=3: C>=1/kappa | C=8, 1/kappa=8
+PASS | binary tree n=4, level j=3: mass weight C=1, E[w]=kappa | C=1, E[w]=1/8
+PASS | binary tree n=4, level j=4: C>=1/kappa | C=16, 1/kappa=16
+PASS | binary tree n=4, level j=4: mass weight C=1, E[w]=kappa | C=1, E[w]=1/16
+PASS | binary tree n=5, level j=1: C>=1/kappa | C=2, 1/kappa=2
+PASS | binary tree n=5, level j=1: mass weight C=1, E[w]=kappa | C=1, E[w]=1/2
+PASS | binary tree n=5, level j=2: C>=1/kappa | C=4, 1/kappa=4
+PASS | binary tree n=5, level j=2: mass weight C=1, E[w]=kappa | C=1, E[w]=1/4
+PASS | binary tree n=5, level j=3: C>=1/kappa | C=8, 1/kappa=8
+PASS | binary tree n=5, level j=3: mass weight C=1, E[w]=kappa | C=1, E[w]=1/8
+PASS | binary tree n=5, level j=4: C>=1/kappa | C=16, 1/kappa=16
+PASS | binary tree n=5, level j=4: mass weight C=1, E[w]=kappa | C=1, E[w]=1/16
+PASS | binary tree n=5, level j=5: C>=1/kappa | C=32, 1/kappa=32
+PASS | binary tree n=5, level j=5: mass weight C=1, E[w]=kappa | C=1, E[w]=1/32
+PASS | binary tree n=6, level j=1: C>=1/kappa | C=2, 1/kappa=2
+PASS | binary tree n=6, level j=1: mass weight C=1, E[w]=kappa | C=1, E[w]=1/2
+PASS | binary tree n=6, level j=2: C>=1/kappa | C=4, 1/kappa=4
+PASS | binary tree n=6, level j=2: mass weight C=1, E[w]=kappa | C=1, E[w]=1/4
+PASS | binary tree n=6, level j=3: C>=1/kappa | C=8, 1/kappa=8
+PASS | binary tree n=6, level j=3: mass weight C=1, E[w]=kappa | C=1, E[w]=1/8
+PASS | binary tree n=6, level j=4: C>=1/kappa | C=16, 1/kappa=16
+PASS | binary tree n=6, level j=4: mass weight C=1, E[w]=kappa | C=1, E[w]=1/16
+PASS | binary tree n=6, level j=5: C>=1/kappa | C=32, 1/kappa=32
+PASS | binary tree n=6, level j=5: mass weight C=1, E[w]=kappa | C=1, E[w]=1/32
+PASS | binary tree n=6, level j=6: C>=1/kappa | C=64, 1/kappa=64
+PASS | binary tree n=6, level j=6: mass weight C=1, E[w]=kappa | C=1, E[w]=1/64
+PASS | binary tree n=7, level j=1: C>=1/kappa | C=2, 1/kappa=2
+PASS | binary tree n=7, level j=1: mass weight C=1, E[w]=kappa | C=1, E[w]=1/2
+PASS | binary tree n=7, level j=2: C>=1/kappa | C=4, 1/kappa=4
+PASS | binary tree n=7, level j=2: mass weight C=1, E[w]=kappa | C=1, E[w]=1/4
+PASS | binary tree n=7, level j=3: C>=1/kappa | C=8, 1/kappa=8
+PASS | binary tree n=7, level j=3: mass weight C=1, E[w]=kappa | C=1, E[w]=1/8
+PASS | binary tree n=7, level j=4: C>=1/kappa | C=16, 1/kappa=16
+PASS | binary tree n=7, level j=4: mass weight C=1, E[w]=kappa | C=1, E[w]=1/16
+PASS | binary tree n=7, level j=5: C>=1/kappa | C=32, 1/kappa=32
+PASS | binary tree n=7, level j=5: mass weight C=1, E[w]=kappa | C=1, E[w]=1/32
+PASS | binary tree n=7, level j=6: C>=1/kappa | C=64, 1/kappa=64
+PASS | binary tree n=7, level j=6: mass weight C=1, E[w]=kappa | C=1, E[w]=1/64
+PASS | binary tree n=7, level j=7: C>=1/kappa | C=128, 1/kappa=128
+PASS | binary tree n=7, level j=7: mass weight C=1, E[w]=kappa | C=1, E[w]=1/128
+PASS | binary tree n=8, level j=1: C>=1/kappa | C=2, 1/kappa=2
+PASS | binary tree n=8, level j=1: mass weight C=1, E[w]=kappa | C=1, E[w]=1/2
+PASS | binary tree n=8, level j=2: C>=1/kappa | C=4, 1/kappa=4
+PASS | binary tree n=8, level j=2: mass weight C=1, E[w]=kappa | C=1, E[w]=1/4
+PASS | binary tree n=8, level j=3: C>=1/kappa | C=8, 1/kappa=8
+PASS | binary tree n=8, level j=3: mass weight C=1, E[w]=kappa | C=1, E[w]=1/8
+PASS | binary tree n=8, level j=4: C>=1/kappa | C=16, 1/kappa=16
+PASS | binary tree n=8, level j=4: mass weight C=1, E[w]=kappa | C=1, E[w]=1/16
+PASS | binary tree n=8, level j=5: C>=1/kappa | C=32, 1/kappa=32
+PASS | binary tree n=8, level j=5: mass weight C=1, E[w]=kappa | C=1, E[w]=1/32
+PASS | binary tree n=8, level j=6: C>=1/kappa | C=64, 1/kappa=64
+PASS | binary tree n=8, level j=6: mass weight C=1, E[w]=kappa | C=1, E[w]=1/64
+PASS | binary tree n=8, level j=7: C>=1/kappa | C=128, 1/kappa=128
+PASS | binary tree n=8, level j=7: mass weight C=1, E[w]=kappa | C=1, E[w]=1/128
+PASS | binary tree n=8, level j=8: C>=1/kappa | C=256, 1/kappa=256
+PASS | binary tree n=8, level j=8: mass weight C=1, E[w]=kappa | C=1, E[w]=1/256
+PASS | nonuniform tree sums to 1
+PASS | nonuniform tree supermartingale parent=0 | E[w2|parent]=1/5 <= w1=2/5
+PASS | nonuniform tree supermartingale parent=1 | E[w2|parent]=7/30 <= w1=3/5
+PASS | nonuniform tree kappa decreases | kappa1=13/25, kappa2=11/50
+PASS | nonuniform tree normalized WPD bound | 1/kappa2=50/11
+PASS | nested A inside E r=1/8, q=1/4: E|h|=1 | E[h|E]=4
+PASS | nested A inside E r=1/8, q=1/4: lower bound c forces C>=c/q | c/q=1/250
+PASS | nested A inside E r=1/64, q=1/16: E|h|=1 | E[h|E]=16
+PASS | nested A inside E r=1/64, q=1/16: lower bound c forces C>=c/q | c/q=2/125
+PASS | nested A inside E r=1/1024, q=1/64: E|h|=1 | E[h|E]=64
+PASS | nested A inside E r=1/1024, q=1/64: lower bound c forces C>=c/q | c/q=8/125
+
+== 4. Exact channel power sums for (I2) ==
+PASS | L=3,N=1: sum s_j^-1 identity | sum=3
+PASS | L=3,N=1: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=1/3
+PASS | L=3,N=1: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=3,N=1: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=1
+PASS | L=3,N=1: unremoved d_C=5 >= 1 | val=1
+PASS | L=3,N=1: unremoved d_C=4 >= a^-1 | val=3, a^-1=3
+PASS | L=3,N=1: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=3,N=1: d_C=7 total = a^2 N <= a | a^2 N=1/9, a=1/3
+PASS | L=3,N=1,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=1/27
+PASS | L=3,N=1,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=1/27
+PASS | L=3,N=1,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=1/81
+PASS | L=3,N=1,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=1/81
+PASS | L=3,N=1: w=6 d_C=6 total = a N
+PASS | L=3,N=1: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=3,N=1: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=3,N=1: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=3,N=1: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=1
+PASS | L=3,N=1: w=6 d_C=4 total >= a^-1 | val=9
+PASS | L=3,N=1: raw w=7 d_C=6 >= a^-1 | raw=3
+PASS | L=3,N=1: raw unremoved d_C=5 >= a^-2
+PASS | L=3,N=1: raw unremoved d_C=4 >= a^-3
+PASS | L=3,N=1: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=3
+PASS | L=3,N=2: sum s_j^-1 identity | sum=12
+PASS | L=3,N=2: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=4/27
+PASS | L=3,N=2: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=3,N=2: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=10/9
+PASS | L=3,N=2: unremoved d_C=5 >= 1 | val=10/9
+PASS | L=3,N=2: unremoved d_C=4 >= a^-1 | val=28/3, a^-1=9
+PASS | L=3,N=2: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=3,N=2: d_C=7 total = a^2 N <= a | a^2 N=2/81, a=1/9
+PASS | L=3,N=2,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=4/729
+PASS | L=3,N=2,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=4/729
+PASS | L=3,N=2,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=10/6561
+PASS | L=3,N=2,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=10/6561
+PASS | L=3,N=2: w=6 d_C=6 total = a N
+PASS | L=3,N=2: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=3,N=2: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=3,N=2: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=3,N=2: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=4/3
+PASS | L=3,N=2: w=6 d_C=4 total >= a^-1 | val=84
+PASS | L=3,N=2: raw w=7 d_C=6 >= a^-1 | raw=12
+PASS | L=3,N=2: raw unremoved d_C=5 >= a^-2
+PASS | L=3,N=2: raw unremoved d_C=4 >= a^-3
+PASS | L=3,N=2: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=18
+PASS | L=3,N=3: sum s_j^-1 identity | sum=39
+PASS | L=3,N=3: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=13/243
+PASS | L=3,N=3: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=3,N=3: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=91/81
+PASS | L=3,N=3: unremoved d_C=5 >= 1 | val=91/81
+PASS | L=3,N=3: unremoved d_C=4 >= a^-1 | val=757/27, a^-1=27
+PASS | L=3,N=3: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=3,N=3: d_C=7 total = a^2 N <= a | a^2 N=1/243, a=1/27
+PASS | L=3,N=3,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=13/19683
+PASS | L=3,N=3,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=13/19683
+PASS | L=3,N=3,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=91/531441
+PASS | L=3,N=3,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=91/531441
+PASS | L=3,N=3: w=6 d_C=6 total = a N
+PASS | L=3,N=3: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=3,N=3: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=3,N=3: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=3,N=3: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=13/9
+PASS | L=3,N=3: w=6 d_C=4 total >= a^-1 | val=757
+PASS | L=3,N=3: raw w=7 d_C=6 >= a^-1 | raw=39
+PASS | L=3,N=3: raw unremoved d_C=5 >= a^-2
+PASS | L=3,N=3: raw unremoved d_C=4 >= a^-3
+PASS | L=3,N=3: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=81
+PASS | L=3,N=4: sum s_j^-1 identity | sum=120
+PASS | L=3,N=4: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=40/2187
+PASS | L=3,N=4: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=3,N=4: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=820/729
+PASS | L=3,N=4: unremoved d_C=5 >= 1 | val=820/729
+PASS | L=3,N=4: unremoved d_C=4 >= a^-1 | val=20440/243, a^-1=81
+PASS | L=3,N=4: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=3,N=4: d_C=7 total = a^2 N <= a | a^2 N=4/6561, a=1/81
+PASS | L=3,N=4,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=40/531441
+PASS | L=3,N=4,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=40/531441
+PASS | L=3,N=4,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=820/43046721
+PASS | L=3,N=4,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=820/43046721
+PASS | L=3,N=4: w=6 d_C=6 total = a N
+PASS | L=3,N=4: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=3,N=4: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=3,N=4: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=3,N=4: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=40/27
+PASS | L=3,N=4: w=6 d_C=4 total >= a^-1 | val=20440/3
+PASS | L=3,N=4: raw w=7 d_C=6 >= a^-1 | raw=120
+PASS | L=3,N=4: raw unremoved d_C=5 >= a^-2
+PASS | L=3,N=4: raw unremoved d_C=4 >= a^-3
+PASS | L=3,N=4: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=324
+PASS | L=3,N=5: sum s_j^-1 identity | sum=363
+PASS | L=3,N=5: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=121/19683
+PASS | L=3,N=5: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=3,N=5: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=7381/6561
+PASS | L=3,N=5: unremoved d_C=5 >= 1 | val=7381/6561
+PASS | L=3,N=5: unremoved d_C=4 >= a^-1 | val=551881/2187, a^-1=243
+PASS | L=3,N=5: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=3,N=5: d_C=7 total = a^2 N <= a | a^2 N=5/59049, a=1/243
+PASS | L=3,N=5,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=121/14348907
+PASS | L=3,N=5,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=121/14348907
+PASS | L=3,N=5,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=7381/3486784401
+PASS | L=3,N=5,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=7381/3486784401
+PASS | L=3,N=5: w=6 d_C=6 total = a N
+PASS | L=3,N=5: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=3,N=5: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=3,N=5: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=3,N=5: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=121/81
+PASS | L=3,N=5: w=6 d_C=4 total >= a^-1 | val=551881/9
+PASS | L=3,N=5: raw w=7 d_C=6 >= a^-1 | raw=363
+PASS | L=3,N=5: raw unremoved d_C=5 >= a^-2
+PASS | L=3,N=5: raw unremoved d_C=4 >= a^-3
+PASS | L=3,N=5: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=1215
+PASS | L=3,N=6: sum s_j^-1 identity | sum=1092
+PASS | L=3,N=6: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=364/177147
+PASS | L=3,N=6: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=3,N=6: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=66430/59049
+PASS | L=3,N=6: unremoved d_C=5 >= 1 | val=66430/59049
+PASS | L=3,N=6: unremoved d_C=4 >= a^-1 | val=14900788/19683, a^-1=729
+PASS | L=3,N=6: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=3,N=6: d_C=7 total = a^2 N <= a | a^2 N=2/177147, a=1/729
+PASS | L=3,N=6,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=364/387420489
+PASS | L=3,N=6,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=364/387420489
+PASS | L=3,N=6,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=66430/282429536481
+PASS | L=3,N=6,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=66430/282429536481
+PASS | L=3,N=6: w=6 d_C=6 total = a N
+PASS | L=3,N=6: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=3,N=6: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=3,N=6: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=3,N=6: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=364/243
+PASS | L=3,N=6: w=6 d_C=4 total >= a^-1 | val=14900788/27
+PASS | L=3,N=6: raw w=7 d_C=6 >= a^-1 | raw=1092
+PASS | L=3,N=6: raw unremoved d_C=5 >= a^-2
+PASS | L=3,N=6: raw unremoved d_C=4 >= a^-3
+PASS | L=3,N=6: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=4374
+PASS | L=3,N=7: sum s_j^-1 identity | sum=3279
+PASS | L=3,N=7: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=1093/1594323
+PASS | L=3,N=7: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=3,N=7: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=597871/531441
+PASS | L=3,N=7: unremoved d_C=5 >= 1 | val=597871/531441
+PASS | L=3,N=7: unremoved d_C=4 >= a^-1 | val=402321277/177147, a^-1=2187
+PASS | L=3,N=7: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=3,N=7: d_C=7 total = a^2 N <= a | a^2 N=7/4782969, a=1/2187
+PASS | L=3,N=7,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=1093/10460353203
+PASS | L=3,N=7,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=1093/10460353203
+PASS | L=3,N=7,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=597871/22876792454961
+PASS | L=3,N=7,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=597871/22876792454961
+PASS | L=3,N=7: w=6 d_C=6 total = a N
+PASS | L=3,N=7: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=3,N=7: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=3,N=7: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=3,N=7: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=1093/729
+PASS | L=3,N=7: w=6 d_C=4 total >= a^-1 | val=402321277/81
+PASS | L=3,N=7: raw w=7 d_C=6 >= a^-1 | raw=3279
+PASS | L=3,N=7: raw unremoved d_C=5 >= a^-2
+PASS | L=3,N=7: raw unremoved d_C=4 >= a^-3
+PASS | L=3,N=7: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=15309
+PASS | L=3,N=8: sum s_j^-1 identity | sum=9840
+PASS | L=3,N=8: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=3280/14348907
+PASS | L=3,N=8: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=3,N=8: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=5380840/4782969
+PASS | L=3,N=8: unremoved d_C=5 >= 1 | val=5380840/4782969
+PASS | L=3,N=8: unremoved d_C=4 >= a^-1 | val=10862674480/1594323, a^-1=6561
+PASS | L=3,N=8: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=3,N=8: d_C=7 total = a^2 N <= a | a^2 N=8/43046721, a=1/6561
+PASS | L=3,N=8,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=3280/282429536481
+PASS | L=3,N=8,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=3280/282429536481
+PASS | L=3,N=8,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=5380840/1853020188851841
+PASS | L=3,N=8,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=5380840/1853020188851841
+PASS | L=3,N=8: w=6 d_C=6 total = a N
+PASS | L=3,N=8: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=3,N=8: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=3,N=8: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=3,N=8: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=3280/2187
+PASS | L=3,N=8: w=6 d_C=4 total >= a^-1 | val=10862674480/243
+PASS | L=3,N=8: raw w=7 d_C=6 >= a^-1 | raw=9840
+PASS | L=3,N=8: raw unremoved d_C=5 >= a^-2
+PASS | L=3,N=8: raw unremoved d_C=4 >= a^-3
+PASS | L=3,N=8: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=52488
+PASS | L=5,N=1: sum s_j^-1 identity | sum=5
+PASS | L=5,N=1: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=1/5
+PASS | L=5,N=1: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=5,N=1: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=1
+PASS | L=5,N=1: unremoved d_C=5 >= 1 | val=1
+PASS | L=5,N=1: unremoved d_C=4 >= a^-1 | val=5, a^-1=5
+PASS | L=5,N=1: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=5,N=1: d_C=7 total = a^2 N <= a | a^2 N=1/25, a=1/5
+PASS | L=5,N=1,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=1/125
+PASS | L=5,N=1,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=1/125
+PASS | L=5,N=1,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=1/625
+PASS | L=5,N=1,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=1/625
+PASS | L=5,N=1: w=6 d_C=6 total = a N
+PASS | L=5,N=1: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=5,N=1: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=5,N=1: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=5,N=1: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=1
+PASS | L=5,N=1: w=6 d_C=4 total >= a^-1 | val=25
+PASS | L=5,N=1: raw w=7 d_C=6 >= a^-1 | raw=5
+PASS | L=5,N=1: raw unremoved d_C=5 >= a^-2
+PASS | L=5,N=1: raw unremoved d_C=4 >= a^-3
+PASS | L=5,N=1: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=5
+PASS | L=5,N=2: sum s_j^-1 identity | sum=30
+PASS | L=5,N=2: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=6/125
+PASS | L=5,N=2: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=5,N=2: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=26/25
+PASS | L=5,N=2: unremoved d_C=5 >= 1 | val=26/25
+PASS | L=5,N=2: unremoved d_C=4 >= a^-1 | val=126/5, a^-1=25
+PASS | L=5,N=2: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=5,N=2: d_C=7 total = a^2 N <= a | a^2 N=2/625, a=1/25
+PASS | L=5,N=2,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=6/15625
+PASS | L=5,N=2,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=6/15625
+PASS | L=5,N=2,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=26/390625
+PASS | L=5,N=2,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=26/390625
+PASS | L=5,N=2: w=6 d_C=6 total = a N
+PASS | L=5,N=2: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=5,N=2: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=5,N=2: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=5,N=2: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=6/5
+PASS | L=5,N=2: w=6 d_C=4 total >= a^-1 | val=630
+PASS | L=5,N=2: raw w=7 d_C=6 >= a^-1 | raw=30
+PASS | L=5,N=2: raw unremoved d_C=5 >= a^-2
+PASS | L=5,N=2: raw unremoved d_C=4 >= a^-3
+PASS | L=5,N=2: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=50
+PASS | L=5,N=3: sum s_j^-1 identity | sum=155
+PASS | L=5,N=3: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=31/3125
+PASS | L=5,N=3: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=5,N=3: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=651/625
+PASS | L=5,N=3: unremoved d_C=5 >= 1 | val=651/625
+PASS | L=5,N=3: unremoved d_C=4 >= a^-1 | val=15751/125, a^-1=125
+PASS | L=5,N=3: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=5,N=3: d_C=7 total = a^2 N <= a | a^2 N=3/15625, a=1/125
+PASS | L=5,N=3,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=31/1953125
+PASS | L=5,N=3,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=31/1953125
+PASS | L=5,N=3,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=651/244140625
+PASS | L=5,N=3,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=651/244140625
+PASS | L=5,N=3: w=6 d_C=6 total = a N
+PASS | L=5,N=3: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=5,N=3: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=5,N=3: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=5,N=3: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=31/25
+PASS | L=5,N=3: w=6 d_C=4 total >= a^-1 | val=15751
+PASS | L=5,N=3: raw w=7 d_C=6 >= a^-1 | raw=155
+PASS | L=5,N=3: raw unremoved d_C=5 >= a^-2
+PASS | L=5,N=3: raw unremoved d_C=4 >= a^-3
+PASS | L=5,N=3: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=375
+PASS | L=5,N=4: sum s_j^-1 identity | sum=780
+PASS | L=5,N=4: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=156/78125
+PASS | L=5,N=4: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=5,N=4: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=16276/15625
+PASS | L=5,N=4: unremoved d_C=5 >= 1 | val=16276/15625
+PASS | L=5,N=4: unremoved d_C=4 >= a^-1 | val=1968876/3125, a^-1=625
+PASS | L=5,N=4: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=5,N=4: d_C=7 total = a^2 N <= a | a^2 N=4/390625, a=1/625
+PASS | L=5,N=4,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=156/244140625
+PASS | L=5,N=4,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=156/244140625
+PASS | L=5,N=4,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=16276/152587890625
+PASS | L=5,N=4,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=16276/152587890625
+PASS | L=5,N=4: w=6 d_C=6 total = a N
+PASS | L=5,N=4: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=5,N=4: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=5,N=4: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=5,N=4: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=156/125
+PASS | L=5,N=4: w=6 d_C=4 total >= a^-1 | val=1968876/5
+PASS | L=5,N=4: raw w=7 d_C=6 >= a^-1 | raw=780
+PASS | L=5,N=4: raw unremoved d_C=5 >= a^-2
+PASS | L=5,N=4: raw unremoved d_C=4 >= a^-3
+PASS | L=5,N=4: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=2500
+PASS | L=5,N=5: sum s_j^-1 identity | sum=3905
+PASS | L=5,N=5: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=781/1953125
+PASS | L=5,N=5: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=5,N=5: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=406901/390625
+PASS | L=5,N=5: unremoved d_C=5 >= 1 | val=406901/390625
+PASS | L=5,N=5: unremoved d_C=4 >= a^-1 | val=246109501/78125, a^-1=3125
+PASS | L=5,N=5: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=5,N=5: d_C=7 total = a^2 N <= a | a^2 N=1/1953125, a=1/3125
+PASS | L=5,N=5,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=781/30517578125
+PASS | L=5,N=5,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=781/30517578125
+PASS | L=5,N=5,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=406901/95367431640625
+PASS | L=5,N=5,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=406901/95367431640625
+PASS | L=5,N=5: w=6 d_C=6 total = a N
+PASS | L=5,N=5: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=5,N=5: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=5,N=5: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=5,N=5: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=781/625
+PASS | L=5,N=5: w=6 d_C=4 total >= a^-1 | val=246109501/25
+PASS | L=5,N=5: raw w=7 d_C=6 >= a^-1 | raw=3905
+PASS | L=5,N=5: raw unremoved d_C=5 >= a^-2
+PASS | L=5,N=5: raw unremoved d_C=4 >= a^-3
+PASS | L=5,N=5: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=15625
+PASS | L=5,N=6: sum s_j^-1 identity | sum=19530
+PASS | L=5,N=6: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=3906/48828125
+PASS | L=5,N=6: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=5,N=6: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=10172526/9765625
+PASS | L=5,N=6: unremoved d_C=5 >= 1 | val=10172526/9765625
+PASS | L=5,N=6: unremoved d_C=4 >= a^-1 | val=30763687626/1953125, a^-1=15625
+PASS | L=5,N=6: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=5,N=6: d_C=7 total = a^2 N <= a | a^2 N=6/244140625, a=1/15625
+PASS | L=5,N=6,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=3906/3814697265625
+PASS | L=5,N=6,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=3906/3814697265625
+PASS | L=5,N=6,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=10172526/59604644775390625
+PASS | L=5,N=6,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=10172526/59604644775390625
+PASS | L=5,N=6: w=6 d_C=6 total = a N
+PASS | L=5,N=6: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=5,N=6: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=5,N=6: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=5,N=6: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=3906/3125
+PASS | L=5,N=6: w=6 d_C=4 total >= a^-1 | val=30763687626/125
+PASS | L=5,N=6: raw w=7 d_C=6 >= a^-1 | raw=19530
+PASS | L=5,N=6: raw unremoved d_C=5 >= a^-2
+PASS | L=5,N=6: raw unremoved d_C=4 >= a^-3
+PASS | L=5,N=6: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=93750
+PASS | L=5,N=7: sum s_j^-1 identity | sum=97655
+PASS | L=5,N=7: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=19531/1220703125
+PASS | L=5,N=7: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=5,N=7: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=254313151/244140625
+PASS | L=5,N=7: unremoved d_C=5 >= 1 | val=254313151/244140625
+PASS | L=5,N=7: unremoved d_C=4 >= a^-1 | val=3845460953251/48828125, a^-1=78125
+PASS | L=5,N=7: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=5,N=7: d_C=7 total = a^2 N <= a | a^2 N=7/6103515625, a=1/78125
+PASS | L=5,N=7,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=19531/476837158203125
+PASS | L=5,N=7,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=19531/476837158203125
+PASS | L=5,N=7,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=254313151/37252902984619140625
+PASS | L=5,N=7,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=254313151/37252902984619140625
+PASS | L=5,N=7: w=6 d_C=6 total = a N
+PASS | L=5,N=7: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=5,N=7: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=5,N=7: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=5,N=7: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=19531/15625
+PASS | L=5,N=7: w=6 d_C=4 total >= a^-1 | val=3845460953251/625
+PASS | L=5,N=7: raw w=7 d_C=6 >= a^-1 | raw=97655
+PASS | L=5,N=7: raw unremoved d_C=5 >= a^-2
+PASS | L=5,N=7: raw unremoved d_C=4 >= a^-3
+PASS | L=5,N=7: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=546875
+PASS | L=5,N=8: sum s_j^-1 identity | sum=488280
+PASS | L=5,N=8: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=97656/30517578125
+PASS | L=5,N=8: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=5,N=8: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=6357828776/6103515625
+PASS | L=5,N=8: unremoved d_C=5 >= 1 | val=6357828776/6103515625
+PASS | L=5,N=8: unremoved d_C=4 >= a^-1 | val=480682619156376/1220703125, a^-1=390625
+PASS | L=5,N=8: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=5,N=8: d_C=7 total = a^2 N <= a | a^2 N=8/152587890625, a=1/390625
+PASS | L=5,N=8,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=97656/59604644775390625
+PASS | L=5,N=8,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=97656/59604644775390625
+PASS | L=5,N=8,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=6357828776/23283064365386962890625
+PASS | L=5,N=8,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=6357828776/23283064365386962890625
+PASS | L=5,N=8: w=6 d_C=6 total = a N
+PASS | L=5,N=8: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=5,N=8: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=5,N=8: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=5,N=8: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=97656/78125
+PASS | L=5,N=8: w=6 d_C=4 total >= a^-1 | val=480682619156376/3125
+PASS | L=5,N=8: raw w=7 d_C=6 >= a^-1 | raw=488280
+PASS | L=5,N=8: raw unremoved d_C=5 >= a^-2
+PASS | L=5,N=8: raw unremoved d_C=4 >= a^-3
+PASS | L=5,N=8: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=3125000
+PASS | L=7,N=1: sum s_j^-1 identity | sum=7
+PASS | L=7,N=1: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=1/7
+PASS | L=7,N=1: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=7,N=1: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=1
+PASS | L=7,N=1: unremoved d_C=5 >= 1 | val=1
+PASS | L=7,N=1: unremoved d_C=4 >= a^-1 | val=7, a^-1=7
+PASS | L=7,N=1: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=7,N=1: d_C=7 total = a^2 N <= a | a^2 N=1/49, a=1/7
+PASS | L=7,N=1,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=1/343
+PASS | L=7,N=1,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=1/343
+PASS | L=7,N=1,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=1/2401
+PASS | L=7,N=1,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=1/2401
+PASS | L=7,N=1: w=6 d_C=6 total = a N
+PASS | L=7,N=1: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=7,N=1: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=7,N=1: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=7,N=1: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=1
+PASS | L=7,N=1: w=6 d_C=4 total >= a^-1 | val=49
+PASS | L=7,N=1: raw w=7 d_C=6 >= a^-1 | raw=7
+PASS | L=7,N=1: raw unremoved d_C=5 >= a^-2
+PASS | L=7,N=1: raw unremoved d_C=4 >= a^-3
+PASS | L=7,N=1: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=7
+PASS | L=7,N=2: sum s_j^-1 identity | sum=56
+PASS | L=7,N=2: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=8/343
+PASS | L=7,N=2: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=7,N=2: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=50/49
+PASS | L=7,N=2: unremoved d_C=5 >= 1 | val=50/49
+PASS | L=7,N=2: unremoved d_C=4 >= a^-1 | val=344/7, a^-1=49
+PASS | L=7,N=2: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=7,N=2: d_C=7 total = a^2 N <= a | a^2 N=2/2401, a=1/49
+PASS | L=7,N=2,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=8/117649
+PASS | L=7,N=2,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=8/117649
+PASS | L=7,N=2,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=50/5764801
+PASS | L=7,N=2,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=50/5764801
+PASS | L=7,N=2: w=6 d_C=6 total = a N
+PASS | L=7,N=2: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=7,N=2: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=7,N=2: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=7,N=2: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=8/7
+PASS | L=7,N=2: w=6 d_C=4 total >= a^-1 | val=2408
+PASS | L=7,N=2: raw w=7 d_C=6 >= a^-1 | raw=56
+PASS | L=7,N=2: raw unremoved d_C=5 >= a^-2
+PASS | L=7,N=2: raw unremoved d_C=4 >= a^-3
+PASS | L=7,N=2: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=98
+PASS | L=7,N=3: sum s_j^-1 identity | sum=399
+PASS | L=7,N=3: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=57/16807
+PASS | L=7,N=3: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=7,N=3: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=2451/2401
+PASS | L=7,N=3: unremoved d_C=5 >= 1 | val=2451/2401
+PASS | L=7,N=3: unremoved d_C=4 >= a^-1 | val=117993/343, a^-1=343
+PASS | L=7,N=3: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=7,N=3: d_C=7 total = a^2 N <= a | a^2 N=3/117649, a=1/343
+PASS | L=7,N=3,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=57/40353607
+PASS | L=7,N=3,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=57/40353607
+PASS | L=7,N=3,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=2451/13841287201
+PASS | L=7,N=3,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=2451/13841287201
+PASS | L=7,N=3: w=6 d_C=6 total = a N
+PASS | L=7,N=3: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=7,N=3: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=7,N=3: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=7,N=3: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=57/49
+PASS | L=7,N=3: w=6 d_C=4 total >= a^-1 | val=117993
+PASS | L=7,N=3: raw w=7 d_C=6 >= a^-1 | raw=399
+PASS | L=7,N=3: raw unremoved d_C=5 >= a^-2
+PASS | L=7,N=3: raw unremoved d_C=4 >= a^-3
+PASS | L=7,N=3: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=1029
+PASS | L=7,N=4: sum s_j^-1 identity | sum=2800
+PASS | L=7,N=4: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=400/823543
+PASS | L=7,N=4: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=7,N=4: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=120100/117649
+PASS | L=7,N=4: unremoved d_C=5 >= 1 | val=120100/117649
+PASS | L=7,N=4: unremoved d_C=4 >= a^-1 | val=40471600/16807, a^-1=2401
+PASS | L=7,N=4: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=7,N=4: d_C=7 total = a^2 N <= a | a^2 N=4/5764801, a=1/2401
+PASS | L=7,N=4,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=400/13841287201
+PASS | L=7,N=4,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=400/13841287201
+PASS | L=7,N=4,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=120100/33232930569601
+PASS | L=7,N=4,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=120100/33232930569601
+PASS | L=7,N=4: w=6 d_C=6 total = a N
+PASS | L=7,N=4: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=7,N=4: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=7,N=4: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=7,N=4: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=400/343
+PASS | L=7,N=4: w=6 d_C=4 total >= a^-1 | val=40471600/7
+PASS | L=7,N=4: raw w=7 d_C=6 >= a^-1 | raw=2800
+PASS | L=7,N=4: raw unremoved d_C=5 >= a^-2
+PASS | L=7,N=4: raw unremoved d_C=4 >= a^-3
+PASS | L=7,N=4: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=9604
+PASS | L=7,N=5: sum s_j^-1 identity | sum=19607
+PASS | L=7,N=5: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=2801/40353607
+PASS | L=7,N=5: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=7,N=5: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=5884901/5764801
+PASS | L=7,N=5: unremoved d_C=5 >= 1 | val=5884901/5764801
+PASS | L=7,N=5: unremoved d_C=4 >= a^-1 | val=13881758801/823543, a^-1=16807
+PASS | L=7,N=5: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=7,N=5: d_C=7 total = a^2 N <= a | a^2 N=5/282475249, a=1/16807
+PASS | L=7,N=5,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=2801/4747561509943
+PASS | L=7,N=5,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=2801/4747561509943
+PASS | L=7,N=5,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=5884901/79792266297612001
+PASS | L=7,N=5,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=5884901/79792266297612001
+PASS | L=7,N=5: w=6 d_C=6 total = a N
+PASS | L=7,N=5: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=7,N=5: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=7,N=5: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=7,N=5: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=2801/2401
+PASS | L=7,N=5: w=6 d_C=4 total >= a^-1 | val=13881758801/49
+PASS | L=7,N=5: raw w=7 d_C=6 >= a^-1 | raw=19607
+PASS | L=7,N=5: raw unremoved d_C=5 >= a^-2
+PASS | L=7,N=5: raw unremoved d_C=4 >= a^-3
+PASS | L=7,N=5: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=84035
+PASS | L=7,N=6: sum s_j^-1 identity | sum=137256
+PASS | L=7,N=6: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=19608/1977326743
+PASS | L=7,N=6: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=7,N=6: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=288360150/282475249
+PASS | L=7,N=6: unremoved d_C=5 >= 1 | val=288360150/282475249
+PASS | L=7,N=6: unremoved d_C=4 >= a^-1 | val=4761443268744/40353607, a^-1=117649
+PASS | L=7,N=6: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=7,N=6: d_C=7 total = a^2 N <= a | a^2 N=6/13841287201, a=1/117649
+PASS | L=7,N=6,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=19608/1628413597910449
+PASS | L=7,N=6,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=19608/1628413597910449
+PASS | L=7,N=6,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=288360150/191581231380566414401
+PASS | L=7,N=6,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=288360150/191581231380566414401
+PASS | L=7,N=6: w=6 d_C=6 total = a N
+PASS | L=7,N=6: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=7,N=6: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=7,N=6: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=7,N=6: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=19608/16807
+PASS | L=7,N=6: w=6 d_C=4 total >= a^-1 | val=4761443268744/343
+PASS | L=7,N=6: raw w=7 d_C=6 >= a^-1 | raw=137256
+PASS | L=7,N=6: raw unremoved d_C=5 >= a^-2
+PASS | L=7,N=6: raw unremoved d_C=4 >= a^-3
+PASS | L=7,N=6: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=705894
+PASS | L=7,N=7: sum s_j^-1 identity | sum=960799
+PASS | L=7,N=7: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=137257/96889010407
+PASS | L=7,N=7: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=7,N=7: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=14129647351/13841287201
+PASS | L=7,N=7: unremoved d_C=5 >= 1 | val=14129647351/13841287201
+PASS | L=7,N=7: unremoved d_C=4 >= a^-1 | val=1633175041179193/1977326743, a^-1=823543
+PASS | L=7,N=7: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=7,N=7: d_C=7 total = a^2 N <= a | a^2 N=1/96889010407, a=1/823543
+PASS | L=7,N=7,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=137257/558545864083284007
+PASS | L=7,N=7,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=137257/558545864083284007
+PASS | L=7,N=7,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=14129647351/459986536544739960976801
+PASS | L=7,N=7,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=14129647351/459986536544739960976801
+PASS | L=7,N=7: w=6 d_C=6 total = a N
+PASS | L=7,N=7: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=7,N=7: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=7,N=7: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=7,N=7: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=137257/117649
+PASS | L=7,N=7: w=6 d_C=4 total >= a^-1 | val=1633175041179193/2401
+PASS | L=7,N=7: raw w=7 d_C=6 >= a^-1 | raw=960799
+PASS | L=7,N=7: raw unremoved d_C=5 >= a^-2
+PASS | L=7,N=7: raw unremoved d_C=4 >= a^-3
+PASS | L=7,N=7: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=5764801
+PASS | L=7,N=8: sum s_j^-1 identity | sum=6725600
+PASS | L=7,N=8: a^2 sum s^-1 = a L(1-a)/(L-1) | a^2 sum=960800/4747561509943
+PASS | L=7,N=8: a^2 sum s^-1 <= a L/(L-1)
+PASS | L=7,N=8: a^2 sum s^-2 = L^2(1-a^2)/(L^2-1) | val=692352720200/678223072849
+PASS | L=7,N=8: unremoved d_C=5 >= 1 | val=692352720200/678223072849
+PASS | L=7,N=8: unremoved d_C=4 >= a^-1 | val=560179039124463200/96889010407, a^-1=5764801
+PASS | L=7,N=8: a^2 sum s^-3 = a^-1 L^3(1-a^3)/(L^3-1)
+PASS | L=7,N=8: d_C=7 total = a^2 N <= a | a^2 N=8/33232930569601, a=1/5764801
+PASS | L=7,N=8,p=1: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=960800/191581231380566414401
+PASS | L=7,N=8,p=1: total <= a^2/(L^p-1) <= a/(L^p-1) | val=960800/191581231380566414401
+PASS | L=7,N=8,p=2: a^2 sum s^p = a^2(1-a^p)/(L^p-1) | val=692352720200/1104427674243920646305299201
+PASS | L=7,N=8,p=2: total <= a^2/(L^p-1) <= a/(L^p-1) | val=692352720200/1104427674243920646305299201
+PASS | L=7,N=8: w=6 d_C=6 total = a N
+PASS | L=7,N=8: w=6 d_C=6 <= a log(1/a)/log L (numeric identity)
+PASS | L=7,N=8: w=6 d_C=7 sum s_j = (1-a)/(L-1), total <= a/(L-1)
+PASS | L=7,N=8: w=6 d_C=8 total <= a/(L^2-1)
+PASS | L=7,N=8: w=6 d_C=5 total = L(1-a)/(L-1) >= 1 | val=960800/823543
+PASS | L=7,N=8: w=6 d_C=4 total >= a^-1 | val=560179039124463200/16807
+PASS | L=7,N=8: raw w=7 d_C=6 >= a^-1 | raw=6725600
+PASS | L=7,N=8: raw unremoved d_C=5 >= a^-2
+PASS | L=7,N=8: raw unremoved d_C=4 >= a^-3
+PASS | L=7,N=8: raw w=6 d_C=6 = N/a (sigma=1 with log) | raw=46118408
+PASS | L=3,N=2: w=6 correct aN != wrong a*sum s^-1 | correct=2/9, wrong=4/3
+PASS | L=3,N=2: wrong shortcut has raw sigma=2 bound, correct has N/a
+PASS | L=3,N=4: w=6 correct aN != wrong a*sum s^-1 | correct=4/81, wrong=40/27
+PASS | L=3,N=4: wrong shortcut has raw sigma=2 bound, correct has N/a
+PASS | L=3,N=6: w=6 correct aN != wrong a*sum s^-1 | correct=2/243, wrong=364/243
+PASS | L=3,N=6: wrong shortcut has raw sigma=2 bound, correct has N/a
+PASS | L=5,N=2: w=6 correct aN != wrong a*sum s^-1 | correct=2/25, wrong=6/5
+PASS | L=5,N=2: wrong shortcut has raw sigma=2 bound, correct has N/a
+PASS | L=5,N=4: w=6 correct aN != wrong a*sum s^-1 | correct=4/625, wrong=156/125
+PASS | L=5,N=4: wrong shortcut has raw sigma=2 bound, correct has N/a
+PASS | L=5,N=6: w=6 correct aN != wrong a*sum s^-1 | correct=6/15625, wrong=3906/3125
+PASS | L=5,N=6: wrong shortcut has raw sigma=2 bound, correct has N/a
+PASS | log bound L=3,N=1,P=0 | lhs=1, rhs=1
+PASS | log bound L=3,N=1,P=1 | lhs=2.09861, rhs=2.09861
+PASS | log bound L=3,N=1,P=2 | lhs=4.40417, rhs=4.40417
+PASS | log bound L=3,N=3,P=0 | lhs=3, rhs=3
+PASS | log bound L=3,N=3,P=1 | lhs=9.59167, rhs=12.8875
+PASS | log bound L=3,N=3,P=2 | lhs=33.0806, rhs=55.3626
+PASS | log bound L=3,N=6,P=0 | lhs=6, rhs=6
+PASS | log bound L=3,N=6,P=1 | lhs=29.0709, rhs=45.55
+PASS | log bound L=3,N=6,P=2 | lhs=161.974, rhs=345.801
+PASS | log bound L=5,N=1,P=0 | lhs=1, rhs=1
+PASS | log bound L=5,N=1,P=1 | lhs=2.60944, rhs=2.60944
+PASS | log bound L=5,N=1,P=2 | lhs=6.80917, rhs=6.80917
+PASS | log bound L=5,N=3,P=0 | lhs=3, rhs=3
+PASS | log bound L=5,N=3,P=1 | lhs=12.6566, rhs=17.4849
+PASS | log bound L=5,N=3,P=2 | lhs=58.5773, rhs=101.908
+PASS | log bound L=5,N=6,P=0 | lhs=6, rhs=6
+PASS | log bound L=5,N=6,P=1 | lhs=39.7982, rhs=63.9398
+PASS | log bound L=5,N=6,P=2 | lhs=309.313, rhs=681.382
+
+== 5. (IB_gamma) threshold and subtraction dominance (numeric/exact) ==
+PASS | IB gamma=0.5<1 grows with N | 11.13->8125
+PASS | IB gamma=0.8<1 grows with N | 3.271->45.92
+PASS | IB gamma=1 critical O(1) | 1.481->1.5
+PASS | IB gamma=1.2>1 decays | 0.689->0.05084
+PASS | IB gamma=1.5>1 decays | 0.2337->0.0003606
+PASS | IB gamma=2 decays as a log | 0.04938->3.717e-07
+PASS | IB gamma=2.5>1 decays | 0.01499->3.173e-08
+PASS | L=3,N=2: unremoved low dominates or nondecays | low5=10/9, low4=28/3
+PASS | L=3,N=2: residual high small vs low5 (ratio<1) | high=130/729, low5=10/9, ratio=0.1605
+PASS | L=3,N=4: unremoved low dominates or nondecays | low5=820/729, low4=20440/243
+PASS | L=3,N=4: residual high small vs low5 (ratio<1) | high=10084/531441, low5=820/729, ratio=0.01687
+PASS | L=3,N=6: unremoved low dominates or nondecays | low5=66430/59049, low4=14900788/19683
+PASS | L=3,N=6: residual high small vs low5 (ratio<1) | high=800806/387420489, low5=66430/59049, ratio=0.001837
+PASS | L=5,N=2: unremoved low dominates or nondecays | low5=26/25, low4=126/5
+PASS | L=5,N=2: residual high small vs low5 (ratio<1) | high=806/15625, low5=26/25, ratio=0.0496
+PASS | L=5,N=4: unremoved low dominates or nondecays | low5=16276/15625, low4=1968876/3125
+PASS | L=5,N=4: residual high small vs low5 (ratio<1) | high=490156/244140625, low5=16276/15625, ratio=0.001927
+PASS | L=5,N=6: unremoved low dominates or nondecays | low5=10172526/9765625, low4=30763687626/1953125
+PASS | L=5,N=6: residual high small vs low5 (ratio<1) | high=305253906/3814697265625, low5=10172526/9765625, ratio=7.682e-05
+
+== 6. Small numerical sanity for varpi and decay (finite arithmetic only) ==
+PASS | varpi decay faster than g^6 sample p0=2.0 | [(0.1, 6.161119438269435e-10, 0.0006161119438269433), (0.03, 4.362646623087223e-22, 5.984426094769855e-13), (0.01, 1.4409154966293347e-37, 1.4409154966293344e-25)]
+PASS | varpi decay faster than g^6 sample p0=3.0 | [(0.1, 3.844280920363036e-43, 3.844280920363034e-37), (0.03, 1.5779513240685632e-150, 2.1645422826729267e-141), (0.01, 0.0, 0.0)]
+
+SUMMARY: 847 passed, 0 failed

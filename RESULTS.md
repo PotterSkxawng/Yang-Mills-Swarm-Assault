@@ -122,6 +122,7 @@ of the Yang-Mills mass gap.
 - **Twisted spectra and flux-sector ceilings at the principal box** Verified the one-loop toron computation and threshold window, derived sector-resolved free-rotor flux and twist traces and flux-gap budgets, and closed the flux-vacuum loophole in the reduced model.
 - **Weighted coherence red-team: implication gaps and sharp n'^3 alternative** Showed that weighted coherence with an n'^6 factor needs a uniform fibre gap and is stronger than needed; uniform coherence with an n'^3 bound gives summability with kappa <= C/n'.
 - **Dressed weighted two-channel Schur and capacity criterion** Replaced raw coherence with a weighted two-channel coherence constant, proved a Schur/capacity bound, and showed it survives n'^3 coherence channels but fails in an all-to-all Gaussian counterexample.
+- **State-dependent weights for (I1') and the (I2) channel margin** Characterized state-dependent weights for (I1') and showed no uniformly positive or tower-normalized admissible weight exists; the exact d_C <= 5 subtraction is load-bearing for the conditional (I2) channel margin.
 
 ## See also
 
