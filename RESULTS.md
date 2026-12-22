@@ -64,8 +64,13 @@ See the reports in `research/` for statements, hypotheses, and proofs.
   real saddle families miss action 2, but no general legal-torus exclusion or construction is
   proved. Whether the full all-area, all-spin forms cancel the branch is open.
 - On principal boxes, free gluons and the constant-holonomy rotor obstruct the perturbative
-  trace bound; lifting the rotor requires potential oscillation of order 9.8 to 12.1, while
-  the leading zero-point oscillation is 2.886.
+  trace bound. The exact full one-loop holonomy oscillation is 2.066494, replacing the
+  homogeneous-mode estimate 2.886; at `beta_eff = 1` lifting the rotor requires total
+  oscillation between 9.84 (zero-flux threshold) and 12.09 (all-sector threshold). One-loop,
+  instanton, thin-vortex, and gapped-model contributions leave a residual of at least 7.77
+  (zero-flux) or 10.03 (all-sector) for a nonperturbative holonomy potential, and a localized
+  harmonic well would need curvature at least 58.35 `beta_eff` at a fixed point. The actual
+  Wilson potential remains open.
 - Exact-shooting maps with identical finite jets at the fixed point give opposite tuning
   behavior, so fixed-order Taylor data cannot decide trajectory pinning.
 
@@ -104,6 +109,7 @@ of the Yang-Mills mass gap.
 - **Higher-spin and multi-plaquette contributions to the Borel t=2 branch** Proved that integer-spin ratios retain a higher-order t=2 branch and that the leading log persists in every enumerated higher-spin and higher-area term through area 14.
 - **Cubic-constrained principal trace and twist inequalities** Proved sharp cubic-symmetric trace and twist inequalities for finite-N principal-box Wilson data and a constrained extremal no-go.
 - **Exact block-spin transfer equivariance and the continuum spectral limit** Proved exact block-spin transfer equivariance for coarse actions and reformulated the continuum spectral limit as convergence of the exact coarse RG trajectory.
+- **Exact one-loop holonomy potential and the toron oscillation budget** Computed the exact one-loop holonomy potential on principal boxes and showed one-loop, instanton, thin-vortex, and gapped-model contributions stay below the toron oscillation threshold.
 
 ## See also
 

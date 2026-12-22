@@ -80,9 +80,10 @@ states it locally.
   have a Borel singularity at `t = 2`, below the required `c_* = 3 pi^2 / 11`.
   Whether the full all-area, all-spin forms cancel it is open.
 - **Principal-box toron.** On principal boxes, the constant-holonomy zero mode
-  obstructs the perturbative trace bound: lifting it requires potential
-  oscillation around 9.8 to 12.1, while the leading zero-point oscillation is
-  about 2.886.
+  obstructs the perturbative trace bound: at `beta_eff = 1`, lifting it requires
+  total potential oscillation between 9.84 and 12.09. The exact one-loop
+  oscillation is 2.0665, and one-loop, instanton, thin-vortex, and gapped-model
+  contributions stay below the threshold.
 
 ## Existence side and formalization
 

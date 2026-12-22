@@ -16,6 +16,12 @@ an entry here, this file and the later audit take precedence.
 - **MAC(2) thresholds reconciled.** Best proven static C=2 threshold is `x_crit* = 2.711571818e-3`
   with minimal tuning ratio `t1 / t0 = 5.17079056`. Earlier linear thresholds `9.544279e-4` and
   `18.619` are valid but weaker. The linear `512x` route needs ratio at least `18.619`.
+- **Toron oscillation benchmark updated.** The homogeneous-mode estimate `2.885737` in
+  earlier summaries is replaced by the full one-loop holonomy potential oscillation
+  `2.066494` (`TORON_POTENTIAL.md`). At `beta_eff = 1` the threshold window is
+  `9.83723` to `12.09154`; one-loop, instanton, thin-vortex, and gapped-model contributions
+  leave at least `7.7707` (zero-flux) or `10.0250` (all-sector) to a nonperturbative
+  holonomy potential.
 - **Equality/iteration gaps.** Several early notes claimed exact fixed physical sides while using
   floors `floor(N t1)`. The corrected reports use explicit fixed admissible sides and state the
   rounding errors.
