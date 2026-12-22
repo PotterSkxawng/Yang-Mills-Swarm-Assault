@@ -83,6 +83,7 @@ of the Yang-Mills mass gap.
 - **Schur-complement extremizer on small Wilson tori** Computed finite-volume Schur-complement extremizers for the split constants in the L2 loop basis.
 - **Small-volume 4D SU(2) Kogut-Susskind spectra** Computed truncated 4D SU(2) Kogut-Susskind spectra on 1^3 and 1x1x2 spatial volumes.
 - **SDPI Gram reduction in Lean 4** Formalized the rational SDPI Gram reduction and related scalar bounds in self-contained Lean.
+- **Small-torus sector gaps and truncation certificates** Extended 1^3 SU(2) transfer spectra through nmax=4 with sector gap crossings and truncation certificates.
 
 ## See also
 

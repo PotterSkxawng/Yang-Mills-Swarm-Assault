@@ -28,6 +28,7 @@ the historical working archive and are listed here for provenance only.
 | [THEOREM_A_VERIFIED.md](THEOREM_A_VERIFIED.md) | Independent audit of the diagonal finite-torus covariance-to-gap theorem |
 | [THEOREM_A_TO_SMITH.md](THEOREM_A_TO_SMITH.md) | Applying the repaired covariance-to-gap results to the Smith and One Cube chains |
 | [KS_4D.md](KS_4D.md) | Truncated 4D SU(2) Kogut-Susskind transfer spectra on tiny spatial volumes. |
+| [SMALLTORUS_GAPS.md](SMALLTORUS_GAPS.md) | Extended SU(2) transfer spectra on the 1^3 torus through nmax=4 with sector gaps and truncation bounds. |
 
 ## Block averaging, operator inequalities, and obstructions
 
