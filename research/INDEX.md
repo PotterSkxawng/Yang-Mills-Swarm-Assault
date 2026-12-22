@@ -81,6 +81,7 @@ the historical working archive and are listed here for provenance only.
 | [BLOCK_POINCARE_TRANSPORT.md](BLOCK_POINCARE_TRANSPORT.md) | Exact two-block maximal-correlation Poincare formula, cube-form spectral dictionary, Ising-ring constants, and transport obstructions. |
 | [LEAN_COUNTEREXAMPLE_CERTIFICATES.md](LEAN_COUNTEREXAMPLE_CERTIFICATES.md) | Kernel-checked pure-core Lean rational certificates for H2 interpolation, Gaussian, strict-gap, BL/X_avg, coarse-series, and separation obstructions. |
 | [SDPIGRAM_LEAN_UPGRADES.md](SDPIGRAM_LEAN_UPGRADES.md) | Lean 4 upgrades extending the SDPI Gram reduction: sharpened cross/leakage identities, exact scalar Gram threshold, conditional H2 constants, and rational certificates. |
+| [MODE_RESOLVED_GRAM.md](MODE_RESOLVED_GRAM.md) | Mode-resolved Gram bounds matching the exact H2 frontier on the exhaustive 70-orbit 4D alias-block scan, with 2D/3D checks and kappa scaling caveats. |
 
 ## Existence, renormalization group, and series
 
