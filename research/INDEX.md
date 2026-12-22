@@ -30,6 +30,7 @@ the historical working archive and are listed here for provenance only.
 | [KS_4D.md](KS_4D.md) | Truncated 4D SU(2) Kogut-Susskind transfer spectra on tiny spatial volumes. |
 | [SMALLTORUS_GAPS.md](SMALLTORUS_GAPS.md) | Extended SU(2) transfer spectra on the 1^3 torus through nmax=4 with sector gaps and truncation bounds. |
 | [TRACE_TWIST.md](TRACE_TWIST.md) | Cubic isospectrality, sharp unconditional trace and twist bounds, and a constrained extremal no-go on principal boxes. |
+| [CTL_RG.md](CTL_RG.md) | Exact block-spin transfer equivariance, RG-limit reformulation of (CTL)_s, reflection positivity, and escape counterexamples. |
 
 ## Block averaging, operator inequalities, and obstructions
 
