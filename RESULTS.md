@@ -136,6 +136,7 @@ of the Yang-Mills mass gap.
 - **Corrected exact one-step SU(2) coarse marginal through beta^12** Corrected the one-step coarse marginal at beta^12 to -165277 beta^12/849346560, fixed the area-10/12 support counts, and gave rational-interval positivity brackets.
 - **Compact-group forward and finite-abelian reverse wall separators** Proved that E/FVC with (H1) and reflection positivity does not imply (H2) for compact pure-link groups, gave a finite-abelian reverse separator, and sharpened the FT-W budget repair.
 - **Seam Gram weighted bound and asymmetric-fibre seam-dominant family** Proved a weighted seam-overlap Gram bound giving O(n'^3) under boundary orthogonality, and constructed an asymmetric-fibre reflection-positive Gaussian family with seam terms of order n'^4.
+- **Block Poincare factorization and transport obstructions** Derived the exact two-block maximal-correlation Poincare budget, showed bounded T1 transport cannot replace it, and gave transport and variance-multiplier obstructions for the block route.
 
 ## See also
 

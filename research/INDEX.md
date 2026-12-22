@@ -76,6 +76,7 @@ the historical working archive and are listed here for provenance only.
 | [HIGHER_CHAOS_TRUNCATION.md](HIGHER_CHAOS_TRUNCATION.md) | Exact replication of finite-chaos anchors, an m=4 chaos scan, product-Haar baseline, and SU(2) character-tail checks for first-chaos truncation. |
 | [BRIDGES_SEPARATORS.md](BRIDGES_SEPARATORS.md) | Compact-group forward separator, finite-abelian reverse separator, and a sharp repair of the FT-W bridge budget. |
 | [SEAM_GRAM_BOUND.md](SEAM_GRAM_BOUND.md) | Weighted cut-overlap Gram bound, exact coordinate-supported n'^3 estimate, and an asymmetric-fibre reflection-positive Gaussian seam family with n'^4 growth. |
+| [BLOCK_POINCARE_TRANSPORT.md](BLOCK_POINCARE_TRANSPORT.md) | Exact two-block maximal-correlation Poincare formula, cube-form spectral dictionary, Ising-ring constants, and transport obstructions. |
 
 ## Existence, renormalization group, and series
 
