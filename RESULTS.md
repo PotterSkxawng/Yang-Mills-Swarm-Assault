@@ -128,6 +128,7 @@ of the Yang-Mills mass gap.
 - **Exact strong-coupling constants and hybrid (G2-rest) certificates** Re-certified the strong-coupling frontier constants with exact brackets, refined the cube-surface ceiling, and proved a conditional hybrid (G2-rest) window reaching beta_W = 0.539.
 - **Certified Gaussian intervals and finite-box referee audit** Independently certified the rational Gaussian first-chaos intervals and added 22 small-volume brackets; audited Monte Carlo feasibility inequalities and toy diagonalization tables.
 - **Sharp 4D torus Green estimates, cube forms, and BL/X_avg obstructions** Proved sharp 4D torus Green gradient bounds with critical exponent 4/3 and an exact local product-Gaussian counterexample to volume-uniform (BL).
+- **Boundary-layer locality, coherence, and weighted layer energy counterexamples** Proved exact counterexamples to finite-layer locality, L-uniform coherence, and weighted layer energy, including an actual-Wilson (BC_K) obstruction for beta_W <= 1/300.
 
 ## See also
 

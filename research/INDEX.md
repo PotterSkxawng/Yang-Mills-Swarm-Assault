@@ -69,6 +69,7 @@ the historical working archive and are listed here for provenance only.
 | [DRESSED_WEIGHTED_COHERENCE.md](DRESSED_WEIGHTED_COHERENCE.md) | Weighted coherence criterion replacing raw R_coh, capacity bound, exact Gaussian and 2D tests, and a reflection-positive counterexample. |
 | [GAUSSIAN_INTERVALS_REFEREE.md](GAUSSIAN_INTERVALS_REFEREE.md) | Independent certification of Gaussian first-chaos interval brackets, new small-volume rational brackets, and a Monte Carlo feasibility audit. |
 | [GREEN_ESTIMATES.md](GREEN_ESTIMATES.md) | Sharp 4D lattice Green and potential estimates, the local product-Gaussian BL counterexample, and the local versus reflection-positive mechanism split. |
+| [BL_BCK.md](BL_BCK.md) | Exact counterexamples to finite-layer locality (Loc), L-uniform coherence (BC_K), and weighted layer energy (WLE), including actual Wilson at small beta. |
 
 ## Existence, renormalization group, and series
 

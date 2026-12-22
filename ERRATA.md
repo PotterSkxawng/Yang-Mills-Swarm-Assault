@@ -80,7 +80,9 @@ an entry here, this file and the later audit take precedence.
   valid product-law statement is the shell-line ratio bound with constant `2d/(n'-1+2d)`.
   Literal `L`-independent `(SLAB_0)`, `(BC_K)`, and volume-uniform `(BL)` fail; the ratio
   `(X_avg)` bound with p=1 is the correct all-tori target (`BL_LOC.md`). For actual SU(2)
-  Wilson the `(BL)` failure is conditional on strong-coupling single-link leakage positivity.
+  Wilson the `(BL)` failure is conditional on strong-coupling single-link leakage positivity;
+  `(BC_K)` with a side-independent `K` is false for every `0 <= beta_W <= 1/300`
+  (`BL_BCK.md`).
 - **Literal 1D all-chaos target.** `C_B ≤ 1 + 1/n` is false at finite regulator in the 1D
   Gaussian model at `m = 3`. The correct uniform shape is `C_B ≤ 1 + (1 + η) / n` or
   `1 + 1/n + C / μ²`.
