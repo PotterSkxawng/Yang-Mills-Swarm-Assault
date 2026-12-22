@@ -76,3 +76,14 @@ A valid solution must give a complete, human-verifiable, refereed proof of exist
 Osterwalder-Schrader or Wightman QFT as a continuum scaling limit) and a positive mass gap for
 all compact simple gauge groups. A conditional theorem, toy model, Lean-only artifact, numerical
 signal, or reduction is not a solution.
+
+## See also
+
+- [README](README.md)
+- [Documentation hub](docs/README.md)
+- [Attack map](docs/ATTACK_MAP.md)
+- [Reading paths](docs/READING_PATHS.md)
+- [Evidence policy](docs/EVIDENCE_POLICY.md)
+- [Research index](research/INDEX.md)
+- [Errata](ERRATA.md)
+- [Open problems](OPEN_PROBLEMS.md)

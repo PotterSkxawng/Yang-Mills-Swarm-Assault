@@ -161,3 +161,7 @@ Hence `g_n²/g_m²=u_m/u_n ≤ 1+D'g_n²(n−m)`; with `D'γ²≤(1+β_B)²−1`
 - `balaban_input_checks.py` → `balaban_input_checks.log`: pure-stdlib text-presence/locator checks (all listed checks true after whitespace normalisation; `0.33` exactly 2 occurrences in CRE; LF2 `0.31` exactly 1; `(2.46)` present).
 - Secondary notes used for formula transcription/cross-check only: `[internal archive]` (page-image checks item 5 for (15); item 8 for PBG Thm 3.1/3.12); `[internal archive]` (reconstruction of (3.132)).
 - **Limits:** no human page-image/print-copy verification; publisher OCR mangles some displayed equations; we did not line-audit every proof step inside Balaban's long papers or Smith §§5-11; no Lean build; no independent numerical check beyond the companion locator script. No citation or proof was fabricated; no shared file was edited.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

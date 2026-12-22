@@ -319,3 +319,7 @@ Limitations (`sec10.tex:582-583`):
 Confirmed arithmetic in §10: \(C_*=1708/25\), \(s_*=2/137\), \(C_*s_*=3416/3425\approx0.997372<1\); \(50/1708=2/C_*\); \(30/2055=2/137\); \(\log(3425/3416)\approx0.002631\); \(\log(137/4)\approx3.5337\); \(e^{1/548}-1\approx0.0018265\); \(w_\rho c_G=22/(3\pi^2)\approx0.7430\) (SU(2) fund.), \(99/(8\pi^2)\approx1.2538\) (SU(3) fund.); \(\log(16440\cdot7)\approx11.653\); \(45\log2\approx31.192\). These confirm the printed rational/constant claims, not E itself.
 
 **Inputs consulted:** `research/SMITH_AUDIT.md`, `SMITH_LEAN_AUDIT.md`, `E_ROUTES.md`, `RESULTS.md`; Smith TeX `sec06.tex`-`sec10.tex` (line locators above). No other working directories or shared files were changed.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

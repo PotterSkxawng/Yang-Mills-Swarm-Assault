@@ -549,3 +549,7 @@ Thus no Bałaban bound violates/escapes the exponent condition. If a future gaug
 - **Files:** `VOLUME_BARRIER_LEMMA.md`, `volume_barrier_check.py`, `volume_barrier_check_output.txt`.
 
 *End of VOLUME_BARRIER_LEMMA.md.*
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

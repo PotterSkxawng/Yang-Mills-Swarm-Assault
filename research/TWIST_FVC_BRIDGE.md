@@ -391,3 +391,7 @@ Pure Python stdlib (`math`, `random`, `decimal`, `fractions`), ~2 s. Sections:
 5. comparison with `TWIST_RG` necessary budgets and scale obstructions (\(\beta_N/\beta_c=1.32\times10^{11}\), \(\beta_N/0.348=6.97\times10^8\), Balaban blockings \(\sim5.09\times10^8\)/\(1.19\times10^9\)).
 
 *No 4D Yang-Mills theorem, Smith E, or existence of the required RG budget for the actual Wilson measure is claimed.*
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

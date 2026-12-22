@@ -191,3 +191,7 @@ Smith's Theorem 10.18 uses `Δ_⊥ = inf spec(H|_{Ω⊥}) ∈ [0, ∞]`, with `i
 - Audit scratch/witness: `[internal archive]`
 - Compile log: `[internal archive]`
 - Shared Lean files inspected read-only under `lean/YM/`.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

@@ -296,3 +296,7 @@ Assuming WP2 chooses the Smith reduction as candidate (compare also the cube est
 - `extract_registry.py`, `registry_extract.json` (status/pin extraction from `build_outline.py`/`dag.json`);
 - `static_token_audit.txt` (grep log);
 - `SMITH_LEAN_AUDIT.md` (this report).
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

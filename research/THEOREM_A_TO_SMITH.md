@@ -229,3 +229,7 @@ C_{A,j}\le C_A,\qquad \prod_{i=j}^{k}C_{B,i}\le\Gamma.
 | One Cube diagonal + Theorem A′ | diagonal `BP(n_k,ϖ)` or `BP_loc(n_k,ϖ)` on fine tori + Def.-44 limit + bounded `Z_k`/AC | `(H2)_diag` (with `(H1)` coarse from Cor. 166); Def.-44 existence/nontriviality separate | **No** | **No** (Theorem A consumes BP; B2 only broadens observables) | `PROVED-CONDITIONAL` on `(H2)_diag` + existence + regularity |
 | Smith direct `E`-route | `(E_{\rm Smith})` (or S1/S4/U3 equivalent sufficient bound) + existence half | `(E_{\rm Smith})` / S1 | **No** (Remark 10.77; strong-coupling seed unproved/unused; alternatives unproved) | **No** (Theorem A not needed) | `PROVED-CONDITIONAL` on `E_Smith` + existence path; spectral certificate proved/rechecked |
 | Actual SU(2) Wilson continuum mass gap | - | all of the above | **No** | **No** | no unconditional mass gap; all named inputs open |
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

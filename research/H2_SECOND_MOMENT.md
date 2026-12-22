@@ -379,3 +379,7 @@ Collecting §1-§3, the exact content of `(H2)` along `n_j=2^j n_0`, `n_j=2n_{j�
 - `GAUSSIAN_H2.md` and shared research files were read only (not modified).
 
 **Caveats.** Numerical values are double precision, not interval-certified; 4D scalar numerics are first chaos only; the `(H2)` bootstrapping theorem itself is in v7/CORE_REDERIVATION, not re-proved here. Toy weak-coupling BCH remarks are illustrative and not used in any bound.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

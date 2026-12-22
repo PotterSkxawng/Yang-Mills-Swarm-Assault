@@ -68,3 +68,14 @@ the historical working archive and are listed here for provenance only.
 | [SC_SERIES_ROUND3.md](SC_SERIES_ROUND3.md) | Strong-coupling character series prefactor and remaining scalar input |
 | [4D_SERIES_HIGHER.md](4D_SERIES_HIGHER.md) | 4D block-map graph coefficients through area 14 and Borel singularity checks |
 | [CORRECTIONS_MASTER.md](CORRECTIONS_MASTER.md) | Consolidated errata and checkpoint patch list |
+
+## See also
+
+- [README](../README.md)
+- [Documentation hub](../docs/README.md)
+- [Attack map](../docs/ATTACK_MAP.md)
+- [Reading paths](../docs/READING_PATHS.md)
+- [Evidence policy](../docs/EVIDENCE_POLICY.md)
+- [Research index](INDEX.md)
+- [Errata](../ERRATA.md)
+- [Open problems](../OPEN_PROBLEMS.md)

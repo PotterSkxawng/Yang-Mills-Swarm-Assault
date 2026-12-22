@@ -215,3 +215,7 @@ with `c_G=11/(3π²)`, `c_*=17/(3π⁴)` (SU(2)), and `C_*,M,γ_*` independent o
 - rational interval widths `<10^{-57}` for π-derived coefficients and `<10^{-74}` for log 2,3,13.
 
 **Limits of this note.** No diagram derivation of universal `β0,β1`; no print-copy check of Balaban RG I/LF2; no derivation from Balaban's actual finite-block kernel; no proof of the `O(g⁴log^M)` remainder; no claim on L11, L12, crossover, or mass gap. v4/Smith statements are from the shared extracted texts/audits, treated as data.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

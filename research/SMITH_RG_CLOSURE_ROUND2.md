@@ -193,3 +193,7 @@ Full list in `L10_STATUS.md` §5. Compact version:
 - The elvin40 repo is AI-generated and self-disclaims vetting; its `[IMG]/[V]` tags are claims, not my verification.
 - Liu (2026) is an unrefereed preprint; its Theorem 8.3/large analytic argument was not audited; I only used its reference mapping, its explicit recognition of Balaban p.264/p.355, its `b_0` value, and its structural theorem (cumulative one-loop + continuity ⇒ shooting).
 - I did not prove or refute the literal two-loop computation; no statement here should be cited as proof of L10 in the published literature.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

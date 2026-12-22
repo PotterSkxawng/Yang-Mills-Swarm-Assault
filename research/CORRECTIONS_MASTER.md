@@ -476,3 +476,7 @@ From `[internal archive]`:
 python3 verify_corrections.py > verify_corrections.log 2>&1
 ```
 `verify_corrections.py` (pure stdlib: `math`, `decimal`, `fractions`) re-derives: all `q_i`, universal/3-orbit/7-degenerate flux gaps and exact orbit thresholds; IT witness `D=20.794410828`, `15log2`, `30log2`, referee `3log` typo; SC gap `2.268385283e-7`, `T_uniform`, worst cell fractions; `B(1/3,1012,575769/500000)=3.354705858624430311235356e-5`, `T1(1/3)=4965.054904898`, `log(3425/3416)`; `Sp(n)` inequalities `3/116>1/58`, `<1/29`; row counts 8 vs 9; crossover ratio `11.538-19.333`; `e_z,e_x`, `β_s=(3/8)r_KP=0.00202125`; FVC `η_*`, `C_opt`, `log(7/t0)`, `log(1/t0)`. Output in `verify_corrections.log`.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

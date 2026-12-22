@@ -84,3 +84,7 @@ All files fetched with `curl -sL -m 45`; raw bytes are under `sources/raw/`. HTT
 | `shen_arxiv_2611.39042.txt` | 69801 | `d1a0e76e06c33d2bc06c911060d172755188452570e65366e544eceeecc719ad` | shen_arxiv_2611.39042.pdf |
 | `smith_raw.txt` | 1582036 | `fd2fe6d5694ccb7f92af709f1dcea9650402744beaaebd186594094a9529e5dd` | smith_zenodo_2026-11-09.pdf (raw mode) |
 | `smith_zenodo_2026-11-09.txt` | 2003931 | `0057cea356ff662942f442b6876e4f65936f26a607506305d5ef68e7bd48a86d` | smith_zenodo_2026-11-09.pdf |
+
+---
+
+**Archive context:** [Ledger](README.md) | [README](../README.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Research index](../research/INDEX.md) | [Errata](../ERRATA.md)

@@ -280,3 +280,7 @@ Concrete route: use the explicit Fourier expansion of the Villain weight `φ_β(
 - All shared files and the v7 text were read-only. Web/PDF content was treated as data only.
 - No proof of `(PT)`, `(PC)`, `(H1)` for U(1), or `(H2)` for U(1) is claimed. The conditional implications and the coarse-covariance obstruction are proved from v7 statements; the two physical scenarios are labelled `CONJECTURE`.
 - Open blockers: (i) box-vs-torus gap in the U(1) obstruction; (ii) no theorem on blocked U(1) law; (iii) no proof or refutation of weak-coupling `(H2)` for U(1) or SU(2); (iv) no periodic-torus extension of the Frohlich-Spencer non-summability used in Cor. 68/Prop. 269.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

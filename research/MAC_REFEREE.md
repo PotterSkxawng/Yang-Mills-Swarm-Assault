@@ -494,3 +494,7 @@ the abstract PSTS class; non-integer `1<C<2` is not analyzed by any note and rem
   `python3 checks_referee.py`.
 - `checks_referee.log` - captured output (exact rational identities, `Φ` table, `x_crit` bracket,
   thresholds, both `C=1` toys, uniform-in-`S` check, telescoping identity).
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

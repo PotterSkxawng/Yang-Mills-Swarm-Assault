@@ -198,3 +198,7 @@ No edge from an external claim's formal theorem to any Smith-specific premise (`
 - `check_quotes.py` (pure Python stdlib, read-only) checks 23 quote/keyword locators against Smith TeX and shared audit docs; all PASS (`checks.log`).
 - No quantitative constants were newly asserted; no new proof of `(I1)`, `(I2)`, `E`, E1, E4, or Wightman fields is claimed. Only exact quote locators and elementary dependency edges are audited.
 - **Inputs consulted:** `research/SMITH_SECTIONS7_11.md`, `SMITH_AUDIT.md`, `EXISTENCE_AUDIT.md`, the statement-fidelity audit, `GAP_SPEC.md`, `L10_STATUS.md`, `SMITH_RG_CLOSURE_ROUND2.md`, `SMITH_EXISTENCE_SLICE2.md`; `RESULTS.md`; Smith TeX `sec03.tex`, `sec06.tex`, `sec07.tex`, `sec08.tex`, `sec09.tex`, `sec10.tex` under `[internal archive]`. No files outside `[internal archive]` were modified.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

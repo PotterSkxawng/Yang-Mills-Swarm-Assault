@@ -99,3 +99,13 @@ states it locally.
 - **Lean 4 modules.** The `lean/` directory contains deterministic cores for
   transfer spectra, MAC(2), finite-volume trace criteria, tuning bridges, and
   conditional block inequalities. Analytic hypotheses are isolated explicitly.
+
+## See also
+
+- [Documentation hub](README.md)
+- [Attack map](ATTACK_MAP.md)
+- [Evidence policy](EVIDENCE_POLICY.md)
+- [Formalization guide](FORMALIZATION.md)
+- [Status](../STATUS.md)
+- [Results](../RESULTS.md)
+- [Open problems](../OPEN_PROBLEMS.md)

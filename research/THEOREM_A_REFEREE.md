@@ -637,3 +637,7 @@ Moreover, even if one separately proved diagonal `BP` on Smith's tori, the prese
 - **Wilson chain:** applies conditionally, closing `(M3-2pt-canon)`; leaves `BP`/`(H2)`/`(E)` open.
 - **Smith chain:** no direct application; independent unproved input `E`.
 - **Files:** `THEOREM_A_REFEREE.md` (this note); `referee_checks.py`; `referee_checks_output.txt` (all checks OK; pure Python stdlib).
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

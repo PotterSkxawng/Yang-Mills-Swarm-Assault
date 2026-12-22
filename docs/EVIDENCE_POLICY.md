@@ -54,3 +54,13 @@ each report unless stated otherwise; the definitions below are the common core.
 - Record withdrawn claims and corrected constants in `ERRATA.md`.
 - Keep personal paths, working directories, logs, raw downloads, and scratch
   artifacts out of the repository.
+
+## See also
+
+- [Documentation hub](README.md)
+- [Attack map](ATTACK_MAP.md)
+- [Reading paths](READING_PATHS.md)
+- [Errata](../ERRATA.md)
+- [Results](../RESULTS.md)
+- [Open problems](../OPEN_PROBLEMS.md)
+- [Research index](../research/INDEX.md)

@@ -62,3 +62,14 @@ remains unproved.
 - `ERRATA.md`: withdrawn or corrected claims.
 - `research/`: selected proofs, counterexamples, and audits.
 - `lean/`: formalized deterministic cores and stated analytic inputs.
+
+## See also
+
+- [README](README.md)
+- [Documentation hub](docs/README.md)
+- [Attack map](docs/ATTACK_MAP.md)
+- [Reading paths](docs/READING_PATHS.md)
+- [Evidence policy](docs/EVIDENCE_POLICY.md)
+- [Research index](research/INDEX.md)
+- [Errata](ERRATA.md)
+- [Open problems](OPEN_PROBLEMS.md)

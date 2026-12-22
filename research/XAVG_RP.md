@@ -323,3 +323,7 @@ Assume `(BL)` (with constant `C_∂(β_W)`) and `(BP_f)` with `ϖ(β_W)>0`. Theo
 - **Exact answer delivered:** `(X_avg)` is equivalent to `S=∑_xD_x ≤ ε_X∑_x(I-P_{T(x)})`; it follows from `(BP_f)+(BL)` with **p=1 and `B=C_∂/ϖ` exactly**. In the strong-coupling range `|β_W|<64/357` (`n'≥4`), `(BP_f)` is proved by v7 Thm. 72(i), so the only missing input there is the boundary-layer operator bound `||∑_xD_x||≤C_∂n'^3`.
 - **Exact p is 1, not 2:** proved by `(BL)+(BP_f)` and made sharp by the exact RP iid-Gaussian block model `ε_X^{linear}=1/(n'+1)` and the periodic massive Gaussian scaling `n'ε_X→||∑D_x||∈(0,∞)`; `n²ε_X→∞`, so p=2 is false in RP Gaussian block models even with a uniform gap. In 4D, the boundary count is `2n'^3` cuts out of `n'^4`, confirming the same p=1 exponent.
 - **Coupling:** `ε_X≤B(β_W)/n'` conditionally for `|β_W|<64/357` with `B=C_∂(β_W)/ϖ(β_W)`, `ϖ=1-α_4`; using report gives `C_A≤C_F^0/(1-\eta)`, `C_B≤1+K_1/√n'` with `K_1=2B+2√(B C_R^0 C_F^0)` and summable dyadic product, **not** literal `1+K/n`. No unconditional `(X_avg)` for any `β_W>0`; `(BL)` at strong coupling and `(BP_f)` at weak coupling are the named remaining gaps. No a candidate result claim.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

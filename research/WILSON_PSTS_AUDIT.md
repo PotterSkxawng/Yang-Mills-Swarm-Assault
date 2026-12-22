@@ -770,3 +770,7 @@ No axioms/`sorry` should be introduced for these; until proved, keep them as str
   `(W)/(W_lim)`, phases); literal spectrum/Wightman/all-G; `(P)`/`(M°)` along tuning remains open
   mathematics.
 - **Blockers:** none for this audit; no Lean build attempted.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

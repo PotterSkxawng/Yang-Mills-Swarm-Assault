@@ -279,3 +279,7 @@ No numerical SU(2) data or unproved analytical claim is used as a proof step. Th
 2. **No `E ⇒ H2/BP_loc` counterexample.** The pure-link constrained gauge model satisfies E-failure, not E-holding; no pure-link gauge witness with `E` true and `(H2)`/`BP_loc` false is constructed.
 3. **No reflection-positivity claim for the fine refinement.** RP of coarse flat/all-sector law and of finite-\(\beta\) Wilson measures is quoted; the fine constrained refinement's RP is not used or asserted.
 4. **No Clay/a candidate result claim.** `E`, `(H2)_diag`, `BP_loc` and the gap remain unproved for actual 4D SU(2) along the continuum tuning. This report delivers a new pure-link gauge separation and the exact bridge ledger isolating `RB` (for `E⇒mass-gap routeI`) and `FB`/thermal-multiplicity + unique-vacuum control (for `mass-gap routeI⇒E`).
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

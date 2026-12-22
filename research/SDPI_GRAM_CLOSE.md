@@ -227,3 +227,7 @@ All in `[internal archive]`; pure Python stdlib.
 - `SDPI_GRAM_CLOSE.md` - this report.
 
 **Bottom line.** The all-`f` `β` upper bound and `δ` operator norm are not proved by report's single-plaquette calculation; the Gram criterion is valid abstractly but needs all-`f` `(M1)` `β_0≤1+K_0/n`, `(M2)` leakage `κ≤K_1/n²`, and `(M3)` `α` upper bound. A full coarse-function dense-cover trial removes the static gap and gives a genuine positive `β−1=β_W²(5n+4)/(64n²(n+2))+…` (still summable), showing single-plaquette was not extremal. With fixed margin `C_A^0=1+m` and `(M1)-(M2)`, the Gram closure is `PROVED-CONDITIONAL`; unconditionally, diagonal `(H2)` remains open, and the exact missing bounds are `(M1)-(M4)` above.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

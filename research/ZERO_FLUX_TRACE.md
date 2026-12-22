@@ -571,3 +571,7 @@ All assertions in `checks.py` passed (`EXIT:0`); see `checks.out` for the full t
 ---
 
 *End of ZERO_FLUX_TRACE.md.*
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

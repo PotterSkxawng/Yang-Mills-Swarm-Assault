@@ -84,3 +84,14 @@ an entry here, this file and the later audit take precedence.
   or crossover Wilson estimates, and a Lean-only artifact is not a Clay solution.
 - **Numerical claims.** Monte Carlo and truncated transfer data are finite-volume, finite-rank,
   or toy-model evidence. They are never presented as proofs of continuum Yang-Mills.
+
+## See also
+
+- [README](README.md)
+- [Documentation hub](docs/README.md)
+- [Attack map](docs/ATTACK_MAP.md)
+- [Reading paths](docs/READING_PATHS.md)
+- [Evidence policy](docs/EVIDENCE_POLICY.md)
+- [Research index](research/INDEX.md)
+- [Errata](ERRATA.md)
+- [Open problems](OPEN_PROBLEMS.md)

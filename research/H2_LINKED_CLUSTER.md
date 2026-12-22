@@ -391,3 +391,7 @@ at the worst scale `n_1=2n_0` (both `\varepsilon_X` and `\eta` decrease with `n_
 ## 7. Bottom line
 
 The linked-cluster/polymer expansion of the actual SU(2) block-averaged coarse law is now explicit through order β¹², with a corrected exact coarse activity, first connected nearest-neighbour coupling, and a rigorous new shell constant that improves the unconditional H2 window to `\beta_W<0.029683` (v7-only) / `0.045019` (refined partner counts). The averaged split theorem gives the exact `(X_avg)`-conditional route to `C_A≤C_A^0`, `C_B≤1+K/\sqrt n` up to the exact fibre ceiling `\beta_W<2/9` for large `n_0`, and `C_B≤1+K/n` only under the stronger `p=2` averaged estimate (not proved). Ceilings show why uniform-(X), coarse-law-only, shell-kernel `O(n'^3)`, and any fixed-β strong-coupling window cannot prove H2 along the full tuning; no proof of the actual tuning H2 is fabricated here.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

@@ -1053,3 +1053,7 @@ scalar law if one wants `Ω^⊥≠{0}, Δ<∞`). Let `E` be the statement in §3
   S 1; notes “The Lean files themselves were not re-read for this list”.
 - I did not run Lean or any code from the paper; the only computation was exact rational arithmetic
   checking Lemma 10.75’s constants (described in §4.1), and text searches/parsing.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

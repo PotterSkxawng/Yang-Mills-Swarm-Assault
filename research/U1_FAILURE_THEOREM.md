@@ -431,3 +431,7 @@ The aligned value equals \(e^{-1/(12\beta)}\) up to \(10^{-8}\) for \(\beta\ge0.
 - `U1_FAILURE_THEOREM.md` - this report.
 - `u1_theorem_checks.py` - pure-stdlib script: Villain Poisson check, exact 4D Gaussian Maxwell \(R_n(k_{\min})\) CG solver, Villain conditional Fourier modulus table.
 - `u1_checks.log` - raw output of the script.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

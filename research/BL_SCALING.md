@@ -248,3 +248,7 @@ Cross-checks: exact Fractions; `L=8` torus vs local support diameter `≤14` (no
 - **`p=1` is exact and sharp:** iid block-average Gaussian gives `ε_X^{lin}=1-(n'/(n'+1))^d` and `||S||_lin=(n'+1)^d-n'^d` (`C_∂^{lin}=d` exactly in the limit) for every `d=1..4`; `p≥2` is impossible in RP Gaussian block models. Massive `d=1,2` Gaussian numerics confirm finite `C_∂(m²)` with `||S||/n'^{d-1}` bounded and `n'^2ε_X→∞`.
 - **New rigorous caveat:** in full `L²` the `d=1` product Gaussian has `||S||=2` on `L=2n+4` (`n≥3`), not `1` (report's value was first-chaos only), and `||S||≥⌊L/(n+1)⌋`; uniform-in-`L` full-space `(BL)` fails for product Gaussian. This does not refute `(X_avg)` or SU(2), but any `(BL)` proof must control nonlinear/compact gauge observables, not first chaos.
 - **SU(2) gauge series corrected/extended:** exact `E_{c1}` through `β¹⁴` (with two identified bugs and exact SU(2) fusion pruning removing spurious higher-spin terms), support counts up to area 14 (`1,16,96,308,3424`), new optimistic KP truncated root `1.2062`. The actual 4D SU(2) Wilson `(BL)` constant `C_∂` remains open; no a candidate result claim.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

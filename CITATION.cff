@@ -4,12 +4,17 @@ title: "Yang-Mills Swarm Assault"
 type: report
 authors:
   - family-names: "PotterSkxawng"
-version: "1.0.0"
+repository-code: "https://github.com/PotterSkxawng/yang-mills-swarm-assault"
+license-url: "https://github.com/PotterSkxawng/yang-mills-swarm-assault/blob/main/LICENSE"
+version: "1.1.0"
 date-released: "2026-12-22"
 keywords:
   - Yang-Mills
   - mass gap
   - mathematical physics
   - lattice gauge theory
+  - constructive quantum field theory
   - Lean 4
+  - formalization
+  - research archive
 abstract: "A read-only research showcase of reductions, conditional theorems, counterexamples, no-go results, errata, and Lean 4 formalizations concerning the Yang-Mills existence and mass gap problem. No solution is claimed."

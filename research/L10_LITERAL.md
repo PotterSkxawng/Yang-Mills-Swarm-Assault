@@ -344,3 +344,7 @@ Output saved in `l10_literal_checks_output.txt`: **43 PASS, 0 FAIL**, in 7 secti
 7. **Barrier constants (`NUMERICAL`):** at `h=10000`, `S(h)=0.11726`, `Δ=2S=0.23452<1/2`, and `h≥8A_LΔ` (margin `7.66×10^{-1}\ll10^4`).
 
 **Limits of this note.** No proof of `(NF1)-(NF4)` or `(ME)` for the actual SU(2) Wilson block map; no computation of `B_eff`, `ℓ`, `R_*`, or `F`; no proof of `(O4c)/(LOC2)`, `c₂=c_*\log L`, or the report `(A1)-(A3)` inputs; no claim of literal L10 unconditional, Smith `E`, `(I1)`, `(I2)`, UV-transfer, or mass gap. The finite-dimensional models and float orbit checks are labeled `PROVED` algebra toy / `NUMERICAL`, never gauge-theory evidence. All Smith/Balaban statements are quoted from the audited TeX; no Balaban print copy or Lean build was used. `RED FLAG` against converting Theorem 3.5's conditional statement into a claim that L10 is closed.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

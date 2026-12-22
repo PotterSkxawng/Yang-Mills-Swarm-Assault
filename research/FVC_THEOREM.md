@@ -598,3 +598,7 @@ All files in `[internal archive]`:
 | 3D \(\mathbb Z_2\) 2×3, \(\beta=0.2,n=4\) \(b_{\rm full}\) | \(1.449\times10^{-5}<2/137\) | exact finite matrix |
 | 3D \(\mathbb Z_2\) 2×3, \(\beta=1.5,n=4\) \(b_{\rm full}\) / \(b_{\rm zero}\) | 1.38539 / \(1.30\times10^{-9}\) | exact finite matrix |
 | dyadic \(j_{\min}\) for anisotropic full FVC | 12 | `PROVED` (Smith Step 5) |
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

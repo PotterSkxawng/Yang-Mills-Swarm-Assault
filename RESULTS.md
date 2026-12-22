@@ -75,3 +75,14 @@ MAC(2), finite-volume trace criteria, tuning bridges, and conditional block ineq
 All proved declarations use only `[propext, Classical.choice, Quot.sound]`. Analytic hypotheses
 that are not proved in Lean are isolated explicitly; no Lean artifact is presented as a proof
 of the Yang-Mills mass gap.
+
+## See also
+
+- [README](README.md)
+- [Documentation hub](docs/README.md)
+- [Attack map](docs/ATTACK_MAP.md)
+- [Reading paths](docs/READING_PATHS.md)
+- [Evidence policy](docs/EVIDENCE_POLICY.md)
+- [Research index](research/INDEX.md)
+- [Errata](ERRATA.md)
+- [Open problems](OPEN_PROBLEMS.md)

@@ -179,3 +179,7 @@ Cutting at simple isolated seams gives a tree of embedded surfaces with edge fac
 ## 6. Honest bottom line
 
 The tree/prefactor part of Round 2 is now fully explicit and exactly verified under the single scalar `(G2-rest)`; no hidden Kotecký constant or wrapping prefactor remains. The unconditional frontier stays at β_W=0.3626 because `(G2-rest)` is still unproved. If the scalar (8) is supplied at β=2/5 with `R=0.08` (very generous), the exact arithmetic gives `(M°)` for all `T≥27` at β_W=0.4; with `R=0.04`, for all `T≥14` at β=0.4 and all `T≥39` at β=0.5. The only missing proof is the all-order non-embedded surgery/count bound; simple seam/local reweightings do not by themselves remove it. BP remains outside this route.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

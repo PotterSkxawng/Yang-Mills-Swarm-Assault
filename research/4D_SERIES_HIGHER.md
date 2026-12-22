@@ -202,3 +202,7 @@ All files in `[internal archive]`; pure Python stdlib + C. Run `sh run_all.sh` (
 - `table_support_structure.csv` - patch/link-multiplicity inventory.
 - `verify_all.py`, `checks_output.txt` - validation log (boundary/connectivity, amplitude re-evaluation, wrapping map, manifold formula, old-vs-fixed evaluator discrepancies, mixed sums, exact `E_lim` values, `c_*` budget).
 - `run_all.sh` - reproduction script.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

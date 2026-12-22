@@ -141,3 +141,7 @@ Uniformity: constants depend only on `G,ρ,L,κ,M` and Balaban data, not `N,k,bo
 - `rerun_audit45_checks_output.txt`: report rerun of `[internal archive]`; byte-identical to report's `audit45_checks_output.txt` (LH7 worst residual `0.0`, interpolation range `1.28e-13`, heat quadrature `≤2.55e-15`, SU(2) `c_G=0.371511006689`, transient `0.6709585` at `S=100`). These are `NUMERICAL`, not proofs.
 - **Done by report:** full read of the five named inputs, targeted reading of `sec03.tex` (Thm 4.1, Remark 4.7 context, Thm 4.8, Prop 4.9, §4.5 key lemmas/repairs), citation inventory, external-input cross-check against all available secondary notes, rerun of numerical checks.
 - **Not done:** no Balaban print copy/page image inspected directly; no Lean build; no independent re-line-audit of every Lemma 4.22 estimate or all 1250 lines of §4.5 (relied on report there, with its stated limits); no new proof of any Balaban input or of L10. No citation or proof was fabricated.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

@@ -731,3 +731,7 @@ python3 checks.py > checks.out
 - **OPEN:** actual Wilson (W-trace)/(B°)/(B_tun), continuum Hamiltonian (P), mass gap, and the nonperturbative spectral heat-trace bound at one fixed physical box along \(\beta_N(h)\to\infty\).
 
 *End of TRACE_POSITIVITY.md.*
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

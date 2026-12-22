@@ -296,3 +296,7 @@ This is a `COUNTEREXAMPLE` to the universal algebraic claim "normalization/free 
 - `checks_output.txt` - captured output of `python3 borel_cancellation_checks.py` (exit 0).
 
 **Limits/caveats.** The exact area≤10 graph coefficients `2,32,224` and the exact L=4 `Q(4,2)=63/16` are quoted from report, not re-enumerated here; the Bessel series, chain-rule coefficients, spin logs, `{0,π}` parity, minimal cocycle search, and single-plaquette asymptotics are independently checked. The constant-abelian-flux critical values are exact for the stated `U(1)`-subgroup configurations; no exhaustive classification of all real or complex critical points of the 4D lattice action is claimed. The `t=2` absence statement for exact 4D observables is unconditional only for the `{0,π}` real saddle mechanism and conditional under (C1)-(C2) for the full Laplace/pushforward sector; complex critical values/cuts remain an open gap, and `t=0` zero-mode/log sectors (O-B4) are quoted from report. No fabricated proof of full 4D cancellation or persistence is claimed.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

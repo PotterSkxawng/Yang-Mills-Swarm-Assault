@@ -204,3 +204,7 @@ Every spectrum below is specified by excited weights \(a_j=e^{-\ell_0 E_j}\in(0,
 - **Sharpest single-time/FVC constants:** \(\eta_*=4.867364226\times10^{-4}\), \(H_*=4.868549942\times10^{-4}\), \(C_{\rm opt}=2054.50004055\); the \(O(\theta^2)\) single-time slack is \(5.4068\times10^{-5}\) in \(D\)-units.
 - **Non-implications:** same-box \(E\nRightarrow U1^*,S1_5,\mathrm{FVC}\); \(U1^*\nRightarrow S1_5\) or shorter-reference full-gap FVC; FVC\(\nRightarrow U1^*,S1_5\); \(S1_5\nRightarrow S1_6\); all witnessed by the explicit spectra C0-C6 and X1 in `checks.py`/`checks.out`.
 - **Status:** deterministic algebra is `PROVED`; all actual 4D SU(2) weak-coupling targets remain **OPEN**.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

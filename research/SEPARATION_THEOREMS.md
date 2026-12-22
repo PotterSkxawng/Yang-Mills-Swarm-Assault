@@ -377,3 +377,7 @@ All numerical checks are in `checks.py`; full output is in `checks.log`.
 1. **Pure-link `D` versus `BP_loc`:** try to construct a pure-link Gaussian or finite-group counterexample where `D(n,α)` holds but local `BP_loc` fails by exploiting non-Lipschitz test functions (the gap between `W_1` in `D` and `L^2` in `BP_loc`), or prove a `W_1`-to-`L^2` implication under a Lipschitz-density/finite-diameter hypothesis.
 2. **Literal `E_iso` versus `M°` in restricted PSTS:** determine whether, in the volume-exponential subclass `Z(n)=F(n_1n_2n_3n_4)` with `F` a Laplace transform of a positive measure, `D_iso≤2/137` forces `(M°)` at the printed threshold (our estimates suggest `E_iso` is much stronger there), and whether a non-product PSTS can realize `E_iso` small with `b_3` large.
 3. **Formalization:** turn Theorem 1 and the exact rational inequalities of `checks.py` into a small Lean module; Theorem 2 is finite-probability algebra and can be formalized as an abstract measure-extension lemma.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

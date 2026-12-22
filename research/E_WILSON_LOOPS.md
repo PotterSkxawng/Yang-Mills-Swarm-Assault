@@ -530,3 +530,7 @@ All files are in `[internal archive]`:
 | 2D necessary thresholds \(x\) (twist / \(Q\) / flux gap) | \(5.609463/5.609463/5.605806\) | `NUMERICAL` |
 
 **One-line conclusion.** \(E\) rigorously implies a quantitative finite-volume confinement bundle (twist/vortex suppression, zero-flux gap \(6.9985/\ell_0\), electric-flux gap/string tension \(8.9435/\ell_0\), finite-volume area-law bound \(2e^{-6.9994|A_C|/\ell_0^2}\), winding-Wilson correlator decay) and, with Mack-Petkova, the infinite-volume area law; but area law/string tension alone cannot imply \(E\), as exact 2D/3D gauge toys and neutral-sector counterexamples show - the missing content is the finite-box thermal/neutral trace and the quantitative flux scale, which is the crossover problem itself.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

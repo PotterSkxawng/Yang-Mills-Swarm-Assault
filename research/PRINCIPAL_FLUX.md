@@ -398,3 +398,7 @@ Reading: the confined example \(\beta=0.2\) has tiny flux weight, twists exactly
 **Files and reproducibility.** `checks.py` (this directory; pure Python stdlib, deterministic, no file I/O) reproduces every decimal in this note; `checks.log` is its captured output. Sections: constants/thresholds; exact algebra on 500 random states and sharpness profiles; zero-flux LP on 300 random spectra and thresholds; counterexamples C1-C6; exact 2D Z₂/SU(2); exact 2+1D Z₂ matrices; four-torus FVC constants. `checks.log` ends with `ALL CHECKS PASSED`.
 
 **Final one-line status.** Principal-box \((B^\circ)\) is exactly a flux-split/all-twist inequality \((1+z)(8/\sum_k r_k)\le e^c\), with sharp flux-split certificates and exact no-gos showing that center-vortex/twist ratios or gaps alone cannot imply it; actual 4D SU(2) inputs at \(\beta_{\rm eff}=O(1)\) remain **OPEN**.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

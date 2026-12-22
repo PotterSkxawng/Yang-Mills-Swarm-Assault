@@ -252,3 +252,7 @@ python3 run_4d_alias.py --L 8 --n 2 --mode cube --use-table --out rows_4d_cube_L
 python3 make_tables.py
 ```
 Each full 4D orbit run takes about 2 minutes on the current machine (kernel table 20 s, 70 blocks).
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

@@ -331,3 +331,7 @@ Reading: the exact spectral identity holds; in the confined gapped phase (`β=0.
 - **OPEN:** actual 4D SU(2) `(B_tun)`; existence (P) of the renormalized continuum Hamiltonian/spectrum and mass gap; uniform spectral/gap/density or FVC inputs; actual 4D glueball/torelon finite-volume spectrum and nonperturbative holonomy potential. No proof of `(B_tun)` and no actual-SU(2) counterexample is claimed; no a candidate result breakthrough is claimed.
 
 **Final one-line status.** The principal box fixes a clean renormalized-Hamiltonian spectral problem `X_cont(s)=log(1+z+φ)≤1/8192`, but actual 4D SU(2) `(B_tun)` remains **OPEN**; finite-size data/series alone cannot decide it-only a certified continuum/gap theorem (or a uniform lower bound) can.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

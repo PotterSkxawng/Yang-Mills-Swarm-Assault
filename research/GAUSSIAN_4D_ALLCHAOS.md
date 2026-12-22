@@ -217,3 +217,7 @@ In `H_1=R^2`, with `Pi` onto `e_2` and two rank-one projections `P_+-` whose nor
 - `full_chaos2_1d.py`, `full1d_out.txt`, `full1d_prod_out.txt` - full dense 1D chaos-2 `D=F-Var`, `C=Coarse` matrices at `mu=1e4` and `mu=1e8`; reproduces `1.5` and `1.05`.
 - `diag_subspace_exact.py` - diagonal-double block restriction and generalized eigen diagnostics (used to dissect the `0.375 ->1.5` Schur-complement gap).
 - `exact4d_small.py` - exact small-torus evaluator (`L=2` 4D / `L=4` 2D); its 4D `L=2` run is degenerate by block-translation wrap (`+/-` neighbours coincide) and is **not** used as evidence.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

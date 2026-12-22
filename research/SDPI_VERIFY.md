@@ -101,3 +101,7 @@ For the 8-link loop `g=∂[0,2]²` and cube side `n'=2n`, independent enumeratio
 ## 5. Exact log summary
 
 `verify.log` (0 failures) records: design moments k=0..12; all exact integrals listed above; all 8 `Q₂` signatures' `I0,I1` and representative `I2,I3`; independent Q1/Q2 enumerations n=2..5 / n=2..4 with counts and loop multiplicities; parity signs; `V₂` leading vs full odd-6 norms; beta rational table and crossing limits; report pair values and overlap checks; Gram direction audit example.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

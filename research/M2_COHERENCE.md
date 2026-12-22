@@ -211,3 +211,7 @@ The v7 `(D)` Schur bound uses `(2n'+3)^4` near partners and yields `R_{n'}=O(n'^
 - `M2_COHERENCE.md` - this report.
 
 **Bottom line.** The exact codimension-2 geometry is `PROVED`: link/face channels have multiplicity `2n'^3`, while gauge-invariant fine-plaquette/corner channels have multiplicity `4n'^2`; hence a codimension-2 patch factorization with covering multiplicity `C_p n'^2` implies `R_coh≤C_p n'^2` (`PROVED-CONDITIONAL`), and actual Wilson attains the exponent at leading order with constant `7/5` (`PROVED` arithmetic). The all-`g`, all-order Wilson patch/orthogonality theorem and the flat-face/linked-cluster cancellation are not proved (`PROOF SKETCH WITH GAPS`/`OPEN`), so unconditional `(C2-diag)` and `M2` remain open. Sharp obstructions show that positivity/RP (`κ=675/3619`), non-gauge local locality (`R_coh` grows with torus), and codim-1/shell counting (`n'^3`/`n'^4`) cannot close the gap; only a Wilson-specific codim-2 cancellation can.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

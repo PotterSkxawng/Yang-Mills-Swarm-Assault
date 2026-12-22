@@ -29,3 +29,12 @@ showcase.
 Proved declarations use only the standard Lean axioms. Analytic hypotheses not
 proved in Lean are stated explicitly. No Lean artifact here is a proof of the
 Yang-Mills mass gap.
+
+## See also
+
+- [Documentation hub](../docs/README.md)
+- [Formalization guide](../docs/FORMALIZATION.md)
+- [Lean fidelity audit](../research/LEAN_FIDELITY_AUDIT.md)
+- [Smith Lean audit](../research/SMITH_LEAN_AUDIT.md)
+- [Evidence policy](../docs/EVIDENCE_POLICY.md)
+- [Open problems](../OPEN_PROBLEMS.md)

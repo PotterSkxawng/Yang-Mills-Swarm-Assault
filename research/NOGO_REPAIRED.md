@@ -459,3 +459,7 @@ for fixed \(n\ge1\). C3 (massless gap zero) is immediate; the U(1) Coulomb phase
 - `repair_checks.log` - output of `python3 repair_checks.py`.
 
 All shared research files and other working directories were read-only; all new files are in `[internal archive]`.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

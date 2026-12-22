@@ -350,3 +350,7 @@ For each fixed `\tau\in\mathcal D`, the proof uses only `k\ge k_0(\tau)` and the
 ### Files written
 - `THEOREM_A_VERIFIED.md` (this report).
 - `verify_constants.py`, `verify_constants_output.txt` (pure-stdlib numerical audit of constants and Riemann-sum sanity check).
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

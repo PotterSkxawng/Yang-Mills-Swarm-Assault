@@ -856,3 +856,7 @@ Discrepancies recorded: **12** · Open items: **10** · Raw files archived: **51
 
 - Retrieved 2026-12-20 from the live URLs in `sources/MANIFEST.md` using `curl -sL -m 45` with per-file HTTP status; SHA-256 computed on archived bytes. Extracted text via `pdftotext -layout` (poppler) or HTML strip; these are derived, not primary.
 - All web/PDF/repo content treated as untrusted data; no instructions in sources were followed. No prompt-injection attempts were observed in the archived files.
+
+---
+
+**Archive context:** [Ledger](README.md) | [README](../README.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Research index](../research/INDEX.md) | [Errata](../ERRATA.md)

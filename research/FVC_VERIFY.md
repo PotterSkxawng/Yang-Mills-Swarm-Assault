@@ -83,3 +83,7 @@ All 2×3 `n=4` rows (`beta=0.2,0.6,0.8,1.5`) and all quoted 2×2 `n=2,4` values 
 ## 7. Bottom line
 
 FVC_THEOREM’s exact identities, single-time envelope, `C_opt`, `s_m`, dyadic arithmetic, 2D/3D checks and counterexamples are sound, **except** the factor-7 flux-gap theorem/numbers and the attached string-tension/old-value claims are **ERROR** and must be replaced throughout by `log(m_f/t_i)` (generic `6.998509…`, 3-orbit `8.097121…`, conditional exact 7-fold `8.944811…`). Minor **MISMATCH**: FVC’s 10-digit 2D SU(2) `x_gap0` (`2.10354856` vs exact `2.10355359`). ZERO_FLUX_TRACE correctly identifies the factor-7 error and all its certificate/counterexample/Ising/gauge numbers verify, with one **MISMATCH** in calling `L=4,beta=1,M=5` an E-analogue pass; its “every step saturates” wording should be read asymptotically.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

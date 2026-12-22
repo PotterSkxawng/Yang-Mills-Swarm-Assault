@@ -515,3 +515,7 @@ All numbers in the tables are `NUMERICAL (TOY)` checks of explicit formulas; no 
 - **What survives.** A matched-norm middle-flow theorem (a quantitative continuation from \(x=X_*\) to the strong-coupling domain, or a direct strong-coupling landing with an exit remainder small enough to satisfy (A2) for explicit \(r_0,\eta_*,C_{\rm emb}\)), the collective `(H2)` program (One Cube diagonal tori), and R4-L1-sm (non-Wilson KP landing) are not touched by these no-go theorems and remain the live routes identified in `META_REVIEW` §3.
 
 **Bottom line.** The three theorems are elementary but complete. They convert the campaign's qualitative red flags (R1↔R4 mismatch, single-torus/link insufficiency, positivity-only barrier) into explicit inequalities and explicit counterexample families with reproducible constants. They do not solve any 4D Yang-Mills problem; they tell the next prover exactly which bridges (norm embedding + exit-remainder control; inter-torus comparison; collective spatial decay; nonabelian/asymptotic-freedom crossover) cannot be bypassed.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)
