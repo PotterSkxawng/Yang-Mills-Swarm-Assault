@@ -2,6 +2,12 @@
 
 Version history for the public showcase documentation and repository structure.
 
+## 1.3.0 - 2026-12-22
+
+- Integrated nine research updates through the single-writer review queue.
+- Added reports on higher-order boundary-layer series, loop-coordinate gaps, Schur-complement extremizers, small-volume 4D spectra, small-torus sector gaps, exact area-14 enumeration, loop-soup leakage, and the `p = 0` volume bypass.
+- Added the self-contained Lean 4 SDPI Gram module and refreshed the corpus overview counts.
+
 ## 1.2.0 - 2026-12-22
 
 - Added the evidence-architecture diagram and research corpus metrics to the README.

@@ -4,6 +4,8 @@ The `lean/` directory contains Lean 4 source files for deterministic cores, inte
 counterexamples connected to the reports. This guide explains scope, checking, axioms, and
 the module map.
 
+The workspace currently contains 92 Lean source files across 28 module groups.
+
 ## Scope
 
 The formalization covers deterministic steps that can be stated and proved without closing
@@ -61,7 +63,7 @@ reference for exact names.
 | Transfer spectra and spectral criteria | `W2A`, `W2B`, `W4B`, `W12U`, `W25A`, `W32B`, `W32C` | Finite transfer traces, spectral certificates, dyadic defect and thermal weights, block algebra, finite spectra, pinned boxes, principal limits |
 | Mixed-aspect comparison and tuning | `W7A`, `W9A`, `W11G`, `W14A`, `W20B`, `W23A`, `W23B` | Mixed-aspect comparison, ascent and exchange steps, tuning bridges, limit chain, along-tuning and toy counterexamples |
 | Finite-volume criteria and reconstruction | `W12T`, `W15A`, `W18A`, `W20A` | Spectral polynomials, Riemann sums, covariance-to-gap bounds, finite-torus bounds, positive and negative bridge instances, finite-volume criteria |
-| Block inequalities and conditional split theorems | `W13A`, `W13B`, `W13C`, `W13D`, `W31A`, `W32A` | Block algebra, tower interfaces, adapted norms, counterexamples, Perron-Frobenius and spectral finite steps, averaged split theorem, conditional H2 wrapper |
+| Block inequalities and conditional split theorems | `W13A`, `W13B`, `W13C`, `W13D`, `W31A`, `W32A`, `W32D` | Block algebra, tower interfaces, adapted norms, counterexamples, Perron-Frobenius and spectral finite steps, averaged split theorem, conditional H2 wrapper, rational SDPI Gram reduction |
 | Flow and constants | `W5B`, `W6A`, `W2A`, `W4B`, `ChallengeV02` | Reference orbits, two-loop flow monotonicity, constants, covariance decay, transfer purity, twist constants, challenge target interfaces |
 | Sanity and auxiliary modules | `Test.lean` | Minimal import and interface checks |
 
