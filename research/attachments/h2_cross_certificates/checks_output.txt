@@ -1,0 +1,226 @@
+
+=== SECTION A: scalar 2x2 endpoint family T_x (exact) ===
+PASS  A s=0: alpha=1
+PASS  A s=0: beta=1
+PASS  A s=0: alphaD=beta0=1-x
+PASS  A s=0: kappa=delta^2=x
+PASS  A s=0: sharpened upper bound equality
+PASS  A s=0: old bound x/(1-x)>=x (strict for x>0)
+PASS  A s=0 CA=2: C_B^min=1+x/(CA-1)
+PASS  A s=0 CA=2: Gram equal exact
+PASS  A s=0 CA=3: C_B^min=1+x/(CA-1)
+PASS  A s=0 CA=3: Gram equal exact
+PASS  A s=0 CA=5: C_B^min=1+x/(CA-1)
+PASS  A s=0 CA=5: Gram equal exact
+PASS  A s=0 CA=10: C_B^min=1+x/(CA-1)
+PASS  A s=0 CA=10: Gram equal exact
+PASS  A s=0 theta=1/4: Ctheta bracket <= 1
+PASS  A s=0 theta=1/2: Ctheta bracket <= 1
+PASS  A s=0 theta=1/2: C^2 bracket matches exact formula
+PASS  A s=0 theta=3/4: Ctheta bracket <= 1
+PASS  A s=1/3: alpha=1
+PASS  A s=1/3: beta=1
+PASS  A s=1/3: alphaD=beta0=1-x
+PASS  A s=1/3: kappa=delta^2=x
+PASS  A s=1/3: sharpened upper bound equality
+PASS  A s=1/3: old bound x/(1-x)>=x (strict for x>0)
+PASS  A s=1/3 CA=2: C_B^min=1+x/(CA-1)
+PASS  A s=1/3 CA=2: Gram equal exact
+PASS  A s=1/3 CA=3: C_B^min=1+x/(CA-1)
+PASS  A s=1/3 CA=3: Gram equal exact
+PASS  A s=1/3 CA=5: C_B^min=1+x/(CA-1)
+PASS  A s=1/3 CA=5: Gram equal exact
+PASS  A s=1/3 CA=10: C_B^min=1+x/(CA-1)
+PASS  A s=1/3 CA=10: Gram equal exact
+PASS  A s=1/3 theta=1/4: Ctheta bracket <= 1
+PASS  A s=1/3 theta=1/2: Ctheta bracket <= 1
+PASS  A s=1/3 theta=1/2: C^2 bracket matches exact formula
+PASS  A s=1/3 theta=3/4: Ctheta bracket <= 1
+PASS  A s=3/5: alpha=1
+PASS  A s=3/5: beta=1
+PASS  A s=3/5: alphaD=beta0=1-x
+PASS  A s=3/5: kappa=delta^2=x
+PASS  A s=3/5: sharpened upper bound equality
+PASS  A s=3/5: old bound x/(1-x)>=x (strict for x>0)
+PASS  A s=3/5 CA=2: C_B^min=1+x/(CA-1)
+PASS  A s=3/5 CA=2: Gram equal exact
+PASS  A s=3/5 CA=3: C_B^min=1+x/(CA-1)
+PASS  A s=3/5 CA=3: Gram equal exact
+PASS  A s=3/5 CA=5: C_B^min=1+x/(CA-1)
+PASS  A s=3/5 CA=5: Gram equal exact
+PASS  A s=3/5 CA=10: C_B^min=1+x/(CA-1)
+PASS  A s=3/5 CA=10: Gram equal exact
+PASS  A s=3/5 theta=1/4: Ctheta bracket <= 1
+PASS  A s=3/5 theta=1/2: Ctheta bracket <= 1
+PASS  A s=3/5 theta=1/2: C^2 bracket matches exact formula
+PASS  A s=3/5 theta=3/4: Ctheta bracket <= 1
+PASS  A s=3/5: C_1/2 bracket contains exact sqrt(9/10)
+PASS  A s=4/5: alpha=1
+PASS  A s=4/5: beta=1
+PASS  A s=4/5: alphaD=beta0=1-x
+PASS  A s=4/5: kappa=delta^2=x
+PASS  A s=4/5: sharpened upper bound equality
+PASS  A s=4/5: old bound x/(1-x)>=x (strict for x>0)
+PASS  A s=4/5 CA=2: C_B^min=1+x/(CA-1)
+PASS  A s=4/5 CA=2: Gram equal exact
+PASS  A s=4/5 CA=3: C_B^min=1+x/(CA-1)
+PASS  A s=4/5 CA=3: Gram equal exact
+PASS  A s=4/5 CA=5: C_B^min=1+x/(CA-1)
+PASS  A s=4/5 CA=5: Gram equal exact
+PASS  A s=4/5 CA=10: C_B^min=1+x/(CA-1)
+PASS  A s=4/5 CA=10: Gram equal exact
+PASS  A s=4/5 theta=1/4: Ctheta bracket <= 1
+PASS  A s=4/5 theta=1/2: Ctheta bracket <= 1
+PASS  A s=4/5 theta=1/2: C^2 bracket matches exact formula
+PASS  A s=4/5 theta=3/4: Ctheta bracket <= 1
+PASS  A s=5/13: alpha=1
+PASS  A s=5/13: beta=1
+PASS  A s=5/13: alphaD=beta0=1-x
+PASS  A s=5/13: kappa=delta^2=x
+PASS  A s=5/13: sharpened upper bound equality
+PASS  A s=5/13: old bound x/(1-x)>=x (strict for x>0)
+PASS  A s=5/13 CA=2: C_B^min=1+x/(CA-1)
+PASS  A s=5/13 CA=2: Gram equal exact
+PASS  A s=5/13 CA=3: C_B^min=1+x/(CA-1)
+PASS  A s=5/13 CA=3: Gram equal exact
+PASS  A s=5/13 CA=5: C_B^min=1+x/(CA-1)
+PASS  A s=5/13 CA=5: Gram equal exact
+PASS  A s=5/13 CA=10: C_B^min=1+x/(CA-1)
+PASS  A s=5/13 CA=10: Gram equal exact
+PASS  A s=5/13 theta=1/4: Ctheta bracket <= 1
+PASS  A s=5/13 theta=1/2: Ctheta bracket <= 1
+PASS  A s=5/13 theta=1/2: C^2 bracket matches exact formula
+PASS  A s=5/13 theta=3/4: Ctheta bracket <= 1
+PASS  A s=12/13: alpha=1
+PASS  A s=12/13: beta=1
+PASS  A s=12/13: alphaD=beta0=1-x
+PASS  A s=12/13: kappa=delta^2=x
+PASS  A s=12/13: sharpened upper bound equality
+PASS  A s=12/13: old bound x/(1-x)>=x (strict for x>0)
+PASS  A s=12/13 CA=2: C_B^min=1+x/(CA-1)
+PASS  A s=12/13 CA=2: Gram equal exact
+PASS  A s=12/13 CA=3: C_B^min=1+x/(CA-1)
+PASS  A s=12/13 CA=3: Gram equal exact
+PASS  A s=12/13 CA=5: C_B^min=1+x/(CA-1)
+PASS  A s=12/13 CA=5: Gram equal exact
+PASS  A s=12/13 CA=10: C_B^min=1+x/(CA-1)
+PASS  A s=12/13 CA=10: Gram equal exact
+PASS  A s=12/13 theta=1/4: Ctheta bracket <= 1
+PASS  A s=12/13 theta=1/2: Ctheta bracket <= 1
+PASS  A s=12/13 theta=1/2: C^2 bracket matches exact formula
+PASS  A s=12/13 theta=3/4: Ctheta bracket <= 1
+wrote table_scalar_family.csv (6 rows)
+wrote table_stein_fractional.csv (18 rows)
+  Note: C_theta = 1/2[(1-s)^theta+(1+s)^theta], decreasing in s from 1
+  to 2^(theta-1); beta^theta=1, so no additive cross-term information.
+
+=== SECTION B: normalized 2x2 rational counterexample ===
+PASS  B: 0<T<=I
+PASS  B: 0<=Bc<=I
+PASS  B: alpha=3/2
+PASS  B: beta=1
+PASS  B: delta2=1/4
+PASS  B: alphaD=5/4, beta0=5/6, kappa=1/6
+PASS  B: sharpened bound equality
+PASS  B: m=1/2
+PASS  B: C_B^min(2)=3/2
+PASS  B: Gram equality
+PASS  B: K2=1 holds at n=2
+PASS  B: K2=1 fails at n=3
+wrote table_2x2_obstruction_K2.csv (8 rows)
+PASS  B: (3/2)^10 > 50
+  (3/2)^10 = 59049/1024 = 57.665039 > 50; K2*(n)=n/2 (m=1/2).
+
+=== SECTION C: RP Gaussian constant-sector obstruction (exact) ===
+PASS  C: gf=1/736
+PASS  C: gc=1/496
+PASS  C: A=47/1472, D=77/1472, E=1/31
+PASS  C: C^2=675/1472^2
+PASS  C: det T=1/736
+PASS  C: alpha=47/2
+PASS  C: alphaD=1472/77
+PASS  C: beta=77/62
+PASS  C: beta0=1472/1457
+PASS  C: kappa=675/3619
+PASS  C: delta2=675/124
+PASS  C: sharpened bound equality
+PASS  C: old W29 bound strictly larger
+PASS  C: old/new ratio=3619/2944
+PASS  C: C_Bmin(24)=376/31
+PASS  C: C_Bmin(50)=2378/1643
+PASS  C: C_Bmin(100)=692/527
+PASS  C: n=16,K2=1 fails for CA=100
+wrote table_RP_obstruction.csv (19 rows)
+PASS  C: (77/62)^10 > 8
+  (77/62)^10 = 8.72951985 > 8; failure threshold CA=100,K2=1: n>1054/75=14.053333
+PASS  C: threshold 1054/75
+
+=== SECTION D: 4x4 rational strict-gap example (interval certificates) ===
+PASS  D: 0<T<=I
+PASS  D: 0<Bc<I
+PASS  D: (T^-1)_vv = (D-C* A^-1 C)^-1
+PASS  D: S0>0
+PASS  D: G symmetric
+PASS  D: earlier alpha<=bound (true)
+PASS  D: earlier beta>=bound (true)
+PASS  D: earlier delta2>=bound (true)
+PASS  D: earlier claimed rational lower >2
+PASS  D: earlier claimed lower exceeds true Gram upper (direction bug)
+PASS  D: valid Gram lower >2
+  alpha exact in [1.640941713623, 1.640941713623]
+  beta  exact in [1.514255450019, 1.514255450020]
+  delta2 exact in [0.197464392095, 0.197464392096]
+  earlier claimed lower = 2.067735755; true Gram in [2.064206251, 2.064206251]
+  ERRATUM: H2_CROSS_BOUND §2 uses alpha<=alpha_max inside 1/(2-alpha);
+  monotonicity is increasing in alpha, so a valid lower bound needs alpha_min.
+PASS  D: Sa>0
+PASS  D: 2*Sa-Bc>0 => C_B^min(2)<2
+PASS  D: certified C_B^min(2) upper <2
+  C_B^min(2) exact in [1.835546043943, 1.835546043944] < 2
+  strict gap: true Gram 2.064206251 > 2 > C_B^min(2) 1.835546044
+wrote table_4x4_intervals.csv (6 rows)
+
+=== SECTION E: strong-coupling trial exact finite-n constants ===
+PASS  E beta=1/10: n*delta_trial^2 strictly decreasing n=2..64
+PASS  E beta=1/10: max over n>=2 at n=2
+PASS  E beta=1/5: n*delta_trial^2 strictly decreasing n=2..64
+PASS  E beta=1/5: max over n>=2 at n=2
+PASS  E beta=1: n*delta_trial^2 strictly decreasing n=2..64
+PASS  E beta=1: max over n>=2 at n=2
+wrote table_strong_trial_K2.csv (27 rows)
+PASS  E beta=1/10: odd>even at n=26
+PASS  E beta=1/10: odd<even at n=27
+  beta=1/10 crossover n* in [26.962711648, 26.962711648] (odd dominates for n< n*, even for n>n*)
+  beta=1/10 trial K2*(2)=0.00003673, K2*(128)=0.00000000 (ratio ~ 8.60e-05)
+
+=== SECTION F: Maxwell alias-block scaling (NUMERICAL, quoted the earlier interpolation report) ===
+wrote table_maxwell_K2.csv (34 rows)
+  ('moving_L=2n+4', 2, 'path'): n=2..8, K2*=12.9..3.221, decreasing=True, K2 decay exponent ~1.001
+PASS  F ('moving_L=2n+4', 2, 'path'): K2* strictly decreasing
+  ('moving_L=2n+4', 2, 'cube'): n=2..8, K2*=0.3684..0.02183, decreasing=True, K2 decay exponent ~2.039
+PASS  F ('moving_L=2n+4', 2, 'cube'): K2* strictly decreasing
+  ('moving_L=2n+4', 3, 'path'): n=2..4, K2*=50.94..27.29, decreasing=True, K2 decay exponent ~0.900
+PASS  F ('moving_L=2n+4', 3, 'path'): K2* strictly decreasing
+  ('moving_L=2n+4', 3, 'cube'): n=2..4, K2*=0.4746..0.1393, decreasing=True, K2 decay exponent ~1.769
+PASS  F ('moving_L=2n+4', 3, 'cube'): K2* strictly decreasing
+  ('fixed_L=20', 2, 'path'): n=2..8, K2*=81.06..3.221, decreasing=True, K2 decay exponent ~2.327
+PASS  F ('fixed_L=20', 2, 'path'): K2* strictly decreasing
+  ('fixed_L=20', 2, 'cube'): n=2..8, K2*=0.3684..0.02183, decreasing=True, K2 decay exponent ~2.039
+PASS  F ('fixed_L=20', 2, 'cube'): K2* strictly decreasing
+
+=== SECTION G: symbol-free checks of fractional interpolation formula ===
+PASS  G s=0: C_1=1
+PASS  G s=1/3: C_1=1
+PASS  G s=3/5: C_1=1
+PASS  G s=4/5: C_1=1
+PASS  G s=12/13: C_1=1
+PASS  G s=3/5: sqrt bracket valid
+PASS  G s=3/5: sqrt(1-x)=4/5
+PASS  G s=3/5: C_{1/2}^2=9/10
+PASS  G s=4/5: sqrt bracket valid
+PASS  G s=4/5: sqrt(1-x)=3/5
+PASS  G s=4/5: C_{1/2}^2=4/5
+PASS  G s=5/13: sqrt bracket valid
+
+=== SUMMARY ===
+checks passed: 182, failed: 0

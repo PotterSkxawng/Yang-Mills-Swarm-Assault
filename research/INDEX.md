@@ -63,6 +63,7 @@ the historical working archive and are listed here for provenance only.
 | [SDPIGRAM_LEAN.md](SDPIGRAM_LEAN.md) | Lean 4 formalization of rational SDPI Gram identities, scalar leakage bounds, and reflection-positive Gaussian constants. |
 | [LOOP_SOUP.md](LOOP_SOUP.md) | Exact Green-function loop-soup representation, torus growth, and signed SU(2) loop-gas obstruction. |
 | [BL_LOC.md](BL_LOC.md) | Finite-range counterexample to finite-layer locality, shell-line ratio theorem, and obstructions to unnormalised boundary coherence and (BL). |
+| [H2_CROSS_CERTIFICATES.md](H2_CROSS_CERTIFICATES.md) | Exact rational certificates for obstruction families, fractional-Stein bracket values, a repaired 4x4 strict-gap certificate, and finite-n constants for delta^2 = O(m/n). |
 
 ## Existence, renormalization group, and series
 
