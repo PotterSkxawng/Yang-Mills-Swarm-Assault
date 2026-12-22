@@ -1,0 +1,86 @@
+# Errata and withdrawn claims
+
+This file records corrections to earlier reports. When a report in `research/` conflicts with
+an entry here, this file and the later audit take precedence.
+
+## Core estimates and constants
+
+- **Factor-7 flux-gap bound withdrawn.** `ℓ₀ Δ_flux ≥ log(7 / t_i)` and the numerical value
+  `8.944419` are not valid consequences of Smith `E` in general. The valid generic bound is
+  `ℓ₀ Δ_flux ≥ log(m_f / t_i)`, with `6.998509` at `i = 0` for `m_f = 1`. The value `8.944811`
+  requires all seven flux sectors to share the top energy. Earlier uses in `FVC_THEOREM.md`,
+  `E_WILSON_LOOPS.md`, and downstream summaries are corrected.
+- **S1_5 is strictly stronger than E.** `θ_i(ℓ0 / 32) ≤ s5` implies E and full FVC but is not
+  equivalent to E. The sharp threshold is `s5# = 0.7879183925`. The phrase "weakest sufficient
+  condition" in early summaries was too strong.
+- **MAC(2) thresholds reconciled.** Best proven static C=2 threshold is `x_crit* = 2.711571818e-3`
+  with minimal tuning ratio `t1 / t0 = 5.17079056`. Earlier linear thresholds `9.544279e-4` and
+  `18.619` are valid but weaker. The linear `512x` route needs ratio at least `18.619`.
+- **Equality/iteration gaps.** Several early notes claimed exact fixed physical sides while using
+  floors `floor(N t1)`. The corrected reports use explicit fixed admissible sides and state the
+  rounding errors.
+- **`β_B > 0` and UV transfer.** Primary-text Balaban sources support `0 < β_B ≤ 1/7`; Smith's
+  loss-file statements need the corresponding qualifier. The block-inverse bound (3.132) is
+  printed without proof but is not load-bearing once the inverse kernel decay is derived
+  directly.
+
+## Strong coupling
+
+- **`β_s` correction.** `β_s = (3/8) r_KP = 0.00202125`, not `38 r_KP ≈ 0.20482`.
+- **Strong-coupling window status.** The conditional star/flow endpoint is `β_W ≤ 0.3637`
+  (`λ_max ≤ 0.9999375`, `ε_min ≥ 6.25e-5`); the numerical ceiling of that template is near
+  `0.363724`. Full FVC certificates stop at `β_W < 0.001836866`.
+- **G2-rest at `β = 0.4` or `0.5` is not proved unconditionally.** The original target
+  rows fail the published Appendix Q base inequalities. A conditional Round-3 result holds only
+  under an explicit residual scalar cap `Z_res ≤ 0.009446` at `β = 0.4` and `≤ 0.009578` at
+  `β = 0.5`. The unconditional frontier remains `0.3626`.
+- **Legacy Round-2 G2-rest** uses a different weight scale and does not imply Round-3 G2-rest.
+
+## Spin-network and series corrections
+
+- **Missing Haar amplitude.** Early `E_SERIES` calculations omitted the link-projector or
+  manifold Haar amplitude. Exact SU(2) values include torus `1/16`, cube `1/16`, weight-8
+  manifold `1/256`, branched weight `1/128`, and spin-1 torus `1/81`. The old threshold
+  `β* = 0.1567` is withdrawn; the corrected small-torus crossing is near `β* = 0.31528`.
+- **Mixed-orbit series.** An earlier audit used a stale pre-fix snapshot of the mixed-orbit
+  amplitudes. The corrected mixed-orbit amplitudes and full β¹² series were verified by
+  independent integration and Monte Carlo; the stale audit is superseded.
+- **Area-10 enumeration correction.** The area-10 graph enumeration missed 56 supports.
+  Corrected coefficients: the area-10 term is `672 R¹⁰`, not `224 R¹⁰`. The area-12 and
+  area-14 branched evaluator also failed; corrected exact values are in the higher-order
+  series report (`4D_SERIES_HIGHER.md`).
+- **Borel `t = 2` scope.** The planar `t_j = 2 / 4^j` ladder belongs to the planar matching map,
+  not actual 4D local block-map coefficients. Actual finite-support coefficients have nearest
+  singularity `t = 2`; termwise Borel disks cannot reach `c_r > c_* = 3π² / 11`. Full
+  worldsheet cancellation remains open.
+
+## H2, SDPI, and Gaussian corrections
+
+- **Literal 1D all-chaos target.** `C_B ≤ 1 + 1/n` is false at finite regulator in the 1D
+  Gaussian model at `m = 3`. The correct uniform shape is `C_B ≤ 1 + (1 + η) / n` or
+  `1 + 1/n + C / μ²`.
+- **SDPI trial scaling.** True trial scaling is
+  `δ²_trial = [7/256 · β_W² / n⁴ + 1/256 · β_W⁴ / n²] (1 + O(1/n)) + O(β_W⁶ / n²)`.
+  The earlier `Θ(β_W⁴ / n)` heuristic and the "any fixed K > 0" reading were wrong. Trial
+  lower bounds cannot substitute for all-`f` upper bounds.
+- **Unprojected Gaussian corner counterexample invalid for gauge-invariant H2.** Its corner
+  vector is a longitudinal gauge direction and is not in the gauge-invariant coarse algebra.
+  The gauge-projected corner covariance is positive definite. The valid gauge-invariant
+  straight-path Maxwell obstruction is the volume growth `C_A^min ~ L²` and `C_B^∞ > 1`.
+- **Projected cross-term scope correction.** The `rect(2,3)` vanishing cross term holds for
+  that pair only. The claim that the full projected cross starts at `O(β⁴)` is too broad;
+  `V₂` has nonzero components on several residual loops.
+- **Sign correction in a derivative calculation.** The derivative `dC_B / dλ` used `-λ/L`
+  where `-λ/n` was required. The published signs were reversed.
+
+## Scope and verification warnings
+
+- **Foss claim (external, unverified).** A self-published all-groups claim appeared on 21 Dec
+  2026 with finite-algebra Lean files and proprietary software. It is not reviewed and has no
+  bearing on this repository.
+- **v5 paper status.** The Preprints 202611.1282 v5 DOI was absent at the last check. Repository
+  README edits are not a published paper.
+- **Lean scope.** Lean modules verify deterministic cores. They do not close the weak-coupling
+  or crossover Wilson estimates, and a Lean-only artifact is not a Clay solution.
+- **Numerical claims.** Monte Carlo and truncated transfer data are finite-volume, finite-rank,
+  or toy-model evidence. They are never presented as proofs of continuum Yang-Mills.

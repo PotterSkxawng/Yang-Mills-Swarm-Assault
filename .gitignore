@@ -1,0 +1,23 @@
+# Build caches
+.lake/
+_build/
+*.olean
+*.ilean
+*.trace
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

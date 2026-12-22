@@ -1,0 +1,70 @@
+# Research index
+
+This directory holds a curated subset of the working reports from the research
+campaign. Each report is a self-contained working document with explicit
+hypotheses and evidence labels; none is presented as a proof of the Yang-Mills
+mass gap. See `docs/EVIDENCE_POLICY.md` for the label conventions and `ERRATA.md`
+for corrections that take precedence over older text.
+
+Reports may cite files outside this curated set by name. Those names refer to
+the historical working archive and are listed here for provenance only.
+
+## Mass gap, trace criteria, and principal boxes
+
+| Report | Focus |
+| --- | --- |
+| [MAC_REFEREE.md](MAC_REFEREE.md) | Hostile re-derivation of universal MAC(2) and the along-tuning threshold implication |
+| [THRESHOLDS.md](THRESHOLDS.md) | Sharp implications, extremal spectra, and quantifier audit for the finite-volume targets |
+| [FVC_VERIFY.md](FVC_VERIFY.md) | Independent verification of the finite-volume criterion and zero-flux trace reports |
+| [FVC_THEOREM.md](FVC_THEOREM.md) | Exact finite-volume confinement criterion for Smith defect E on Wilson transfer matrices |
+| [PRINCIPAL_BOX_ATTACK.md](PRINCIPAL_BOX_ATTACK.md) | Transfer and spectral description of the pinned principal-box trace target |
+| [RENORMALIZED_SPECTRUM.md](RENORMALIZED_SPECTRUM.md) | Exact finite-volume spectrum in principal scaling and finite-size obstruction |
+| [TRACE_POSITIVITY.md](TRACE_POSITIVITY.md) | Positivity and multiplicity inequalities for the principal trace and gap thresholds |
+| [E_WILSON_LOOPS.md](E_WILSON_LOOPS.md) | Wilson loops, area law, string tension, and confinement versus Smith defect E |
+| [TWIST_FVC_BRIDGE.md](TWIST_FVC_BRIDGE.md) | Exact twist renormalization-group budget for the finite-volume twist-moment criterion |
+| [ZERO_FLUX_TRACE.md](ZERO_FLUX_TRACE.md) | Zero-flux gap and thermal trace route to the defect estimate |
+| [PRINCIPAL_FLUX.md](PRINCIPAL_FLUX.md) | Principal-box flux splitting, twist-ratio bounds, and twist-only no-go |
+| [THEOREM_A_REFEREE.md](THEOREM_A_REFEREE.md) | Hostile referee re-derivation of Theorem A after independent audit |
+| [THEOREM_A_VERIFIED.md](THEOREM_A_VERIFIED.md) | Independent audit of the diagonal finite-torus covariance-to-gap theorem |
+| [THEOREM_A_TO_SMITH.md](THEOREM_A_TO_SMITH.md) | Applying the repaired covariance-to-gap results to the Smith and One Cube chains |
+
+## Block averaging, operator inequalities, and obstructions
+
+| Report | Focus |
+| --- | --- |
+| [H2_SECOND_MOMENT.md](H2_SECOND_MOMENT.md) | Spectral and Schur second-moment attack on the two-block split inequality (H2) |
+| [SDPI_GRAM_CLOSE.md](SDPI_GRAM_CLOSE.md) | All-function SDPI bounds and the SU(2) Gram closure criterion |
+| [SDPI_VERIFY.md](SDPI_VERIFY.md) | Hostile verification of SDPI scaling, trial vectors, and Gram closure |
+| [H2_LINKED_CLUSTER.md](H2_LINKED_CLUSTER.md) | Linked-cluster and polymer expansion of the block-averaged coarse law |
+| [XAVG_RP.md](XAVG_RP.md) | Averaged exterior-information inequality, operator identities, and sharp p=2 obstruction |
+| [BL_SCALING.md](BL_SCALING.md) | Boundary-layer scaling, sharpness of p=1, and linked-cluster series data |
+| [M2_COHERENCE.md](M2_COHERENCE.md) | Diagonal coherence and leakage bounds for the SDPI reduction |
+| [U1_FAILURE_THEOREM.md](U1_FAILURE_THEOREM.md) | Fourier contraction and finite-torus failure of diagonal block inequalities for compact U(1) |
+| [U1_FAILURE_MODE.md](U1_FAILURE_MODE.md) | Analysis of whether compact U(1) Villain fails (H1) or (H2) on a dyadic tower |
+| [NOGO_REPAIRED.md](NOGO_REPAIRED.md) | Repaired no-go proofs and clean valid subset |
+| [NOGO_THEOREM.md](NOGO_THEOREM.md) | Rigorous no-go and separation theorems for the block-bracketing route |
+| [SEPARATION_THEOREMS.md](SEPARATION_THEOREMS.md) | Four-bracket separation and superselection separation for the main targets |
+| [WALLS_BRIDGE_ATTACK.md](WALLS_BRIDGE_ATTACK.md) | Pure-link gauge separation between defect bounds and diagonal block inequalities |
+| [MAXWELL_ALIAS_TWOLOOP.md](MAXWELL_ALIAS_TWOLOOP.md) | Exact lattice-Maxwell alias blocks, Green sums, and large-volume obstruction |
+| [GAUSSIAN_4D_ALLCHAOS.md](GAUSSIAN_4D_ALLCHAOS.md) | Free Gaussian all-chaos theorem, counting reduction, and search for a counterexample |
+| [BOREL_CANCELLATION.md](BOREL_CANCELLATION.md) | Whether the t=2 Borel log branch cancels or persists in full H2 forms |
+| [WILSON_PSTS_AUDIT.md](WILSON_PSTS_AUDIT.md) | Audit of the Wilson positive-transfer spectral setup and strong-coupling inputs |
+| [LEAN_FIDELITY_AUDIT.md](LEAN_FIDELITY_AUDIT.md) | Independent statement-fidelity audit of verified Lean modules |
+
+## Existence, renormalization group, and series
+
+| Report | Focus |
+| --- | --- |
+| [VOLUME_BARRIER_LEMMA.md](VOLUME_BARRIER_LEMMA.md) | Abstract volume-barrier lemma for fixed-box defect transfer and sharp saturation |
+| [SMITH_AUDIT.md](SMITH_AUDIT.md) | Full audit of Smith's conditional Yang-Mills construction and Lean companion claims |
+| [SMITH_RG_CLOSURE_ROUND2.md](SMITH_RG_CLOSURE_ROUND2.md) | Second-round verification of Smith renormalization-group closure inputs |
+| [SMITH_LEAN_AUDIT.md](SMITH_LEAN_AUDIT.md) | Fidelity audit of the Lean companion to Smith's preprint |
+| [SMITH_SECTIONS7_11.md](SMITH_SECTIONS7_11.md) | Audit of Smith sections 7-11 for hidden quantitative estimates |
+| [BALABAN_INPUT_VERIFY.md](BALABAN_INPUT_VERIFY.md) | Verification of the remaining Balaban external inputs |
+| [UV_OS_RECONSTRUCTION.md](UV_OS_RECONSTRUCTION.md) | UV transfer, Osterwalder-Schrader reconstruction, and the remaining existence steps |
+| [L10_RECONCILIATION.md](L10_RECONCILIATION.md) | Reconciliation of Smith one-loop chain and containment audits with named Balaban inputs |
+| [L10_LITERAL.md](L10_LITERAL.md) | Literal L10 for SU(2): normal forms, invariant-region theorem, and exact missing estimate |
+| [L10_TWOLOOP.md](L10_TWOLOOP.md) | Two-loop coupling-flow computation needed for L10 |
+| [SC_SERIES_ROUND3.md](SC_SERIES_ROUND3.md) | Strong-coupling character series prefactor and remaining scalar input |
+| [4D_SERIES_HIGHER.md](4D_SERIES_HIGHER.md) | 4D block-map graph coefficients through area 14 and Borel singularity checks |
+| [CORRECTIONS_MASTER.md](CORRECTIONS_MASTER.md) | Consolidated errata and checkpoint patch list |

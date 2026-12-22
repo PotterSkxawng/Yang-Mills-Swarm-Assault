@@ -1,0 +1,77 @@
+# Results
+
+This file summarizes the main verified mathematical results and obstructions in the showcase.
+See the reports in `research/` for statements, hypotheses, and proofs.
+
+## Reductions for the actual Wilson measure
+
+- **Universal aspect-ratio bound.** For every positive-transfer reflection-positive system,
+  small `X_{(2S)^3}(S)` implies a Smith defect bound at side `2S`. The sharp threshold is
+  `x_crit = 2.711571818e-3` with `C = 2`; `C = 1` is false by an explicit counterexample.
+- **Exact Smith-Wilson identity.** For a representation `ρ`, spacing `a_N`, and side
+  `n = S / a_N`, the Smith defect equals the Wilson defect at the rescaled coupling:
+  `D_N(h;S) = D_W(β_N(h) / D²; n)`.
+- **Trace and confinement criteria.** Smith's bound, the two-time finite-volume trace
+  criterion, twist-moment identities, neutral/flux decomposition, and the finite-volume
+  confinement package are equivalent up to dyadic dilation and explicit thresholds. The generic
+  flux-gap consequence is `ℓ₀ Δ_flux ≥ log(m_f / q_i)`; the factor-7 bound is withdrawn.
+- **Principal-box scaling.** Finite-volume transfer traces have an exact spectral form
+  `X(s) = log(1 + Σ_j e^{-s E_j})`. The threshold `X ≤ 1/8192` is equivalent to a uniform
+  gap-density-trace condition. Finite-N reconstruction and the conditional continuum
+  Hamiltonian are proved; convergence of the actual Wilson principal-box spectrum is open.
+
+## Block-averaging and operator inequalities
+
+- **Exact Schur and SDPI forms.** The two-block Dirichlet-form inequality is equivalent to an
+  operator Schur condition. It gives sharp fibre-gap and off-diagonal leakage criteria and the
+  SDPI Gram reduction.
+- **Averaged split theorem.** Splitting `(X_avg)` into a boundary covariance term shows that
+  `||Σ_x D_x|| ≤ C_∂ n'^3` implies `C_B ≤ 1 + K / √n'`, which is summable along dyadic towers.
+  The scaling p=1 is sharp; p=2 fails in explicit Gaussian testbeds.
+- **SDPI scaling.** The leading trial norms scale as
+  `δ²_trial = [7/256 β_W² / n⁴ + 1/256 β_W⁴ / n²] (1 + O(1/n)) + O(β_W⁶ / n²)`.
+  Trial lower bounds are distinct from the missing all-function upper bounds.
+- **Linked-cluster and exact character data.** Exact coarse activities and windows are
+  computed through high order, including corrections to earlier spin-network coefficients.
+- **Gaussian obstructions.** Straight-path massless 4D free Maxwell fails volume-uniform
+  `C_A` (`C_A^min ~ L²`) and has `C_B^∞ > 1`. Cube-average first chaos has numerical
+  `C_B - 1 = O(1/n)` behavior in tested dimensions; a full correlated proof remains open.
+
+## No-go results and sharp counterexamples
+
+- Compact U(1) satisfies diagonal block positivity at strong coupling but fails the required
+  fine block inequality, so any proof must use a nonabelian property.
+- The full dual-character block inequality fails by parity 2-cocycle sectors; a sector-neutral
+  version and sector-mixing bounds remain open.
+- A pure-link gauge-invariant 4D Z₂ model satisfies the diagonal block inequality and local
+  cube bounds while its Smith defect is `45 log 2`. The missing ingredient is a unique-vacuum,
+  thermal-trace bridge for actual Wilson measures.
+- Reference-Haar entropy and χ² certificates pay cube volume `e^{Θ(m⁴)}`; non-density-ratio
+  methods are required.
+- Finite-support local graph coefficients carry a Borel singularity at `t = 2`, below the
+  required `c_* = 3π²/11`. Whether the full all-area, all-spin forms cancel it is open.
+- On principal boxes, free gluons and the constant-holonomy rotor obstruct the perturbative
+  trace bound; lifting the rotor requires potential oscillation of order 9.8 to 12.1, while
+  the leading zero-point oscillation is 2.886.
+- Exact-shooting maps with identical finite jets at the fixed point give opposite tuning
+  behavior, so fixed-order Taylor data cannot decide trajectory pinning.
+
+## Existence and renormalization group status
+
+- Balaban inputs used by Smith's one-loop and containment chain were checked against primary
+  texts; a printed inverse-kernel bound is not load-bearing.
+- Literal L10 remains open. Missing pieces include a uniform second-order one-step estimate,
+  local cancellation bounds, history-uniform two-loop coefficient control, and the volume
+  barrier.
+- The volume-barrier exponent for fixed-box defect transfer is sharp; a side-independent
+  normalization removes the restriction only if a uniform `p = 0` residual bound holds.
+- The UV transfer step, OS/Wightman reconstruction components, and `(I1)/(I2)` estimates remain
+  incomplete.
+
+## Lean formalizations
+
+The `lean/` directory contains machine-checked deterministic cores for transfer spectra,
+MAC(2), finite-volume trace criteria, tuning bridges, and conditional block inequalities.
+All proved declarations use only `[propext, Classical.choice, Quot.sound]`. Analytic hypotheses
+that are not proved in Lean are isolated explicitly; no Lean artifact is presented as a proof
+of the Yang-Mills mass gap.

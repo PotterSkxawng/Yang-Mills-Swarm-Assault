@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.cff text eol=lf
+*.lean text eol=lf
+*.pdf binary
+*.png binary
+*.jpg binary
