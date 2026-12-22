@@ -117,6 +117,7 @@ of the Yang-Mills mass gap.
 - **Failure of finite-layer locality and boundary-layer obstructions** Gave an exact counterexample to finite-layer locality for finite-range Gibbs measures and sharp obstructions to volume-uniform (SLAB_0), (BC_K), and (BL).
 - **Referee verdict: nonperturbative holonomy and toron potential at beta_eff = O(1)** Independent replication confirms the one-loop toron oscillation 2.066494151, the threshold window 9.837231 to 12.091537 at beta_eff = 1, and the conditional sector-budget obstruction; the actual Wilson potential remains open.
 - **Extremal and positivity boundaries for coarse-action membership at the crossover** Ruled out single-Wilson and two-coupling single-plaquette closures through t^12, computed finite-N positivity thresholds, and isolated the open terminal-landing requirement.
+- **Sharpened zero-free strip and disc, source-covariance constants, and block-map Jacobian audit** Corrected the finite-torus zero-free disc radius from log(2)/(2P) to pi/(2P), sharpened mixed source-covariance constants to 2M/(r_j r_k), and gave a beta-dependent zero-free transfer toy that still fails the pinned-box target.
 
 ## See also
 
