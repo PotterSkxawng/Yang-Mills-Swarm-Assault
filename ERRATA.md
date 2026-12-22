@@ -68,6 +68,17 @@ an entry here, this file and the later audit take precedence.
 
 ## H2, SDPI, and Gaussian corrections
 
+- **Finite-layer `(Loc)` scope.** The assertion in `XAVG_RP.md` §1.2(5) that finite-width
+  coarse boundary support of `D_x` is proved for finite-range Gibbs measures is withdrawn. An
+  exact finite-range 1D Z2 counterexample shows `D_x` is not supported on the cut boundary
+  layer (`BL_LOC.md`). Only the exponential-tail replacement is generally valid; exact
+  `(Loc)` for actual Wilson is open.
+- **Unnormalised `(SLAB_0)`, `(BC_K)`, and volume-uniform `(BL)` scope.** For product
+  measures on large tori the unnormalised boundary-shell count grows with torus side; the
+  valid product-law statement is the shell-line ratio bound with constant `2d/(n'-1+2d)`.
+  Literal `L`-independent `(SLAB_0)`, `(BC_K)`, and volume-uniform `(BL)` fail; the ratio
+  `(X_avg)` bound with p=1 is the correct all-tori target (`BL_LOC.md`). For actual SU(2)
+  Wilson the `(BL)` failure is conditional on strong-coupling single-link leakage positivity.
 - **Literal 1D all-chaos target.** `C_B ≤ 1 + 1/n` is false at finite regulator in the 1D
   Gaussian model at `m = 3`. The correct uniform shape is `C_B ≤ 1 + (1 + η) / n` or
   `1 + 1/n + C / μ²`.

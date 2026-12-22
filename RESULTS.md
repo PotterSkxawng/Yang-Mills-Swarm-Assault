@@ -34,8 +34,11 @@ See the reports in `research/` for statements, hypotheses, and proofs.
   operator Schur condition. It gives sharp fibre-gap and off-diagonal leakage criteria and the
   SDPI Gram reduction.
 - **Averaged split theorem.** Splitting `(X_avg)` into a boundary covariance term shows that
-  `||Σ_x D_x|| ≤ C_∂ n'^3` implies `C_B ≤ 1 + K / √n'`, which is summable along dyadic towers.
-  The scaling p=1 is sharp; p=2 fails in explicit Gaussian testbeds.
+  `||Σ_x D_x|| ≤ C_∂ n'^3` on bounded-aspect tori implies `C_B ≤ 1 + K / √n'`, which is
+  summable along dyadic towers. The scaling p=1 is sharp; p=2 fails in explicit Gaussian
+  testbeds. Literal volume-uniform `(BL)`, `(SLAB_0)`, and `(BC_K)` fail on large tori; for
+  product coarse laws the valid statement is a shell-line ratio bound, and finite-layer
+  locality of `D_x` is false for general finite-range Gibbs measures (`BL_LOC.md`).
 - **SDPI scaling.** The leading trial norms scale as
   `δ²_trial = [7/256 β_W² / n⁴ + 1/256 β_W⁴ / n²] (1 + O(1/n)) + O(β_W⁶ / n²)`.
   Trial lower bounds are distinct from the missing all-function upper bounds.
@@ -110,6 +113,7 @@ of the Yang-Mills mass gap.
 - **Cubic-constrained principal trace and twist inequalities** Proved sharp cubic-symmetric trace and twist inequalities for finite-N principal-box Wilson data and a constrained extremal no-go.
 - **Exact block-spin transfer equivariance and the continuum spectral limit** Proved exact block-spin transfer equivariance for coarse actions and reformulated the continuum spectral limit as convergence of the exact coarse RG trajectory.
 - **Exact one-loop holonomy potential and the toron oscillation budget** Computed the exact one-loop holonomy potential on principal boxes and showed one-loop, instanton, thin-vortex, and gapped-model contributions stay below the toron oscillation threshold.
+- **Failure of finite-layer locality and boundary-layer obstructions** Gave an exact counterexample to finite-layer locality for finite-range Gibbs measures and sharp obstructions to volume-uniform (SLAB_0), (BC_K), and (BL).
 
 ## See also
 

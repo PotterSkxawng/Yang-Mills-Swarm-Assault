@@ -24,12 +24,18 @@ reference for the showcase, not a request for external contributions.
 
 ## Block-averaging inequalities and `BP_loc`
 
-6. **BL / `(X_avg)`.** Prove `||Σ_x D_x|| ≤ C_∂ n'^3` for the actual SU(2) block-averaged coarse
-   law. With p=1 this gives `(X_avg)` and `C_B ≤ 1 + K / √n'`, which is summable along dyadic
-   towers. The scaling p=1 is sharp; p=2 is false even in a product Gaussian testbed.
-7. **Boundary-layer coherence `(Loc)/(BC_K)` and `(D2-op)/(GΣ)`.** Prove Wilson plaquette
-   depth, square-function, and cross-cube covering bounds. Exact seam and shell terms are
-   isolated in the reports.
+6. **Ratio `(X_avg)` / boundary-layer bound.** Prove the p=1 ratio bound `(X_avg)` for the
+   actual SU(2) block-averaged coarse law. The literal volume-uniform `(BL)` bound
+   `||Σ_x D_x|| ≤ C_∂ n'^3` fails for Wilson in strong coupling and for product measures on
+   large tori, where the valid statement is a shell-line ratio bound. On bounded-aspect tori
+   or relative to the fibre denominator, (BL) with p=1 implies `(X_avg)` and
+   `C_B ≤ 1 + K / √n'`, which is summable along dyadic towers. The scaling p=1 is sharp;
+   p=2 is false even in a product Gaussian testbed.
+7. **Boundary-layer coherence `(D2-op)/(GΣ)` and tail decay.** Prove Wilson plaquette depth,
+   square-function, and cross-cube covering bounds. Finite-layer locality `(Loc)` is false
+   for general finite-range Gibbs measures, and exact `(Loc)` for Wilson is open; the
+   exponential-tail replacement and shell-line ratio bounds are the valid general statements.
+   Exact seam and shell terms are isolated in the reports.
 8. **SDPI `(M1)/(M2)`.** Prove the all-`f` bound `β ≤ 1 + K₀ / n` and leakage coherence
    `R_coh ≤ C n'^2` (codimension-2 patch cancellation) for Wilson and for every intermediate
    non-Wilson tower law.
