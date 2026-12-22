@@ -127,6 +127,7 @@ of the Yang-Mills mass gap.
 - **UV-wing witness search: shift-origin averaging and class obstruction** Proved shift-origin averaging bounds for coordinate winding-loop observables and reconciled the UV-wing witness ledger; no polynomial covariance witness for actual Wilson is proved and the targets remain open.
 - **Exact strong-coupling constants and hybrid (G2-rest) certificates** Re-certified the strong-coupling frontier constants with exact brackets, refined the cube-surface ceiling, and proved a conditional hybrid (G2-rest) window reaching beta_W = 0.539.
 - **Certified Gaussian intervals and finite-box referee audit** Independently certified the rational Gaussian first-chaos intervals and added 22 small-volume brackets; audited Monte Carlo feasibility inequalities and toy diagonalization tables.
+- **Sharp 4D torus Green estimates, cube forms, and BL/X_avg obstructions** Proved sharp 4D torus Green gradient bounds with critical exponent 4/3 and an exact local product-Gaussian counterexample to volume-uniform (BL).
 
 ## See also
 
