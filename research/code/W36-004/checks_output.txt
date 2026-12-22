@@ -1,0 +1,75 @@
+==========================================================================
+earlier report B3 Breach-Constructive checks
+delta = e^{1/8192}-1 = 1.2207776338e-04 ; log(1/delta) = 9.01085231
+==========================================================================
+
+[0] free-rotor oscillation thresholds (earlier report normalisation)
+ beta_eff      x     theta_free      Omega_crit   theta_free^0    Omega_crit^0
+    0.10   2.5000   2.89080e-01       7.7698   1.36212e-04        0.1096
+    0.20   1.2500   1.49664e+00       9.4141   2.04875e-02        5.1229
+    0.40   0.6250   5.13476e+00      10.6469   2.89080e-01        7.7698
+    0.50   0.5000   7.37481e+00      11.0089   5.27441e-01        8.3711
+    1.00   0.2500   2.17733e+01      12.0915   2.28503e+00        9.8372
+    2.00   0.1250   6.24984e+01      13.1460   7.37481e+00       11.0089
+   10.00   0.0250   7.03844e+02      15.5674   8.75430e+01       13.4830
+identity theta_free^0(x) = theta_free(4x): verified (beta_eff^0 = beta_eff/4)
+
+[1] eigensolver and basis sanity
+  free Fourier spectrum M=10, n=74, max |eig - x|m|^2| = 0.00e+00
+  cos1 A=20 x=0.25: LocalModel E0=4.696064 theta=0.01268825
+                    Hybrid M=8 E0=4.696064 theta=0.01268889 (max E0 diff 4.04e-08)
+  (outside free sea is lifted by the potential mean 3A=60, so local basis is adequate here)
+
+[2] simple cubic cosine well U = A*sum_j (1-cos alpha_j), osc = 6A
+    all-sector x=1/4 (beta_eff=1), Omega_crit = 12.0915
+    A= 52.0 osc= 312.0 E0= -148.399 theta/delta=  2.1364
+    A= 54.0 osc= 324.0 E0= -154.253 theta/delta=  1.7556
+    A= 56.0 osc= 336.0 E0= -160.110 theta/delta=  1.4470
+    A= 58.0 osc= 348.0 E0= -165.969 theta/delta=  1.1960
+    A= 60.0 osc= 360.0 E0= -171.831 theta/delta=  0.9911
+    threshold amplitude A*=59.909 -> required oscillation Omega_req = 359.46
+    Omega_req / Omega_crit = 29.73 ; e^{-Omega}theta_free = 1.689e-155 << delta
+    zero-flux model x=1 (x0=4x at beta_eff=1), Omega_crit^0 = 9.8372
+    A= 13.0 osc=  78.0 E0=  -31.544 theta/delta=  3.6078
+    A= 15.0 osc=  90.0 E0=  -36.976 theta/delta=  1.6902
+    A= 16.0 osc=  96.0 E0=  -39.707 theta/delta=  1.1786
+    A= 17.0 osc= 102.0 E0=  -42.445 theta/delta=  0.8310
+    zero-flux threshold A*=16.469 -> Omega_req^0 = 98.81 (Omega_crit^0=9.84)
+
+[3] optimised 15-mode cubic shape (Kmax=16), all-sector x=1/4
+  shape coefficients (orbit reps -> coeff):
+    [((0, 0, 1), -1.0), ((0, 1, -1), -0.2), ((1, -1, -1), -0.2), ((0, 0, 2), -0.8), ((0, 1, -2), -0.4), ((1, -2, -1), -0.4), ((0, 2, -2), -0.8), ((0, 0, 3), -0.4), ((1, -2, -2), -0.6), ((0, 1, -3), -0.2), ((1, -3, -1), -0.2), ((2, -2, -2), 0.0), ((0, 2, -3), 0.0), ((1, -3, -2), -0.2), ((0, 0, 4), 0.0)]
+  oscillation = 44.8026 (min -39.8000 at origin=True, max 5.0026)
+    A=0.60 osc_shape=26.88 E0=  -16.091 theta/delta=   4.1504
+    A=0.70 osc_shape=31.36 E0=  -19.405 theta/delta=   1.6105
+    A=0.80 osc_shape=35.84 E0=  -22.763 theta/delta=   0.6501
+    A=0.90 osc_shape=40.32 E0=  -26.155 theta/delta=   0.2689
+  threshold A*=0.7524 -> required oscillation Omega_req = 33.71
+  Omega_req / Omega_crit(all x=1/4) = 2.79
+  min-max bound at this Omega: e^{-Omega}theta_free = 4.995e-14 (actual theta=delta=1.221e-04, ratio 2.44e+09)
+  -> free-rotor threshold is valid but far from sharp: +21.62 needed in Omega here.
+  D=4 check: A*=0.7211 Omega_req=32.31 (D=6 vs D=4 within 4.2%)
+
+[4] zero-flux model at x0=4x=1 (beta_eff=1): same 15-mode shape
+    A=0.40 osc=17.92 E0=   -4.430 theta/delta=    1.6017
+    A=0.50 osc=22.40 E0=   -6.793 theta/delta=    0.2737
+    A=0.60 osc=26.88 E0=   -9.315 theta/delta=    0.0444
+    A=0.70 osc=31.36 E0=  -11.957 theta/delta=    0.0073
+    A=0.80 osc=35.84 E0=  -14.695 theta/delta=    0.0013
+  robust passing point: A=0.70 (osc=31.36): local theta/delta=0.0073; E0=-11.96 gives
+  delocalised-sea gap ~12.9, estimated sea contribution theta_free(1)*e^{-12.9}=0.04 delta;
+  total < 0.1 delta.  At A=0.50 (osc=22.4) E0=-6.8, sea gap ~8 -> sea alone ~0.8 delta (fails).
+  => NUMERICAL zero-flux upper candidate Omega_req^0 <= 31.4 (rigorous lower bound 9.837).
+
+[5] exploratory larger-bandwidth heuristic (Kmax=36, 41 orbit types, 462 modes)
+  ngrid=10 oscillation=96.90 ; D=4 threshold A*=0.222 -> Omega_req~21.47 (exploratory, coarse grid)
+
+[6] compact Fermi well: local-only basis misses delocalised states
+  local-only RadialModel D=4: E0=-8.9732 theta/delta=0.3847 (would 'pass' at Omega=16)
+  local-only RadialModel D=6: E0=-8.9815 theta/delta=0.8124 (would 'pass' at Omega=16)
+  hybrid M=8 D=4        : E0=-8.9741 theta/delta=17.7795  (FAILS by factor 17.8)
+  -> delocalised states at the torus bottom (gap ~ Omega-Ekin+x*1 ~ 6.3) dominate theta.
+  -> local-only D=4 understates theta by a factor 46.2 (0.385 -> 17.8); used only where mean/well
+     separation >= ~20 (sections 2-4 pass this test at threshold).
+
+all checks complete in 27.7 s

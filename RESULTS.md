@@ -74,7 +74,10 @@ See the reports in `research/` for statements, hypotheses, and proofs.
   (zero-flux) or 10.03 (all-sector) for a nonperturbative holonomy potential, and a localized
   harmonic well would need curvature at least 58.35 `beta_eff` at a fixed point. The actual
   Wilson potential remains open; `TORON_REFEREE.md` records an independent replication of the
-  one-loop value, threshold window, and sector budget.
+  one-loop value, threshold window, and sector budget. The oscillation window is necessary
+  but not sharp: explicit Weyl-even potentials at `beta_eff = 1` require oscillation 33.7
+  (optimised 15-mode) and 359.5 (single-harmonic cosine), with a numerical upper bound near
+  21.5 (`SHARP_TORON_THRESHOLD.md`).
 - Exact-shooting maps with identical finite jets at the fixed point give opposite tuning
   behavior, so fixed-order Taylor data cannot decide trajectory pinning.
 
@@ -147,6 +150,7 @@ of the Yang-Mills mass gap.
 - **BEE-1 uniformity thresholds across n, L, beta, and towers** Derived exact BEE-1 to M1 scale thresholds, beta_max windows, and L-nonmonotonicity comparisons across torus scales and tower laws.
 - **Gauge-invariant compression, physical kernels, torons, and scale thresholds** Extended gauge-invariant compression across all parameters and tower levels, computed exact L-dependent physical kernel dimensions and low-K covariance scaling, and confirmed twisted toron covariance remains of order L^2.
 - **Hidden-holonomy pinning: conditional-independence bound and thresholds** Proved a conditional-independence pinning bound C_A^min <= n'/M for all M, n', J, gave the exact hidden-only n'=2 formula and tower threshold, and mapped path-coupled threshold conditions.
+- **Sharpness and extremal testbeds for the toron oscillation threshold** Built explicit Weyl-even potentials showing that the 9.84-12.09 oscillation window is necessary but not sharp: explicit single-harmonic and optimised 15-mode potentials pass the trace bound only at oscillation 359.5 and 33.71, with a numerical upper bound near 21.5.
 
 ## See also
 
