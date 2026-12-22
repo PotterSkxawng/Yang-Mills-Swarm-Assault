@@ -146,6 +146,7 @@ of the Yang-Mills mass gap.
 - **Cavalry Lean: exact rational lemmas from the W36 wave** Formalized 92 exact rational identities and obstructions from the W36 wave in pure-core Lean 4 with standard axioms only, and replayed 964 exact checks.
 - **BEE-1 uniformity thresholds across n, L, beta, and towers** Derived exact BEE-1 to M1 scale thresholds, beta_max windows, and L-nonmonotonicity comparisons across torus scales and tower laws.
 - **Gauge-invariant compression, physical kernels, torons, and scale thresholds** Extended gauge-invariant compression across all parameters and tower levels, computed exact L-dependent physical kernel dimensions and low-K covariance scaling, and confirmed twisted toron covariance remains of order L^2.
+- **Hidden-holonomy pinning: conditional-independence bound and thresholds** Proved a conditional-independence pinning bound C_A^min <= n'/M for all M, n', J, gave the exact hidden-only n'=2 formula and tower threshold, and mapped path-coupled threshold conditions.
 
 ## See also
 
