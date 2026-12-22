@@ -86,6 +86,7 @@ of the Yang-Mills mass gap.
 - **Small-torus sector gaps and truncation certificates** Extended 1^3 SU(2) transfer spectra through nmax=4 with sector gap crossings and truncation certificates.
 - **Exact closed-support enumeration through area 14** Extended exact closed-support enumeration through area 14 and the twisted beta^14 series.
 - **Loop-soup representation of first-chaos leakage** Derived an exact Gaussian loop-soup representation of first-chaos leakage and a torus-growth obstruction for absolute boundary-layer bounds.
+- **Side-independent residual bounds and p=0 volume bypass** Proved exact RG orbit identities, isolated the p=0 residual condition, and gave Gaussian and coexistence obstructions.
 
 ## See also
 
