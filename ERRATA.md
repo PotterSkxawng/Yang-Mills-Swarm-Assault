@@ -55,7 +55,7 @@ an entry here, this file and the later audit take precedence.
   worldsheet cancellation remains open. The `G <= 10` finite-support example in
   `BOREL_CANCELLATION.md` uses the pre-correction area-10 coefficient (`C = -5008/π`); the
   corrected cumulative values are `C = -13968/π` through area 10 and `C = -666704/π` through
-  area 14 (`4D_SERIES_HIGHER.md`, `BOREL_SADDLES.md`). Proposition 1.1
+  area 14 (`4D_SERIES_HIGHER.md`, `BOREL_WORLDSHEET.md`, `BOREL_SADDLES.md`). Proposition 1.1
   of `BOREL_SADDLES.md` shows that finite critical values of the complexified Wilson action
   are discrete; this removes a finite-critical-value continuum cut at `a = 2`, but does not
   decide whether a legal-torus critical or pinch value at 2 exists.

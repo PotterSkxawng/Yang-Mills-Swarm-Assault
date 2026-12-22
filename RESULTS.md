@@ -93,6 +93,7 @@ of the Yang-Mills mass gap.
 - **Loop-soup representation of first-chaos leakage** Derived an exact Gaussian loop-soup representation of first-chaos leakage and a torus-growth obstruction for absolute boundary-layer bounds.
 - **Side-independent residual bounds and p=0 volume bypass** Proved exact RG orbit identities, isolated the p=0 residual condition, and gave Gaussian and coexistence obstructions.
 - **Complex critical values at the Borel a=2 singularity** Proved that finite critical values of the complexified Wilson action are finite and discrete, and classified real saddle channels at Borel a=2 on legal tori.
+- **Higher-spin and multi-plaquette contributions to the Borel t=2 branch** Proved that integer-spin ratios retain a higher-order t=2 branch and that the leading log persists in every enumerated higher-spin and higher-area term through area 14.
 
 ## See also
 
