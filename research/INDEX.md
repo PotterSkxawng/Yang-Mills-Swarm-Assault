@@ -73,6 +73,7 @@ the historical working archive and are listed here for provenance only.
 | [BL_BCK.md](BL_BCK.md) | Exact counterexamples to finite-layer locality (Loc), L-uniform coherence (BC_K), and weighted layer energy (WLE), including actual Wilson at small beta. |
 | [INTERP_NUM.md](INTERP_NUM.md) | Exact finite-torus first-chaos alias-block interpolation constants, Pareto frontiers, and measured delta decay exponents. |
 | [LOWDIM_SCALING.md](LOWDIM_SCALING.md) | Exact 2D/3D/4D boundary combinatorics, Z2 coherence coefficients, and finite-torus scaling testbeds for (BL), (X_avg), and (H2). |
+| [HIGHER_CHAOS_TRUNCATION.md](HIGHER_CHAOS_TRUNCATION.md) | Exact replication of finite-chaos anchors, an m=4 chaos scan, product-Haar baseline, and SU(2) character-tail checks for first-chaos truncation. |
 
 ## Existence, renormalization group, and series
 
