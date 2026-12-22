@@ -77,6 +77,7 @@ the historical working archive and are listed here for provenance only.
 | [BRIDGES_SEPARATORS.md](BRIDGES_SEPARATORS.md) | Compact-group forward separator, finite-abelian reverse separator, and a sharp repair of the FT-W bridge budget. |
 | [SEAM_GRAM_BOUND.md](SEAM_GRAM_BOUND.md) | Weighted cut-overlap Gram bound, exact coordinate-supported n'^3 estimate, and an asymmetric-fibre reflection-positive Gaussian seam family with n'^4 growth. |
 | [BLOCK_POINCARE_TRANSPORT.md](BLOCK_POINCARE_TRANSPORT.md) | Exact two-block maximal-correlation Poincare formula, cube-form spectral dictionary, Ising-ring constants, and transport obstructions. |
+| [LEAN_COUNTEREXAMPLE_CERTIFICATES.md](LEAN_COUNTEREXAMPLE_CERTIFICATES.md) | Kernel-checked pure-core Lean rational certificates for H2 interpolation, Gaussian, strict-gap, BL/X_avg, coarse-series, and separation obstructions. |
 
 ## Existence, renormalization group, and series
 

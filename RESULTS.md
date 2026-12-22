@@ -138,6 +138,7 @@ of the Yang-Mills mass gap.
 - **Seam Gram weighted bound and asymmetric-fibre seam-dominant family** Proved a weighted seam-overlap Gram bound giving O(n'^3) under boundary orthogonality, and constructed an asymmetric-fibre reflection-positive Gaussian family with seam terms of order n'^4.
 - **Block Poincare factorization and transport obstructions** Derived the exact two-block maximal-correlation Poincare budget, showed bounded T1 transport cannot replace it, and gave transport and variance-multiplier obstructions for the block route.
 - **Exact dilation-defect inverse and sharp p<4 residual constants** Proved an exact dilation-defect inverse on dyadic orbits for p<4 with sharp constants 16+2^p and 1/(16-2^p), identified the p=4 kernel resonance, and certified exact CB0/CB1 examples.
+- **Exact rational counterexample certificates in Lean 4** Formalized 22 exact rational counterexample and obstruction certificates in pure-core Lean 4 with standard axioms only.
 
 ## See also
 

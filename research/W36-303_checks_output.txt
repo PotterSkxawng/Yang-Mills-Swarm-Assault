@@ -1,0 +1,84 @@
+== 0. Lean hygiene / axiom audit ==
+PASS no code token 'sorry'
+PASS no code token 'admit'
+PASS no code token 'axiom '
+PASS no code token 'native_decide'
+PASS no code token 'implemented_by'
+PASS no code token 'extern '
+PASS 22 Lean theorems found (22)
+PASS 22 #print axioms commands
+PASS all theorems proved by kernel decide
+PASS compile log: all 22 theorems axiom-free (22)
+PASS compile log has no error and no axioms
+PASS attribution header present
+
+== 1. Endpoint-interpolation 2x2 family ==
+PASS x=1/4: a0 = 1/(1-x)
+PASS x=1/4: endpoint constants = 1
+PASS x=1/4: C_B(2) = 1+x = 5/4
+PASS x=1/4: Gram determinant zero at C_A=2, C_B=5/4
+PASS x=9/16: a0 = 1/(1-x)
+PASS x=9/16: endpoint constants = 1
+PASS x=9/16: C_B(2) = 1+x = 25/16
+PASS x=9/16: Gram determinant zero at C_A=2, C_B=25/16
+
+== 2. Sharp normalized 2x2 operator counterexample ==
+PASS T > 0
+PASS I - T > 0
+PASS alpha=3/2, beta=1, delta^2=1/4
+PASS C_B^min(C_A=2)=3/2
+PASS scalar Gram equality 3/2
+PASS (3/2)^10 > 50
+
+== 3. RP Gaussian constant-sector H2 obstruction ==
+PASS gamma_f=1/736, gamma_c=1/496
+PASS A=47/1472, D=77/1472, C^2=675/1472^2, E=1/31
+PASS C_A^min = 47/2
+PASS C_B^min(inf) = 77/62 = 1+15/62
+PASS threshold identity D - 2/47 = C^2/A
+PASS C_A=25: strict failure determinant at C_B=77/62 (-0.00023821287408243928)
+PASS C_A=50: strict failure determinant at C_B=77/62 (-0.00011910643704121963)
+PASS C_A=100: strict failure determinant at C_B=77/62 (-5.9553218520609814e-05)
+PASS C_A=1000: strict failure determinant at C_B=77/62 (-5.955321852060987e-06)
+PASS frontier C_A=25 = 4.870967741935477 > 77/62
+PASS (77/62)^10 > 8
+
+== 4. 4x4 strict-gap certificate: full exact Fraction derivation ==
+PASS T4 loaded
+PASS T4 > 0 (all 4 Sylvester minors)
+PASS I - T4 > 0 (all 4 Sylvester minors)
+PASS 40*T matches Lean T entries
+PASS 40*(I-T) matches Lean entries
+PASS S0 > 0
+PASS S_a - B_c/2 > 0 at a=1/2 (so C_B^min <= 2)
+PASS exact PSD matrix matches Lean
+PASS T4 * inverse = I
+PASS inverse entries match Lean
+PASS alpha_U = 693240/421219 < 2
+PASS beta_L = 5174/3421
+PASS delta_L = 453682205760/2306530797493
+PASS gram_L = 412794956616986/199636223159659 > 2
+  (alpha_U, beta_L, delta_L, gram_L) = ('693240/421219', '5174/3421', '453682205760/2306530797493', '412794956616986/199636223159659')
+
+== 5. BL / X_avg Gaussian limits ==
+PASS BL RP limit 15/45632
+PASS Xavg RP limit 15/1472
+PASS BL prod limit 15/4336
+PASS Xavg prod limit 15/271
+
+== 6. earlier report formal-series closure mismatches ==
+PASS exact/Wilson ratio 8/27
+PASS single-Wilson mismatch 19/3456
+PASS two-coupling ratio -30
+PASS two-coupling mismatch -31/82944
+
+== 7. PSTS separation rational bounds (earlier report Thm 1) ==
+PASS y=8/25: y^8 < 1/8192
+PASS y=8/25: 2y^8 < 1/4097
+PASS y=8/25: lower bound 4.300799988 > 2/137
+PASS y=1/1000: y^8 < 1/8192
+PASS y=1/1000: 2y^8 < 1/4097
+PASS y=1/1000: lower bound 0.015992000 > 2/137
+PASS y=1/1000: y^16 < 10^-24
+
+ALL earlier report CHECKS PASSED
