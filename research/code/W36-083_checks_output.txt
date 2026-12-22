@@ -1,0 +1,57 @@
+
+==============================================================================
+A. Exact dressed/weighted coherence identities (finite model)
+==============================================================================
+identity P T U = n'^{-d} sum P R_x U : max err 1.388e-16
+identity Q T^2 Q - A^2 = U^T T P T U (B* B*) : max err 9.159e-16
+C_wc = n'^2 ||A^-1/2 B B* A^-1/2|| = 0.49793382
+kappa = 0.09686374 ; alpha_* = ||D^-1|| = 1.03716840 ; n'^2 kappa = 0.38745498
+bounds C_wc/(n'^2 ||D||) <= kappa <= alpha_* C_wc/n'^2 :
+  lower 0.07431295 <= 0.09686374 <= upper 0.12911031
+capacity form residual for alpha=lam_min/2: 4.319e-02 (eta=0.193727)
+PASS A
+
+==============================================================================
+B. Product-Gaussian weighted coherence: R_coh~n'^3 survives, C_wc=1/4
+==============================================================================
+B1. Exact 4D single-block quadratic g=c^2-1 on product Gaussian:
+  n'=  4 : A=2+1/n'=9/4 ; C_wc=||sumw||^2/(n'^6 A)=2/9 = 0.222222 ; raw R_coh=(2/3)n'^3=42.67
+  n'=  6 : A=2+1/n'=13/6 ; C_wc=||sumw||^2/(n'^6 A)=3/13 = 0.230769 ; raw R_coh=(2/3)n'^3=144.00
+  n'=  8 : A=2+1/n'=17/8 ; C_wc=||sumw||^2/(n'^6 A)=4/17 = 0.235294 ; raw R_coh=(2/3)n'^3=341.33
+  n'= 16 : A=2+1/n'=33/16 ; C_wc=||sumw||^2/(n'^6 A)=8/33 = 0.242424 ; raw R_coh=(2/3)n'^3=2730.67
+  n'= 64 : A=2+1/n'=129/64 ; C_wc=||sumw||^2/(n'^6 A)=32/129 = 0.248062 ; raw R_coh=(2/3)n'^3=174762.67
+  limit C_wc -> 1/4 while raw R_coh -> infinity as (2/3)n'^3 (COUNTEREXAMPLE to (C2), weighted survives)
+
+B2. All degree<=2 (first+second chaos) on 1D product Gaussian, small tori:
+  n=2 n'=4 M=16 coarse dim=44 fine dim=153 : eigA min=1.0000e+00 max=2.0000e+00 ; C_wc(max)=0.33333333
+  n=3 n'=6 M=20 coarse dim=65 fine dim=231 : eigA min=1.0000e+00 max=2.0000e+00 ; C_wc(max)=0.37500000
+  n=4 n'=8 M=24 coarse dim=90 fine dim=325 : eigA min=1.0000e+00 max=2.0000e+00 ; C_wc(max)=0.40000000
+PASS B
+
+==============================================================================
+C. 1D massive Gaussian first chaos: weighted vs raw coherence and M2
+==============================================================================
+  m2=1.00 n=2 n'= 4 : C_wc=0.051675 ; n'^2*kappa=0.046497 ; kappa=2.906e-03 ; 1/lamD=0.9402
+  m2=1.00 n=4 n'= 8 : C_wc=0.046681 ; n'^2*kappa=0.044243 ; kappa=6.913e-04 ; 1/lamD=0.9692
+  m2=1.00 n=8 n'=16 : C_wc=0.045663 ; n'^2*kappa=0.044439 ; kappa=1.736e-04 ; 1/lamD=0.9843
+  m2=0.25 n=2 n'= 4 : C_wc=0.052352 ; n'^2*kappa=0.044506 ; kappa=2.782e-03 ; 1/lamD=0.8820
+  m2=0.25 n=4 n'= 8 : C_wc=0.031878 ; n'^2*kappa=0.029384 ; kappa=4.591e-04 ; 1/lamD=0.9366
+  m2=0.25 n=8 n'=16 : C_wc=0.033223 ; n'^2*kappa=0.031863 ; kappa=1.245e-04 ; 1/lamD=0.9672
+  m2=0.01 n=2 n'= 4 : C_wc=0.057088 ; n'^2*kappa=0.046414 ; kappa=2.901e-03 ; 1/lamD=0.8416
+  m2=0.01 n=4 n'= 8 : C_wc=0.021164 ; n'^2*kappa=0.018892 ; kappa=2.952e-04 ; 1/lamD=0.9037
+  m2=0.01 n=8 n'=16 : C_wc=0.006364 ; n'^2*kappa=0.006002 ; kappa=2.345e-05 ; 1/lamD=0.9471
+PASS C
+
+==============================================================================
+D. RP all-to-all Gaussian block/fibre law refutes scalar weighted bound (WC)
+==============================================================================
+  n= 2 L= 8 rho=1/256 r=0.001305 kappa=0.199166 ; trial C_wc=0.0104 (grows ~n'^2*const=0.001)
+  n= 4 L=12 rho=1/81 r=0.004149 kappa=0.197360 ; trial C_wc=0.1301 (grows ~n'^2*const=0.002)
+  n= 8 L=20 rho=16/625 r=0.008681 kappa=0.194513 ; trial C_wc=1.0641 (grows ~n'^2*const=0.004)
+  n=16 L=36 rho=256/6561 r=0.013354 kappa=0.191617 ; trial C_wc=6.3971 (grows ~n'^2*const=0.006)
+  n=32 L=68 rho=4096/83521 r=0.016900 kappa=0.189445 ; trial C_wc=31.8193 (grows ~n'^2*const=0.008)
+  rho=1/16: kappa=675/3619=0.186515612, C^2/A=0.009756591 ; C_wc(trial)=n'^2 * 0.009756591
+  => weighted scalar bound C_wc <= K FAILS on positive RP Gaussian block law; not a Wilson counterexample
+PASS D
+
+ALL SECTIONS COMPLETED
