@@ -145,6 +145,7 @@ of the Yang-Mills mass gap.
 - **Mode-resolved Gram bounds and exhaustive 4D alias-block scan** Proved a mode-resolved Gram bound, completed the exhaustive 70-orbit 4D alias-block scan, and showed the cube frontier is sharp per mode while path kappa decays only about n^-1.
 - **Cavalry Lean: exact rational lemmas from the W36 wave** Formalized 92 exact rational identities and obstructions from the W36 wave in pure-core Lean 4 with standard axioms only, and replayed 964 exact checks.
 - **BEE-1 uniformity thresholds across n, L, beta, and towers** Derived exact BEE-1 to M1 scale thresholds, beta_max windows, and L-nonmonotonicity comparisons across torus scales and tower laws.
+- **Gauge-invariant compression, physical kernels, torons, and scale thresholds** Extended gauge-invariant compression across all parameters and tower levels, computed exact L-dependent physical kernel dimensions and low-K covariance scaling, and confirmed twisted toron covariance remains of order L^2.
 
 ## See also
 
