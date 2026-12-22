@@ -80,6 +80,7 @@ of the Yang-Mills mass gap.
 
 - **Higher-order character expansion for boundary-layer series** Extended exact SU(2) coarse activity to beta^16 and computed the boundary-layer trial series in the base-in-cube convention.
 - **Loop-coordinate Markov chain spectral gap** Connected block boundary-layer control to loop-coordinate Markov chain spectral gaps and exact Schur feasibility.
+- **Schur-complement extremizer on small Wilson tori** Computed finite-volume Schur-complement extremizers for the split constants in the L2 loop basis.
 
 ## See also
 
