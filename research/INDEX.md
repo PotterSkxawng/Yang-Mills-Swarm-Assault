@@ -105,6 +105,7 @@ the historical working archive and are listed here for provenance only.
 | [UVWING_SYNTHESIS.md](UVWING_SYNTHESIS.md) | Reconciled UV-wing covariance witness search, shift-origin averaging lemma for straight winding loops, and the exact remaining open targets. |
 | [STRONG_COUPLING_HYBRID.md](STRONG_COUPLING_HYBRID.md) | Exact interval certificates for the strong-coupling frontier, a refined cube-surface ceiling, and a conditional hybrid (G2-rest) window to beta_W = 0.539. |
 | [EXACT_COARSE_SERIES.md](EXACT_COARSE_SERIES.md) | Independent enumeration and SU(2) Gram-projector evaluation correct the one-step coarse marginal at beta^12, fix support counts, and certify positivity thresholds. |
+| [DILATION_DEFECT_INVERSE.md](DILATION_DEFECT_INVERSE.md) | Exact p<4 defect/residual equivalence with sharp constants, p=4 resonance, and finite-dimensional CB0/CB1 certificates. |
 
 ## See also
 
