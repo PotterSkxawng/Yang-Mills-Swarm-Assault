@@ -65,6 +65,7 @@ the historical working archive and are listed here for provenance only.
 | [LOOP_SOUP.md](LOOP_SOUP.md) | Exact Green-function loop-soup representation, torus growth, and signed SU(2) loop-gas obstruction. |
 | [BL_LOC.md](BL_LOC.md) | Finite-range counterexample to finite-layer locality, shell-line ratio theorem, and obstructions to unnormalised boundary coherence and (BL). |
 | [H2_CROSS_CERTIFICATES.md](H2_CROSS_CERTIFICATES.md) | Exact rational certificates for obstruction families, fractional-Stein bracket values, a repaired 4x4 strict-gap certificate, and finite-n constants for delta^2 = O(m/n). |
+| [WEIGHTED_COHERENCE_REDTEAM.md](WEIGHTED_COHERENCE_REDTEAM.md) | Audit of weighted coherence targets for direct M2, exact Gaussian and Wilson checks, and a sharp n'^3 sufficient condition. |
 
 ## Existence, renormalization group, and series
 

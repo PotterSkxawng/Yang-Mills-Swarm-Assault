@@ -1,0 +1,125 @@
+
+========================================================================
+§A Weighted coherence <=> undressed leakage, NOT kappa without fibre gap
+========================================================================
+Identities checked symbolically/algebraically:
+  w_x(g) = P P'_x Jg;  C^* g = -(1/n'^4) sum_x w_x
+  A(g)=<g,Ag>=E'_{n'}(g circ c);  D_coh(g)=sum_x ||w_x(g)||^2
+  ||C^*g||^2 = ||sum_x w_x||^2 / n'^8 = R_coh(g) D_coh(g) / n'^8
+  (W-undressed): ||sum w||^2 <= K n'^6 A(g)  <=>  A^-1/2 C^* C A^-1/2 <= K/n'^2 I
+  kappa = ||A^-1/2 C^* D_block^{-1} C A^-1/2||
+  kappa <= ||D_block^{-1}|| * ||A^-1/2 C^* C A^-1/2||
+  Weighted n'^6 A => kappa <= K/(n'^2 * lambda_min(D_block)); needs uniform fibre gap.
+
+Family S1: A=1, C=1/n', D_block=1/n'^2 (weighted holds K=1, kappa fails):
+    n'    n'^2 C^2/A   n'^2*kappa   lambda_min(D)
+     4          1             16            1/16
+     8          1             64            1/64
+    16          1            256           1/256
+    32          1           1024          1/1024
+    64          1           4096          1/4096
+  => weighted bound holds with K=1 for every n', but kappa=1 is not <=K0/n'^2.
+  => failure mode: lambda_min(D_block)=1/n'^2 -> 0 (no uniform C_A^{min} <= C_A^0(1-delta)).
+
+Family S2: A=1, C=1, D_block=n'^2 (M2/Schur holds, weighted fails):
+    n'    n'^2*kappa   n'^2 C^2/A   S_c(alpha=1/2)
+     4           1           16   0.93548387
+     8           1           64   0.98425197
+    16           1          256   0.99608611
+    32           1         1024   0.99902296
+    64           1         4096   0.99975583
+  => kappa=1/n'^2 (M2 target); Schur form positive; but undressed weighted quotient
+     n'^2 C^2/A = n'^2 is unbounded, so weighted target is NOT necessary for M2/Schur.
+
+Exact scalar Schur/capacity sanity check: A=1,C=1/2,D=1,alpha=1/2
+  S_c(alpha)=1/2, kappa=1/4, 1-kappa/(1-rho)=1/2; equality verified.
+  PASS §A
+
+========================================================================
+§B Exact product-Gaussian testbed: R_coh=(2/3)n'^3 yet weighted n'^6 A holds
+========================================================================
+m=2 polynomials: ||w+||^2=3/8, ||w-||^2=3/8, ||w++w-||^2=1/2 (all exact)
+First chaos g=c: w+=d/2, w-=-d/2 => w++w-=0, R_coh=0 (exact).
+
+Exact finite-n' quantities on 4D torus (local pair support):
+  n'    R_coh=(2/3)n'^3   R_coh/n'^2   A(g)=2+1/n'   WQ=num/(n'^6 A)   kappa=WQ/n'^2
+     4           128/3      2.6667         9/4       0.22222222     1.38888889e-02
+     8          1024/3      5.3333        17/8       0.23529412     3.67647059e-03
+    16          8192/3     10.6667       33/16       0.24242424     9.46969697e-04
+    32         65536/3     21.3333       65/32       0.24615385     2.40384615e-04
+    64        524288/3     42.6667      129/64       0.24806202     6.05620155e-05
+  => weighted quotient WQ = n'/(4n'+2) strictly increases to 1/4; weighted n'^6 A holds K=1/4.
+  => Gaussian obstruction kills raw R_coh<=C n'^2 but DOES NOT refute weighted n'^6 A;
+     it also satisfies kappa <= 1/(4 n'^2).
+
+Higher even Hermite modes g=He_m(c): exact weighted leading constants (4D):
+  m    ||g||^2=m!   ||w++w-||^2   K_m = num/(m!) exact    K_m float
+   2            2            1/2                   1/4    0.2500000000
+   4           24           21/8                  7/64    0.1093750000
+   6          720        1395/64               31/1024    0.0302734375
+   8        40320      40005/128             127/16384    0.0077514648
+  => K_m = (2^{m-1}-1)/2^{2m-2}, max at m=2 = 1/4, exponentially decreasing.
+  => weighted-Gaussian obstruction constant is uniformly <=1/4 across tested even chaos.
+  PASS §B
+
+========================================================================
+§C Wilson single-plaquette V2 channel: exact scaling and weighted quotient
+========================================================================
+Exact formulas (from earlier report/earlier report multiplicities [n'^3,n'^3,n'^2(n'-1),n'^2(n'-1)]):
+  N2 = n'^4(2n'^2-2n'+1)/128 ; D2 = n'^2(2n'-1)/128 ; R2 = n'^2(2n'^2-2n'+1)/(2n'-1)
+  n'   N2/n'^6        D2/n'^3        R2/n'^3      N2/(n'^6*(1/4)) [if A->1/4]
+    4   0.012207031    0.013671875    0.89285714     0.04882812
+    8   0.013793945    0.014648438    0.94166667     0.05517578
+   16   0.014678955    0.015136719    0.96975806     0.05871582
+   32   0.015144348    0.015380859    0.98462302     0.06057739
+   64   0.015382767    0.015502930    0.99224902     0.06153107
+  limits: N2/n'^6 -> 1/64, D2/n'^3 -> 1/64, R2/n'^3 -> 1.
+  Weighted numerator N2~n'^6/64 matches target n'^6 A; at A->||g||^2=1/4 limit 1/16.
+  So Wilson V2 channel also does NOT refute weighted n'^6 A; it only refutes raw n'^2.
+
+Two-channel graded ratio R_gr=(N1+beta^2 N2)/(D1+beta^2 D2), beta=1/100:
+  n'     R_gr/n'^2 (exact Fraction -> float)
+    16       1.279412
+    32       1.339347
+    64       1.385476
+   128       1.462171
+   256       1.713528
+   512       2.692866
+  2048      22.117575
+  exact Fraction table reproduces M2_SHELL earlier report table (1.2794 ... 22.1176).
+  PASS §C
+
+========================================================================
+§D Dyadic summability: sharp n'^3 coherence vs overkill weighted n'^6
+========================================================================
+Trivial inequality D_coh(g)=sum_x ||w_x||^2 <= sum_x ||(I-P'_x)Jg||^2 = n'^4 A(g).
+Hence R_coh <= C n'^3  =>  kappa = R_coh D_coh/(n'^8 A) <= C/n' = C/(2 n_{j-1}).
+earlier report dyadic corollary condition (c) needs kappa_j <= K2/n_{j-1}; take K2=C/2.
+Weighted n'^6 A (with fibre gap lambda_min(D)>=c) gives kappa <= K/(c n'^2),
+  overkill by factor n' for condition (c) (but needed for no-margin Prop 4 kappa<=K1/n^2).
+Weighted n'^7 A is exactly the n'^3-coherence implication via trivial D bound.
+
+Sample dyadic run n_j=2n_{j-1}, n0=8, C_A0=2, delta=1/2, K1=1, K2=1:
+  j   n_{j-1}   beta_j bound   kappa_j bound   C_B,j bound
+  1      8      1.125000       0.125000         1.500000
+  2     16      1.062500       0.062500         1.214286
+  3     32      1.031250       0.031250         1.100000
+  4     64      1.015625       0.015625         1.048387
+  5    128      1.007812       0.007812         1.023810
+  6    256      1.003906       0.003906         1.011811
+  product=2.175931 <= exp(2K/n0)=exp(1.000)=2.718282; PASS
+
+========================================================================
+§E Consumer-chain and quantifier checks
+========================================================================
+1. Raw R_coh<=C n'^2: false in product Gaussian (R_coh=2n'^3/3) and exact Wilson V2 channel.
+2. Weighted n'^6 A: implies undressed ||A^-1/2 C^*CA^-1/2||<=K/n'^2;
+   implies kappa<=K/(c n'^2) only if uniform fibre gap lambda_min(D)>=c>0.
+3. Conversely kappa<=K/n'^2 does not imply weighted n'^6 A without upper control on D_block.
+4. R_coh<=C n'^3 uniform (sharp exponent) already gives kappa<=C/n' (Prop 3/summability).
+5. Other needed inputs remain: uniform fibre margin C_A^{min}<=(1-delta)C_A^0,
+   beta_j<=1+K1/n_{j-1}, uniform all-g/all-order bounds, all intermediate tower laws.
+6. The proposed two-scale split D_coh(g)<=C(beta^2 n'^2+beta^4 n'^3)||g||^2 is
+   unproved for all g; replacing ||g||^2 by A(g) needs A(g)>=c||g||^2 (coarse gap).
+
+ALL CHECKS PASS
