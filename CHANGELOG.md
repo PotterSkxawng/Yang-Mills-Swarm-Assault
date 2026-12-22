@@ -2,6 +2,12 @@
 
 Version history for the public showcase documentation and repository structure.
 
+## 1.2.0 - 2026-12-22
+
+- Added the evidence-architecture diagram and research corpus metrics to the README.
+- Linked the mathematical map, architecture, reading paths, and repository scale.
+- Added the program scale statement to the attack map.
+
 ## 1.1.0 - 2026-12-22
 
 - Added attack-map and reading-path documentation with Mermaid diagrams.

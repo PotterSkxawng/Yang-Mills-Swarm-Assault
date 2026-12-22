@@ -6,15 +6,15 @@
 [![Research reports: 45](https://img.shields.io/badge/research%20reports-45-2f6feb.svg)](research/INDEX.md)
 [![Lean 4: 91 source files](https://img.shields.io/badge/Lean%204-91%20source%20files-6f42c1.svg)](lean/README.md)
 
-A read-only research showcase for a structured attack on the Clay Millennium Problem:
+A structured, evidence-first research attack on the Clay Millennium Problem:
 **Yang-Mills Existence and Mass Gap** in four-dimensional pure Yang-Mills theory.
 
-The goal of this repository is to solve the whole Clay problem: establish existence of a
-non-trivial four-dimensional quantum Yang-Mills theory for every compact simple gauge group
-and prove a positive mass gap. The repository records the attack through exact reductions,
-conditional theorems, counterexamples, no-go results, finite-lattice computations, errata,
-and Lean 4 formalizations. It exists so a reader can see what is proved, what is
-conditional, what is false, and which finite list of estimates is still missing.
+The goal is to solve the whole Clay problem: establish existence of a non-trivial
+four-dimensional quantum Yang-Mills theory for every compact simple gauge group and prove
+a positive mass gap. The archive follows that goal down to the level of individual
+reductions, exact constants, obstructions, source claims, and formalized cores. Every step
+is linked into one navigable research graph so the current frontier is explicit and the
+next proof step can be attacked directly.
 
 > [!IMPORTANT]
 > **Status: OPEN.** The Yang-Mills existence and mass gap problem is unsolved. This archive
@@ -23,15 +23,16 @@ conditional, what is false, and which finite list of estimates is still missing.
 
 ## Why this repository exists
 
-A long mathematical attack produces more than final theorems. It also produces sharper
-definitions, equivalent targets, failed routes, exact constants, withdrawn constants, and
-small formal cores that later work can build on. Without a strict record, those results
-turn into noise.
+A serious attack on a Millennium Problem is not one argument. It is a stack of precise
+reductions, exact equivalences, counterexamples, audited source claims, computations, and a
+small number of decisive estimates. Each layer changes what the next layer can assume.
+Without a strict record, the structure of the attack disappears into scattered notes.
 
-This archive keeps that record in one auditable place. Each report states its hypotheses
-and carries an explicit evidence label. Corrections are logged in [`ERRATA.md`](ERRATA.md).
-The current attack surface is summarized in [`STATUS.md`](STATUS.md),
-[`RESULTS.md`](RESULTS.md), and [`OPEN_PROBLEMS.md`](OPEN_PROBLEMS.md).
+This archive keeps the full stack in one place. Reports carry explicit hypotheses and
+evidence labels, external claims carry quotations and locators, deterministic cores carry
+Lean source, and corrections carry precedence. The current attack surface is consolidated
+in [`STATUS.md`](STATUS.md), [`RESULTS.md`](RESULTS.md), and
+[`OPEN_PROBLEMS.md`](OPEN_PROBLEMS.md).
 
 ## How the attack is organized
 
@@ -61,19 +62,50 @@ flowchart LR
 
 Around those open targets, the archive records exact operator identities, reflection-positive
 and Gaussian testbeds, compact-group obstructions, character and series computations, and
-Lean-checked deterministic steps. The point is not to hide the missing estimates. The point
-is to make the gap between proved algebra and open Wilson input precise enough to attack.
+Lean-checked deterministic steps. The result is a precise boundary between proved algebra,
+sharp counterexamples, and the Wilson-specific inputs that remain open.
+
+## Evidence architecture
+
+The archive is built as a linked evidence graph. Claims in reports point to sources,
+audits point to corrections, Lean modules point to their informal statements, and summary
+records point back to every layer.
+
+```mermaid
+flowchart LR
+    S["Primary sources<br/>papers, preprints, official statements"] --> L["Claim ledger<br/>51 claims, quotations, locators, hashes"]
+    L --> R["Research reports<br/>45 reports, proofs, counterexamples, computations"]
+    R --> A["Audits and consolidated review"]
+    R --> F["Lean 4 workspace<br/>91 source files, 30 module groups"]
+    A --> X["Errata and precedence"]
+    X --> R
+    F --> V["Axiom and fidelity audits"]
+    V --> M["Status, Results, Open problems"]
+    A --> M
+    R --> M
+    classDef source fill:#f8fafc,stroke:#475569,color:#111827;
+    classDef record fill:#eef2ff,stroke:#3730a3,color:#111827;
+    classDef audit fill:#fff7ed,stroke:#c2410c,color:#111827;
+    class S,L,R,F source;
+    class A,X,V record;
+    class M audit;
+```
+
+The full mathematical map is in [`docs/ATTACK_MAP.md`](docs/ATTACK_MAP.md), the file layout is
+in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md), and the reading routes are in
+[`docs/READING_PATHS.md`](docs/READING_PATHS.md).
 
 ## Scale of the archive
 
 | Entry point | Exact scope | Count |
 | --- | --- | --- |
-| [Research index](research/INDEX.md) | Curated working reports across three themes | 45 reports |
+| [Research index](research/INDEX.md) | Curated working reports: 14 on trace criteria and principal boxes, 18 on block averaging and operator obstructions, 13 on existence, renormalization, and series | 45 reports |
 | [Open problems](OPEN_PROBLEMS.md) | Numbered missing inputs and separation targets | 20 items in 4 groups |
-| [Claim ledger](ledger/CLAIMS.md) | Primary-source claims with status, quote, locator, and discrepancies | 51 claims |
+| [Claim ledger](ledger/CLAIMS.md) | Primary-source claims with status, quotations, locators, and recorded discrepancies | 51 claims |
 | [Lean workspace](lean/README.md) | Lean 4 source files for deterministic cores and interfaces | 91 files across 30 module groups |
 | [Errata](ERRATA.md) | Corrected constants, withdrawn claims, and precedence rules | Living record |
 | [Consolidated review](reviews/CONSOLIDATED_REVIEW.md) | Scope verdicts on accepted reductions, testbeds, and open inputs | Living record |
+| [Documentation graph](scripts/check_docs.py) | Markdown files with offline-verified relative links and anchors | 69 documents, 1,300+ links |
 
 ## Start here
 
@@ -128,7 +160,7 @@ The longer route guide is [`docs/READING_PATHS.md`](docs/READING_PATHS.md). The 
 - [Attack map](docs/ATTACK_MAP.md): the problem split, open targets, and closed routes.
 - [Repository architecture](docs/ARCHITECTURE.md): layout, evidence flow, and precedence.
 - [Reading paths](docs/READING_PATHS.md): role-based routes through the archive.
-- [Evidence policy](docs/EVIDENCE_POLICY.md): labels, hypotheses, and the no-claim rule.
+- [Evidence policy](docs/EVIDENCE_POLICY.md): labels, hypotheses, and precedence rules.
 - [Formalization guide](docs/FORMALIZATION.md): Lean scope, axioms, and module map.
 - [Glossary](docs/GLOSSARY.md): mathematical terms and notation.
 - [Research index](research/INDEX.md): curated reports by theme.
