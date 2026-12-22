@@ -76,6 +76,10 @@ All proved declarations use only `[propext, Classical.choice, Quot.sound]`. Anal
 that are not proved in Lean are isolated explicitly; no Lean artifact is presented as a proof
 of the Yang-Mills mass gap.
 
+## Recent additions
+
+- **Higher-order character expansion for boundary-layer series** Extended exact SU(2) coarse activity to beta^16 and computed the boundary-layer trial series in the base-in-cube convention.
+
 ## See also
 
 - [README](README.md)

@@ -50,6 +50,7 @@ the historical working archive and are listed here for provenance only.
 | [BOREL_CANCELLATION.md](BOREL_CANCELLATION.md) | Whether the t=2 Borel log branch cancels or persists in full H2 forms |
 | [WILSON_PSTS_AUDIT.md](WILSON_PSTS_AUDIT.md) | Audit of the Wilson positive-transfer spectral setup and strong-coupling inputs |
 | [LEAN_FIDELITY_AUDIT.md](LEAN_FIDELITY_AUDIT.md) | Independent statement-fidelity audit of verified Lean modules |
+| [BL_SERIES.md](BL_SERIES.md) | Exact SU(2) coarse activity through beta^16, KP roots, and base-in-cube boundary-layer trial series. |
 
 ## Existence, renormalization group, and series
 
