@@ -82,6 +82,7 @@ of the Yang-Mills mass gap.
 - **Loop-coordinate Markov chain spectral gap** Connected block boundary-layer control to loop-coordinate Markov chain spectral gaps and exact Schur feasibility.
 - **Schur-complement extremizer on small Wilson tori** Computed finite-volume Schur-complement extremizers for the split constants in the L2 loop basis.
 - **Small-volume 4D SU(2) Kogut-Susskind spectra** Computed truncated 4D SU(2) Kogut-Susskind spectra on 1^3 and 1x1x2 spatial volumes.
+- **SDPI Gram reduction in Lean 4** Formalized the rational SDPI Gram reduction and related scalar bounds in self-contained Lean.
 
 ## See also
 
