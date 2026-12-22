@@ -130,6 +130,7 @@ of the Yang-Mills mass gap.
 - **Sharp 4D torus Green estimates, cube forms, and BL/X_avg obstructions** Proved sharp 4D torus Green gradient bounds with critical exponent 4/3 and an exact local product-Gaussian counterexample to volume-uniform (BL).
 - **Boundary-layer locality, coherence, and weighted layer energy counterexamples** Proved exact counterexamples to finite-layer locality, L-uniform coherence, and weighted layer energy, including an actual-Wilson (BC_K) obstruction for beta_W <= 1/300.
 - **Cross-parameter interpolation constants for gauge-invariant alias blocks on small tori** Computed finite-torus linearized SU(2) alias-block interpolation constants and measured delta decay exponents p ~ 0.95-1.68.
+- **Low-dimensional gauge scaling for (BL), (X_avg), and (H2) with codimension-two coherence** Showed codimension-two corner patches are the unique target-multiplicity mechanism across dimensions and matched the 7/5 base-link coherence coefficient with abelian Z2.
 
 ## See also
 
