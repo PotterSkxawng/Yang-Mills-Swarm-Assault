@@ -141,6 +141,7 @@ of the Yang-Mills mass gap.
 - **Exact rational counterexample certificates in Lean 4** Formalized 22 exact rational counterexample and obstruction certificates in pure-core Lean 4 with standard axioms only.
 - **SDPI Gram rational upgrades in Lean 4** Formalized sharpened SDPI Gram and leakage identities, the scalar Schur threshold, conditional H2 constants, and related rational certificates in Lean 4.
 - **Fixed-box spectral trace at the crossover** Extended 4D SU(2) 1^3 slice transfer spectra to nmax=4 through beta=2, identified the exact triplet/rank-3 threshold law, and gave exact 2+1D Z2 and rotor obstructions.
+- **Referee verdict: coarse-action membership at the crossover** Independent replication confirms the exact transfer reduction and corrected one-step series through beta^14 (beta^12 -165277/849346560, beta^14 1515833/11890851840), preserves the two-coupling closure kill, and records errata for earlier coarse-action reports.
 
 ## See also
 

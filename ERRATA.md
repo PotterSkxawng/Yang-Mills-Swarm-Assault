@@ -68,11 +68,15 @@ an entry here, this file and the later audit take precedence.
   used a single-pairing link evaluator that returns `integral chi_1^4 = 86/27` instead of
   `2`. The exact one-step series is
   `E[chi_1] = 1/8 t^4 + 1/8 t^8 + 21/32 t^10 + 77/512 t^12 + O(t^14)`, giving the `beta^12`
-  coefficient `-165277/849346560` in `beta`. Correct support counts are
-  `{4:1, 8:16, 10:96, 12:308}`. The `beta^14` and `beta^16` coefficients and area-14/16
-  amplitudes in `BL_SERIES.md` rely on the same evaluator and are not validated;
+  coefficient `-165277/849346560` in `beta`; the corrected `beta^14` coefficient is
+  `1515833/11890851840` (`t^14` amplitude `89/64`). Correct support counts are
+  `{4:1, 8:16, 10:96, 12:308}`. The `beta^16` coefficient and area-16 amplitudes in
+  `BL_SERIES.md` rely on the same evaluator and are not validated;
   `COARSE_ACTION_BOUNDARIES.md` also quoted the stale `3/16 t^10` coefficient, so its
-  two-coupling arithmetic changes accordingly (`EXACT_COARSE_SERIES.md`).
+  two-coupling arithmetic changes accordingly. Corrected SU(2)-fusion two-coupling
+  coefficients are `lambda_1 = 1/8 t^4 + 1/8 t^8 + 21/32 t^10 + 2093/13824 t^12` and
+  `lambda_2 = -19/3456 t^8 + 1/1296 t^10 - 2399/155520 t^12`; the predicted `E[chi_3]`
+  and ratio `-30` kill survive (`COARSE_ACTION_REFEREE.md`).
 - **Borel `t = 2` scope.** The planar `t_j = 2 / 4^j` ladder belongs to the planar matching map,
   not actual 4D local block-map coefficients. Actual finite-support coefficients have nearest
   singularity `t = 2`; termwise Borel disks cannot reach `c_r > c_* = 3π² / 11`. Full
