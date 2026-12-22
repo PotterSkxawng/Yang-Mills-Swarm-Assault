@@ -34,6 +34,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_POTENTIAL.md](TORON_POTENTIAL.md) | Full one-loop Wilson holonomy potential, threshold window, curvature criteria, and semiclassical budget at beta_eff = O(1). |
 | [TORON_REFEREE.md](TORON_REFEREE.md) | Independent replication of the one-loop toron potential, threshold window, curvature bounds, and sector budget; verdict OPEN for actual Wilson, conditional obstruction holds. |
 | [COARSE_ACTION_BOUNDARIES.md](COARSE_ACTION_BOUNDARIES.md) | Exact non-Wilson kills at beta^8 and t^12, finite-N positivity thresholds, and abstract counterexamples for coarse-action membership at the crossover. |
+| [TWISTED_SPECTRA_REFEREE.md](TWISTED_SPECTRA_REFEREE.md) | Independent verification of the toron threshold window, sector-resolved twisted flux bounds, and flux-gap budgets at the principal box. |
 
 ## Block averaging, operator inequalities, and obstructions
 

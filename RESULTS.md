@@ -119,6 +119,7 @@ of the Yang-Mills mass gap.
 - **Extremal and positivity boundaries for coarse-action membership at the crossover** Ruled out single-Wilson and two-coupling single-plaquette closures through t^12, computed finite-N positivity thresholds, and isolated the open terminal-landing requirement.
 - **Sharpened zero-free strip and disc, source-covariance constants, and block-map Jacobian audit** Corrected the finite-torus zero-free disc radius from log(2)/(2P) to pi/(2P), sharpened mixed source-covariance constants to 2M/(r_j r_k), and gave a beta-dependent zero-free transfer toy that still fails the pinned-box target.
 - **Exact rational and interval certificates for cross-parameter delta bounds** Gave exact rational certificates for the cross-parameter obstruction families and repaired the 4x4 strict-gap lower-bound direction; the conclusion 2.064206 > 2 > 1.835546 survives.
+- **Twisted spectra and flux-sector ceilings at the principal box** Verified the one-loop toron computation and threshold window, derived sector-resolved free-rotor flux and twist traces and flux-gap budgets, and closed the flux-vacuum loophole in the reduced model.
 
 ## See also
 
