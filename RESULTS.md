@@ -133,6 +133,7 @@ of the Yang-Mills mass gap.
 - **Low-dimensional gauge scaling for (BL), (X_avg), and (H2) with codimension-two coherence** Showed codimension-two corner patches are the unique target-multiplicity mechanism across dimensions and matched the 7/5 base-link coherence coefficient with abelian Z2.
 - **Full non-adiabatic constant-mode quantum mechanics at the principal box** Derived the exact non-adiabatic constant-mode Hamiltonian on the principal box, corrected its harmonic normal-mode analysis, and proved a variational obstruction in the constant-mode model.
 - **Higher-chaos truncation for BL, X_avg, and SDPI** Independent exact anchors and m=2..4 chaos truncation show higher chaos destroys first-chaos upper bounds for SDPI (delta^2, ell, alpha), while attenuating BL/X_avg; the product-Haar baseline has S=0 and SU(2) character tails have no beta-uniform fixed-degree bound.
+- **Corrected exact one-step SU(2) coarse marginal through beta^12** Corrected the one-step coarse marginal at beta^12 to -165277 beta^12/849346560, fixed the area-10/12 support counts, and gave rational-interval positivity brackets.
 
 ## See also
 
