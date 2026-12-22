@@ -1,0 +1,108 @@
+=== earlier report checks (Python 3.9.6) ===
+
+[0] FVC constants
+D*        = 0.0145985401459854014598540145985401459854014598540145985401460
+eta*      = 0.00048673642261480060299581999790178802499806687200135302840
+C_opt     = 2054.50004055150024547372173231036677397973129667943310877600
+log C_opt = 7.62778780806135679992570497955338207283539718026627621234568
+PASS 30*log(1+eta*) = 2/137
+PASS eta* in (0.0004867,0.0004868)
+PASS C_opt in (2054.5,2054.501)
+t_i       = ['0.0009132425171340', '0.0018281576419425', '0.0036630364893461', '0.0073532071963569']
+PASS t_3 (w=1) = 0.00735320719636...
+PASS t_0 (w=8) = 0.00091324251715...
+PASS sum_i w_i f(t_i) = 4 D* (one D*/w_i each)
+
+[1] Character variances (exact orthogonality cross-check by quadrature)
+U(1) Var(Re chi_1) = 0.5
+PASS U(1) variance = 1/2
+SU(2) Var(chi_1/2 = Tr U) = 1.0000000000000002
+PASS SU(2) fundamental variance = 1
+
+[2] Compact-group forward separator: link counts, variance ratio, constants
+PASS b=2 path links=3bL^3, fibre links                          total=12288 path=3072 fibre=9216
+PASS b=2 hidden-line set |S|=M^2-L^2=(1-b^-2)M^2                |S|=192
+PASS b=2 coefficient cb=b^4/(b^2-1)^2 and inverse               cb=16/9 inv=9/16
+PASS b=4 path links=3bL^3, fibre links                          total=98304 path=6144 fibre=92160
+PASS b=4 hidden-line set |S|=M^2-L^2=(1-b^-2)M^2                |S|=960
+PASS b=4 coefficient cb=b^4/(b^2-1)^2 and inverse               cb=256/225 inv=225/256
+PASS b=8 path links=3bL^3, fibre links                          total=786432 path=12288 fibre=774144
+PASS b=8 hidden-line set |S|=M^2-L^2=(1-b^-2)M^2                |S|=4032
+PASS b=8 coefficient cb=b^4/(b^2-1)^2 and inverse               cb=4096/3969 inv=3969/4096
+PASS b=2 coefficient cb=16/9
+PASS b=2 lower-bound constant 9/16
+b=2 L=8 n=2: E'/Var <= 4/9 = 0.444444 ; C_A >= 9/4 = 2.250000
+PASS b=2 lower bound reciprocal of ratio
+b=4 L=8 n=2: E'/Var <= 64/225 = 0.284444 ; C_A >= 225/64 = 3.515625
+PASS b=4 lower bound reciprocal of ratio
+b=8 L=8 n=2: E'/Var <= 1024/3969 = 0.257999 ; C_A >= 3969/1024 = 3.875977
+PASS b=8 lower bound reciprocal of ratio
+Diagonal sequences L_{0,k}=2^k, n0=2, b=2:
+  k=12 L0=2^12 legal=True cor166=True C_A>=1152 (~1.152e+03)
+  k=16 L0=2^16 legal=True cor166=True C_A>=18432 (~1.843e+04)
+  k=20 L0=2^20 legal=True cor166=True C_A>=294912 (~2.949e+05)
+  k=24 L0=2^24 legal=True cor166=True C_A>=4718592 (~4.719e+06)
+  k=32 L0=2^32 legal=True cor166=True C_A>=1207959552 (~1.208e+09)
+  k=48 L0=2^48 legal=True cor166=True C_A>=79164837199872 (~7.916e+13)
+  k=64 L0=2^64 legal=True cor166=True C_A>=5188146770730811392 (~5.188e+18)
+PASS all diagonal samples legal and divergence grows
+PASS top side-2 k=1: n_k/M=n0/L0                                n_k/M=1/4
+PASS top side-2 k=4: n_k/M=n0/L0                                n_k/M=1/4
+PASS top side-2 k=12: n_k/M=n0/L0                               n_k/M=1/4
+
+[3] Finite abelian reverse separator (order q)
+  GF(2), L=2: E=4V=64, rank(d1)=45, dim ker=19, V+3=19
+PASS GF(2) L=2 flat count exponent V+3
+  GF(3), L=2: E=4V=64, rank(d1)=45, dim ker=19, V+3=19
+PASS GF(3) L=2 flat count exponent V+3
+  GF(5), L=2: E=4V=64, rank(d1)=45, dim ker=19, V+3=19
+PASS GF(5) L=2 flat count exponent V+3
+  GF(2), L=3: E=324, rank=240, dim ker=84, V+3=84
+PASS GF(2) L=3 flat count exponent V+3
+Defect D(q)=45 log q (flat all-holonomy refinement on T^4):
+  q=  2: D=45 ln q = 31.191623 = 2136.63 * D*
+  q=  3: D=45 ln q = 49.437553 = 3386.47 * D*
+  q=  4: D=45 ln q = 62.383246 = 4273.25 * D*
+  q=  5: D=45 ln q = 72.424706 = 4961.09 * D*
+  q=  7: D=45 ln q = 87.565957 = 5998.27 * D*
+  q=  8: D=45 ln q = 93.574869 = 6409.88 * D*
+  q= 16: D=45 ln q = 124.766493 = 8546.50 * D*
+  q=100: D=45 ln q = 207.232658 = 14195.44 * D*
+PASS D(q=2)=45 ln 2 = 31.1916...
+PASS D(q)>D* for every q>=2
+  BP_loc exponent (n0/L0)^4 = 1/256 = 0.00390625
+PASS BP_loc exponent n0=2,L0=8 equals 1/256
+PASS projected local support L0/2+1=5 < L0=8
+
+[4] FT-W literal counterexamples
+A: m=1 ell0=2 t*=1 ; z(t*)=0.367879 <= Theta=1 ; theta(ell0)=0.135335 theta(2ell0)=0.01831564
+   b_i=0.2357060942  D=15 b_i=3.5355914125  D/D*=242.188
+PASS A satisfies gap=1>=m=1 and z(t*)=e^-1<=1
+PASS A violates E (D>D*)                                        D=3.535591 > 0.014599
+PASS A budget 30 log(1+e^-1)=9.3979 > D*
+B: one nonzero-flux state at E=1; z(t*)=0 (Theta=0) ; full gap=1 ; zero-flux gap=inf
+   phi(t*)=0.367879 theta(ell0)=0.135335 ; D=15 b=3.5355914125 > D* (0.014599)
+PASS B has z(t)=0 exactly and full gap 1>=m
+PASS B violates E despite z trace zero
+PASS B has same total trace as A
+
+[5] Repaired FT-W* budget and sharpness
+Uniform threshold eta*=e^{1/2055}-1 = 0.00048673642261480060299581999790178802499806687200135302840
+For Theta=1: need m*tau >= log C_opt = 7.62778780806135679992570497955338207283539718026627621234568
+PASS log C_opt = 7.62778780806...
+PASS A has m*tau=1 < log C_opt
+  Theta=1, m*tau=1: X=e^{-mtau}=0.36787944 ; 30 log(1+X)=9.39785063 ; <=D*? False
+  Theta=1, m*tau=2: X=e^{-mtau}=0.13533528 ; 30 log(1+X)=3.80784033 ; <=D*? False
+  Theta=1, m*tau=5: X=e^{-mtau}=0.006737947 ; 30 log(1+X)=0.20146045 ; <=D*? False
+  Theta=1, m*tau=8: X=e^{-mtau}=0.00033546263 ; 30 log(1+X)=0.01006219 ; <=D*? True
+  Theta=1, m*tau=7.72778780: X=e^{-mtau}=0.00044041733 ; 30 log(1+X)=0.01320961 ; <=D*? True
+PASS Theta=1, m*tau=logCopt+0.1 suffices
+PASS Theta=1, m*tau=8 suffices
+Sharpness: N=178482300 states at E=1, ell0=20,t*=19,Theta=1:
+  theta(t*)=0.99999999<=1 ; theta(ell0)=0.36787944 (budget X=e^-1=0.36787944) ; theta(2ell0)=7.583e-10
+  b=0.62652337 D=9.39785057 > D* ; 30 log(1+X)=9.39785063
+PASS sharpness spectrum has gap=1 and theta(t*)<=1
+PASS sharpness spectrum violates E
+PASS sharpness D approaches boundary 30 log(1+e^-1)             diff=-5.49e-08
+
+ALL CHECKS PASSED

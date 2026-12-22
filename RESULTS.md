@@ -134,6 +134,7 @@ of the Yang-Mills mass gap.
 - **Full non-adiabatic constant-mode quantum mechanics at the principal box** Derived the exact non-adiabatic constant-mode Hamiltonian on the principal box, corrected its harmonic normal-mode analysis, and proved a variational obstruction in the constant-mode model.
 - **Higher-chaos truncation for BL, X_avg, and SDPI** Independent exact anchors and m=2..4 chaos truncation show higher chaos destroys first-chaos upper bounds for SDPI (delta^2, ell, alpha), while attenuating BL/X_avg; the product-Haar baseline has S=0 and SU(2) character tails have no beta-uniform fixed-degree bound.
 - **Corrected exact one-step SU(2) coarse marginal through beta^12** Corrected the one-step coarse marginal at beta^12 to -165277 beta^12/849346560, fixed the area-10/12 support counts, and gave rational-interval positivity brackets.
+- **Compact-group forward and finite-abelian reverse wall separators** Proved that E/FVC with (H1) and reflection positivity does not imply (H2) for compact pure-link groups, gave a finite-abelian reverse separator, and sharpened the FT-W budget repair.
 
 ## See also
 
