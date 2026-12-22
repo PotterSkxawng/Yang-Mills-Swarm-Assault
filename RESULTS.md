@@ -85,6 +85,7 @@ of the Yang-Mills mass gap.
 - **SDPI Gram reduction in Lean 4** Formalized the rational SDPI Gram reduction and related scalar bounds in self-contained Lean.
 - **Small-torus sector gaps and truncation certificates** Extended 1^3 SU(2) transfer spectra through nmax=4 with sector gap crossings and truncation certificates.
 - **Exact closed-support enumeration through area 14** Extended exact closed-support enumeration through area 14 and the twisted beta^14 series.
+- **Loop-soup representation of first-chaos leakage** Derived an exact Gaussian loop-soup representation of first-chaos leakage and a torus-growth obstruction for absolute boundary-layer bounds.
 
 ## See also
 

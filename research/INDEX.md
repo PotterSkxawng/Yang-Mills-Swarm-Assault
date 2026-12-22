@@ -56,6 +56,7 @@ the historical working archive and are listed here for provenance only.
 | [LOOP_MCMC.md](LOOP_MCMC.md) | Loop-coordinate cube chain spectral gap, exact Schur feasibility, and 2D/3D testbed results. |
 | [H2_EXTREMIZER.md](H2_EXTREMIZER.md) | Numerical Schur-complement extremizers for the split constants on 4x4 to 2x2 SU(2) tori. |
 | [SDPIGRAM_LEAN.md](SDPIGRAM_LEAN.md) | Lean 4 formalization of rational SDPI Gram identities, scalar leakage bounds, and reflection-positive Gaussian constants. |
+| [LOOP_SOUP.md](LOOP_SOUP.md) | Exact Green-function loop-soup representation, torus growth, and signed SU(2) loop-gas obstruction. |
 
 ## Existence, renormalization group, and series
 
