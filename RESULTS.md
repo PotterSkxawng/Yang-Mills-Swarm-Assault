@@ -140,6 +140,7 @@ of the Yang-Mills mass gap.
 - **Exact dilation-defect inverse and sharp p<4 residual constants** Proved an exact dilation-defect inverse on dyadic orbits for p<4 with sharp constants 16+2^p and 1/(16-2^p), identified the p=4 kernel resonance, and certified exact CB0/CB1 examples.
 - **Exact rational counterexample certificates in Lean 4** Formalized 22 exact rational counterexample and obstruction certificates in pure-core Lean 4 with standard axioms only.
 - **SDPI Gram rational upgrades in Lean 4** Formalized sharpened SDPI Gram and leakage identities, the scalar Schur threshold, conditional H2 constants, and related rational certificates in Lean 4.
+- **Fixed-box spectral trace at the crossover** Extended 4D SU(2) 1^3 slice transfer spectra to nmax=4 through beta=2, identified the exact triplet/rank-3 threshold law, and gave exact 2+1D Z2 and rotor obstructions.
 
 ## See also
 
