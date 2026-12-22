@@ -82,6 +82,7 @@ the historical working archive and are listed here for provenance only.
 | [LEAN_COUNTEREXAMPLE_CERTIFICATES.md](LEAN_COUNTEREXAMPLE_CERTIFICATES.md) | Kernel-checked pure-core Lean rational certificates for H2 interpolation, Gaussian, strict-gap, BL/X_avg, coarse-series, and separation obstructions. |
 | [SDPIGRAM_LEAN_UPGRADES.md](SDPIGRAM_LEAN_UPGRADES.md) | Lean 4 upgrades extending the SDPI Gram reduction: sharpened cross/leakage identities, exact scalar Gram threshold, conditional H2 constants, and rational certificates. |
 | [MODE_RESOLVED_GRAM.md](MODE_RESOLVED_GRAM.md) | Mode-resolved Gram bounds matching the exact H2 frontier on the exhaustive 70-orbit 4D alias-block scan, with 2D/3D checks and kappa scaling caveats. |
+| [CAVALRY_LEAN.md](CAVALRY_LEAN.md) | Kernel-checked pure-core Lean formalization of 92 exact rational identities, obstructions, and errata from the W36 wave. |
 
 ## Existence, renormalization group, and series
 

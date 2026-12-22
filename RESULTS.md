@@ -143,6 +143,7 @@ of the Yang-Mills mass gap.
 - **Fixed-box spectral trace at the crossover** Extended 4D SU(2) 1^3 slice transfer spectra to nmax=4 through beta=2, identified the exact triplet/rank-3 threshold law, and gave exact 2+1D Z2 and rotor obstructions.
 - **Referee verdict: coarse-action membership at the crossover** Independent replication confirms the exact transfer reduction and corrected one-step series through beta^14 (beta^12 -165277/849346560, beta^14 1515833/11890851840), preserves the two-coupling closure kill, and records errata for earlier coarse-action reports.
 - **Mode-resolved Gram bounds and exhaustive 4D alias-block scan** Proved a mode-resolved Gram bound, completed the exhaustive 70-orbit 4D alias-block scan, and showed the cube frontier is sharp per mode while path kappa decays only about n^-1.
+- **Cavalry Lean: exact rational lemmas from the W36 wave** Formalized 92 exact rational identities and obstructions from the W36 wave in pure-core Lean 4 with standard axioms only, and replayed 964 exact checks.
 
 ## See also
 

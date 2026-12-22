@@ -4,7 +4,7 @@ The `lean/` directory contains Lean 4 source files for deterministic cores, inte
 counterexamples connected to the reports. This guide explains scope, checking, axioms, and
 the module map.
 
-The workspace currently contains 94 Lean source files across 30 module groups.
+The workspace currently contains 95 Lean source files across 30 module groups.
 
 ## Scope
 
@@ -66,6 +66,7 @@ reference for exact names.
 | Block inequalities and conditional split theorems | `W13A`, `W13B`, `W13C`, `W13D`, `W31A`, `W32A`, `W32D` | Block algebra, tower interfaces, adapted norms, counterexamples, Perron-Frobenius and spectral finite steps, averaged split theorem, conditional H2 wrapper, rational SDPI Gram reduction |
 | Flow and constants | `W5B`, `W6A`, `W2A`, `W4B`, `ChallengeV02` | Reference orbits, two-loop flow monotonicity, constants, covariance decay, transfer purity, twist constants, challenge target interfaces |
 | Exact rational certificates | `W36C`, `W36D` | Kernel-checked pure-core Lean rational counterexample, obstruction, and SDPI Gram certificates |
+| Cavalry rational lemmas | `W36Cavalry.lean` | Kernel-checked exact rational identities and obstruction certificates from the W36 wave |
 | Sanity and auxiliary modules | `Test.lean` | Minimal import and interface checks |
 
 The [Lean workspace README](../lean/README.md) lists the directory layout and checking
