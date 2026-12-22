@@ -129,6 +129,7 @@ of the Yang-Mills mass gap.
 - **Certified Gaussian intervals and finite-box referee audit** Independently certified the rational Gaussian first-chaos intervals and added 22 small-volume brackets; audited Monte Carlo feasibility inequalities and toy diagonalization tables.
 - **Sharp 4D torus Green estimates, cube forms, and BL/X_avg obstructions** Proved sharp 4D torus Green gradient bounds with critical exponent 4/3 and an exact local product-Gaussian counterexample to volume-uniform (BL).
 - **Boundary-layer locality, coherence, and weighted layer energy counterexamples** Proved exact counterexamples to finite-layer locality, L-uniform coherence, and weighted layer energy, including an actual-Wilson (BC_K) obstruction for beta_W <= 1/300.
+- **Cross-parameter interpolation constants for gauge-invariant alias blocks on small tori** Computed finite-torus linearized SU(2) alias-block interpolation constants and measured delta decay exponents p ~ 0.95-1.68.
 
 ## See also
 
