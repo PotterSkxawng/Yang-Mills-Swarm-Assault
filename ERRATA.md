@@ -18,10 +18,12 @@ an entry here, this file and the later audit take precedence.
   `18.619` are valid but weaker. The linear `512x` route needs ratio at least `18.619`.
 - **Toron oscillation benchmark updated.** The homogeneous-mode estimate `2.885737` in
   earlier summaries is replaced by the full one-loop holonomy potential oscillation
-  `2.066494` (`TORON_POTENTIAL.md`). At `beta_eff = 1` the threshold window is
-  `9.83723` to `12.09154`; one-loop, instanton, thin-vortex, and gapped-model contributions
-  leave at least `7.7707` (zero-flux) or `10.0250` (all-sector) to a nonperturbative
-  holonomy potential.
+  `2.066494` (`TORON_POTENTIAL.md`); in the constant-mode analysis the corrected harmonic
+  `n = 0` piece is `2|alpha|` and does not create a lift. Independent replication confirms
+  `Omega_1l = 2.066494151` and the threshold window `9.837231` to `12.091537` at
+  `beta_eff = 1` (`TORON_REFEREE.md`). One-loop, instanton, thin-vortex, and gapped-model
+  contributions leave at least `7.7707` (zero-flux) or `10.0250` (all-sector) to a
+  nonperturbative holonomy potential.
 - **Equality/iteration gaps.** Several early notes claimed exact fixed physical sides while using
   floors `floor(N t1)`. The corrected reports use explicit fixed admissible sides and state the
   rounding errors.

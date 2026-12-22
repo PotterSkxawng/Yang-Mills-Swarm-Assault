@@ -73,7 +73,8 @@ See the reports in `research/` for statements, hypotheses, and proofs.
   instanton, thin-vortex, and gapped-model contributions leave a residual of at least 7.77
   (zero-flux) or 10.03 (all-sector) for a nonperturbative holonomy potential, and a localized
   harmonic well would need curvature at least 58.35 `beta_eff` at a fixed point. The actual
-  Wilson potential remains open.
+  Wilson potential remains open; `TORON_REFEREE.md` records an independent replication of the
+  one-loop value, threshold window, and sector budget.
 - Exact-shooting maps with identical finite jets at the fixed point give opposite tuning
   behavior, so fixed-order Taylor data cannot decide trajectory pinning.
 
@@ -114,6 +115,7 @@ of the Yang-Mills mass gap.
 - **Exact block-spin transfer equivariance and the continuum spectral limit** Proved exact block-spin transfer equivariance for coarse actions and reformulated the continuum spectral limit as convergence of the exact coarse RG trajectory.
 - **Exact one-loop holonomy potential and the toron oscillation budget** Computed the exact one-loop holonomy potential on principal boxes and showed one-loop, instanton, thin-vortex, and gapped-model contributions stay below the toron oscillation threshold.
 - **Failure of finite-layer locality and boundary-layer obstructions** Gave an exact counterexample to finite-layer locality for finite-range Gibbs measures and sharp obstructions to volume-uniform (SLAB_0), (BC_K), and (BL).
+- **Referee verdict: nonperturbative holonomy and toron potential at beta_eff = O(1)** Independent replication confirms the one-loop toron oscillation 2.066494151, the threshold window 9.837231 to 12.091537 at beta_eff = 1, and the conditional sector-budget obstruction; the actual Wilson potential remains open.
 
 ## See also
 
