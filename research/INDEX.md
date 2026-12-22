@@ -78,6 +78,7 @@ the historical working archive and are listed here for provenance only.
 | [SEAM_GRAM_BOUND.md](SEAM_GRAM_BOUND.md) | Weighted cut-overlap Gram bound, exact coordinate-supported n'^3 estimate, and an asymmetric-fibre reflection-positive Gaussian seam family with n'^4 growth. |
 | [BLOCK_POINCARE_TRANSPORT.md](BLOCK_POINCARE_TRANSPORT.md) | Exact two-block maximal-correlation Poincare formula, cube-form spectral dictionary, Ising-ring constants, and transport obstructions. |
 | [LEAN_COUNTEREXAMPLE_CERTIFICATES.md](LEAN_COUNTEREXAMPLE_CERTIFICATES.md) | Kernel-checked pure-core Lean rational certificates for H2 interpolation, Gaussian, strict-gap, BL/X_avg, coarse-series, and separation obstructions. |
+| [SDPIGRAM_LEAN_UPGRADES.md](SDPIGRAM_LEAN_UPGRADES.md) | Lean 4 upgrades extending the SDPI Gram reduction: sharpened cross/leakage identities, exact scalar Gram threshold, conditional H2 constants, and rational certificates. |
 
 ## Existence, renormalization group, and series
 
