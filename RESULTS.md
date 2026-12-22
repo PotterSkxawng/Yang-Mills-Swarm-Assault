@@ -19,6 +19,11 @@ See the reports in `research/` for statements, hypotheses, and proofs.
   `X(s) = log(1 + Σ_j e^{-s E_j})`. The threshold `X ≤ 1/8192` is equivalent to a uniform
   gap-density-trace condition. Finite-N reconstruction and the conditional continuum
   Hamiltonian are proved; convergence of the actual Wilson principal-box spectrum is open.
+  On cubic boxes, cubic isospectrality collapses the eight centre sectors to three orbits, one
+  axial twist controls all flux (`r_(1,0,0) = 1` iff the flux trace vanishes), and sharp
+  unconditional cubic trace/twist inequalities hold. Constrained extremals show that
+  positivity, cubic symmetry, and two-time positivity alone do not narrow the final twist
+  window; dynamical input remains necessary.
 
 ## Block-averaging and operator inequalities
 
@@ -94,6 +99,7 @@ of the Yang-Mills mass gap.
 - **Side-independent residual bounds and p=0 volume bypass** Proved exact RG orbit identities, isolated the p=0 residual condition, and gave Gaussian and coexistence obstructions.
 - **Complex critical values at the Borel a=2 singularity** Proved that finite critical values of the complexified Wilson action are finite and discrete, and classified real saddle channels at Borel a=2 on legal tori.
 - **Higher-spin and multi-plaquette contributions to the Borel t=2 branch** Proved that integer-spin ratios retain a higher-order t=2 branch and that the leading log persists in every enumerated higher-spin and higher-area term through area 14.
+- **Cubic-constrained principal trace and twist inequalities** Proved sharp cubic-symmetric trace and twist inequalities for finite-N principal-box Wilson data and a constrained extremal no-go.
 
 ## See also
 
