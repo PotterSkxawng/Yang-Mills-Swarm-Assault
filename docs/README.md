@@ -15,6 +15,7 @@ and the underlying working reports without losing context.
 | [Evidence policy](EVIDENCE_POLICY.md) | What do the labels mean and when does a correction take precedence? |
 | [Formalization guide](FORMALIZATION.md) | What is formalized in Lean, what is assumed, and how is it checked? |
 | [Glossary](GLOSSARY.md) | What do the main terms and symbols mean? |
+| [Acknowledgments](ACKNOWLEDGMENTS.md) | Which external projects and works are credited, and what is not claimed? |
 
 ## Core records
 

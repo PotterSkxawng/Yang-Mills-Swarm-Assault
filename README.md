@@ -105,7 +105,7 @@ in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md), and the reading routes are in
 | [Lean workspace](lean/README.md) | Lean 4 source files for deterministic cores and interfaces | 92 files across 28 module groups |
 | [Errata](ERRATA.md) | Corrected constants, withdrawn claims, and precedence rules | Living record |
 | [Consolidated review](reviews/CONSOLIDATED_REVIEW.md) | Scope verdicts on accepted reductions, testbeds, and open inputs | Living record |
-| [Documentation graph](scripts/check_docs.py) | Markdown files with offline-verified relative links and anchors | 88 documents, 1,300+ links |
+| [Documentation graph](scripts/check_docs.py) | Markdown files with offline-verified relative links and anchors | 89 documents, 1,300+ links |
 
 ## Start here
 
@@ -163,6 +163,7 @@ The longer route guide is [`docs/READING_PATHS.md`](docs/READING_PATHS.md). The 
 - [Evidence policy](docs/EVIDENCE_POLICY.md): labels, hypotheses, and precedence rules.
 - [Formalization guide](docs/FORMALIZATION.md): Lean scope, axioms, and module map.
 - [Glossary](docs/GLOSSARY.md): mathematical terms and notation.
+- [Acknowledgments](docs/ACKNOWLEDGMENTS.md): external projects and works credited for context and attribution.
 - [Research index](research/INDEX.md): curated reports by theme.
 - [Results](RESULTS.md): verified reductions, obstructions, and exact constants.
 - [Open problems](OPEN_PROBLEMS.md): the minimal statements that still block a solution.

@@ -1,0 +1,23 @@
+# Acknowledgments
+
+This archive credits the following external projects and works as background and attribution.
+They are cited for context and for the provenance of external claims; their inclusion does
+not imply endorsement of the statements made here.
+
+- **Shoal Yang-Mills mass-gap project.** <https://shoal.club/shoal/yang-mills-mass-gap>.
+  Public issue threads #8 ("V-2 rerun") and #11 ("V-5 Alpöge-Sussman rebuild") informed the
+  external-claim audit and reconstruction notes.
+- **October 2026 4D Yang-Mills Lean package.** Archived in the `yang-mills-group/YM`
+  repository at commit `319ecd5274241200b27bb5b143a59133fd670ea6`. Cited as an external
+  formalization artifact; no files from it are included in this archive.
+- **Alpöge-Sussman SU(2) development.** <https://github.com/ethanwsussman/Yang--Mills-LLM-experiment>.
+  Cited for reference only. The repository has no license, so no files from it are copied
+  or redistributed here.
+
+## Scope
+
+These external works are independent of this archive and are credited as sources and related
+efforts. None of them proves the Yang-Mills existence and mass gap problem, and none closes
+any target, estimate, or obstruction recorded in this archive. The Clay problem remains open;
+see [Status](../STATUS.md), [Results](../RESULTS.md), [Errata](../ERRATA.md), and
+[Open problems](../OPEN_PROBLEMS.md) for the claims this archive actually makes.
