@@ -67,6 +67,7 @@ the historical working archive and are listed here for provenance only.
 | [H2_CROSS_CERTIFICATES.md](H2_CROSS_CERTIFICATES.md) | Exact rational certificates for obstruction families, fractional-Stein bracket values, a repaired 4x4 strict-gap certificate, and finite-n constants for delta^2 = O(m/n). |
 | [WEIGHTED_COHERENCE_REDTEAM.md](WEIGHTED_COHERENCE_REDTEAM.md) | Audit of weighted coherence targets for direct M2, exact Gaussian and Wilson checks, and a sharp n'^3 sufficient condition. |
 | [DRESSED_WEIGHTED_COHERENCE.md](DRESSED_WEIGHTED_COHERENCE.md) | Weighted coherence criterion replacing raw R_coh, capacity bound, exact Gaussian and 2D tests, and a reflection-positive counterexample. |
+| [GAUSSIAN_INTERVALS_REFEREE.md](GAUSSIAN_INTERVALS_REFEREE.md) | Independent certification of Gaussian first-chaos interval brackets, new small-volume rational brackets, and a Monte Carlo feasibility audit. |
 
 ## Existence, renormalization group, and series
 

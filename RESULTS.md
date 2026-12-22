@@ -126,6 +126,7 @@ of the Yang-Mills mass gap.
 - **Dual face-spin red-team: exact spin-network weights and 2D testbed refutation** Refuted the scalar product edge-multiplicity formula and the claimed uniform 2D torus testbed for the dual face-spin route, while certifying surviving character identities and block-RG covariance.
 - **UV-wing witness search: shift-origin averaging and class obstruction** Proved shift-origin averaging bounds for coordinate winding-loop observables and reconciled the UV-wing witness ledger; no polynomial covariance witness for actual Wilson is proved and the targets remain open.
 - **Exact strong-coupling constants and hybrid (G2-rest) certificates** Re-certified the strong-coupling frontier constants with exact brackets, refined the cube-surface ceiling, and proved a conditional hybrid (G2-rest) window reaching beta_W = 0.539.
+- **Certified Gaussian intervals and finite-box referee audit** Independently certified the rational Gaussian first-chaos intervals and added 22 small-volume brackets; audited Monte Carlo feasibility inequalities and toy diagonalization tables.
 
 ## See also
 
