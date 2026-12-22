@@ -116,6 +116,7 @@ of the Yang-Mills mass gap.
 - **Exact one-loop holonomy potential and the toron oscillation budget** Computed the exact one-loop holonomy potential on principal boxes and showed one-loop, instanton, thin-vortex, and gapped-model contributions stay below the toron oscillation threshold.
 - **Failure of finite-layer locality and boundary-layer obstructions** Gave an exact counterexample to finite-layer locality for finite-range Gibbs measures and sharp obstructions to volume-uniform (SLAB_0), (BC_K), and (BL).
 - **Referee verdict: nonperturbative holonomy and toron potential at beta_eff = O(1)** Independent replication confirms the one-loop toron oscillation 2.066494151, the threshold window 9.837231 to 12.091537 at beta_eff = 1, and the conditional sector-budget obstruction; the actual Wilson potential remains open.
+- **Extremal and positivity boundaries for coarse-action membership at the crossover** Ruled out single-Wilson and two-coupling single-plaquette closures through t^12, computed finite-N positivity thresholds, and isolated the open terminal-landing requirement.
 
 ## See also
 
