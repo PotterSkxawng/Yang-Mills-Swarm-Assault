@@ -77,6 +77,7 @@ the historical working archive and are listed here for provenance only.
 | [CORRECTIONS_MASTER.md](CORRECTIONS_MASTER.md) | Consolidated errata and checkpoint patch list |
 | [GRAPH_ENUM.md](GRAPH_ENUM.md) | Exact SU(2) spin-network supports and twisted beta^14 series with threshold diagnostics. |
 | [P0_BYPASS.md](P0_BYPASS.md) | Exact RG orbit identities, p=0 and p=3 residual conditions, and Gaussian/coexistence obstructions. |
+| [BOREL_SADDLES.md](BOREL_SADDLES.md) | Finite complex critical values of the Wilson action, exact saddle classifications, and implications for uniform Borel remainders. |
 
 ## See also
 

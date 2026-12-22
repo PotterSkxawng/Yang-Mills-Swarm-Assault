@@ -49,7 +49,12 @@ See the reports in `research/` for statements, hypotheses, and proofs.
 - Reference-Haar entropy and χ² certificates pay cube volume `e^{Θ(m⁴)}`; non-density-ratio
   methods are required.
 - Finite-support local graph coefficients carry a Borel singularity at `t = 2`, below the
-  required `c_* = 3π²/11`. Whether the full all-area, all-spin forms cancel it is open.
+  required `c_* = 3π²/11`. The leading log persists for every enumerated higher-spin and
+  higher-area term through area 14 and cost 16, and integer-spin terms leave a
+  `(t-2)log(1-t/2)` branch even when the leading log cancels. Finite critical values of the
+  full complexified Wilson action form a finite set; on legal `L^4`, `L >= 8` tori, known
+  real saddle families miss action 2, but no general legal-torus exclusion or construction is
+  proved. Whether the full all-area, all-spin forms cancel the branch is open.
 - On principal boxes, free gluons and the constant-holonomy rotor obstruct the perturbative
   trace bound; lifting the rotor requires potential oscillation of order 9.8 to 12.1, while
   the leading zero-point oscillation is 2.886.
@@ -87,6 +92,7 @@ of the Yang-Mills mass gap.
 - **Exact closed-support enumeration through area 14** Extended exact closed-support enumeration through area 14 and the twisted beta^14 series.
 - **Loop-soup representation of first-chaos leakage** Derived an exact Gaussian loop-soup representation of first-chaos leakage and a torus-growth obstruction for absolute boundary-layer bounds.
 - **Side-independent residual bounds and p=0 volume bypass** Proved exact RG orbit identities, isolated the p=0 residual condition, and gave Gaussian and coexistence obstructions.
+- **Complex critical values at the Borel a=2 singularity** Proved that finite critical values of the complexified Wilson action are finite and discrete, and classified real saddle channels at Borel a=2 on legal tori.
 
 ## See also
 
