@@ -125,6 +125,7 @@ of the Yang-Mills mass gap.
 - **State-dependent weights for (I1') and the (I2) channel margin** Characterized state-dependent weights for (I1') and showed no uniformly positive or tower-normalized admissible weight exists; the exact d_C <= 5 subtraction is load-bearing for the conditional (I2) channel margin.
 - **Dual face-spin red-team: exact spin-network weights and 2D testbed refutation** Refuted the scalar product edge-multiplicity formula and the claimed uniform 2D torus testbed for the dual face-spin route, while certifying surviving character identities and block-RG covariance.
 - **UV-wing witness search: shift-origin averaging and class obstruction** Proved shift-origin averaging bounds for coordinate winding-loop observables and reconciled the UV-wing witness ledger; no polynomial covariance witness for actual Wilson is proved and the targets remain open.
+- **Exact strong-coupling constants and hybrid (G2-rest) certificates** Re-certified the strong-coupling frontier constants with exact brackets, refined the cube-surface ceiling, and proved a conditional hybrid (G2-rest) window reaching beta_W = 0.539.
 
 ## See also
 

@@ -24,9 +24,10 @@ remains unproved.
   chains are compiled. Literal L10, uniform two-loop remainder control, two-loop coefficient
   history/attractor bounds, volume-uniform finite-size bounds, UV transfer, reconstruction
   steps, and `(I1)/(I2)` remain open.
-- **Strong coupling.** Conditional star/flow bounds reach `β_W ≤ 0.3637`; full finite-volume
-  confinement certificates stop below `β_W = 0.001837`. The crossover is near `2.2`, so local
-  strong-coupling methods cannot bridge it.
+- **Strong coupling.** Conditional star/flow bounds reach `β_W ≤ 0.3637`, and a refined
+  conditional hybrid `(G2-rest)` certificate reaches `β_W = 0.539` with exact interval
+  brackets; full finite-volume confinement certificates stop below `β_W = 0.001837`. The
+  crossover is near `2.2`, so local strong-coupling methods cannot bridge it.
 
 ## Verified results shaping the map
 
