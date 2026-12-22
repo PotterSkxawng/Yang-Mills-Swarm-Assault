@@ -75,6 +75,7 @@ the historical working archive and are listed here for provenance only.
 | [LOWDIM_SCALING.md](LOWDIM_SCALING.md) | Exact 2D/3D/4D boundary combinatorics, Z2 coherence coefficients, and finite-torus scaling testbeds for (BL), (X_avg), and (H2). |
 | [HIGHER_CHAOS_TRUNCATION.md](HIGHER_CHAOS_TRUNCATION.md) | Exact replication of finite-chaos anchors, an m=4 chaos scan, product-Haar baseline, and SU(2) character-tail checks for first-chaos truncation. |
 | [BRIDGES_SEPARATORS.md](BRIDGES_SEPARATORS.md) | Compact-group forward separator, finite-abelian reverse separator, and a sharp repair of the FT-W bridge budget. |
+| [SEAM_GRAM_BOUND.md](SEAM_GRAM_BOUND.md) | Weighted cut-overlap Gram bound, exact coordinate-supported n'^3 estimate, and an asymmetric-fibre reflection-positive Gaussian seam family with n'^4 growth. |
 
 ## Existence, renormalization group, and series
 
