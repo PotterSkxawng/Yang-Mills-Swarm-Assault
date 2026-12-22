@@ -74,6 +74,7 @@ the historical working archive and are listed here for provenance only.
 | [SC_SERIES_ROUND3.md](SC_SERIES_ROUND3.md) | Strong-coupling character series prefactor and remaining scalar input |
 | [4D_SERIES_HIGHER.md](4D_SERIES_HIGHER.md) | 4D block-map graph coefficients through area 14 and Borel singularity checks |
 | [CORRECTIONS_MASTER.md](CORRECTIONS_MASTER.md) | Consolidated errata and checkpoint patch list |
+| [GRAPH_ENUM.md](GRAPH_ENUM.md) | Exact SU(2) spin-network supports and twisted beta^14 series with threshold diagnostics. |
 
 ## See also
 
