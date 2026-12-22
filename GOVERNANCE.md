@@ -28,8 +28,8 @@ correction, and withdrawal traceable to a commit.
 - A later audit supersedes an earlier audit on the same statement.
 - Numerical and finite-lattice computations are evidence only; they never upgrade a
   conditional or toy result to an unconditional continuum theorem.
-- The repository does not claim to solve the Clay problem unless a complete, refereed,
-  human-verifiable proof exists. No such proof is present.
+- Resolution claims require a complete, refereed, human-verifiable proof under the
+  [Evidence policy](docs/EVIDENCE_POLICY.md).
 
 ## Read-only policy
 

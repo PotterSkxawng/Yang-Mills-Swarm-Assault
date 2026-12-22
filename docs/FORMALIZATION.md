@@ -2,7 +2,7 @@
 
 The `lean/` directory contains Lean 4 source files for deterministic cores, interfaces, and
 counterexamples connected to the reports. This guide explains scope, checking, axioms, and
-the module map. It does not claim that the archive solves the Clay problem.
+the module map.
 
 ## Scope
 
@@ -12,9 +12,9 @@ comparison reduction, tuning and spectral bridges, sharp counterexamples, and co
 block inequalities. Analytic hypotheses that are not proved in Lean appear as explicit
 hypotheses or interface fields.
 
-A Lean-checked deterministic core is not a continuum proof. A conditional theorem in Lean
-is conditional on its stated hypotheses. No Lean file in this archive should be read as a
-proof of the Yang-Mills mass gap.
+A Lean-checked deterministic core covers the stated theorem or interface, and a conditional
+theorem in Lean depends on its explicit hypotheses. The analytic inputs that remain open are
+listed in [Open problems](../OPEN_PROBLEMS.md).
 
 ## Axiom policy
 

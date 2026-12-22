@@ -2,7 +2,7 @@
 
 This repository is a read-only research showcase for work on the Yang-Mills existence and
 mass gap problem. It records reductions, conditional theorems, counterexamples, no-go
-results, audits, corrections, and Lean 4 formalizations. No solution is claimed.
+results, audits, corrections, and Lean 4 formalizations.
 
 For the mathematical decomposition, see [Attack map](ATTACK_MAP.md). For labels and
 precedence, see [Evidence policy](EVIDENCE_POLICY.md). For a role-based route through the

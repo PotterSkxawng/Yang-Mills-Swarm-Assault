@@ -9,15 +9,17 @@
 A read-only research showcase for a structured attack on the Clay Millennium Problem:
 **Yang-Mills Existence and Mass Gap** in four-dimensional pure Yang-Mills theory.
 
-The repository records exact reductions, conditional theorems, counterexamples, no-go
-results, finite-lattice computations, errata, and Lean 4 formalizations. It exists so a
-reader can see what is proved, what is conditional, what is false, and which finite list
-of estimates is still missing.
+The goal of this repository is to solve the whole Clay problem: establish existence of a
+non-trivial four-dimensional quantum Yang-Mills theory for every compact simple gauge group
+and prove a positive mass gap. The repository records the attack through exact reductions,
+conditional theorems, counterexamples, no-go results, finite-lattice computations, errata,
+and Lean 4 formalizations. It exists so a reader can see what is proved, what is
+conditional, what is false, and which finite list of estimates is still missing.
 
 > [!IMPORTANT]
-> **Status: OPEN. No proof of the Yang-Mills mass gap is claimed.**
-> The Clay Mathematics Institute lists the problem as unsolved. Every result here is a
-> partial result, a conditional theorem, an obstruction, or a formalized deterministic core.
+> **Status: OPEN.** The Yang-Mills existence and mass gap problem is unsolved. This archive
+> records partial progress: reductions, conditional theorems, obstructions, audits, and
+> formalized deterministic cores.
 
 ## Why this repository exists
 
@@ -179,7 +181,6 @@ explicitly. The `.lake/` build cache is excluded from version control.
 
 ## Scope and guardrails
 
-- This repository does not claim to solve the Clay problem.
 - It is a read-only showcase. External pull requests and issues are not part of the workflow;
   see [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`GOVERNANCE.md`](GOVERNANCE.md).
 - Every mathematical claim carries an evidence label from

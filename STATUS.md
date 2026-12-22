@@ -4,7 +4,7 @@ Snapshot: 2026-12-22.
 
 ## Bottom line
 
-**The Clay problem is open. No solution is claimed.**
+**The Clay problem is open.**
 
 The actual 4D SU(2), SU(N), and general compact-simple-group Wilson weak-coupling estimate
 remains unproved.

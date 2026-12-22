@@ -11,7 +11,7 @@ Version history for the public showcase documentation and repository structure.
 - Added `.github/CODEOWNERS` and an offline documentation link-check workflow.
 - Added `scripts/check_docs.py` for relative links, anchors, and required policy files.
 - Expanded README with badges, attack diagram, archive scale, and interlinked navigation.
-- No mathematical claims or report contents were upgraded. The Clay problem remains open.
+- Documentation and repository-structure release. Mathematical reports are unchanged.
 
 ## 1.0.0 - 2026-12-22
 
