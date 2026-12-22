@@ -92,6 +92,7 @@ the historical working archive and are listed here for provenance only.
 | [ZERO_FREE_BOUNDARIES.md](ZERO_FREE_BOUNDARIES.md) | Sharp zero-free strip and disc for finite tori, sharp Herglotz source-covariance constants, a beta-dependent zero-free transfer toy, and exact block-map Jacobian identities. |
 | [I1_I2_WEIGHTS.md](I1_I2_WEIGHTS.md) | Finite-state weight characterization for weighted conditional expectations in (I1'), no-go for uniform positive or tower-normalized weights, and the exact d_C <= 5 subtraction margin. |
 | [FACE_SPIN_REDTEAM.md](FACE_SPIN_REDTEAM.md) | Red-team audit of the constructive dual face-spin route: exact spin-network weights, refutation of the 2D testbed, and certified surviving claims. |
+| [UVWING_SYNTHESIS.md](UVWING_SYNTHESIS.md) | Reconciled UV-wing covariance witness search, shift-origin averaging lemma for straight winding loops, and the exact remaining open targets. |
 
 ## See also
 
