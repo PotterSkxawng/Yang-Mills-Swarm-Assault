@@ -131,6 +131,7 @@ of the Yang-Mills mass gap.
 - **Boundary-layer locality, coherence, and weighted layer energy counterexamples** Proved exact counterexamples to finite-layer locality, L-uniform coherence, and weighted layer energy, including an actual-Wilson (BC_K) obstruction for beta_W <= 1/300.
 - **Cross-parameter interpolation constants for gauge-invariant alias blocks on small tori** Computed finite-torus linearized SU(2) alias-block interpolation constants and measured delta decay exponents p ~ 0.95-1.68.
 - **Low-dimensional gauge scaling for (BL), (X_avg), and (H2) with codimension-two coherence** Showed codimension-two corner patches are the unique target-multiplicity mechanism across dimensions and matched the 7/5 base-link coherence coefficient with abelian Z2.
+- **Full non-adiabatic constant-mode quantum mechanics at the principal box** Derived the exact non-adiabatic constant-mode Hamiltonian on the principal box, corrected its harmonic normal-mode analysis, and proved a variational obstruction in the constant-mode model.
 
 ## See also
 

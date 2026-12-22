@@ -24,6 +24,13 @@ an entry here, this file and the later audit take precedence.
   `beta_eff = 1` (`TORON_REFEREE.md`). One-loop, instanton, thin-vortex, and gapped-model
   contributions leave at least `7.7707` (zero-flux) or `10.0250` (all-sector) to a
   nonperturbative holonomy potential.
+- **Constant-mode harmonic holonomy domain.** The `2 sqrt(3) pi = 10.882796` harmonic
+  oscillation and `0.462289` / `1.849156` crossings printed in `TORON_QUANTUM.md` use the
+  doubled region `|alpha| <= sqrt(3) pi`. On the period-`pi` adjoint/Weyl cell the local
+  harmonic `n = 0` value is `sqrt(3) pi = 5.441398` (crossings `0.053345`, `0.213381`), and
+  the full one-loop continuum holonomy oscillation is `2.066494` (`TORON_POTENTIAL.md`,
+  `TORON_REFEREE.md`, `TWISTED_SPECTRA_REFEREE.md`). The variational failure of the
+  non-adiabatic constant-mode model at `beta >= 0.21` is unaffected.
 - **Equality/iteration gaps.** Several early notes claimed exact fixed physical sides while using
   floors `floor(N t1)`. The corrected reports use explicit fixed admissible sides and state the
   rounding errors.
