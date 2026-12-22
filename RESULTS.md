@@ -151,6 +151,7 @@ of the Yang-Mills mass gap.
 - **Gauge-invariant compression, physical kernels, torons, and scale thresholds** Extended gauge-invariant compression across all parameters and tower levels, computed exact L-dependent physical kernel dimensions and low-K covariance scaling, and confirmed twisted toron covariance remains of order L^2.
 - **Hidden-holonomy pinning: conditional-independence bound and thresholds** Proved a conditional-independence pinning bound C_A^min <= n'/M for all M, n', J, gave the exact hidden-only n'=2 formula and tower threshold, and mapped path-coupled threshold conditions.
 - **Sharpness and extremal testbeds for the toron oscillation threshold** Built explicit Weyl-even potentials showing that the 9.84-12.09 oscillation window is necessary but not sharp: explicit single-harmonic and optimised 15-mode potentials pass the trace bound only at oscillation 359.5 and 33.71, with a numerical upper bound near 21.5.
+- **KS_4D A=4 completion on 1^3 and reversal of the flux-order truncation signal** Completed the A=4 1^3 Kogut-Susskind truncation across all eight flux sectors, showed the A=3 flux-order sign flip is a truncation artifact, and added exact twist-trace identities and 1x1x3 winding geometry.
 
 ## See also
 

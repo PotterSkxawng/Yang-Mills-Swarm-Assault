@@ -77,6 +77,12 @@ an entry here, this file and the later audit take precedence.
   coefficients are `lambda_1 = 1/8 t^4 + 1/8 t^8 + 21/32 t^10 + 2093/13824 t^12` and
   `lambda_2 = -19/3456 t^8 + 1/1296 t^10 - 2399/155520 t^12`; the predicted `E[chi_3]`
   and ratio `-30` kill survive (`COARSE_ACTION_REFEREE.md`).
+- **KS_4D A=3 flux-order signal retracted.** The A=3 nonzero-flux lowering and
+  plateau reported in `KS_4D.md` is a truncation artifact. Completing the A=4 (`j <= 2`)
+  sector on the `1^3` slice keeps the zero-flux sector as ground state for `t <= 10` with
+  positive `w1` splitting (the `w1` A=4 value differs from the A=3 plateau and neutral
+  gaps shift by up to 44%); exact `A=1` linear spectra, twist-trace identities, and the
+  `1x1x3` winding geometry are recorded in `KS4D_A4_COMPLETION.md`.
 - **Borel `t = 2` scope.** The planar `t_j = 2 / 4^j` ladder belongs to the planar matching map,
   not actual 4D local block-map coefficients. Actual finite-support coefficients have nearest
   singularity `t = 2`; termwise Borel disks cannot reach `c_r > c_* = 3π² / 11`. Full
