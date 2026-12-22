@@ -27,6 +27,7 @@ the historical working archive and are listed here for provenance only.
 | [THEOREM_A_REFEREE.md](THEOREM_A_REFEREE.md) | Hostile referee re-derivation of Theorem A after independent audit |
 | [THEOREM_A_VERIFIED.md](THEOREM_A_VERIFIED.md) | Independent audit of the diagonal finite-torus covariance-to-gap theorem |
 | [THEOREM_A_TO_SMITH.md](THEOREM_A_TO_SMITH.md) | Applying the repaired covariance-to-gap results to the Smith and One Cube chains |
+| [KS_4D.md](KS_4D.md) | Truncated 4D SU(2) Kogut-Susskind transfer spectra on tiny spatial volumes. |
 
 ## Block averaging, operator inequalities, and obstructions
 
