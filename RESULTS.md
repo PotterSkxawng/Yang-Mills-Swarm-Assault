@@ -387,6 +387,7 @@ of the Yang-Mills mass gap.
 - **Gauge-quotient transfer budget and exact testbeds (Opening 26)** PROVED: full-space C_A^min=max(C_A^min_gi,1/lambda_min^perp); at beta=0 lambda_min^perp=1 and gi C_A=n'/(n'+2), so full=1 (exact factor 1+2/n'); exact 1D/2D/3D checks and 3D Z2 't Hooft flux-sector polynomials; actual Wilson OPEN.
 - **red-team: gauge compression, physical torons, and positive-beta full-space H2 separation** Positivity-beta 2D Z2 Wilson counterexample separates full-space from gauge-invariant H2 (invariant C_A^min=1 vs full >=1/E'(beta)->2); inherited 4D beta_W=0 and X_avg/corner errata confirmed; toron quotient and testbed limits clarified; actual 4D Wilson remains OPEN.
 - **Referee/Replication: Gauge Compression, Physical Torons, Exact Low-K Constants and Errata** Exact low-K axial covariance closed form (massless c0=31/96; massive limits 98/195, 152/1155); mixture eps_X counterexample retracted; flat-law toy corrected; ramps independently replicated.
+- **Opening 26 scouting: exact gauge compression, toron/flux sectors, and finite testbeds** Exact finite-beta strict full-space vs gauge-invariant H2 separation on a 2D Z2 toy; 3D flux first-splitting and toron-sector exact checks; all 4D SU(2) Wilson targets remain OPEN.
 
 ## See also
 
