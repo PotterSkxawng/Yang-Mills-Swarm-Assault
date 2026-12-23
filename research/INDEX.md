@@ -607,6 +607,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_C12_REPRO_AUDIT.md](W38_C12_REPRO_AUDIT.md) | Pure-stdlib certified rerun (71 PASS/0 FAIL) and artifact audit: exact blocks, sharp closure, exact-product optimizer, thresholds, SU(2) design integral 1/4, errata. |
 | [SDPI_SHARP_CLOSURE_COR102.md](SDPI_SHARP_CLOSURE_COR102.md) | Reconciles /16 vs /4 closure thresholds; proves exact finite-n sharp optimizer and attainment family; certified rational varpi/gap bounds; full conditional Cor. 102 propagation with open Wilson inputs |
 | [C13_XAVG_PINNING.md](C13_XAVG_PINNING.md) | All-dimensional product-measure (SC) theorem with sharp C_sec^(1), hidden-island saturation C_sec=n', and row-holonomy ladder pinning/Dobrushin separation with exact linear-hidden certificate. |
+| [AR1_LOCAL_LD_OBSTRUCTION.md](AR1_LOCAL_LD_OBSTRUCTION.md) | Local finite-range Gaussian with exact product coarse law satisfies (SC) sharply yet forces rho>=a^2 in (LD), so B_dir>=c/(1-a^2)^2 diverges; exact rational certificate |
 
 ## Existence, renormalization group, and series
 
