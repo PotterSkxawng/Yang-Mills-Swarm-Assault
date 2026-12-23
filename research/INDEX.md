@@ -158,6 +158,7 @@ the historical working archive and are listed here for provenance only.
 | [R7_VNZ_RITZ.md](R7_VNZ_RITZ.md) | Resolves V_nz chart oscillation vs K=4/K=7 allowances; exact Wishart-MGF Ritz K=11/16/20; constant-mode failure for all beta>=0.21 |
 | [R7_SCOUT_SYNTHESIS.md](R7_SCOUT_SYNTHESIS.md) | Scout synthesis and independent verification of the R7 toron near-threshold decision, reconciling ..011 and W36 adjudications. |
 | [HOLONOMY_EXTREMA_ANISOTROPIC.md](HOLONOMY_EXTREMA_ANISOTROPIC.md) | B2 independent checks: one-loop holonomy extrema/asymptotics, anisotropic shape roots incl. thick tori, constant-mode shape law, sector thresholds/ordering, joint flux-vacuum budgets, Weyl-cell adjudication. |
+| [FIXEDBOX_TRACE_PURITY_BRIDGE.md](FIXEDBOX_TRACE_PURITY_BRIDGE.md) | Fixed-box trace at crossover: exact trace-purity-defect bridge, consumer threshold budgets, tail decision lemma, and exact rational 2+1D/4D Z2 certificates |
 
 ## Existence, renormalization group, and series
 

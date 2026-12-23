@@ -240,6 +240,7 @@ of the Yang-Mills mass gap.
 - **Opening 2 red-team: anisotropic holonomy extrema, thin-torus constant, and sector-budget corrections** R1 red-team Opening 2: all core reduced-model results verified; three substantive peer errata identified; actual Wilson OPEN.
 - **Exact 3D SU(2) fixed-box trace certificates, 4D tail audit, and truncation ceiling** New exact rational-interval 3D SU(2) single-plaquette trace certificates with tail bounds, an independent 4D (1,1,1) tail audit, and finite-box truncation ceiling; the 4D crossover trace remains open.
 - **Fixed-box trace at crossover: independent exact Z2, purity, and 4D tail certificates** Independent exact Z2 purity calculation shows failure of the small-box thresholds, and corrected 4D (1,1,1) full-operator trace brackets remain more than 319 times above the threshold.
+- **Fixed-box trace bridge: purity-defect dictionary and exact Z2 certificates** PROVED trace-purity sandwich and Smith/Grover/rStation/George/da Silva threshold conversions (exact slacks; actual 4D Wilson OPEN); 70/70 checks pass; exact rational 2+1D Z2 crossings and 4D Z2 purity.
 
 ## See also
 
