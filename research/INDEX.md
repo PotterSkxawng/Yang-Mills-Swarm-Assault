@@ -291,6 +291,7 @@ the historical working archive and are listed here for provenance only.
 | [R2_Referee_Replication_Lindeberg_cumulant_boundary_budget_Opening_24.md](R2_Referee_Replication_Lindeberg_cumulant_boundary_budget_Opening_24.md) | Independent replication of exact product-toy Lindeberg calculation, counterexamples to unqualified CA-min formula, SU(2) 5/48 and tuning-table checks, errata and OPEN items; rStation #10 comparator. |
 | [LINDEBERG_PRODUCT_TOY_W37.md](LINDEBERG_PRODUCT_TOY_W37.md) | Exact product-block Lindeberg diagonalisation, 1D phase diagram and 4D single-site optimality; corrects ratio formula; OPEN actual Wilson |
 | [Opening_25_orientation_corrected_spin_network_amplitudes_6j_link_tenso.md](Opening_25_orientation_corrected_spin_network_amplitudes_6j_link_tenso.md) | : retracts S_8 erratum (legacy orientation bug), confirms 1/648 and all-spin seam positivity, resolves 6j -1/3 vs -1/2 and Ubar link-tensor conventions, audits global sign status |
+| [OPENING25_SPIN_CHANNEL_INDEPENDENT.md](OPENING25_SPIN_CHANNEL_INDEPENDENT.md) | Opening 25 B2: all-sign spin-channel seam identity, exact 6j convention split, independent S3-moment + variable-elimination evaluator, weight<=10 census and abstract F=2 negatives |
 
 ## Existence, renormalization group, and series
 
