@@ -284,6 +284,7 @@ the historical working archive and are listed here for provenance only.
 | [OPENING23_H2_BL_SCOUT.md](OPENING23_H2_BL_SCOUT.md) | Scout consolidation of H2 without uniform BL: exact no-bypass, 1D Ising all-L BL divergence, boundary-rank counterexample, Gaussian X_avg checks, exact rational 2D Z2 tube certificates (Lx=4,6) |
 | [LINDEBERG_BOUNDARY_PRODUCT_THEOREM.md](LINDEBERG_BOUNDARY_PRODUCT_THEOREM.md) | Complete-coarse product-site all-f diagonalization: 1D/4D boundary localization constants, product-support G0/BC bounds, exact density-ratio separation vs kappa^3, external rStation comparison |
 | [LINDEBERG_CUMULANT_BOUNDARY_BUDGET.md](LINDEBERG_CUMULANT_BOUNDARY_BUDGET.md) | Independent exact checks on Lindeberg/cumulant boundary budgets: SU(2) single-plaquette series to t^7, exact v7 product-toy full-operator mixing, rectangle counterexample to kappa^3 transfer, boundary-budget arithmetic |
+| [LINDEBERG_BC_G0.md](LINDEBERG_BC_G0.md) | Exact product-measure diagonalization, 4D toy ratios vs global density-ratio cost, and an exact counterexample to the 4D product-Gaussian G0 cube-counting lemma |
 
 ## Existence, renormalization group, and series
 
