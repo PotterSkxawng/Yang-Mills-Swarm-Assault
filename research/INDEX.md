@@ -372,6 +372,7 @@ the historical working archive and are listed here for provenance only.
 | [CONSUMER_CHAIN_LEAN_AUDIT.md](CONSUMER_CHAIN_LEAN_AUDIT.md) | Statement-fidelity and axiom audit of the public Lean consumer chain: full re-audit of all 279 pure-core theorems, W37 candidate pre-checks, public sanitizer/path corruption findings and fixes. |
 | [OPS_SAFETY_AUDIT.md](OPS_SAFETY_AUDIT.md) | Resource, repository integrity, outside-repository path, unlicensed-copy provenance, and untrusted-content safety audit with reproducible stdlib checker. |
 | [R1_COHERENCE_WEIGHTED_GRAM_SYNTHESIS.md](R1_COHERENCE_WEIGHTED_GRAM_SYNTHESIS.md) | Exact product-Gaussian coherence constant C=2 (repairs C=1 reports), weighted (W)-M2 fibre equivalence, seam/offset overlap corrections and boundary-layer theorem |
+| [Fibre_margin_alpha_D_exact_bounds_and_uniform_RP_counterexample.md](Fibre_margin_alpha_D_exact_bounds_and_uniform_RP_counterexample.md) | Exact fibre/Schur margin equivalence, product-Gaussian chaos m<=4 spectra, extended 2D Z2 table, and a positive RP Gaussian family with bounded weighted coherence but alpha_D~n'^2 and kappa->1/5 |
 
 ## Existence, renormalization group, and series
 
