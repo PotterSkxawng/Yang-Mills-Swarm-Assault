@@ -319,6 +319,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_WING_B2_RESAMPLING_BARRIERS.md](UV_WING_B2_RESAMPLING_BARRIERS.md) | Independent B2 attack on Opening 35: (GC*)/(CD-poly-W) remains OPEN for actual 4D SU(2) Wilson; product-measure sharp BP(n,1) theorem, linear-Gaussian barrier theorem, exact rational Bessel certificate; external findings integrated |
 | [UVWING_B3_BARRIERS_W37312.md](UVWING_B3_BARRIERS_W37312.md) | B3 adversarial barriers and bounded alternating-fibre toy repair for UV-wing (GC*)/(CD-poly-W); no actual-Wilson witness |
 | [UV_WING_BARRIERS.md](UV_WING_BARRIERS.md) | UV-wing (GC*)/(CD-poly-W): rank-one nonlinear Gaussian barrier, quantitative SPIN truncation, flat-connection BE obstruction, and external audit |
+| [UVWING_OPERATOR_BARRIERS.md](UVWING_OPERATOR_BARRIERS.md) | Opening 35 E2 bridge: operator criterion, product-measure barrier, Wick identity, toy soft mode. |
 
 ## Existence, renormalization group, and series
 
