@@ -519,6 +519,7 @@ of the Yang-Mills mass gap.
 - **Fibre margin alpha_D: exact bounds and uniform RP counterexample** alpha_D<=alpha<=alpha_D/(1-kappa) sharp; product Gaussian alpha_D<=1/(Lc-1); RP Gaussian at rho=6K/n'^2 has C_wc<=K, alpha_D~n'^2/(5K), kappa->1/5; actual Wilson uniform alpha_D remains OPEN.
 - **Cavalry Higher Chaos: exact rational PSD certificates and first-chaos failure tables** Independent exact rational certificates: product L=8 D=2 stabilization fails (beta 29/28<23/22<299/280; eps_D 1/32<1/24<1/16); massive L=8 first-chaos exact PSD intervals; first-chaos failures for SDPI defects and BL norm.
 - **Toron R7 cavalry: independent Ritz/V_nz checks and full-G threshold corrections** Independent exact checks: full-G K=7 B/delta=266.5504; K=28 a=27/25 certified B/delta>435.17 (allowance 6.07574); corrected canonical V_nz extension; K=84 numerical allowance 6.354.
+- **Cavalry Polymer R12: cube independence polynomial, Shearer refinements, and (G2-rest) ceiling** R12 exact local polymer/Shearer ceilings and hybrid (G2-rest) certificates up to beta_W=0.5402 (conditional) with exact ceiling at 0.5404; no crossover.
 
 ## See also
 
