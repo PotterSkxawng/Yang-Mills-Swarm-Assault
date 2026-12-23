@@ -436,6 +436,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_C02_FIXED_BOX_TRACE_CEILINGS.md](W38_C02_FIXED_BOX_TRACE_CEILINGS.md) | Sharp two-block compression theorem and sector trace-tail all-T certificates on the 4D SU(2) (1,1,1) slice at beta=1.5,2.0 |
 | [FIXEDBOX_SECTOR_TRACE_TAIL.md](FIXEDBOX_SECTOR_TRACE_TAIL.md) | X1 red-team: sector trace-tail lowers T_cert(2) 78 to 30 on exact 1^3 truncated toy; rho_N->3 correction; actual Wilson OPEN. |
 | [SHARP_TAIL_AND_Z2_REPLICATION.md](SHARP_TAIL_AND_Z2_REPLICATION.md) | Exact sharp norm-tail theorem delta_N -> delta_N/(4-r_N), certified improved N_min table, and independent exact 2+1D Z2 replication; actual 4D Wilson target remains OPEN. |
+| [FINITEBOX_CEILINGS.md](FINITEBOX_CEILINGS.md) | Exact 2D fixed-box divergence ceilings, 4D 1^3 truncation-tail floor/erratum, and nmax>=8 gap bottleneck |
 
 ## Existence, renormalization group, and series
 
