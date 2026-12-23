@@ -554,6 +554,7 @@ the historical working archive and are listed here for provenance only.
 | [C09_REDTEAM_BETA18_LEGAL_TORUS_AUDIT.md](C09_REDTEAM_BETA18_LEGAL_TORUS_AUDIT.md) | Independent exact certification of full beta^18, area-18 amplitudes, Borel t=2 cost<=18, legal-torus audit |
 | [BOREL_CLOSURE_LEGAL_TORUS_AUDIT.md](BOREL_CLOSURE_LEGAL_TORUS_AUDIT.md) | Exact beta16/Borel recomputation, counterexample to zero-free denominator rationale plus proved convolution closure, and legal-torus U(1) t=2 audits |
 | [W38_C09_F2_RERUN_SERIES_BOREL.md](W38_C09_F2_RERUN_SERIES_BOREL.md) | Pure-stdlib rerun package: 50/0 driver plus 7 prior-slot reruns; exact beta16, partial beta18, 20,413-support/amplitude audit, Borel cumulative -8372560/pi, action-2 lifts; dependency and missing-artifact flags. |
+| [COST18_COMPLETENESS_BETA18_BOREL_JET.md](COST18_COMPLETENESS_BETA18_BOREL_JET.md) | Exact proof of no cost-17/18 mixed-spin terms, full beta18 closure, area-18 negative-amplitude counterexample, extended cost-18 Borel jet; 56 PASS independent exact audit |
 
 ## Existence, renormalization group, and series
 
