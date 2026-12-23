@@ -198,6 +198,7 @@ of the Yang-Mills mass gap.
 - **W37 Red-Team Synthesis: Dead Routes, Repaired Constants, Next-Wave Lemmas** 79/79 pure-stdlib checks pass; all actual 4D SU(2) Wilson targets remain OPEN.
 - **Rigorous linear positivity law and adaptive additive truncation for SU(2) Wilson characters** Single-plaquette SU(2) character truncation: N_pos/N_tail asymptotic theorem proved, adaptive additive truncation Lemma T proved with schedule 24→33, tolerance threshold asymptotic vs strict, exact rational certificates β=10..200; actual 4D non-Wilson tail remains OPEN.
 - **Truncation R4: additive Lemma T, certified Npos thresholds, parity asymptotics** Proved sharp additive truncation bound eta_N=||E_q-E_qN||_(L2)*; geometric tail majorants; directed-rounding interval certificates N_pos(10)=22, N_pos(50)=112, N_pos(100)=224; 47/47 self-checks.
+- **Borel t=2 positive-axis criterion, 2D torus adjudication, and exact Opening-36 checks** Positive-axis t=2 singularities require real critical points at action 2 (complex saddles only affect off-axis disk/contour analyticity); corrected 2D SU(2) torus formula and stale -5008/pi -> -13968/pi flagged.
 
 ## See also
 

@@ -163,6 +163,7 @@ the historical working archive and are listed here for provenance only.
 | [EXISTENCE_LEAN_VERIFICATION_SCOUT.md](EXISTENCE_LEAN_VERIFICATION_SCOUT.md) | Opening 39 scout: existence-side Lean inventory, statement-fidelity gaps, Shoal-style verification protocol, top three attacks |
 | [OPENING31_SCOUT.md](OPENING31_SCOUT.md) | Final Opening 31 scout: exact weighted criterion K(w)<inf and q-general/tail-domination classification, curved-log just-over-one boundary, regularly varying one-log-loss accounting, repaired positive critical tower, coexistence saturation, UPT bridge audit and OPEN actual-Wilson inputs |
 | [I1_VARPI_SCOUT.md](I1_VARPI_SCOUT.md) | Scout synthesis for Opening 32: weight admissibility and atom-mass density floor, sequential martingales, exact d_C<=5 subtraction, channel power sigma, and exact (IB_eta) endpoint window; actual Wilson inputs remain OPEN. |
+| [BOREL_T2_POSITIVE_AXIS.md](BOREL_T2_POSITIVE_AXIS.md) | Opening 36: exact Borel hypergeometric/area arithmetic, positive-axis real-saddle theorem, 2D SU(2) torus formula adjudication, constrained spin-sum errata, legal-torus a=2 exclusions, quantifier repairs |
 
 ## See also
 
