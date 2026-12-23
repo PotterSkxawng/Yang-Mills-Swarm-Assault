@@ -569,6 +569,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_PRODUCT_GAUSSIAN_COHERENCE_REDTEAM.md](W38_PRODUCT_GAUSSIAN_COHERENCE_REDTEAM.md) | Cross-A Gram erratum, corrected transverse-pair table, exact pair/star theorems, and weighted/M2 transport red-team |
 | [W38_COHERENCE_M2_BRIDGE.md](W38_COHERENCE_M2_BRIDGE.md) | Exact cross-A Gram correction, sharp coherence-to-M2 transport, and block-averaging route consumer chain |
 | [W38_CROSS_A_SIGN_GRAM_AND_TRANSPORT.md](W38_CROSS_A_SIGN_GRAM_AND_TRANSPORT.md) | Exact cross-A Gram formula, refutation of A-seam orthogonality, certified product-Gaussian cluster ratios, and sharp weighted-coherence to M2 transport |
+| [COHERENCE_RATIONAL_CORE.md](COHERENCE_RATIONAL_CORE.md) | Lean 4 kernel-checked finite rational core (54 theorems), clean axiom audit, and 673 exact checks for sharp C=1 coherence, Wilson V2, dense RP common mode, and seams |
 
 ## Existence, renormalization group, and series
 
