@@ -266,6 +266,7 @@ of the Yang-Mills mass gap.
 - **Character truncation positivity radius: independent asymptotics and additive Lemma T** Independently derived the positivity-radius asymptotics and exact truncation thresholds, and formalized the additive Lemma T bound.
 - **Certified SU(2) character truncation thresholds and adaptive tails** Certified SU(2) character truncation thresholds and adaptive tail bounds for single-plaquette and class-function models.
 - **Adaptive certified SU(2) character truncation: sharp positivity radius and additive Lemma T** Sharpened the positivity-radius asymptotics and additive truncation lemma for adaptive SU(2) character truncation, with certified finite cases.
+- **R4 adaptive character truncation: rigorous positivity asymptotics, second-order constants, and red-team errata** Rigorized N_pos(beta)=alpha_* beta + gamma log beta + C_parity + O(1) and repaired Opening-8 threshold/truncation errata (N_pos(50)=112; earlier report factor-2 delta_N bug).
 
 ## See also
 

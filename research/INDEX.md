@@ -180,6 +180,7 @@ the historical working archive and are listed here for provenance only.
 | [FLUX_TWIST_REDTEAM.md](FLUX_TWIST_REDTEAM.md) | Red-team audit of principal-box flux/twist splitting: positive-sector counterexample, independent 2+1D Z2 replication, and exact checks. |
 | [ZERO_FREE_TRANSPORT_AUDIT.md](ZERO_FREE_TRANSPORT_AUDIT.md) | Retraction of the 2D zero-wall claim and an audit of zero-free strip and transport estimates. |
 | [ZERO_FREE_SOURCE_TRANSPORT_SCOUT.md](ZERO_FREE_SOURCE_TRANSPORT_SCOUT.md) | Scout map of zero-free strips, Herglotz source bounds, and transport effectivity for the zero-free to B-degree route. |
+| [R4_CHARACTER_TRUNCATION_REDTEAM.md](R4_CHARACTER_TRUNCATION_REDTEAM.md) | R1 red-team audit of Opening 8: leading N_pos asymptotic proved, exact log+constant threshold law, N_pos(50)=112 correction, delta_N factor-2 bug and corrected Lemma T scope. |
 
 ## Existence, renormalization group, and series
 
