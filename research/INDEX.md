@@ -559,6 +559,7 @@ the historical working archive and are listed here for provenance only.
 | [COST18_COMPLETENESS_BETA18_BOREL_JET.md](COST18_COMPLETENESS_BETA18_BOREL_JET.md) | Exact proof of no cost-17/18 mixed-spin terms, full beta18 closure, area-18 negative-amplitude counterexample, extended cost-18 Borel jet; 56 PASS independent exact audit |
 | [COHERENCE.md](COHERENCE.md) | Exact cross-seam Gram, fibre-support decomposition, certified checks, and sharp transport to M2 |
 | [W38_WEIGHTED_COHERENCE_SHARP_1.md](W38_WEIGHTED_COHERENCE_SHARP_1.md) | Exact 4-star monomial proves K_W>=1 and refutes K_W=1/4 as global sharp constant |
+| [COHERENCE_GRAM_AUDIT.md](COHERENCE_GRAM_AUDIT.md) | Refutes A-seam orthogonality, gives exact cross-A Gram formula, and certifies low-support coherence values |
 
 ## Existence, renormalization group, and series
 
