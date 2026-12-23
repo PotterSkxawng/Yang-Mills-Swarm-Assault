@@ -549,6 +549,7 @@ of the Yang-Mills mass gap.
 - **Opening 7: sharpened vanishing-order Herglotz transport lemma, MGF cumulant extremals, and N_closure effectivity audit** : PROVED |D(beta1)|<=8s|P2S| omega^m/(1-omega) (dominates the optimized E_ANALYTIC bound), exact SU(2) beta=0 variance strip 1/(2sqrt3 n^2) on 2S ( 1/n^2 was 3.464x too wide), sharp kappa2/3/4 bounds and real-log-MGF C*=2.682088 saturation by Rademacher sums, and N_closure/printed-Smith-error audit; Clay OPEN.
 - **R2 referee replication: zero-free strip, Herglotz constants, MGF extremals, transport effectivity** replicates zero-free strip pi/(2P), sharp Herglotz 2M/4M constants, beta-dependent and wide-strip toy counterexamples, exact rho-optimisation, N_closure~7.13e8-2.55e9, and finite rStation corner-inequality tests; issues errata on mixed 2M status, MGF table grid artifacts, and logB_opt -1.0 underflow; no 4D Wilson input, Clay OPEN.
 - **R3 all-N closure impossibility and block-factor trade-off** All-N fixed-N closure obstruction PROVED via 0F3(;2,2,2;s); exact m4/t^16=1/41472000 and N=3 kill pred/exact=43375/36; bent-pair beta^10 coefficient 3/524288 resolves flag; b=2 uniquely optimal.
+- **Opening 12 red-team: KP pressure ceiling, E does not imply (UCA*), wrapping-32 repair** Opening 12 red-team: KP torus pressure ceiling 1/(4e) gives E-not-implies-(UCA*) counterexample; 17 wrapping constant needs 32 or e^{-can0}<=1/16; exact 6j, CB0/CB1 and O4/consumer checks; all actual-Wilson targets remain OPEN.
 
 ## See also
 

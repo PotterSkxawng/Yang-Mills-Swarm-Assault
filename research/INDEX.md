@@ -401,6 +401,7 @@ the historical working archive and are listed here for provenance only.
 | [COHERENCE_FIBRE_OBSTRUCTIONS.md](COHERENCE_FIBRE_OBSTRUCTIONS.md) | Exact weighted-vs-M2 fibre dictionary; product-measure T>=I (alpha_D<=1); reflection-positive Gaussian R_coh=3N(N-V)/(3N-V) ~ n'^4 refutes sharp R_coh<=C n'^3 in the non-Wilson RP class. |
 | [R2_REFEREE_REPLICATION.md](R2_REFEREE_REPLICATION.md) | Independent replication of W36 Opening-9 zero-free strip/disc, sharp Herglotz constants, beta-dependent and wide-strip toys, exact rho-optimisation, N_closure, and finite rStation comparator tests; two label/table errata and exact constants-to-transport table. |
 | [R3_ALL_N_CLOSURE_OBSTRUCTION.md](R3_ALL_N_CLOSURE_OBSTRUCTION.md) | Moment/Toeplitz log-derivative proof of all-N exponential-family closure impossibility via 0F3(;2,2,2;s), exact m4/t^16 N=3 kill 43375/36, exact beta^10 bent-pair 3/524288, all-b trade-off, corrected coarse series |
+| [OPENING12_REDTEAM.md](OPENING12_REDTEAM.md) | Red-team audit of Opening 12: KP torus pressure ceiling 1/(4e), explicit E-not-implies-(UCA*) tower counterexample, wrapping factor 17 vs 32 repair, (CF)_SN reference absorption, exact 6j/CB0/CB1/O4/consumer-constant checks. |
 
 ## Existence, renormalization group, and series
 
