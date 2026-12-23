@@ -334,6 +334,7 @@ the historical working archive and are listed here for provenance only.
 | [BESSEL_RIGIDITY_REDTEAM.md](BESSEL_RIGIDITY_REDTEAM.md) | Hostile audit of Opening 37/R11: W_n=0 algebraic 2-parameter set; singular positive mixtures refute unconditional rigidity; zero-free bounded rigidity proved; finite truncations non-rigid; errata. |
 | [R11_WILSON_CURVE_RIGIDITY.md](R11_WILSON_CURVE_RIGIDITY.md) | Single-plaquette W_n=0 rigidity proved for positive densities with nonvanishing ratios; refuted for singular two-atom measures; exact finite-truncation non-Wilson polynomials; blocking yields universal W_n>0. |
 | [R11_BESSEL_RECURRENCE_RIGIDITY.md](R11_BESSEL_RECURRENCE_RIGIDITY.md) | Complete classification of W_n=0 central SU(2) measures: Wilson densities or singular endpoints chord; finite-jet non-Wilson densities; convolution blocking leading W_n positive. |
+| [Wall_bridges_after_repair_sharp_Gram_constants_exact_trace_budgets_and.md](Wall_bridges_after_repair_sharp_Gram_constants_exact_trace_budgets_and.md) | Sharpened level-uniform Gram closure (R_n, sharp leading K, 400x varpi gain), exact multiplicity-sharpened FVC trace budgets and four FT-W counterexamples, finite-group pure-link forward/reverse separators with exact E'=0, and scope audit; actual Wilson OPEN. |
 
 ## Existence, renormalization group, and series
 
