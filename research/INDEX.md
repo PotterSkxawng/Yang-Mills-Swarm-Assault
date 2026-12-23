@@ -800,6 +800,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_C17_L10_MOVING_COBOUNDARY_CFN.md](W38_C17_L10_MOVING_COBOUNDARY_CFN.md) | C17 synthesis: repaired moving-CFN theorem without a_k(0)=0, exact affine-quadratic coboundary classification, stationary-vs-moving adjudication, sharp (SI+) rates, optimal Abel constant 2M, saturated transient audit; actual Wilson L10 remains OPEN. |
 | [L10_SCALAR_NONHOMOGENEITY.md](L10_SCALAR_NONHOMOGENEITY.md) | P1 C17: moving-coboundary reduction removes all delta-dependent step-dependence; only scalar B_k matters; 1/log k sharp threshold; autonomy reading of (SI+); transients, saturated B_eff=B_L, minimal lemma L_min^mov |
 | [MOVING_COBOUNDARY_CFN.md](MOVING_COBOUNDARY_CFN.md) | Explicit moving-coboundary normal form, sharp scalar discrepancy reduction, transient control, and scope corrections for (SI+)/CFN |
+| [L10_WEIGHTED_FORCING_AND_AUTONOMY.md](L10_WEIGHTED_FORCING_AND_AUTONOMY.md) | Sharp harmonic-convolution criterion for step-dependent L10 forcing, coupling-rate asymptotic (SI+) thresholds, autonomy=>SI+ reduction, and generic transient no-go for literal E1 (model-class; actual Wilson OPEN). |
 
 ## See also
 
