@@ -126,6 +126,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_C01_TORON_STATE_MAP.md](W38_C01_TORON_STATE_MAP.md) | State map, factor-2 V_nz extension correction, low-beta allowance gap, and top attacks |
 | [Sharp_Wilson_Truncation_Ceiling.md](Sharp_Wilson_Truncation_Ceiling.md) | Sharp truncation-norm theorem, certified 4D/3D cutoff table, and 2+1D SU(2) 1x1 N=1 certified testbed |
 | [FIXED_BOX_N1_CERTIFIED.md](FIXED_BOX_N1_CERTIFIED.md) | Exact rational-interval proof that X(1)>1/600>13/8192 on the actual fixed (1,1,1) Wilson transfer operator for all beta in [0.05,0.80] |
+| [CEILINGS_AND_TCERT.md](CEILINGS_AND_TCERT.md) | P3 C02: proved fixed-box no-go thresholds and report op-norm truncation ceilings; exact rational verification of T_cert(beta=2,nmax=4)=78 and two-tail bottleneck |
 
 ## Block averaging, operator inequalities, and obstructions
 
