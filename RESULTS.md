@@ -314,6 +314,7 @@ of the Yang-Mills mass gap.
 - **Weighted coherence vs M2 and compressed Schur: sharp fibre factors and RP leakage** : (W) and M2 are equivalent exactly up to fibre factors (d_max, alpha_D); direct Schur criterion and RP persistent leakage verified (154/154 checks); actual Wilson OPEN.
 - **R1 Red-Team: weighted coherence vs M2, sharp compressed Schur bounds, and RP leakage audit** : exact fibre distortion of weighted coherence vs M2 (alpha_D<=alpha<=alpha_D/(1-kappa); L/tau<=kappa<=alpha L/(1+alpha L)<=alpha_D L), S1/S2 counterexamples to a fibre-free direct criterion, generalized RP family kappa_0(a,rho), and errata for local Gaussian numbers; actual Wilson H2 remains OPEN.
 - **R2 Referee: Weighted coherence vs M2, fibre factors, compressed Schur** Exact sharp Lambda/Lambda_D <= kappa <= alpha_D Lambda; same-compression counterexample; exact product-Gaussian/Wilson V2/RP Gaussian leakage checks (650/650 pass).
+- **Weighted coherence vs M2: exact fibre factors, bilinear criterion, RP leakage** : exact fibre-factor equivalence (c0,alpha_D,tau), bilinear compressed criterion, corrected Wilson V2 normalization (A0->1, quotient->1/64), and dense RP leakage kappa=675/3619 (6 models); 130/130 checks pass; actual Wilson M2 open.
 
 ## See also
 
