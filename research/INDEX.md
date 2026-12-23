@@ -295,6 +295,7 @@ the historical working archive and are listed here for provenance only.
 | [NONLOCAL_LOOP_SIGN.md](NONLOCAL_LOOP_SIGN.md) | Opening 25 B3: orientation conventions resolved; exact degree-2 loop formula and spin-channel selection rule; weight<=10 amplitude spectrum; abstract F=2 negatives -1/2,-1/3; >11k larger-torus supports no negative |
 | [SPIN_NETWORK_SEAM_SIGN.md](SPIN_NETWORK_SEAM_SIGN.md) | Opening 25: exact spin-channel decomposition, cut-surface seam gluing theorems, all-spin weight-8/10 positivity, global sign census and first weight-16 multi-seam amplitudes |
 | [SPIN_NETWORK_SIGN_CENSUS_W14_BRIDGE.md](SPIN_NETWORK_SIGN_CENSUS_W14_BRIDGE.md) | Orientation audit (sn_v3/eval_multi_fast safe; legacy defect), 6j vs amplitude separation, all-spin block-gluing positivity upgrades, weight<=14 sign census, and KP beta_KP=0.00675 budget; global I(A)>=0 still OPEN. |
+| [SPIN_NETWORK_SIGN.md](SPIN_NETWORK_SIGN.md) | Corrected spin-network evaluator audit; refutes S8/parity claims; exact 6j -1/3 vs -1/2; seam spin-channel decomposition; weight-8/10 positive amplitude checks; first legacy diff at weight 12; global I(A)>=0 open |
 
 ## Existence, renormalization group, and series
 
