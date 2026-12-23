@@ -177,6 +177,7 @@ of the Yang-Mills mass gap.
 - **Exact I1/I2 channel power margin and Ward/F3 scalar reconstruction chain** Exact I1/I2 channel power-margin law sigma=max(7-w,7-d)=7-min(w,d); sharp subtraction frontier (d_min=6 -> sigma=1; d_min=7 -> sigma=0 for w>=7); first-order weight-6 harmless count; weight-loss taxonomy; source-verified Ward/F3 and scalar reconstruction chain; actual Wilson inputs remain OPEN.
 - **UV-wing GC*/CD-poly-W: red-team audit, errata and barriers** Red-team audit of Opening 35: actual-Wilson (GC*)/(CD-poly-W) remains OPEN; new exact errata in 3-state RP normalization and rational-weight certificate; all barriers and conditional implications verified (304/304 checks).
 - **Borel t=2 red-team: exact normalized spin-combination no-go, constrained-toy audit, and quantifier repairs** Certified finite-support Borel algebra, proved every nonzero finite constant-coefficient combination of nonconstant normalized ratios R_j retains the t=2 branch, gave exact limits -192/pi and 61440/pi, and repaired Q2/quantifier and stale-constant errata; actual legal-torus a=2 membership remains OPEN.
+- **Wall bridges SC-W/FT-W: cubic total-trace budget, sharp level-uniform constants, and finite-group pure-link separators** PROVED algebra/separators only: actual 4D SU(2) Wilson E/H1/H2/P stay OPEN; cubic trace threshold delta_*=2.715e-3 (5.578x four-torus eta_*), K=Kb+Kd/m and Gamma<=exp(K/n0), every nontrivial finite group reverse separator D>=15ln(5/2).
 
 ## See also
 

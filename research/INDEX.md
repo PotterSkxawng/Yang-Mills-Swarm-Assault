@@ -105,6 +105,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_184_SDPI_HIGHER_CHAOS.md](W37_184_SDPI_HIGHER_CHAOS.md) | Exact mode-resolved product-Hermite SDPI and compressed-kappa blocks, chaos 2+ defects, and non-Gaussian RP scale-mixture leakage. |
 | [UVWING_REDTEAM.md](UVWING_REDTEAM.md) | Hostile audit of the UV-wing (GC*)/(CD-poly-W) chain: conditional status on unrefereed Cor. 166, RP 3-state and rational-certificate errata, barrier status, external claims audit and open targets. |
 | [BOREL_T2_REDTEAM.md](BOREL_T2_REDTEAM.md) | Adversarial audit of Borel t=2/worldsheet cancellation: exact hypergeometric coefficients, normalized finite-combination no-go theorem, constrained-toy checks, and Q2/density/stale-constant repairs |
+| [WALL_BRIDGES_CUBIC_BUDGET_SEPARATORS.md](WALL_BRIDGES_CUBIC_BUDGET_SEPARATORS.md) | E2 Exploit-Bridge: cubic-box FT-W budget delta_*=0.002715, sharp SC-W* Gram constants, finite-group pure-link separators, exact trace budgets |
 
 ## Existence, renormalization group, and series
 
