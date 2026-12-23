@@ -191,6 +191,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_SDPI_N2_CLOSURE.md](W38_SDPI_N2_CLOSURE.md) | Exact n^-2 leakage closure, Cor.102 finite products, and refutation of A-seam orthogonality with exact cross-A Gram formula |
 | [X3_SDPI_REDTEAM.md](X3_SDPI_REDTEAM.md) | Exact Theorem-101/Cor.102 ratio, kink optimizer proof, coherence-margin tangency, finite-n optimizer shift and errata/counterexamples |
 | [GAUGE_COMPRESSION_C15.md](GAUGE_COMPRESSION_C15.md) | Exact full-space and gauge-invariant H2 frontiers, twisted-sector table, physicality criterion |
+| [GAUGE_COMPRESSION_FRONTIER.md](GAUGE_COMPRESSION_FRONTIER.md) | Corrected full-vs-gauge-invariant H2 frontier, variational gauge-artifact criterion, toron/flux sector theorem, exact 1D frontier, and exact 2D/3D/4D low-K Maxwell covariance constants |
 
 ## Block averaging, operator inequalities, and obstructions
 
