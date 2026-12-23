@@ -346,6 +346,7 @@ of the Yang-Mills mass gap.
 - **R9 optimized Gram margin, exact dyadic product, and tower summability** Conditional algebraic closure: exact K1*, m*, varpi_max; corrected boundary K and validity threshold; exact-product P(x) improves K1=1 margin 25.1x and 205x over naive; pq>1 sharp with log correction; ideal original Thm A gap cannot reach Smith constant, repaired A' can, requiring K1<0.052.
 - **: R9 Gram-margin certificates, errata, and n0 optimization** Certified: eq. (3.8) boundary K is K0+2K1+8K1/(1-a) (K0+10K1 at a=0); varpi_max decays single-exponentially in K1; exact certificates and target budgets; actual Wilson (M1)-(M3) remain OPEN.
 - **R1 red-team audit: optimized Gram margin and tower summability** audit: Theorems 1-2 survive with documented display/quantifier errata; certified key row m*=2+2sqrt2, varpi=1.857378e-4, 8.1823x naive; Cor. 102 propagation and target (K0,K1) tables supplied; actual Wilson (M1)-(M3) OPEN.
+- **R9 optimized Gram margin, polynomial tower summability, and Cor. 102 margins** Exact R9 Gram-margin formulas independently verified (155 checks) with two errata, polynomial tower pq>1 summability, new general-tower/n^-2 optimizers, and Cor. 102 target-margin table; actual Wilson inputs remain OPEN.
 
 ## See also
 
