@@ -52,6 +52,7 @@ the historical working archive and are listed here for provenance only.
 | [TUNED_BOX_ENTROPY_AND_ZERO_FREE_GAP.md](TUNED_BOX_ENTROPY_AND_ZERO_FREE_GAP.md) | Exact B-degree entropy identity; zero-free half-plane threshold gap; certified 2D SU(2) Wilson tower thresholds and 4D free-gluon benchmark; actual 4D Wilson OPEN. |
 | [FLUX_TWIST_SECTOR_BRIDGE.md](FLUX_TWIST_SECTOR_BRIDGE.md) | Exact master inequality, cubic twist LP, additive gap budget, and finite-group 2D benchmarks; actual Wilson open |
 | [R7_TORON_CERTIFIED_RITZ.md](R7_TORON_CERTIFIED_RITZ.md) | R7 toron near-threshold: exact rational inertia certificates for K=10-20/28, exact beta scaling, V_nz chart resolution |
+| [HOLONOMY_ANISOTROPIC.md](HOLONOMY_ANISOTROPIC.md) | Exact anisotropic one-loop extrema theorem; correction of Ritz-threshold shape scaling; sector-resolved flux/vacuum budget; corrected window 9.84-12.09 |
 
 ## Block averaging, operator inequalities, and obstructions
 
