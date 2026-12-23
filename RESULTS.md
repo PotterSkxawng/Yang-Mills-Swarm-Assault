@@ -436,6 +436,7 @@ of the Yang-Mills mass gap.
 - **I1/I2 OPE power margin, mismatch, weight hierarchy, Ward/F3 audit** Verified exact channel-margin and dimension-mismatch bookkeeping, three-regime subtraction-error taxonomy, varpi three-scale weight-loss hierarchy, and sec3-vs-sec8 F3 disambiguation; actual Wilson (I1)/(I2)/E remain open.
 - **Channel-bottleneck law and coincident-subtraction bridge for (I1)/(I2), Ward/F3 and scalar reconstruction** : exact sigma=max(7-w,7-d) and generalized kappa/theta channel-bottleneck theorem; d_C<=5 is unique minimal subtraction cutoff; weight-loss classification and conditional Ward/F3/scalar chain, with all actual-Wilson inputs OPEN.
 - **Opening 33: exact OPE channel margin sigma=max(7-w,7-d) and Ward/F3 reconstruction audit** Exact OPE channel margin sigma*(w,d)=max(7-w,7-d_eff) certified; kappa<1 is fixed-d=6 artifact (adaptive subtraction absorbs any finite kappa for w>=6); B4 Hom=3 and V5=120/DF=84 certified; Ward/F3-scalar reconstruction conditional on OPEN I1/I2/E.
+- **R1 red-team: OPE channel power, weight-loss kappa, and Ward/F3 chain repairs** Exact channel power sigma=max(7-w,7-d) and corrected kappa threshold kappa<1 verified; Ward/F3 and scalar E1 remain conditional on open (I1), (I2), E and existence inputs.
 
 ## See also
 

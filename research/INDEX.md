@@ -406,6 +406,7 @@ the historical working archive and are listed here for provenance only.
 | [I1_I2_OPE_WARD_F3.md](I1_I2_OPE_WARD_F3.md) | Exact sigma=max(7-w,7-d) channel margin, dimension-mismatch diagnostic, imperfect-subtraction taxonomy, varpi weight-loss hierarchy, and Smith sec3/sec8 F3 disambiguation for Opening 33. |
 | [OPE_COINCIDENT_SUBTRACTION_BRIDGE.md](OPE_COINCIDENT_SUBTRACTION_BRIDGE.md) | Exact channel power-margin sigma=max(7-w,7-d), minimal d_C<=5 subtraction cutoff, weight-loss classification, and conditional scalar reconstruction chain; actual Wilson (I1),(I2),E,mass gap remain OPEN. |
 | [OPE_MARGIN_WARD_F3.md](OPE_MARGIN_WARD_F3.md) | Exact worst-channel power margin, weight-loss kappa correction, B4 character certificates (V5=120, DF=84, Hom=3), signed normal-product toy, and Ward/F3-scalar reconstruction DAG; actual Wilson OPEN. |
+| [OPE_WARD_REDTEAM.md](OPE_WARD_REDTEAM.md) | Red-team audit of Opening 33 (I1/I2 OPE, Ward/F3, scalar reconstruction): exact sigma=max(7-w,7-d) theorem, corrected weight-loss kappa, errata E1-E4, and conditional chain repairs. |
 
 ## See also
 
