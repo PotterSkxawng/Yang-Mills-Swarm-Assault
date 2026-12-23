@@ -302,6 +302,7 @@ the historical working archive and are listed here for provenance only.
 | [GAUGE_COMPRESSION_TESTBEDS.md](GAUGE_COMPRESSION_TESTBEDS.md) | Independent B2 checks: exact 1D/2D/3D/4D product-Haar H2 frontiers, normalization errata, low-K covariance and toron counts |
 | [GAUGE_BL_NORM_277.md](GAUGE_BL_NORM_277.md) | Exact rational 2D Z2 Wilson BL testbed: gauge-variant block norm 32/273>0 while full and gauge-invariant norms both 128/273. |
 | [GAUGE_QUOTIENT_BRIDGE.md](GAUGE_QUOTIENT_BRIDGE.md) | Exact full-space vs gauge-invariant H2 penalty budget, product-Haar pure-sector floor, 1D/2D/3D testbeds, and 3D Z2 flux-sector table |
+| [REDTEAM_GAUGE_COMPRESSION_TORONS.md](REDTEAM_GAUGE_COMPRESSION_TORONS.md) | Red-team audit of Opening 26: exact A' compression, positive-beta full-space vs gauge-invariant H2 separation in 2D Z2 Wilson toy, toron/flux sector definitions, and 1D/2D/3D testbed limits. |
 
 ## Existence, renormalization group, and series
 
