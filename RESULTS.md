@@ -220,6 +220,7 @@ of the Yang-Mills mass gap.
 - **Certified Ritz K=10-28 and exact beta>=0.21 exclusion in the constant-mode toron model** Proves (local-chart constant-mode model) certified Omega_allow 5.674-6.075 at K=10-28, failure for all beta>=0.21 (exact rational), K=28 all beta>=0.102; resolves V_nz chart dependence; actual Wilson OPEN.
 - **Corrected holonomy extrema, anisotropic shape scaling, and sector budgets** Anisotropic one-loop maximum at (1/2,1/2,1/2) proved for all shapes; corrected Ritz shape threshold log(sum exp(-kappa lambda_j)/delta); zero-flux vacuum needs oscillation >=9.837 plus flux gaps >=9.01-11 per nonzero sector.
 - **Certified fixed-box traces and truncation ceilings for fixed-box testbeds** Certified truncation-ceiling table rho_N=2 sqrt(r_N)+r_N, corrected conditional 4D 1^3 brackets, and exact-rational 2+1D Z2 boxes up to 4x4 and 4D Z2 spatial 2x2x2 (163 checks PASS; actual 4D SU(2) crossover target OPEN).
+- **Principal-box CTL_s bridge** : (CTL)_s equals (FV-LIM) on same box; integer-time coarse trace convergence plus t0-bound yields real t>t0 (t0=1 automatic), trace-norm-free bridge to (B_tun) at s>1; 152 stdlib checks.
 
 ## See also
 
