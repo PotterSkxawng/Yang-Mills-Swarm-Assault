@@ -167,6 +167,7 @@ the historical working archive and are listed here for provenance only.
 | [TUNED_BOX_EFFECTIVE_MULTIPLICITY_CERTIFIED_TRUNCATION.md](TUNED_BOX_EFFECTIVE_MULTIPLICITY_CERTIFIED_TRUNCATION.md) | Effective-multiplicity edge law with sharp Renyi-2 bracket, Bessel trace-tail certificates, and exact 0+1D/2D Wilson tuned-box evaluations |
 | [W38_TUNED_BOX_MULTIPLICITY_CERT.md](W38_TUNED_BOX_MULTIPLICITY_CERT.md) | Exact B-degree/multiplicity-gap factorization, certified truncation sandwich, sharp rank-d obstructions, and interval-certified 2D SU(2) tuned-box ratios; 4D Wilson OPEN |
 | [TUNED_BOX_MULTIPLICITY_GAP_REDTEAM.md](TUNED_BOX_MULTIPLICITY_GAP_REDTEAM.md) | Red-team tuned-box criterion: sharp shorter-time multiplicity certificate, local gauge-invariant Z2 volume counterexample with q=a_*+eps, escaping-spectral-tail counterexample; 2D/free-gas audit. |
+| [TUNED_BOX_MULTIPLICITY_REDTEAM.md](TUNED_BOX_MULTIPLICITY_REDTEAM.md) | Exact B-degree identity g>=a_*+log kappa, certified multiplicity gaps for solvable principal-box testbeds, C06 truncation transport lemma, and red-team replication/errata |
 
 ## Block averaging, operator inequalities, and obstructions
 
