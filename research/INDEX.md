@@ -273,6 +273,7 @@ the historical working archive and are listed here for provenance only.
 | [SEAM_GRAM.md](SEAM_GRAM.md) | Opening 22: exact 16-offset seam counts, boundary-only O(n'^3) theorem, unified two-parameter Gaussian n'^4 counterexample family, errata and L-aspect quantifiers |
 | [SEAM_WEIGHTED_GRAM.md](SEAM_WEIGHTED_GRAM.md) | Opening 22 exact 16-offset enumeration and overlap matrix; corrects W(n') row sum to 64n'^3-216n'^2+248n'-97; proves boundary-support <= kappa M and an exact strict-boundary Theta(n'^4) family at kappa=Theta(n'); settles L-aspect quantifiers. |
 | [SEAM_OFFSET_GRAM.md](SEAM_OFFSET_GRAM.md) | Exact 16-offset overlap matrix and Walsh spectrum; product-law weighted Gram constant; boundary-only additive Gaussian checks |
+| [SEAM_BOUNDARY.md](SEAM_BOUNDARY.md) | Exact 16-offset seam/overlap tables in v7 base-in-cube vs closed-link conventions; boundary-layer B(x) overlap is Theta(n'^4); cut-only conditional O(n'^3); product-Gaussian Theta(Lambda^4 n'^3) and dyadic aspect threshold. |
 
 ## Existence, renormalization group, and series
 
