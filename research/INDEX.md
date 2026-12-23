@@ -288,6 +288,7 @@ the historical working archive and are listed here for provenance only.
 | [LINDEBERG_BOUNDARY_BUDGET.md](LINDEBERG_BOUNDARY_BUDGET.md) | Exact product-toy mode theorem for n=2,3,4, v7 normalisation reconciliation, exact first-variation localization, and boundary-vs-global budget obstructions (Opening 24). |
 | [H2_LINDEBERG_BOUNDARY_BRIDGE.md](H2_LINDEBERG_BOUNDARY_BRIDGE.md) | Opening 24 bridge: exact d-dimensional product-spin diagonalization, 4D transfer/global density-ratio separation, all-order cumulant-matching obstruction, and degree-weighted operator BC lemma; actual Wilson H2 OPEN. |
 | [W37_216_LINDEBERG_BOUNDARY_BUDGET.md](W37_216_LINDEBERG_BOUNDARY_BUDGET.md) | Exact rational weak-coupling series for SU(2) single-plaquette cumulants/KL and quartic-matched surrogate (5/48 confirmed; 679/1280 correction), generalized site-dependent product-toy diagonalization with global-vs-localized tilt ratios, and audits of inherited Opening-24 budget numbers. |
+| [R2_Referee_Replication_Lindeberg_cumulant_boundary_budget_Opening_24.md](R2_Referee_Replication_Lindeberg_cumulant_boundary_budget_Opening_24.md) | Independent replication of exact product-toy Lindeberg calculation, counterexamples to unqualified CA-min formula, SU(2) 5/48 and tuning-table checks, errata and OPEN items; rStation #10 comparator. |
 
 ## Existence, renormalization group, and series
 
