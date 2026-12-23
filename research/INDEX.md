@@ -494,6 +494,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_080_TUNED_BOX_MULTIPLICITY_GAP.md](W38_080_TUNED_BOX_MULTIPLICITY_GAP.md) | Exact 2D SU(2) Wilson tuned-box B° threshold q_c=a_*+3.0041895e-7; corrected 2D normalization and plaquette-count errata; sharp zero-free strip boundary and truncation/multiplicity stress tests |
 | [CERTIFIED_ADAPTIVE_TRUNCATION.md](CERTIFIED_ADAPTIVE_TRUNCATION.md) | Sharp additive Lemma A, volume-uniform additive-to-relative C_betaN theorem, finite-volume/local Gibbs propagation, certified N_pos(20)=44, exact 2D 1xL testbed, and zero-density/slow-decay/P-replica counterexamples |
 | [CERTIFIED_TRUNCATION_VOLUME_GEOMETRY.md](CERTIFIED_TRUNCATION_VOLUME_GEOMETRY.md) | Exact Hilbert-Schmidt tensor-product amplification law, certified Wilson tails/schedules, exact Poisson N_pos via Sturm, and singular-law/volume counterexamples |
+| [Certified_adaptive_truncation_exact_volume_laws_positivity_only_no_go_.md](Certified_adaptive_truncation_exact_volume_laws_positivity_only_no_go_.md) | Exact additive truncation norm and volume TV law; product/positivity counterexamples; analytic tail criterion; certified new N_pos certificates |
 
 ## Existence, renormalization group, and series
 
