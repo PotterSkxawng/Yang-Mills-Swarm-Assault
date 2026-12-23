@@ -645,6 +645,7 @@ the historical working archive and are listed here for provenance only.
 | [L10_SI_CFN_EXACT.md](L10_SI_CFN_EXACT.md) | Repairs CFN with (SI+) and fixed contraction; exact counterexamples for step-dependent c2, alternating F_k, generation exponent alpha<1, and fixed-theta Gaussian T3 failure; minimal local lemma and strict T0-T3 hierarchy. |
 | [OPENING29_HARMONIC_CASCADE_CLASSIFICATION.md](OPENING29_HARMONIC_CASCADE_CLASSIFICATION.md) | Corrected weighted-harmonic Toeplitz lemma, theta=pi and Jordan-block errata, exact affine tail-cascade classification; 45/45 exact checks |
 | [WEIGHTED_I1_OPE_LINKS.md](WEIGHTED_I1_OPE_LINKS.md) | Reserve 9 exact exploitation of weighted I1-prime, d_C<=5 channel sums, B4/DF representation checks, log-power trichotomy, and Ward/F3/reconstruction dependency audit |
+| [W38_CONSTRUCTIVE_RG_CB1_REPAIR_AND_DEGREE2_POSITIVITY.md](W38_CONSTRUCTIVE_RG_CB1_REPAIR_AND_DEGREE2_POSITIVITY.md) | Sharp transfer-spectrum theorem repairing CB1 thresholds, exact cumulant/KP conditional chain, and proved degree-2 orientable spin-network positivity plus sign census |
 
 ## See also
 
