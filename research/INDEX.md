@@ -279,6 +279,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_201_SEAM_OFFSET_GRAM.md](W37_201_SEAM_OFFSET_GRAM.md) | Exact SITE/BASE offset seam counts, exact 16x16 cut-overlap cubics correcting row sum, boundary-only O(n^3) bounds, local Gaussian scan, L-aspect audit |
 | [W37_202_H2_WITHOUT_UNIFORM_BL_LOWD_SEPARATORS.md](W37_202_H2_WITHOUT_UNIFORM_BL_LOWD_SEPARATORS.md) | Exact 1D Ising all-L BL divergence, boundary-rank counterexample, and exact 2D Z2 tube closed forms with rational certificates |
 | [1D_ISING_UNIFORM_XAVG.md](1D_ISING_UNIFORM_XAVG.md) | Exact rank-one fibre formula for 1D Ising cube innovation; uniform X_avg <= min(tanh^2 beta, 2/3) all L,n while BL diverges; exact rational Z2 tube certificates |
+| [H2_WITHOUT_UNIFORM_BL.md](H2_WITHOUT_UNIFORM_BL.md) | Exact all-L 1D Ising BL failure with bounded X_avg, boundary-rank counterexample, and exact rational 2D Z2 tube certificates |
 
 ## Existence, renormalization group, and series
 
