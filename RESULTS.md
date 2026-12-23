@@ -196,6 +196,7 @@ of the Yang-Mills mass gap.
 - **R10 weighted (I1')_varpi: scout state map and exact tolerance-window endpoint** Sharpened the weighted (I1')_varpi consumer budget: after exact d_C<=5 subtraction and floor w>=c s_j^kappa, (IB_eta) holds for 0<eta<1-kappa with any log power, while the endpoint eta=1-kappa holds iff the total log exponent is zero.
 - **W37 cross-opening red-team, route-map delta, and next-wave openings** W37 red-team: no actual-Wilson closure; exact aligned-pair product-Gaussian coherence limit 2/3 (not 2), A-block orthogonality false; errata and next-wave ledger.
 - **W37 Red-Team Synthesis: Dead Routes, Repaired Constants, Next-Wave Lemmas** 79/79 pure-stdlib checks pass; all actual 4D SU(2) Wilson targets remain OPEN.
+- **Rigorous linear positivity law and adaptive additive truncation for SU(2) Wilson characters** Single-plaquette SU(2) character truncation: N_pos/N_tail asymptotic theorem proved, adaptive additive truncation Lemma T proved with schedule 24→33, tolerance threshold asymptotic vs strict, exact rational certificates β=10..200; actual 4D non-Wilson tail remains OPEN.
 
 ## See also
 

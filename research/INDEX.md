@@ -119,6 +119,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_CROSS_OPENING_REDTEAM.md](W37_CROSS_OPENING_REDTEAM.md) | Hostile W37 synthesis: exact-result ledger, product-Gaussian coherence constant adjudication, errata, dead routes, next-wave minimal lemmas |
 | [W37_361_REDTEAM_SYNTHESIS.md](W37_361_REDTEAM_SYNTHESIS.md) | Hostile cross-opening audit of W37: refuted edge-modulus B-degree route, repaired constants, dead routes retired, next-wave minimal lemmas, verified external survey. |
 | [W37_REGION_32_35_REFEREE.md](W37_REGION_32_35_REFEREE.md) | Referee triage of openings 32-35: exact checks, errata, OPEN status |
+| [R4_ADAPTIVE_CHARACTER_TRUNCATION.md](R4_ADAPTIVE_CHARACTER_TRUNCATION.md) | Rigorous N_pos(β)=α_*β+logβ/(2 asinh α_*)+O(1), geometric tail majorants, proved adaptive Lemma T (single-plaquette), tolerance-vs-strict threshold asymptotics, high-precision and exact rational certificates |
 
 ## Existence, renormalization group, and series
 
