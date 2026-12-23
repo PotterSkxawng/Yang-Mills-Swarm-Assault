@@ -219,6 +219,7 @@ the historical working archive and are listed here for provenance only.
 | [R2_FIBRE_MARGIN_ALPHA_D.md](R2_FIBRE_MARGIN_ALPHA_D.md) | Exact lambda_min(D_block) spectra in Gaussian/Z2/Ising/Wilson beta=0 testbeds; product Gaussian =1 theorem; RP Gaussian alpha_D divergence; vMF n'^d loss; actual Wilson OPEN. |
 | [FIBRE_MARGIN_R2.md](FIBRE_MARGIN_R2.md) | Exact Gaussian, 2D Z2, Wilson beta=0, and reflection-positive counterexample checks for the fibre margin. |
 | [W37_125_FIBRE_MARGIN.md](W37_125_FIBRE_MARGIN.md) | Exact lambda_min(D_block)=1 for product Gaussian chaos m>=1; 2D Z2 finite spectrum; corrected base-in-cube Gaussian block; vMF/compression obstructions and hidden-global-mode counterexample |
+| [Fibre_margin_lambda_min_D_block_exact_Gaussian_2D_Z2_RP_and_Wilson_tri.md](Fibre_margin_lambda_min_D_block_exact_Gaussian_2D_Z2_RP_and_Wilson_tri.md) | Opening 14 R2 fibre margin alpha_D/lambda_min(D_block): exact product-Gaussian value 1, 4D alias Gaussian 1.5709..., 2D Z2 spectra, RP Gaussian formula and L-uniformity counterexample, vMF/compression bounds. |
 
 ## Existence, renormalization group, and series
 
