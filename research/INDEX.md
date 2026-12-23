@@ -75,6 +75,7 @@ the historical working archive and are listed here for provenance only.
 | [FLUX_TWIST_SECTORS.md](FLUX_TWIST_SECTORS.md) | Exact cubic-orbit flux/twist thresholds, sharp linear-programming bounds, finite-group benchmarks, and convention audit for principal boxes. |
 | [FLUX_TWIST_REFEREE.md](FLUX_TWIST_REFEREE.md) | Independent referee replication of principal-box flux/twist thresholds, sector-resolved bounds, and convention audit. |
 | [ZERO_FREE_BDEGREE.md](ZERO_FREE_BDEGREE.md) | Analytic Perron-Frobenius classification for the zero-free to B-degree criterion, sharp threshold, and Wilson tuning evaluation. |
+| [ZERO_FREE_B_DEGREE.md](ZERO_FREE_B_DEGREE.md) | Exact two-state and d-state B-degree law for the zero-free to B-zero criterion, non-PSD and unbounded-degree counterexamples, AF-tuned zero-free families, and Wilson tuning evaluation |
 
 ## Block averaging, operator inequalities, and obstructions
 
