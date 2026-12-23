@@ -282,6 +282,7 @@ the historical working archive and are listed here for provenance only.
 | [H2_WITHOUT_UNIFORM_BL.md](H2_WITHOUT_UNIFORM_BL.md) | Exact all-L 1D Ising BL failure with bounded X_avg, boundary-rank counterexample, and exact rational 2D Z2 tube certificates |
 | [Referee_Replication_H2_without_uniform_BL_and_low_D_separators.md](Referee_Replication_H2_without_uniform_BL_and_low_D_separators.md) | Independent replication of 1D Ising all-L BL divergence, boundary-rank counterexample, 2D Z2 tube exact rational certificates, and no-bypass; Wilson BL/X_avg/H2 remain OPEN. |
 | [OPENING23_H2_BL_SCOUT.md](OPENING23_H2_BL_SCOUT.md) | Scout consolidation of H2 without uniform BL: exact no-bypass, 1D Ising all-L BL divergence, boundary-rank counterexample, Gaussian X_avg checks, exact rational 2D Z2 tube certificates (Lx=4,6) |
+| [LINDEBERG_BOUNDARY_PRODUCT_THEOREM.md](LINDEBERG_BOUNDARY_PRODUCT_THEOREM.md) | Complete-coarse product-site all-f diagonalization: 1D/4D boundary localization constants, product-support G0/BC bounds, exact density-ratio separation vs kappa^3, external rStation comparison |
 
 ## Existence, renormalization group, and series
 

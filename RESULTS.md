@@ -365,6 +365,7 @@ of the Yang-Mills mass gap.
 - **1D Ising all-L BL divergence, rank counterexample and exact Z2 tubes** Proved exact positive all-L formulas for 1D Ising BL divergence; refuted the q^2 boundary-rank claim; exact 2D Z2 tube spectra at Lx=4,6,8.
 - **Referee Replication: H2 without uniform BL and low-D separators** Exact rational certificates for 2D Z2 tube normS=32Lx/273, eps_X=16/273 at Lx=4,6 (m=1/2), plus exact 1D Ising formula/rank checks; no 4D Wilson theorem.
 - **Opening 23 scout: H2 without uniform BL, exact 1D Ising and 2D Z2 certificates** Opening 23 scout: exact rational certificates for 2D Z2 tube at m=1/2 (Lx=4,6) and exact 1D Ising/Gaussian checks; 4D Wilson H2/BL remain OPEN.
+- **Exact product-site Lindeberg boundary localization and G0/BC bounds** Exact all-f product-site complete-coarse theorem: 1D |D|<=Var/n' sharp, 4D product-support boundary constant 4/n'+O(n'^-2) and universal 15/n' bound, C_B^min=1+O(1/n') with S(1,1) counterexample, BC |R|<=O(1/n')B, true density-ratio variance ratio 1 vs kappa^3=(p/q)^{3N}; actual 4D Wilson (G0)/(BC) remain OPEN.
 
 ## See also
 
