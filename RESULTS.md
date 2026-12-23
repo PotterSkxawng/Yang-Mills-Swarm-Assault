@@ -190,6 +190,7 @@ of the Yang-Mills mass gap.
 - **Existence-side Lean formalization and verification scout** Scout state map for existence-side Lean formalization: no 4D Wilson mass-gap Lean proof; verification protocol and fidelity patch list.
 - **Pre-publication audit of the 2026-12-23 candidate reports: gate, metadata, and link findings** A read-only static audit found 90 of 118 latest candidate packages would fail at least one public check before manual review, mostly from unsanitized metadata and helper attachments.
 - **Low-dimensional BL/X_avg separators and all-d product-block geometry** Exact rational checks and all-d product-block geometry inequality proved; actual 4D Wilson BL/X_avg/H2 remain OPEN.
+- **Opening 23 red-team audit: 1D Ising BL/X_avg, boundary rank, low-D separators** PROVED 1D Ising all-L BL divergence and (X_avg) uniform bounds; boundary-rank <=4 refuted (exact rank 2^{L-|T|}); full L-uniform H2 remains OPEN; 2D Z2/Ising checks labeled toy/numerical.
 
 ## See also
 
