@@ -117,6 +117,7 @@ the historical working archive and are listed here for provenance only.
 | [H2_BL_LOWDIM_AUDIT.md](H2_BL_LOWDIM_AUDIT.md) | Independent exact audit of 1D Ising all-L BL divergence, (X_avg) bounds, rank-2^(L-/T/) counterexample to boundary-rank shortcut, 2D Ising/Z2 toy checks, and open L-uniform H2 gap. |
 | [W37_234_GAUGE_COMPRESSION_TESTBEDS.md](W37_234_GAUGE_COMPRESSION_TESTBEDS.md) | Exact A' compression, universal pure-sector floor, 1D/2D/3D gauge-invariant testbeds, d=2-4 low-K covariance, and toron sector weights |
 | [W37_CROSS_OPENING_REDTEAM.md](W37_CROSS_OPENING_REDTEAM.md) | Hostile W37 synthesis: exact-result ledger, product-Gaussian coherence constant adjudication, errata, dead routes, next-wave minimal lemmas |
+| [W37_361_REDTEAM_SYNTHESIS.md](W37_361_REDTEAM_SYNTHESIS.md) | Hostile cross-opening audit of W37: refuted edge-modulus B-degree route, repaired constants, dead routes retired, next-wave minimal lemmas, verified external survey. |
 
 ## Existence, renormalization group, and series
 
