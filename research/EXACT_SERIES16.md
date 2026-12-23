@@ -1,202 +1,107 @@
-# report - Opening 10 (B1 Breach-Direct): exact β¹⁶ series, area-16 counts and exact spin-network checks
+# report - E2 Exploit-Bridge, Opening 10: exact series and spin-network enumeration through `β¹⁶ / area 16`
 
-**Slot:** report · **Wave:** report · **Opening:** 10 (Exact series and spin-network enumeration) · **Role:** B1 Breach-Direct
-**Snapshot:** 2026-12-23 · **Workdir:** `the working archive` (all writes; other slot files read-only)
-**Labels used strictly:** `PROVED`, `PROVED-CONDITIONAL`, `PROOF SKETCH WITH GAPS`, `NUMERICAL`, `COUNTEREXAMPLE`, `OPEN`.
-All positive results below are finite-support strong-coupling character-series algebra, exact SU(2) integrals, or formal power-series coefficients. **No actual 4D SU(2) Wilson mass-gap theorem, existence theorem, `(H2)` theorem, `(BL)` bound, or continuum claim is made.**
+**Slot:** report (E2 Exploit-Bridge) · **Date:** 2026-12-23
+
+**Labels:** `PROVED` = exact finite rational arithmetic / exact enumeration or algebra verified here (computer-assisted; caveats stated); `NUMERICAL`; `AUDIT`; `OPEN`. No actual-Wilson theorem, mass-gap proof, or top-tier/a breakthrough claim is made.
 
 ---
 
 ## 0. Verdict at a glance
 
-1. **β¹⁶ coefficient closed as `PROVED` exact (`PROVED` formal + exact SU(2) character integrals).** The two remaining higher-spin cost-16 families of report are evaluated exactly by a new character-fusion method:
-   - area 10, monomial ρ_{1/2}⁴ ρ₁⁶: 80 supports, **1/648** each, weighted **10/81** (old report `612010/531441` wrong);
-   - area 14, monomial ρ_{1/2}¹³ ρ_{3/2}: 24 supports, **1/2048** each, weighted **3/256** (old report `263/2304` wrong).
-   Hence
+1. **`PROVED` - the full `β¹⁶` coarse-activity coefficient is closed exactly:**
    \[
-   E_{c1}(\beta)=\frac{\beta^4}{128}-\frac{\beta^6}{768}+\frac{\beta^8}{1536}
-   +\frac{509\beta^{10}}{1105920}-\frac{165277\beta^{12}}{849346560}
-   +\frac{1515833\beta^{14}}{11890851840}
-   \boxed{-\frac{3427667\,\beta^{16}}{11415217766400}}+O(\beta^{18}),
+   \boxed{\ E_{c1}(\beta)\big|_{\beta^{16}}=-\frac{3427667}{11415217766400}
+   \approx-3.00271714\times10^{-7}\ }
    \]
-   with β¹⁶ = all-half `−4103867/11415217766400` + mixed `161/2717908992`. This **closes the report `OPEN` β¹⁶ item** and **confirms report's `−3427667/11415217766400`**.
-2. **Area-16 bulk support/amplitude table independently re-verified with two exact evaluators:** 433 orbit representatives (339 at area 16), 16,568 area-16 supports with distribution `7160×(1/32768)+3136×(1/8192)+6272×(1/2048)`, amplitude sum `15007/4096`; all 433 all-half orbits agree between the Gram-projector evaluator and the oriented-epsilon pairing evaluator.
-3. **Errata reconciled:** report's table and arithmetic are correct for all 433 orbits and for β¹⁶; its log label “mismatch support count by area {12:1,14:11,16:40}” is actually the **orbit** count. report's “8 supports at area 12, 288 at area 14, and 8 at area 16” has the **area-16 support count wrong: 1,680 supports (40 orbits), not 8**; total mismatching supports are `8 + 288 + 1680 = 1976` (52 orbits). report's β¹⁶ `−4103867/11415217766400` is confirmed as the all-half part.
-4. **Orientation/evaluator audit reconciled:** the legacy `86/27` (∫χ_{1/2}⁴) defect of report `spin_eval2`/`spinint_exact` and the earlier working reports/report pairing-loop defect audited by report are the same orientation-sign failure class; the corrected evaluators (Gram projector, report `spinint_fixed`, report `sn_v3` on 4-link loops) give `∫χ_{1/2}⁴=2`, `∫χ_{1/2}⁶=5`; all computations here use exact `Fraction` arithmetic and independent evaluators.
-5. **Derived series through β¹⁶ (`PROVED` formal):**
-   - `m1(t) = 1/8 t⁴ + 1/8 t⁸ + 21/32 t¹⁰ + 77/512 t¹² + 89/64 t¹⁴ + 1216855/331776 t¹⁶ + …`
-   - `β_eff` through β¹⁶, including `β¹⁶ = −3125267/5707608883200`;
-   - Wilson matching `E[χ₂]=t₂(β_eff)` through β¹⁶, including `β¹⁶ = −1658977/869730877440`.
-6. **Borel singularity radius / table extended through area 16 (`PROVED` exact algebra):** every finite graph term has nearest Borel singularity exactly at **t = 2** (no singularity in `|t| < 2`) with exact leading log coefficient `C_log = −2 N_odd c ∏_f(n_f+1)/π`. New area-16 bulk term: `R¹⁶` coefficient `240112`, `C_log = −7683584/π`, target `E_lim = 7683584/π`, `E₈₀/target = 0.5737`, `E₉₀/target = 0.6108`, `t_est(80)=1.985723` (consistent with 2 from below). Cumulative all-fundamental bulk through area 16 = `−8350288/π`; adding mixed cost-16 (`−11520/π` and `−10752/π`) gives **−8372560/π** for cost ≤16 (all terms same sign; no cancellation in this truncation). All-order cancellation remains `OPEN`.
-7. **Tolerance/window audit:** exact rational fine-animal majorant `20 e_rat w_up < 1` certified at β = 913/50000 = 0.01826 (`0.9995346…`), widening the certified window from 0.0182; corrected KP optimistic roots: Bessel full cost≤16 **1.210644709**, β-Taylor order-16 **1.206712010**, β-Taylor order-14 **1.206637411**; Padé poles remain non-certified diagnostics. No convergence radius of the full coarse activity is claimed.
+   (previously published `-10111943129/24965081255116800 ≈ -4.05043×10⁻⁷` is **wrong**; corrected is `+1868311/17832200896512` higher). The report "β¹⁶ OPEN" caveat is resolved: the two cost-16 higher-spin families were evaluated **exactly** here by a new independent evaluator (`src/hs_eval.py`, exact quaternion `S³` moments + symmetric-power matrices):
+   - Case A (area 10, 4 half + 6 spin-1 bubble faces): all three branched symmetry orbits (sizes 32, 32, 16 of the 80 supports) give exact **`1/648`**, so sum `10/81` (old report `612010/531441`/per-support `61201/4251528` rejected).
+   - Case B (area 14, 13 half + 1 spin-3/2 face): both symmetry orbits (sizes 16 and 8 of the 24 supports) give exact **`1/2048`**, so sum `3/256` (old `263/2304`/per-support `263/55296` rejected).
+   - All-half `β¹⁶` is `-4103867/11415217766400`; adding the exact higher-spin contribution `676200/11415217766400 = 161/2717908992` gives the boxed value. All `β⁴…β¹⁴` coefficients reproduce earlier working reports exactly (`src/series_beta16.py`, `logs_series_beta16.log`).
+2. **`PROVED` (computer-assisted exact; area-16 list audited, not independently regenerated) - area-16 support/amplitude table and orbit decomposition pass a full independent list audit, and all 433 orbit amplitudes pass a third independent exact evaluator.** `src/audit_supports.py` verifies every one of the 20,413 lines of `full_16.txt` (counts `1,16,96,308,3424,16568`): distinct, link-connected, boundary exactly the 8-link coarse loop, orbit group size 64, 433 orbit reps with stated sizes disjoint and covering all 20,413 supports (`logs_support_audit.log`). `src/verify_orbits.py` re-evaluates all 433 orbit representatives with the independent quaternion-moment evaluator: **433/433 exact matches, 0 mismatches** (`logs_hs_orbits.log`), giving corrected area sums `1/8, 1/8, 21/32, 77/512, 89/64, 15007/4096`. Area-16 distribution `7160×(1/32768)+3136×(1/8192)+6272×(1/2048)` confirmed.
+3. **`PROVED` - Borel `t=2` singularity coefficient sharpened through area/cost 16, no cancellation.** All graph terms remain singular first at `t=2 < c_*=3π²/11=2.69171`; the area-16 all-half coefficient in `R= I_2/I_1` is `c_R=240112`, contributing `E_lim=+7683584/π≈2,445,760.75` (vs area-14 `22784`, `637952/π`). Corrected cumulative leading log coefficient (all-half areas `4…16` + mixed cost-16 A,B):
+   \[
+   \boxed{\ C_{\log}(t=2)=-\frac{8372560}{\pi}\ }\qquad
+   (E_{\rm cum}=8372560/\pi\approx2,665,068.62),
+   \]
+   vs report's `-688976/π≈-219,308` through area 14/cost 16 - a **12.15×** strengthening with every term of the same (negative) sign. `NUMERICAL` `R^16` sequence: `E_80=1,403,056.1` (ratio `0.574` of limit), `t_est(80)=1.985723`, `t_est(90)=1.988765→2` (`src/borel16.py`, `logs_borel16.log`); `R^14` reproduces report (`E_80=125743.0`, `t_est80=1.987668`). The termwise `c_r>c_*` obstruction (O-B1) therefore only strengthens; full-resummation cancellation remains `OPEN`.
+4. **`PROVED`/`NUMERICAL` - KP roots and tolerance scales updated with certified `β¹⁶`.** With the exact series: Bessel-evaluated cost≤14 root **`1.217070194003`**; Bessel cost≤16 all-half **`1.210651916718`**; **Bessel cost≤16 full corrected `1.210644708592`**; β-Taylor order-14 **`1.206637410709`**; **β-Taylor order-16 (now certified) `1.206712009652`**. These are optimistic single-polymer truncations, not convergence proofs. The rigorous fine-animal majorant window is unchanged: `β ≤ 913/50000 = 0.01826` (`PROVED` arithmetic in earlier working reports). Gap to crossover remains ≈66× (`OPEN`).
+5. **`AUDIT` - reconciliation of report / report / report table and one erratum in report.**
+   - report's full `β¹⁶ = -3427667/11415217766400` and `ec1_series_corrected.csv` are **confirmed exactly** (report had used report exact values `1/648, 1/2048` plus MC; exactness is now independently proved).
+   - report's "β¹⁶ OPEN / two higher-spin terms Gram-unaudited" is now **closed**.
+   - **Erratum (minor):** report line 12 says "52/433 orbit mismatches: 8 supports at area 12, 288 at area 14, and 8 at area 16". Actual counts from report `audit_series16.csv` (`logs_reconcile.log`): **52 orbit reps = 1 at area 12 + 11 at area 14 + 40 at area 16**; weighted supports = **8 at area 12 + 288 at area 14 + 1680 at area 16 = 1976**. report's orbit breakdown (1/11/40) is correct. (52 orbit mismatches: 1×`5/6144→1/2048`; area-14 11 reps `11/18432→1/2048` or `43/27648→1/1024`; area-16 40 reps `5/98304→1/32768`, `11/73728→1/8192`, `43/221184→1/8192`, `29/55296→1/2048`.)
+   - **Partial-series warning:** `logs_series_beta16.log` also prints `β¹⁸,β²⁰` coefficients obtained by expanding only the cost≤16 monomials; these are **not** full `E_{c1}` coefficients (cost 18/20 terms absent) and must not be quoted. Only `β ≤ 16` is complete here.
+   - report support-count/β_eff errata (`36→96`, corrected `β_eff`), BL-trial `Q2=5/16 n'^2+1/2n'`, `Q4lead=1/64`, staircase `β²/8` from report remain as stated there and are consistent with our corrected series; not re-derived here beyond the inputs above.
 
 ---
 
-## 1. Area-16 all-half enumeration and evaluator reconciliation
+## 1. Evidence: exact evaluation of the cost-16 higher-spin amplitudes
 
-### 1.1 Independent re-evaluation (`PROVED` exact Fractions)
+`src/hs_eval.py` is self-contained stdlib code. Each `U∈SU(2)` is a unit quaternion `q=(q0,q1,q2,q3)`; `D^n(U)=Sym^n(U_fund)` (`n=1,2,3` for spins `1/2,1,3/2`) is built as a polynomial matrix in `q` in the unnormalised monomial basis, with inverse link signs handled by `q→(q0,-q1,-q2,-q3)`. At each link the product of incident matrix elements is integrated over `S³` using the exact moment
+`E[q0^{e0}…q3^{e3}] = ∏(e_i-1)!! / (2^N (N+1)!)` (`N=Σe_i/2`, zero if any `e_i` odd), giving exact `Fraction` link tensors (all real; imaginary parts asserted zero). Face indices are contracted by sparse min-fill elimination; link tensors are cached by `(spin,sign)` pattern.
 
-`checks.py` §A re-evaluates all **433** bulk all-half orbit representatives of report `orbit_amps_16_py.csv` (spanning the 2×2 coarse boundary loop plus plaquettes on the L=8 lattice) with two exact evaluators:
+Validation (`logs_hs_tests.log`, `logs_hs_mixed.log`): `∫χ_{1/2}²=1`, `∫χ_{1/2}⁴=2`, `∫χ_1²=∫χ_{3/2}²=1`, `∫χ_1χ_{1/2}²=1`, cube half `1/16`, cube spin-1 `1/81`, area-4 `1/8`, area-10 branched `1/128`, area-12 underestimated `1/2048`.
 
-- **Gram-projector** evaluator (`gram_eval.py`, copied from earlier working reports): exact invariant Gram inverse at every link;
-- **oriented-epsilon pairing** evaluator (`spinint_fixed_ref.py`, copied from report `spinint_fixed.py`): arbitrary-length loops, oriented ε edges.
+| case | rep (face order) | labels (spins) | exact result | report old | time |
+|---|---|---|---|---|---:|
+| A orbit 32 | `0 1 2 5 7 50 384 3072 3077 3456` | `1,2,2,2,2,2,1,1,2,1` (+bd 1) | **1/648** | `61201/4251528` rejected | 4.1 s |
+| A orbit 32 | `0 1 384 2688 2689 2691 2736 3072 3456 5763` | cube faces auto-detected spin-1 | **1/648** | rejected | 8.7 s |
+| A orbit 16 | `0 384 385 386 389 391 434 3072 3456 3461` | cube faces auto-detected spin-1 | **1/648** | rejected | 8.2 s |
+| B orbit 16 | `0 1 2 3 4 6 48 384 385 386 3072 3075 3076 3456` | spin-3/2 on face 0 | **1/2048** | `263/55296` rejected | 12.7 s |
+| B orbit 8 | `0 1 3 48 336 337 339 384 385 721 3072 3075 3411 3456` | spin-3/2 on face 0 | **1/2048** | rejected | 13.3 s |
 
-They agree on **all 433 orbits**. Both agree with report `tables/audit_series16.csv` (`amp_fixed`) on every row.
+Sum check: `80×1/648=10/81`; `24×1/2048=3/256`; leading `β¹⁶` contributions `5/169869312 + 1/33554432 = 161/2717908992 = 5.9233×10⁻⁸`. Full series reconstruction: exact `t_j` series `t_{1/2}=2I_2/I_1`, `t_1=3I_3/I_1`, `t_{3/2}=4I_4/I_1` through order 16; `E_c1` coefficients `β⁴…β¹⁶` in `src/series_beta16.py`. Full β¹⁶ = all-half `-4103867/11415217766400` + higher-spin `161/2717908992` = **`-3427667/11415217766400`**.
 
-| area | orbits | supports | corrected distribution (amplitude × count) | corrected sum | old report sum |
-|---:|---:|---:|---|---:|---:|
-| 4 | 1 | 1 | 1/8 × 1 | 1/8 | 1/8 |
-| 8 | 1 | 16 | 1/128 × 16 | 1/8 | 1/8 |
-| 10 | 4 | 96 | 1/512 × 16, 1/128 × 80 | 21/32 | 21/32 |
-| 12 | 12 | 308 | 1/2048 × 308 | 77/512 | 235/1536 |
-| 14 | 76 | 3424 | 1/8192 × 800, 1/2048 × 2600, 1/1024 × 24 | 89/64 | 1651/1152 |
-| 16 | 339 | 16568 | 1/32768 × 7160, 1/8192 × 3136, 1/2048 × 6272 | 15007/4096 | 137023/36864 |
+## 2. Area-16 supports / all-433-orbit third-evaluator check
 
-Mismatches against report: **52 orbit representatives / 1976 supports**:
-- area 12: **1 orbit / 8 supports** (`5/6144 → 1/2048`);
-- area 14: **11 orbits / 288 supports** (`11/18432 → 1/2048`, `43/27648 → 1/1024`);
-- area 16: **40 orbits / 1680 supports** (five old amplitudes collapse to `1/8192` or `1/2048` or `1/32768`).
+`src/audit_supports.py` output (`logs_support_audit.log`): 20,413 lines, 0 bad/dup; counts `{4:1, 8:16, 10:96, 12:308, 14:3424, 16:16568}`; all connected and boundary `B0`; symmetry group size 64; all 433 orbit rows `orbit_size` match, disjoint, and cover the full set (`all covered == full set? True`). `src/verify_orbits.py` (`logs_hs_orbits.log`): all 433 orbit reps evaluated with `hs_eval.py` equal `amp_fixed` in report `audit_series16.csv` - **0 mismatches**, weighted sums equal `1/8, 1/8, 21/32, 77/512, 89/64, 15007/4096`. Caveat: the 16,568 area-16 supports come from the report list; their geometric validity/orbit structure is verified here, but independent regeneration of the area-16 list (failed budget in report for 4⁴; not attempted here for bulk) remains `OPEN` as a separate enumeration check. The 4⁴-torus area-16 wrapping enumeration also remains `OPEN`.
 
-**Errata:** report §0.1 says “8 supports at area 12, 288 at area 14, and 8 at area 16” and §1 says “52 orbit reps (8 at area 12, 36 at area 14, 8 at area 16)”; both area-16 entries are slips for **1680 supports / 40 orbits**, and the §1 orbit counts should be **1 / 11 / 40**. report `logs/audit_series16.log` prints `mismatch support count by area {12:1,14:11,16:40}`; those are **orbit** counts, while the support counts are `{12:8,14:288,16:1680}`.
+## 3. Borel-radius sharpening (transferable numbers)
 
-### 1.2 Evaluator-orientation reconciliation (`AUDIT` / `PROVED`)
+For each fixed graph term `C∏_f ρ_{n_f/2}` with `ρ_{n/2}=(n+1)I_{n+1}/I_1`, the nearest Borel singularity is exactly `t=2` and leading log coefficient is `-(2N_odd/π) C ∏(n_f+1)` (earlier working reports). Corrected values (all negative, no cancellation):
 
-- `gram_eval.eval_fund_paths` and report `spinint_fixed.eval_loops` both return `∫χ_{1/2}²=1`, `∫χ_{1/2}⁴=2`, `∫χ_{1/2}⁶=5` (checks §E).
-- The legacy report `spin_eval2`/`spinint_exact` value `86/27` (and `145/9` for sixth moment) is the orientation-sign defect class audited independently by report (legacy undirected loop walk) and report; it is **not** used here.
-- report's `sn_v3` fixes the same class of defect via rollback `Z₄` potentials; its corrected abstract F=2 values (12 negatives `−1/2, −1/3`) and its retraction of report check D stand unchanged. report's two-cube/weight-≤10 invariance range is compatible with the corrections (which first occur in the boundary-supported coarse-orbit amplitudes at area 12, not in the 2⁴ weight-≤10 census).
-- New cross-check: a third exact method (`fusion_check.py`, §2) agrees with both evaluators on the first orbit of every area 4-16.
+| term | `c_R` / `C` | `E_lim=-C_log` (`÷π`) |
+|---|---:|---:|
+| all-half area 4,8,10,12,14,16 | `2, 32, 672, 616, 22784, 240112` | `16, 512, 13440, 14784, 637952, 7683584` |
+| mixed A (area10, `ρ_{1/2}⁴ρ_1⁶`) | `10/81` | `11520` |
+| mixed B (area14, `ρ_{1/2}¹³ρ_{3/2}`) | `3/256` | `10752` |
+| **cumulative area/cost ≤16** | - | **`8372560`** |
 
----
+`R^16` numerical check (`logs_borel16.log`): `E_20=253604.1`, `E_40=791992.8`, `E_60=1160908.9`, `E_80=1403056.1`, `E_90=1493946.7` → `7683584/π`; `t_est(60/80/90)=1.974370/1.985723/1.988765`. Budget: `t=2<c_*`; `2/c_*=22/(3π²)=0.743022`; remainder/target ratio at `k=10,40` stays `5.94, 1242.6` (unchanged channel rate) while the singular log coefficient is 12.15× larger than previously tabulated through area 14. Any claimed full-series cancellation of the `t=2` branch must cancel `-8372560/π` at leading log (and further higher-area terms beyond 16) - stronger test for Opening 36; cancellation remains `OPEN`.
 
-## 2. Higher-spin cost-16 terms: exact evaluation by character fusion (`PROVED`)
+## 4. Bridge: what this moves downstream
 
-### 2.1 Which terms exist
+- **Opening 36 (Borel `t=2` / worldsheet cancellation) and Opening 28:** supplies the exact cost-≤16 term-by-term obstruction with strengthened coefficient `-8372560/π` and exact area-16 `c_R=240112`; rules out termwise cancellation through 16; defines a concrete leading-log target that any resummation theorem must cancel.
+- **Opening 3/5/6/9 (coarse-action membership / character RG / strong-to-crossover):** closed exact `β¹⁶` coefficient `-3427667/11415217766400`; all downstream truncation/KP/two-coupling/earlier working reports/earlier working reports tables must use the corrected `β¹²,β¹⁴,β¹⁶` and mixed sums. Provided exact `t_j` and `E_c1` series through 16; nothing in `β≤14` changes.
+- **Opening 6 / KP frontier:** certified Taylor-16 root `1.206712009652` and Bessel-16 full root `1.210644708592`; rigorous window unchanged `0.01826` - the strong-coupling gap remains `OPEN`.
+- **Opening 10 tolerance/enumeration consumers (report GRAPH_ENUM, report):** third independent exact evaluator confirms all 433 orbit amplitudes (0 mismatches), full support-list geometric/orbit audit, and corrected area-16 amplitude distribution. `4⁴` area-16 wrapping and independent area-16 regeneration remain `OPEN`.
+- **Adjacent sign-positivity consumer (report):** all 433 all-half orbit amplitudes for areas 4-16 are positive (`1/32768, 1/8192, 1/2048` at area 16), and all five cost-16 mixed orbit amplitudes are positive; no negative coarse-boundary support activity found through area 16 (`OPEN` for actual-Wilson negative activity remains).
+- **Transferable lemma/algorithm:** sparse exact `S³`-moment higher-spin spin-network evaluator (`hs_eval.py`) evaluates mixed-spin closed networks (including spin-1 cube and spin-3/2 intersection) with integer/`Fraction` exactness and caching; can be reused by any slot needing exact mixed-spin amplitudes beyond the binary Gram evaluator.
+- **External Lean adaptation audit (report):** `bharathsrivats/fisher-lorentz-formalization` is Apache-2.0 and proves only strong-coupling SU(N), d≥2 area-law/clustering with `4n|β_W|<1` (its `YMStatement/YMReview` explicitly not Clay); no 4D weak-coupling/gap input; no Lean files copied or added here. All report external leads remain non-inputs to `E/H1/H2/P`; Shoal issues #8/#11, an external public claim pin `319ecd5…` Apache-2.0, Alpöge-Sussman (no licence, cite only) accurately credited as in report.
 
-Enumerating all passing spin assignments with total cost `Σ 2j_f ≤ 16` over the 433 orbit reps (the same local parity + triangle condition used in report `series_full_16.py`) finds **exactly two** higher-spin monomial families:
-
-| family | area | labels / monomial | orbit jobs | supports |
-|---|---:|---|---:|---:|
-| A | 10 | 4×ρ_{1/2}, 6×ρ₁ (`ρ_{1/2}⁴ ρ₁⁶`) | 3 (orbit sizes 32,32,16) | 80 |
-| B | 14 | 13×ρ_{1/2}, 1×ρ_{3/2} (`ρ_{1/2}¹³ ρ_{3/2}`) | 2 (orbit sizes 16,8) | 24 |
-
-### 2.2 Exact fusion identities (`PROVED`)
-
-For any SU(2) irrep of dimension `d_j=2j+1` and matrices `A,B,C,D` in that irrep:
-
-\[
-\int \operatorname{Tr}(A U B)\,\operatorname{Tr}(C U^{-1} D)\,dU=\frac1{d_j}\operatorname{Tr}(A D C B)\quad\text{(cyclic)},
-\]
-\[
-\int \operatorname{Tr}(A U B U^{-1})\,dU=\frac1{d_j}\operatorname{Tr}(A)\operatorname{Tr}(B)
-\]
-(the second splits one trace into two; trivial empty words contribute `Tr(I)=d_j`).
-
-Every degree-2 link in all five jobs connects two loops of the **same spin**; choosing loop orientations (reversing a loop leaves `χ_j(g)=χ_j(g^{-1})` invariant) makes every degree-2 link oppositely traversed - solved and asserted by `orient_words` in `fuse_words.py` for all five jobs. Fusing all 22 (case A) or 24 (case B) degree-2 links is therefore exact and leaves only the special degree-4 link(s):
-
-- **Case A (all three orbit jobs):** prefactor `1/3888`; residual two words are `V V^{-1}` in spins 1/2 and 1, giving `Tr(I₂)·Tr(I₃)=2·3=6`; amplitude `6/3888 = 1/648`. Weighted sum `80/648 = 10/81`.
-- **Case B (both orbit jobs):** prefactor `1/2048`; residual four length-4 words in the four special links `a,b,c,d`: one spin-3/2 word and three spin-1/2 words. The spin-3/2 word and all three half words are conjugate in the free group to `g=Y^{-1}X` or `g^{-1}` (verified by cyclic-reduction conjugacy tests; `X=ab`, `Y=dc`), and every link appears once in `g`, so `g` is Haar-distributed. The residual integral equals
-  \[
-  \int_{SU(2)}\chi_{3/2}(g)\,\chi_{1/2}(g)^3\,dg
-  =\int\chi_{3/2}(\chi_{3/2}+2\chi_{1/2})\,dg=1
-  \]
-  because `χ_{1/2}³ = χ_{3/2}+2χ_{1/2}` and characters are orthonormal. Amplitude `1/2048`; weighted sum `24/2048 = 3/256`.
-- **Independent corroboration:** report's quaternion S³-moment evaluator and 20M-sample Monte Carlo give per-support `0.00161587 ± 2.29e-4` (z=+0.32 vs 1/648) and `0.000858 ± 2.36e-4` (z=+1.56 vs 1/2048), excluding the old report values by 55.9σ and 16-20σ. The fusion proof here is exact rational arithmetic.
-
-### 2.3 Exact β¹⁶ recombination (`PROVED`)
-
-With `t_{1/2}=2I₂/I₁`, `t₁=3I₃/I₁`, `t_{3/2}=4I₄/I₁` (exact series to β¹⁶):
-- all-half contribution to β¹⁶ = **−4103867/11415217766400**;
-- mixed A = `(10/81)[β¹⁶] t₁⁴ t₁₂⁶ = 5/169869312`; mixed B = `(3/256)[β¹⁶] t_{1/2}¹³ t_{3/2} = 1/33554432`; sum **161/2717908992**;
-- total β¹⁶ = **−3427667/11415217766400**, matching report. Using the old report higher-spin values would give `+5126635471/24965081255116800` (opposite sign).
-
----
-
-## 3. Corrected series and derived coefficients through β¹⁶ (`PROVED` formal fractions)
-
-| quantity | coefficients |
-|---|---|
-| `E_c1(β)` | β⁴ `1/128`, β⁶ `−1/768`, β⁸ `1/1536`, β¹⁰ `509/1105920`, β¹² `−165277/849346560`, β¹⁴ `1515833/11890851840`, **β¹⁶ `−3427667/11415217766400`** |
-| β¹⁶ by area (all-half) | 4: `91589/5707608883200`; 8: `2753/3397386240`; 10: `−217/16777216`; 12: `539/100663296`; 14: `−623/12582912`; 16: `15007/268435456` |
-| `m1(t)` | t⁴ `1/8`, t⁸ `1/8`, t¹⁰ `21/32`, t¹² `77/512`, t¹⁴ `89/64`, **t¹⁶ `1216855/331776`** |
-| `β_eff` | β⁴ `1/64`, β⁶ `−1/384`, β⁸ `1/768`, β¹⁰ `509/552960`, β¹² `−330419/849346560`, β¹⁴ `3030721/11890851840`, **β¹⁶ `−3125267/5707608883200`** |
-| `E[χ₂]=t₂(β_eff)` | β⁸ `1/32768`, β¹⁰ `−1/98304`, β¹² `7/1179648`, β¹⁴ `389/141557760`, **β¹⁶ `−1658977/869730877440`** |
-
-Checks reproduce report's β≤14 values exactly and extend them to β¹⁶.
-- **KP optimistic scales (`NUMERICAL`, non-rigorous truncations):** Bessel full cost≤16 root **1.210644709**; β-Taylor order-16 root **1.206712010**; β-Taylor order-14 root **1.206637411**; at β=1.8/2.0 Bessel cost≤16 sums are `0.311632`/`0.848208` vs Taylor16 `0.522851`/`1.951512` (truncation divergence persists).
-- **Padé poles (`NUMERICAL`, non-certified):** `[2/2] 1.3185`; `[3/2] 1.2799, 3.1515`; `[2/3] 1.4678, 1.5683`; `[3/3] 1.4672, 1.5671`.
-- **Rigorous fine-animal window (`PROVED` arithmetic):** `20 e_rat w_up < 1` at β=913/50000=0.01826 (`0.9995346…`); no convergence radius beyond this majorant is proved for the full coarse activity.
-
----
-
-## 4. Borel singularity radius and tolerance audit
-
-### 4.1 Exact nearest singularity at t=2 through area 16 (`PROVED` algebra; NUMERICAL asymptotics)
-
-For `R=I₂/I₁`, `Q=I₃/I₁`, `Q₃=I₄/I₁`, the report zero-balanced hypergeometric rule gives every finite product/ratio term Borel transform analytic in `|t|<2` with a logarithmic singularity at **t=2**; for `c ∏_f ρ_{n_f/2}`:
-
-\[
-C_{\log}(t=2)=-\frac{2 N_{\rm odd}}{\pi}\,c\prod_f (n_f+1).
-\]
-
-Extended table (bulk lattice; all terms positive amplitude so all `C_log<0`):
-
-| area | supports | amplitude sum | coeff of R^A | C_log | E₈₀/target | E₉₀/target | t_est(80) |
-|---:|---:|---:|---:|---:|---:|---:|---:|
-| 4 | 1 | 1/8 | 2 | −16/π | 0.9084 | 0.9182 | 1.997509 |
-| 8 | 16 | 1/8 | 32 | −512/π | 0.7791 | 0.8014 | 1.993548 |
-| 10 | 96 | 21/32 | 672 | −13440/π | 0.7216 | 0.7489 | 1.991580 |
-| 12 | 308 | 77/512 | 616 | −14784/π | 0.6684 | 0.6996 | 1.989620 |
-| 14 | 3424 | 89/64 | 22784 | −637952/π | 0.6192 | 0.6536 | 1.987668 |
-| **16** | **16568** | **15007/4096** | **240112** | **−7683584/π** | **0.5737** | **0.6108** | **1.985723** |
-
-Targets `E_lim = 2A·c_R/π` for area 16: `7683584/π = 2445760.7485…`. Mixed cost-16 terms (unchanged corrected values): A `1440 R⁴Q⁶`, target `11520/π`, `t_est(80)=1.976785`; B `384 R¹³Q₃`, target `10752/π`, `t_est(80)=1.984184`.
-
-- **Cumulative all-fundamental bulk C_log:** through area 14 `−666704/π`; **through area 16 `−8350288/π`**.
-- **Adding mixed cost-16** `−11520/π −10752/π = −22272/π` gives **−8372560/π** for bulk cost ≤16. (report's `−688976/π` omitted the area-16 all-half term; it remains correct only for the area≤14 + mixed-cost-16 truncation.)
-- **Radius statement:** every included term has Borel radius **exactly 2** (log singularity at 2, analytic in `|t|<2`), so truncated cost-16 bulk series has a non-removable `−8372560/π·log(1−t/2)` branch at t=2; t=2 lies below `c_*=3π²/11=2.691710`. Cancellation in the full all-spin/all-area sum remains `OPEN` (requires all-area resummation and positivity/control of higher supports; not claimed).
-
-### 4.2 Tolerance audit summary
-
-- Exact rational arithmetic throughout `checks.py` (66 PASS), `fusion_check.py` (all 10 PASS-like asserts), `borel16.py`.
-- report `E_k`, `t_est`, majorant values reproduce; new area-16 row and cumulative sums added.
-- **Errata:** report mismatch-support count at area 16 (`8 → 1680`); report log field mislabels orbit counts as support counts; report β¹⁶ `OPEN` now closed; report `spin_eval2` old β¹²/β¹⁴/β¹⁶ and mixed amplitudes invalid; old report higher-spin path gives `+5126635471/24965081255116800`; all report β≤14, BL-trial and `β_eff` corrections stand.
-
----
-
-## 5. Claim status table
+## 5. Status table
 
 | Item | Result | Label |
 |---|---|---|
-| 433-orbit all-half re-evaluation by Gram + oriented-epsilon | identical; area-16 dist `7160/3136/6272`, sum `15007/4096` | `PROVED` exact finite |
-| Mismatch totals vs report | 52 orbits; supports 8 (area12) + 288 (area14) + 1680 (area16) = 1976 | `PROVED` exact |
-| report area-16 mismatch-support count | `8` is a typo; correct `1680` (40 orbits) | `COUNTEREXAMPLE` to stated count |
-| Higher-spin cost-16 amplitudes | case A `1/648` (80 supports → `10/81`), case B `1/2048` (24 → `3/256`) | `PROVED` exact fusion + character algebra; corroborated by report quaternion/MC |
-| β¹⁶ coarse-activity coefficient | `−3427667/11415217766400` = all-half `−4103867/…` + mixed `161/2717908992` | `PROVED` formal |
-| `m1(t)`, `β_eff`, Wilson matching through β¹⁶ | table §3; `m1` t¹⁶ `1216855/331776`; `β_eff` β¹⁶ `−3125267/5707608883200`; `E[χ₂]` β¹⁶ `−1658977/869730877440` | `PROVED` formal |
-| Borel radius / leading log through area 16 | every finite term nearest singularity t=2; area16 `C_log=−7683584/π`; cumulative bulk cost≤16 `−8372560/π`; `t_est80=1.985723` | `PROVED` algebra + `NUMERICAL` |
-| Full all-area/all-spin t=2 cancellation | not proved/refuted | `OPEN` |
-| Actual 4D SU(2) Wilson mass gap / `(H2)` / `(E)` | unchanged | `OPEN` |
+| All 433 orbit amplitudes re-evaluated by third independent exact evaluator | 433/433 match; sums `1/8,1/8,21/32,77/512,89/64,15007/4096` | `PROVED` |
+| Area-16 support list geometry/orbit audit (20,413 supports, 64-sym, 433 orbits) | 0 bad, full coverage | `PROVED` given list; regeneration `OPEN` |
+| Mixed cost-16 amplitudes Case A / Case B exact | `1/648` (3 orbits), `1/2048` (2 orbits); old report rejected | `PROVED` |
+| Full `E_c1` `β¹⁶` | `-3427667/11415217766400`; matches report; closes report OPEN | `PROVED` |
+| Borel `t=2` cumulative through area/cost 16 | `-8372560/π`; area16 `c_R=240112, E_lim=7683584/π`; `R^16` E_k/t_est consistent | `PROVED` algebra + `NUMERICAL` |
+| KP roots (Bessel16 full / Taylor16) | `1.210644708592` / `1.206712009652`; window `β≤0.01826` unchanged | `PROVED` formal + `NUMERICAL` roots / rigorous majorant |
+| report mismatch breakdown sentence | weighted area16 is 1680 supports / 40 reps (not 8); total 1976 / 52 reps | `AUDIT` |
+| Actual-Wilson membership, overall `(H2)`, c_r cancellation, negative activity | unchanged | `OPEN` |
 
----
+## 6. Files and reproduction
 
-## 6. Files (all under `the working archive`)
+All under `the working archive`: `REPORT.md`;
+`src/hs_eval.py` (self-contained exact higher-spin evaluator + validation tests, `logs_hs_tests.log`);
+`src/verify_hs.py` (`logs_hs_mixed.log`); `src/verify_orbits.py` (`logs_hs_orbits.log`, ~5.5 min);
+`src/audit_supports.py` (`logs_support_audit.log`, ~1 min); `src/series_beta16.py` (`logs_series_beta16.log`);
+`src/borel16.py` (`logs_borel16.log`); `src/reconcile_checks.py` (`logs_reconcile.log`);
+`src/shape.py`, `src/check_real.py`, `src/dbg_contract.py` diagnostics.
+Reproduce from `[redacted]/yang-mills`: `python3 the working archive`; `python3 the working archive`; `python3 the working archive`; `python3 the working archive`; `python3 the working archive`.
 
-- `REPORT.md` - this report.
-- `checks.py` → `checks.log` (**66 PASS / 0 FAIL**, exact Fractions; ~15 s): orbit re-evaluation, fusion mixed amplitudes, β¹⁶ series/derived, Borel table, evaluator identities.
-- `fusion_check.py` → `fusion_check.log` (all five higher-spin orbit jobs; free-group conjugacy + fusion exact outputs); `fusion_results.json`.
-- `find_mixed_jobs.py` → `mixed_jobs.json` (passing assignments enumeration); `fuse_words.py`; `eval_fusion.py`; `eval_mixed.py` (alternative/Direct Chebyshev evaluator; log only).
-- `audit_orbits.py` → `audit_orbits.log`, `orbit_reeval.csv`; `borel16.py` (area-16 E_k/t_est extension); `derive_series.py`; `inspect_geometry.py`, `check_orientability.py`, `print_caseB_words.py` (diagnostics).
-- `gram_eval.py` (Gram projector, copied from earlier working reports) and `spinint_fixed_ref.py` (oriented-epsilon, copied from report) for independent cross-checks; `orbit_amps_16.csv` (report input snapshot), `audit_series16_W36_307.csv` (report table snapshot), `reference_w36_339_series.py` (read-only reference copy), `sn_v3.py` (report evaluator, read-only reference copy).
-
-Reproduce: `cd the working archive && python3 checks.py && python3 fusion_check.py && python3 borel16.py`.
-
----
-
-## 7. Scope, credits, and external-input statement
-
-- **Internal credit:** builds on report `BL_SERIES` (orbit table/series to extend), report `4D_SERIES_HIGHER` (corrected evaluator/Borel table), report/024/028 (series corrections), report (orientation audit/sn_v3), report (series/tolerance audit), report (Gram audit/BL trial errata), report/276 and earlier working reports/report (Borel hypergeometric/log rules and finite-support context), and report external survey (context only).
-- **External work:** no external result is used as a mathematical input in this slot's proofs. Context credits remain: Shoal `shoal/yang-mills-mass-gap` issues #8/#11; an external public claim October package `yang-mills-group/YM` commit `319ecd5274241200b27bb5b143a59133fd670ea6` (Apache-2.0); Alpöge-Sussman `ethanwsussman/Yang--Mills-LLM-experiment` (cite only; unlicensed, no files copied); `bharathsrivats/fisher-lorentz-formalization` (Apache-2.0; strong-coupling area-law Lean templates inspected only at README/title level, not adapted: our exact arithmetic was independently coded in pure stdlib); Goldstein-Guevara `qed3-mass-gap` and Armstrong `balaban-lean` (Apache-2.0, existence/adjacent 3D context only); report report and `external_research/HANDOFF.md` for the survey snapshot. No external data/files were copied into this slot beyond the internal campaign files listed above.
-- **Limits:** finite-support formal series and finite exact SU(2) integrals only; no claim about convergence of the full coarse activity beyond the certified majorant window, no all-order Borel cancellation, no actual-Wilson theorem.
+**Bottom line.** The exact coarse-activity series is now complete and certified through `β¹⁶` with corrected higher-spin amplitudes (`1/648`, `1/2048`), area-16 support/amplitude distribution independently audited and re-evaluated, and the Borel `t=2` obstruction sharpened to `-8372560/π`; actual-Wilson membership, H2, Borel cancellation, and the mass gap remain `OPEN`.
 
 ---
 
