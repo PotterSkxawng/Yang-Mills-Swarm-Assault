@@ -530,6 +530,7 @@ the historical working archive and are listed here for provenance only.
 | [CONSTRUCTIVE_RG_TERMINAL_LANDING.md](CONSTRUCTIVE_RG_TERMINAL_LANDING.md) | Proved sharp spectral rank/multiplicity envelope for (B°)/(M°) terminal landing; constructive RG (CF)_SN/(UCA*) spec chain, wrapping 32/17 theorem, and spin-network sign frontier |
 | [SHARP_ONEBOX_THRESHOLD_AND_BRIDGE_SEAM_POSITIVITY.md](SHARP_ONEBOX_THRESHOLD_AND_BRIDGE_SEAM_POSITIVITY.md) | Exact X_T/psi_T threshold/multiplicity theorem plus bridge-seam spin-network factorization and positivity |
 | [W38_CUBICAL_SEAM_TREE_SPIN_NETWORKS.md](W38_CUBICAL_SEAM_TREE_SPIN_NETWORKS.md) | Exact seam-tree cube amplitude factorization, cycle/loop amplitudes, and audited (CF)_SN/(UCA*)/(CB0)/(CB1) chain |
+| [SPIN_NETWORK_SEAM_SIGN_AUDIT_W16.md](SPIN_NETWORK_SEAM_SIGN_AUDIT_W16.md) | Corrected orientation-aware evaluation of all 3216 Z4 seam supports; weight-16 meeting-seam erratum; positivity through weight 16 |
 
 ## Existence, renormalization group, and series
 
