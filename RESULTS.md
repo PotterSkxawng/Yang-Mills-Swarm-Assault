@@ -491,6 +491,7 @@ of the Yang-Mills mass gap.
 - **Referee Region 17-20: verdict, errata, and replication** All four openings remain OPEN for actual Wilson; exact operator/chaos/tower results and errata recorded.
 - **Referee region 21-24: final triage of all 36 slots, errata, and region verdict (checks 33/33)** All 36 region reports triaged; actual Wilson OPEN everywhere; eq (0.1)-(0.3) refuted by brute force; all-L Z2 tube accepted toy; errata R1-R29.
 - **Referee Region 25-27: spin-network sign, gauge compression, and Wilson rigidity triage** Region 25-27: no actual-Wilson closure; 39/39 referee checks pass; errata ledger for /240/246/228/242 and Opening-26 convention scope.
+- **Referee Region 28-31: skeleton triage and baseline replication** Region 28-31 triage: no substantive W37 reports yet; baseline constants replicated 48/48 PASS.
 
 ## See also
 

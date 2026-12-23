@@ -353,6 +353,7 @@ the historical working archive and are listed here for provenance only.
 | [REFEREE_REGION_17_20.md](REFEREE_REGION_17_20.md) | Region 17-20 referee verdict: sharp master cross/leakage bound, exact chaos/tower certificates, errata and public-record corrections; actual 4D Wilson remains OPEN |
 | [REGION_21_24_REFEREE.md](REGION_21_24_REFEREE.md) | Final region referee report with 95/95 baseline, 33/33 W37 triage checks, rerun pass; 36/36 reports, hold/correct , WIP, public/W36 errata ledger. |
 | [REGION_25_27_REFEREE.md](REGION_25_27_REFEREE.md) | Triage of W37 openings 25-27 with exact referee checks, cross-report errata, and OPEN region verdict |
+| [REFEREE_REGION_28_31.md](REFEREE_REGION_28_31.md) | Triage of W37 openings 28-31: all 35 existing reports are empty skeletons and is missing; 48/48 independent checks replicate baseline constants. |
 
 ## Existence, renormalization group, and series
 
