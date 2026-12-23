@@ -480,6 +480,7 @@ of the Yang-Mills mass gap.
 - **Opening 39 existence-side Lean package red-team: gate bypasses and exact errata** Red-team audit of the Opening 39 existence-side Lean package: 26/26 reproduced checks; exact product-Gaussian kappa/Lambda erratum, non-gating/circular audit gate with char-literal and sorryAx bypasses, and WP0 checklist substitution flagged; 4D Wilson targets remain OPEN.
 - **Independent referee audit: Lean trees, axiom/sorry protocol, consumer DAG, external replay ledger** Independent kernel replay: W32D 63/63, 36/36, 16/16 standard-axiom theorems; the public repository has 8 modules absent from private lean/YM and 4 proof-patched files; boundary formula erratum 4K1.
 - **Cross-opening B3 audit: 2D SU(2) torus erratum and independent W37 exact checks** Exact 2D SU(2) torus formula () confirmed; no-dimension formula refuted by SU(2) n=1 series, finite S3 torus enumeration, and n=3 crossing 2.7251 vs 1.1275.
+- **W37 cross-opening synthesis: verified status, errata, and next-wave openings** W37 cross-opening synthesis: no actual-Wilson breakthrough; scalar R_coh constant C*=1 verified; C>=2 sharpness withdrawn; W36/W37 errata consolidated; 130/130 exact checks.
 
 ## See also
 
