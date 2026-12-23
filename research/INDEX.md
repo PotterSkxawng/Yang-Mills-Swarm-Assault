@@ -116,6 +116,7 @@ the historical working archive and are listed here for provenance only.
 | [H2_WITHOUT_BL_W37_207.md](H2_WITHOUT_BL_W37_207.md) | Exact rational certificates for 1D Ising separators, boundary-rank counterexample, and new closed-form 2D Z2 tube constants |
 | [H2_BL_LOWDIM_AUDIT.md](H2_BL_LOWDIM_AUDIT.md) | Independent exact audit of 1D Ising all-L BL divergence, (X_avg) bounds, rank-2^(L-/T/) counterexample to boundary-rank shortcut, 2D Ising/Z2 toy checks, and open L-uniform H2 gap. |
 | [W37_234_GAUGE_COMPRESSION_TESTBEDS.md](W37_234_GAUGE_COMPRESSION_TESTBEDS.md) | Exact A' compression, universal pure-sector floor, 1D/2D/3D gauge-invariant testbeds, d=2-4 low-K covariance, and toron sector weights |
+| [W37_CROSS_OPENING_REDTEAM.md](W37_CROSS_OPENING_REDTEAM.md) | Hostile W37 synthesis: exact-result ledger, product-Gaussian coherence constant adjudication, errata, dead routes, next-wave minimal lemmas |
 
 ## Existence, renormalization group, and series
 
