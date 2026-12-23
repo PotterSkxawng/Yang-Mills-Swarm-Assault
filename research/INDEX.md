@@ -788,6 +788,7 @@ the historical working archive and are listed here for provenance only.
 | [O4C_TREE_EXPONENT_AND_C2_CERTIFIED_CHECKS.md](O4C_TREE_EXPONENT_AND_C2_CERTIFIED_CHECKS.md) | Exact proof of p0=24 fixed-rate tree-localization exponent, weighted-harmonic counterexample/repair, forcing-dependence erratum, 23-pairing/463 Wick oracle, certified constants, scheme/cohomology, and exact single-plaquette tail replication. |
 | [C16_certified_wick_coupled.md](C16_certified_wick_coupled.md) | 44/44 certified checks; proved D_N=theta*g/(2A^2)(log N)^2+O(log N loglog N) for coupled neutral-forcing shooting model; exact 463 monomial count and Steiner repair |
 | [PERIODIC_CFN.md](PERIODIC_CFN.md) | Exact period-orbit coboundary theorem and counterexamples showing the earlier periodic mean must be replaced by the periodic-orbit average when the tail orbit is non-centered; independent rational audits of inherited constants and O4c combinatorics. |
+| [WEIGHTED_AVERAGE_CRITERION.md](WEIGHTED_AVERAGE_CRITERION.md) | Proof of the exact 1/log N boundedness criterion for monotone excess, sharp Abel partial-sum constant, certified O4c combinatorics, and torus-rate erratum |
 
 ## See also
 
