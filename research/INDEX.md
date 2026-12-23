@@ -45,6 +45,7 @@ the historical working archive and are listed here for provenance only.
 | [CTL_PRINCIPAL_REDTEAM.md](CTL_PRINCIPAL_REDTEAM.md) | Red-team audit of principal-box (CTL)_s: cofinal convergence counterexamples, all-L sector equivariance, floor/quantifier repairs, exact checks; actual Wilson OPEN |
 | [W37_031_PRINCIPAL_CTL_ASYMPTOTIC.md](W37_031_PRINCIPAL_CTL_ASYMPTOTIC.md) | Opening 4 exact analysis: universal O(N^-2) cancellation and O(N^-4) principal-box asymptotic in 2D SU(2) Wilson; dense-time criterion for (CTL)_s; cofinal-subsequence and additive-constant action-limit corrections; external statement/licence audits. |
 | [W37_041_FLUX_TWIST_INDEPENDENT.md](W37_041_FLUX_TWIST_INDEPENDENT.md) | B2 independent flux/twist splitting: 2D SU(2) torus weight conflict resolved, convention audit, sector LP/splitting bounds, and 2D/3+1D Z2 benchmarks. |
+| [TRUNCATION_R4_CERTIFIED.md](TRUNCATION_R4_CERTIFIED.md) | Single-plaquette SU(2) Wilson character truncation: sharp additive L2 Lemma T, geometric tail majorants, certified N_pos(10)=22, N_pos(50)=112, N_pos(100)=224, parity-resolved beta_fail asymptotics. |
 
 ## Block averaging, operator inequalities, and obstructions
 
