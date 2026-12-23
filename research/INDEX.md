@@ -313,6 +313,7 @@ the historical working archive and are listed here for provenance only.
 | [OPENING27_WILSON_RIGIDITY_REDTEAM.md](OPENING27_WILSON_RIGIDITY_REDTEAM.md) | Audit of Bessel recurrence W_n=0 rigidity (centre-mixture counterexamples, repaired theorem), rung-1 and 4D beta_eff exact series errata, N_pos corrections, UV positivity thresholds, finite-truncation non-Wilson solutions |
 | [OPENING27_REFEREE.md](OPENING27_REFEREE.md) | Independent R2 replication (41 PASS/0 FAIL) of W36 opening-17 Bessel-rigidity and UV positivity results; proves W_n=0 rigidity needs tail/nonvanishing hypotheses, with atom-mixture counterexamples and strict-vs-tolerance N_pos errata. |
 | [Wilson_curve_rigidity_and_the_Bessel_recurrence_defect.md](Wilson_curve_rigidity_and_the_Bessel_recurrence_defect.md) | Exact all-n rigidity theorem for Wilson laws, finite-truncation non-Wilson solutions, blocking defect leading terms, and independent UV positivity boundary checks; no 4D Wilson claim. |
+| [DILATION_WEIGHT_LOG_LOSS.md](DILATION_WEIGHT_LOG_LOSS.md) | Exact weight criterion K(w)<inf for dilation-defect inversion, p=4 log-loss constants, coexistence tower, and (UPT) bridge audit |
 
 ## Existence, renormalization group, and series
 
