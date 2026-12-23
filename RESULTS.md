@@ -294,6 +294,7 @@ of the Yang-Mills mass gap.
 - **Opening 12 B2: (CF)_SN/(UCA*) specification, recoupling signs, terminal landing and O4 chain audit** Opening 12 B2: 59/59 stdlib checks pass; literal (UCA) counterexample and 17C vs 32C wrapping repair; exact negative 6j examples; exact 4D one-step 8/27 Wilson mismatch and surface enumeration; 463 exact O4 monomials; actual 4D SU(2) E/(CF)_SN/(UCA*)/(CB0)/(CB1)/O4 remain OPEN.
 - **Opening 12: beta^10 connected terminal-landing term** PROVED exact order-beta^10 connected bent-loop residual 3/524288; actual-Wilson CF_SN/UCA/CB0/CB1/O4c remain OPEN.
 - **Opening 12 CF_SN UCA common specification, recoupling sign audit, and terminal-landing checks** Delivered repaired common specification (CF)_SN+(RS)=>(UCA*)=>E, exact 6j/negative abstract amplitude and independent spin-network checks, and resolved errata-queue item 6 as a false alarm ( bent-loop beta^10 coefficient correct).
+- **Constructive RG and strong-coupling closure: (CF)_SN/(UCA*) specification, recoupling signs, and terminal landing audit** Common-spec (UCA*)⇒E conditional on KP; literal/UCA strictness toys exact; 180/363 negative 6j and exact 4888-support 2^4 census; (CB0)/(CB1) and O4 M=32 audit; actual 4D inputs remain OPEN.
 
 ## See also
 
