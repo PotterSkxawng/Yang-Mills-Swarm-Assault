@@ -445,6 +445,7 @@ of the Yang-Mills mass gap.
 - **UV-OS transfer and Balaban print locks: locator audit, exact Remark 4.7 certificates, and E_+/- scope** Balaban (0.33)/Remark 4.7 locators verified (p.246 and p.262; T1(1/7)=15/49, T2(1/7)=15/64 exact); E_+/- scope reconciled (CRE p.264 vs LF2 p.355-356); Lemma A corrected to B4^sp; no external artifact supplies Balaban B4.
 - **Opening 34 red-team: Balaban/UV-OS print locks and Remark 4.7 by-reference erratum** Opening 34 stays OPEN; text-level patches for B1/B2/B4/Remark 4.7/gamma-beta_B order/Lean beta_B>0 delivered (uncompiled, not applied), 204 stdlib checks PASS; no 4D Wilson closure.
 - **UV-OS transfer and Balaban print-lock audit** R2 audit: 122/122 independent checks PASS; UV-transfer algebra exact, print locks itemised, no breakthrough, Clay OPEN.
+- **UV-OS and Balaban print-lock scout audit** : no new 4D estimate; beta_B/B4 and Lean statement locks still unfixed (patches proposed); E_pm independence print-supported LF2 p.356.
 
 ## See also
 
