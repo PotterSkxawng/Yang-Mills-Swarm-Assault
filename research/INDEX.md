@@ -425,6 +425,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_OS_BALABAN_LOCK_AUDIT.md](UV_OS_BALABAN_LOCK_AUDIT.md) | R2 referee audit: Balaban 1982/1984-88 locators, beta_B/B4/Remark 4.7 print locks, E1/E4 dependency edges, E+/E- independence, exact Prop. 4.30 replication, external Lean and Shoal artifact audit |
 | [UV_OS_BALABAN_SCOUT.md](UV_OS_BALABAN_SCOUT.md) | Opening 34 scout: OCR locator table, E_pm independence, beta_B/B4/Lean statement-lock patches, E1/E4 dependency edges, external synthesis. |
 | [UVWING_REFEREE_W37.md](UVWING_REFEREE_W37.md) | Independent replication of the UV-wing averaged winding-loop obstruction, RP/product-Haar/linear-Gaussian/random-walk barriers, one new product-Haar local-observable lemma, and external comparator fidelity (rStation, Yi Yu); actual-Wilson targets remain OPEN. |
+| [BOREL_T2_SADDLE_AND_CONSTRAINED_SUMS.md](BOREL_T2_SADDLE_AND_CONSTRAINED_SUMS.md) | Exact nondegenerate action-2 4D SU(2) saddle on (2,2,1,1) with physical t=2 Borel branch; all-N constrained spin-sum cancellation and nearest-singularity law; exact hypergeometric log coefficients, U(1) critical-equation erratum, and repaired Borel consumer quantifiers. |
 
 ## See also
 

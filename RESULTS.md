@@ -454,6 +454,7 @@ of the Yang-Mills mass gap.
 - **UV-wing Opening 35: exact 2D Z2 BP-failure witness, L=8 Wick-square barrier, threshold audit** Exact integer certificate (2D Z2 toy) shows cube-Dirichlet BP can fail in a gauge theory at weak coupling; L=8 free-Maxwell Wick-square first-chaos barrier ratio 0.7339; rStation thresholds and W36 constants arithmetically audited; no unconditional 4D Wilson claim.
 - **UV-wing (GC*)/(CD-poly-W): independent referee replication and comparator audit** Independent referee replication: 99/99 pure-stdlib checks pass; averaged winding-loop witness impossible conditional on Cor. 166; new beta=0 product-Haar local-observable Dirichlet lower bound E_n/Var >= ((n-S+1)/n)^4 -> 1; rStation #2/#11 and Yi Yu 25530047 are fixed-spacing strong-coupling/finite-volume comparators with no bearing on actual-Wilson (GC*)/(CD-poly-W), which remain OPEN.
 - **UV-wing W37 scout: target ledger, barriers, and three attacks** Scout synthesis only: (GC*_1)/(CD-poly-W) remain OPEN for actual Wilson; exact checks 78 PASS/0 FAIL; no secondary-tier claim.
+- **Borel t=2: exact action-2 Morse saddle, all-N constrained spin sums, and quantifier repair** Exact action-2 Hessian/Morse result on non-legal 4D (2,2,1,1) torus yields a physical t=2 branch; all-N constrained spin sums cancel t=2 with t_min formula; corrected -13968/pi confirmed; U(1) 4D variation corrected to divergence form.
 
 ## See also
 
