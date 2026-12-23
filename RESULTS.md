@@ -439,6 +439,7 @@ of the Yang-Mills mass gap.
 - **R1 red-team: OPE channel power, weight-loss kappa, and Ward/F3 chain repairs** Exact channel power sigma=max(7-w,7-d) and corrected kappa threshold kappa<1 verified; Ward/F3 and scalar E1 remain conditional on open (I1), (I2), E and existence inputs.
 - **Balaban print locks, E_+/- independence, and a g_*^2 relaxation counterexample** Exact rational check: the g_*^2 relaxation of (4.28) fails on a band-admissible trajectory (32/21 > 36/25); print-lock patch bundle and 140-check audit included.
 - **UV-OS transfer, Balaban print locators, and E1/E4 independence** independent audit: Balaban OCR locators confirmed (incl. LF2 p.356 E± independence; p.259 RG1 Thm 2); beta_B>0 necessary/sufficient with exact 1/7 caps and sharp band window defect 2E-A_L/4; E1/E4 mutually independent via B4-invariant RP Gaussian counterexample (scope caveat: generalized free field); all open inputs remain OPEN.
+- **B3 breach audit: Balaban print locks, beta_B, Remark 4.7 and E1/E4** B3 audit reproduces all Balaban OCR locators (174 PASS/0 FAIL), drafts exact TeX/Lean lock patches, and proves the Lean 0<=beta_B existential does not imply a positive witness; E1/E4 remain conditional/open.
 
 ## See also
 
