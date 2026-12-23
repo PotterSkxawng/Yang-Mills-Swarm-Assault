@@ -440,6 +440,7 @@ of the Yang-Mills mass gap.
 - **Balaban print locks, E_+/- independence, and a g_*^2 relaxation counterexample** Exact rational check: the g_*^2 relaxation of (4.28) fails on a band-admissible trajectory (32/21 > 36/25); print-lock patch bundle and 140-check audit included.
 - **UV-OS transfer, Balaban print locators, and E1/E4 independence** independent audit: Balaban OCR locators confirmed (incl. LF2 p.356 E± independence; p.259 RG1 Thm 2); beta_B>0 necessary/sufficient with exact 1/7 caps and sharp band window defect 2E-A_L/4; E1/E4 mutually independent via B4-invariant RP Gaussian counterexample (scope caveat: generalized free field); all open inputs remain OPEN.
 - **B3 breach audit: Balaban print locks, beta_B, Remark 4.7 and E1/E4** B3 audit reproduces all Balaban OCR locators (174 PASS/0 FAIL), drafts exact TeX/Lean lock patches, and proves the Lean 0<=beta_B existential does not imply a positive witness; E1/E4 remain conditional/open.
+- **UV-OS transfer and Balaban print locks: OCR primary-text locators, beta_B>0 and B4 statement locks** Balaban p.246/255-256/262-263 and CMP 122 II p.355-356/389 locators re-verified at OCR level; exact beta_B/gamma algebra, Lean existential beta_B locks registered; E,(I1),(I2),E1/E4/Wightman remain OPEN.
 
 ## See also
 

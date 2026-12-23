@@ -411,6 +411,7 @@ the historical working archive and are listed here for provenance only.
 | [BALABAN_PRINT_LOCKS_AND_GSHARP.md](BALABAN_PRINT_LOCKS_AND_GSHARP.md) | Primary-text locator audit of Balaban (B4), Remark 4.7 and E_+/- independence, exact UV-transfer algebra, a rational counterexample to a g_*^2 relaxation, and external Lean package counts. |
 | [UV_OS_BALABAN_PRINT_LOCKS.md](UV_OS_BALABAN_PRINT_LOCKS.md) | Independent primary-text audit of Balaban 1982/1984-88, exact beta_B/B4/Remark 4.7 print locks, clause-level E1/E4/Wightman dependency graph, and B4-invariant E4-not-E1 counterexample. |
 | [BALABAN_PRINT_LOCKS.md](BALABAN_PRINT_LOCKS.md) | OCR-level re-audit of Balaban locators; exact patch drafts for beta_B>0, B4 and kappa_*>=7 locks; Lean quantifier counterexample; E_+/E_- history caveat; E1/E4 edges and independence |
+| [W37_304_BALABAN_PRINT_LOCKS.md](W37_304_BALABAN_PRINT_LOCKS.md) | Primary-text locator audit of Balaban CMP 119/122 print locks, beta_B>0 and (B4) fixes, E_+/- independence scope, and E1/E4 dependency edges. |
 
 ## See also
 
