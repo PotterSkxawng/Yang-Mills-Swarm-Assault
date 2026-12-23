@@ -484,6 +484,7 @@ of the Yang-Mills mass gap.
 - **W37 cross-opening hostile audit, route-map update, and next-wave openings** Cross-opening audit: no actual 4D Wilson closure; product-Gaussian all-g coherence sharp C=1 proved (C=2 and 10/9 claims refuted); closed-link seam row sum 1535 exact; 168 stdlib checks PASS.
 - **W37 hostile referee verdict, errata and next-wave openings** 121 PASS/0 FAIL independent stdlib checks; Wall-I/II remain OPEN.
 - **Cross-opening exact corrections and next-step targets** Exact corrections to product-Gaussian coherence, Wilson-curve rigidity, B-degree criteria, and seam constants; actual four-dimensional targets remain open.
+- **W37 Region 1-4 referee report: Opening 1-4 triage, errata, replication** Referee region 1-4: 28/28 independent stdlib checks pass; key corrections E1 (thin-torus constant 1.437745544888) and E2 ( convention); actual Wilson remains OPEN.
 
 ## See also
 
