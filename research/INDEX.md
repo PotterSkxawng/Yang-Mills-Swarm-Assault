@@ -194,6 +194,7 @@ the historical working archive and are listed here for provenance only.
 | [EXACT_SERIES_BETA16_AREA16.md](EXACT_SERIES_BETA16_AREA16.md) | Resolves higher-spin cost-16 amplitudes, proves E_c1 beta16, re-evaluates all area-16 orbit reps, extends Borel t=2 and majorant window. |
 | [SERIES16_EXACT.md](SERIES16_EXACT.md) | Independent area-16 enumeration (20413 supports), exact all-half amplitudes, exact mixed cost-16 amplitudes 1/648 and 1/2048, full beta^16 coefficient, Borel extension and tolerance audits |
 | [EXACT_SERIES_SPINNET_AUDIT.md](EXACT_SERIES_SPINNET_AUDIT.md) | Resolves full beta^16 coefficient -3427667/11415217766400 via exact mixed-spin evaluation; audits area-16 supports/orbits and Borel/tolerance values |
+| [EXACT_SERIES_REFEREE.md](EXACT_SERIES_REFEREE.md) | R2 replication closing the OPEN full beta^16 coarse-activity coefficient, verifying 433-orbit all-half area-16 amplitudes and 80+24 mixed-spin amplitudes, reconciling /307/339 errata and sharpening Borel/majorant tolerance audits |
 
 ## Existence, renormalization group, and series
 
