@@ -273,6 +273,7 @@ of the Yang-Mills mass gap.
 - **R3 all-N single-plaquette closure impossibility and all-b block-factor trade-off** Exact finite kills N=1..15 for fixed-N character exponential closure, new N=3 m4/t^16 ratio 36/43375, beta^10 pair coefficient 3/524288 (flag resolved), and b=2 optimality of the block-factor trade-off.
 - **Opening 9: all-N exponential closure impossibility, exact m4/t^16, beta^10 two-plaquette coefficient, and all-b trade-off** PROVED formal-series all-N exponential closure impossibility; N=1,2,3 first-unforced kills exact; beta^10 bent coefficient corrected/flag resolved; series errata reconciled
 - **Opening 9 red-team: m4/t^16, beta^10 bent-pair coefficient, all-b trade-off, and Hankel-rank scope** Exact m4/t^16=1/41472000; factor-1024 flag refuted; all-b planar amplitude J_j(b)=d_j^(1-b^2) proved; b>=3 minimal-support lemma flagged open.
+- **R2 referee: all-N closure impossibility, m4/t16, beta10 pair covariance, and all-b trade-off** : proves all-N formal impossibility of N-coupling single-plaquette exponential closure; exact m4/t16=1/41472000 and N=3 mismatch; confirms beta10 pair covariance 3/524288 ( flag spurious); b=2 optimal in all-b trade-off.
 
 ## See also
 
