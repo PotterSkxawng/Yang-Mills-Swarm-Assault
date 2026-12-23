@@ -301,6 +301,7 @@ the historical working archive and are listed here for provenance only.
 | [GAUGE_COMPRESSION_TORONS.md](GAUGE_COMPRESSION_TORONS.md) | Opening 26: sharp beta_W=0 full-space H2 frontier (1,1) vs invariant (n'/(n'+2),1); factor-2 errata for /; exact S3 1D class-weight testbed; toron rotor flux-sector low-K covariance. |
 | [GAUGE_COMPRESSION_TESTBEDS.md](GAUGE_COMPRESSION_TESTBEDS.md) | Independent B2 checks: exact 1D/2D/3D/4D product-Haar H2 frontiers, normalization errata, low-K covariance and toron counts |
 | [GAUGE_BL_NORM_277.md](GAUGE_BL_NORM_277.md) | Exact rational 2D Z2 Wilson BL testbed: gauge-variant block norm 32/273>0 while full and gauge-invariant norms both 128/273. |
+| [GAUGE_QUOTIENT_BRIDGE.md](GAUGE_QUOTIENT_BRIDGE.md) | Exact full-space vs gauge-invariant H2 penalty budget, product-Haar pure-sector floor, 1D/2D/3D testbeds, and 3D Z2 flux-sector table |
 
 ## Existence, renormalization group, and series
 

@@ -384,6 +384,7 @@ of the Yang-Mills mass gap.
 - **Exact full-space vs gauge-invariant H2 at beta_W=0, exact testbed errata, and toron sectors** Exact beta_W=0 theorem and errata; 94/94 pure-stdlib checks pass; actual 4D Wilson H2/BL/E remain OPEN.
 - **Gauge compression, full-space vs invariant H2, and exact 1D/2D/3D testbeds** Exact 1D A' frontier (0,1) vs full (1,1); exact 2D/3D beta=0 frontiers (1,1); 4D beta=0 separation n'/(n'+2) vs 1; low-K covariance and exact 4D local-cube coefficient clarified.
 - **Exact BL norm split in a 2D Z2 gauge testbed: S|B nonzero but ||S||=||S_gi||=128/273** Exact rational certificate: S|_B != 0 (||S|_B||=32/273) yet ||S||=||S_gi||=128/273 in a nontrivial 2D Z2 Wilson testbed; universal equality and 4D Wilson BL remain open.
+- **Gauge-quotient transfer budget and exact testbeds (Opening 26)** PROVED: full-space C_A^min=max(C_A^min_gi,1/lambda_min^perp); at beta=0 lambda_min^perp=1 and gi C_A=n'/(n'+2), so full=1 (exact factor 1+2/n'); exact 1D/2D/3D checks and 3D Z2 't Hooft flux-sector polynomials; actual Wilson OPEN.
 
 ## See also
 
