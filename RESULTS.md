@@ -324,6 +324,7 @@ of the Yang-Mills mass gap.
 - **Cyclic-Ising ladders, rare two-wall sectors, and hidden-holonomy pinning failure** Exact cyclic-Ising ladder wall statistics; conditional-independence bound C_A<=n'/M at Jh=0; exact Dobrushin window |Jh|<artanh(1/2); two-wall Fourier lower bound C_A>=M/(16pi^2) along Jh(M) (toy, not Wilson).
 - **Hidden-holonomy pinning: sharpened two-wall bound, Dobrushin separation, TV-Dobrushin audit** : cyclic-Ising ladder 2-wall bound sharpened to E'<=3M/2+12m/(m-1) (C_A>=M/(6pi^2), exact Jc=0 M/(4pi^2)); exact Dobrushin/fibre separation; rStation #10 beta<1/9 and Cohen TV-Dobrushin root beta0(4) bracket (0.13103,0.13104) verified; actual 4D Wilson remains OPEN.
 - **Hidden-holonomy pinning: exact cyclic-Ising ladder, wall sectors and Dobrushin diagnostics** Exact cyclic-Ising ladder transfer matrix and wall odds, single-site Dobrushin region, universal two-wall bound C_A^(2)>1/pi^2 with fixed-n' vs fixed-aspect quantifier correction, conditional-independence C_A<=n'/M, staggered Neel transition; actual Wilson remains OPEN.
+- **Higher-chaos exact truncation and rational PSD certificates** First-chaos truncation fails rigorously for massive alpha/delta^2/ell (m=2 PSD intervals; alpha_9 above alpha_1 exact) and product SDPI; product exact maxima through m=12 stay at D=2; SU(2) first-chaos character density fails positivity at beta=2.
 
 ## See also
 
