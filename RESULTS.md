@@ -585,6 +585,7 @@ of the Yang-Mills mass gap.
 - **Gauge compression criterion and exact twisted-flux H2 frontiers** Exact gauge-artifact vs physical-obstruction criterion; certified full-space vs gauge-invariant H2 brackets and first twisted-flux H2 table on 2D Z2 toy (4D Wilson OPEN).
 - **Positive-beta 4D Wilson H2 separation and twisted-sector frontiers** X3: positive-beta full-space/invariant H2 separation on finite 4D SU(2) Wilson tori; exact twisted-flux H2 frontiers; toron-support block erratum.
 - **Infinite-dimensional cascade theorem, sharp history obstructions, and exact B_eff residual** Proved infinite-dimensional resolvent-coboundary cascade theorem (power-bounded M, 1 not in spectrum) with explicit O_h(1) bound; residual-spectrum shift and quadratic-channel counterexamples; exact B_eff-B_L residual; actual Wilson B_eff=B_L OPEN.
+- **Harmonic Tauberian criterion, Cesaro counterexample, and shortest C16 renormalization chain** Proves harmonic (not Cesaro) Tauberian criterion for B_eff, gives explicit block counterexample, records an earlier-wave Lemma 1 proof/hypothesis erratum, compresses the C16 chain to three residuals; all finite checks 34/34, actual 4D Wilson OPEN.
 
 ## See also
 
