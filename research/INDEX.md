@@ -786,6 +786,7 @@ the historical working archive and are listed here for provenance only.
 | [OLD_TAIL_GRAM_AND_SECTION_COCYCLE.md](OLD_TAIL_GRAM_AND_SECTION_COCYCLE.md) | Exact Wick factorization of quadratic old-tail feedback, sharpness in the local SU(2) plaquette model, and a scale-section cocycle obstructing naive B_eff additivity (4D Wilson remains OPEN) |
 | [HARMONIC_TAUBERIAN_C16_CHAIN.md](HARMONIC_TAUBERIAN_C16_CHAIN.md) | New harmonic-weighted Tauberian theorem and Cesaro-insufficient block counterexample; compressed O4c/c2/tail chain with exact constants, 463/271 monomials, and three named residuals; 34/34 checks |
 | [O4C_TREE_EXPONENT_AND_C2_CERTIFIED_CHECKS.md](O4C_TREE_EXPONENT_AND_C2_CERTIFIED_CHECKS.md) | Exact proof of p0=24 fixed-rate tree-localization exponent, weighted-harmonic counterexample/repair, forcing-dependence erratum, 23-pairing/463 Wick oracle, certified constants, scheme/cohomology, and exact single-plaquette tail replication. |
+| [C16_certified_wick_coupled.md](C16_certified_wick_coupled.md) | 44/44 certified checks; proved D_N=theta*g/(2A^2)(log N)^2+O(log N loglog N) for coupled neutral-forcing shooting model; exact 463 monomial count and Steiner repair |
 
 ## See also
 
