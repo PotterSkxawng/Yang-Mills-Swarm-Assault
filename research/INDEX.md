@@ -633,6 +633,7 @@ the historical working archive and are listed here for provenance only.
 | [product_gaussian_kappa_and_mixed_wilson_law.md](product_gaussian_kappa_and_mixed_wilson_law.md) | Exact sharp kappa<=1/(2 n'^2) for every product-Gaussian block sector, plus exact mixed positive SU(2) laws with W_n=0 |
 | [SDPI_SECTOR_CLASSIFICATION.md](SDPI_SECTOR_CLASSIFICATION.md) | Exact all-chaos maxima at L=4 and all-m proof of D=2 stabilization. |
 | [EXOTIC_WILSON_RIGIDITY_COUNTEREXAMPLE.md](EXOTIC_WILSON_RIGIDITY_COUNTEREXAMPLE.md) | Exact p=3 positive-measure family, earlier-wave errata, even-first-zero endpoint obstruction, 56 PASS checks |
+| [HIGHER_CHAOS_PRODUCT_GAUSSIAN_ALL_M.md](HIGHER_CHAOS_PRODUCT_GAUSSIAN_ALL_M.md) | All-m closed forms and global kappa=1/71 on the standard product-Gaussian torus, with C14 red-team verdict |
 
 ## Existence, renormalization group, and series
 
