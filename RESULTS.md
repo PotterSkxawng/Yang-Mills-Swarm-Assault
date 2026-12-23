@@ -370,6 +370,7 @@ of the Yang-Mills mass gap.
 - **Opening 24: exact 4D product-toy boundary ratios and counterexample to the product-Gaussian cube-dilation lemma** Exact 4D product-toy ratio 1-4.3e-15 vs global kappa^3=2^{48m^4}; counterexample to GAUSSIAN_4D_ALLCHAOS Lemma 2.1; Wilson BC/G0 remain open.
 - **Lindeberg/cumulant boundary budget exact product-toy spectra and normalisation reconciliation** Exact product-toy mode theorem general n,N,t, v7 normalization reconciliation, rational block-tilt first variation, SU(2) Wick 5/48, and boundary-vs-global budget arithmetic (38 PASS/0 FAIL).
 - **D-dimensional product-spin Lindeberg boundary budget and degree-weighted operator BC** Exact d-dim product-spin split spectrum, 4D exact transfer ratio 1-r1, all-M 4D boundary/global density-ratio divergence obstruction, and degree-weighted operator BC m(A)<=|A|C_cut; Wilson (BC)/(G0)/H2 remain OPEN.
+- **Lindeberg boundary budget: exact cumulant matching and product-toy localization ratios** Exact rational series confirm D(p||g)=5/(48 beta^2)+... and give quartic-matched D(p||q4)=679/(1280 beta^4)+... (correcting the quoted 0.5220); exact product toy separates localized/boundary tilts (C_A ratio 1, C_B=1-O(1/N)) from global tilts (ratio 9/10, kappa^3=2^{3N}).
 
 ## See also
 
