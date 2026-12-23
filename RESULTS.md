@@ -505,6 +505,7 @@ of the Yang-Mills mass gap.
 - **W37 reproducibility runner and check-script index** snapshot 07:30Z: 430 slots, 2483 Python files, 1445 logs; 10 slots with third-party imports, 27 traceback logs, 41 empty logs; 39/43 sandbox check-script replays PASS, 4 TIMEOUT, 0 FAIL.
 - **W37 Erratta Register and Primary Verification** W37 errata register: 12 verified corrections, 6 public-facing stale claims identified with proposed ERRATA.md entries; 56/56 stdlib checks pass.
 - **Route-Map Synthesis after the 2026-12-23 Wave** Final route-map synthesis across 40 openings with confirmed errata register and candidate summary-document updates.
+- **Cross-opening implication and consumer graph (December 2026 snapshot)** Cross-opening consumer graph (81 nodes, 88 edges; 15 primitive open Wilson leaves) plus exact-checked correction ledger; all actual 4D SU(2) Wilson targets remain OPEN.
 
 ## See also
 
