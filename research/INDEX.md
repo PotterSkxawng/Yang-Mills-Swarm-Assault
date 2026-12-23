@@ -369,6 +369,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_250_O4C_LOC2_AUDIT.md](W37_250_O4C_LOC2_AUDIT.md) | Complex-B holomorphy from printed RG2 proof body; sharp Cauchy-min constant and extremal; O(N_b) sharp expectation bound for F_2 vs O(N_b^3) pointwise extremal; 463-monomial erratum; torus-split repairs; conditional O4c verdict |
 | [Opening_28_complex_B_holomorphy_sharp_Cauchy_min_extremals_463_monomia.md](Opening_28_complex_B_holomorphy_sharp_Cauchy_min_extremals_463_monomia.md) | Audits printed vs derived complex-B holomorphy, proves sharp Cauchy-min M/(2r) and O(D) row-sum Wick bounds, reconciles 463 vs 437 monomials, and conditionally sharpens O4a/O4b+ (a=3, log exponent 20). |
 | [O4C_LOC2_REDTEAM.md](O4C_LOC2_REDTEAM.md) | Hostile audit: exact 23 pairings / 463 monomials; p0=24 refutes (1+/x/)^6; Cauchy-min sharpness; torus split and N_b pointwise-vs-expectation classification |
+| [O4C_LOC2_R2_AUDIT.md](O4C_LOC2_R2_AUDIT.md) | Independent R2 replication (84/84 checks): printed-vs-derived complex-B holomorphy, exact 463 product-rule monomials, Cauchy-min sharpness and factor-2 constant, torus split repairs, exact interval constants, O4AB pointwise N_b correction |
 
 ## See also
 
