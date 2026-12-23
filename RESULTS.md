@@ -166,6 +166,7 @@ of the Yang-Mills mass gap.
 - **Independent flux/twist audit and exact sector benchmarks** Independent B2 audit resolves the 2D SU(2) torus weight conflict in favor of the (a_R/d_R)^{n^2} formula and gives sharp sector-resolved LP and flux-vacuum splitting bounds plus exact 2D and 3+1D Z2 transfer-matrix benchmarks; actual 4D Wilson remains open.
 - **Exact beta^16 coarse activity, area-16 amplitudes and spin-network reduction audit** E_c1(beta^16)=-3427667/11415217766400 PROVED; all 433 orbit reps and 20413 supports audited; cumulative Borel t=2 leading-log -8372560/pi.
 - **All-N exponential closure impossibility, exact m4/t^16, beta^10 bent-pair term, and all-b block-factor trade-off** PROVED formal germ: all-N single-plaquette exponential closure impossible via A_n=[z^n]log C(z) (order 1/4 => infinitely many nonzero); exact m4/t^16=1/41472000 (conditional on standard n=4 flat recoupling 1/125); 3-coupling kill ratio 43375/36; bent-pair 6r1^10=3beta^10/524288; b=2 optimal; beta^16 reconciled.
+- **Weighted coherence vs M2: sharp fibre factors, compressed Schur criterion, and persistent RP leakage** Exact sharp (W) vs M2 fibre-factor theorem (c0, alpha_D, tau), exact compressed Schur criterion, and generalized RP Gaussian leakage family peaking at 15/31 at legal density; actual Wilson M2 remains open.
 
 ## See also
 
