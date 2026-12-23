@@ -147,6 +147,7 @@ the historical working archive and are listed here for provenance only.
 | [I1_I2_OPE_MARGIN.md](I1_I2_OPE_MARGIN.md) | Exact sigma=max(7-w,7-d) channel law, subtraction frontier, first-order weight-6 term, weight losses, Ward/F3 scalar chain |
 | [EXISTENCE_LEAN_AUDIT.md](EXISTENCE_LEAN_AUDIT.md) | Existence-side Lean audit kit, rational dyadic tower-product core, and public-tree compile-defect repair. |
 | [OPENING29_C2_CASCADE_FRONTIER.md](OPENING29_C2_CASCADE_FRONTIER.md) | Opening 29 state map, exact local cascade cross-Q and matrix testbed, scheme non-invariance of c2(0), and nonautonomous slow-drift frontier |
+| [OPENING31_WEIGHTED_DILATION_BRIDGE.md](OPENING31_WEIGHTED_DILATION_BRIDGE.md) | Exact weight criterion K(w) finite, sharp canonical constants, p4 log-loss theorem, positive log towers, and UPT bridge |
 
 ## See also
 

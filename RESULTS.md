@@ -184,6 +184,7 @@ of the Yang-Mills mass gap.
 - **Orientation-sign audit for SU(2) spin-network loop-gas amplitudes** Orientation-sign audit resolves the SU(2) spin-network contraction convention, records 12 negative abstract F=2 amplitudes and corrected weight-8 seam amplitudes (1/128, 1/648, 1/2187), and leaves lattice I_beta(A)>=0 open.
 - **Gauge-invariant sectors, toron duality, and exact 2D Z2 compression testbeds** Exact 1-form symmetry block decomposition (finite abelian toy) and nondegenerate 4x4->2x2 Z2 sector-resolved BL/X_avg constants; remains TOY/no 4D Wilson claim.
 - **Opening 29 scout: c2 infinity, history, and the Gaussian-determinant tail attractor** Exact local matrix-cascade Q cross-terms (rank-one block), c2(0) scheme non-invariance, and slow-drift log-divergence frontier; actual 4D c2^inf=B_L remains OPEN.
+- **Weighted dilation-defect inverse and p4 logarithmic endpoint** Weighted inverse T theorem: bounded inversion iff K(w) finite; at p4 logarithmic weights have K infinite, exact one-log loss norm zeta(b)/16 for b above 1, and a positive resonance tower showing the b=1 threshold.
 
 ## See also
 
