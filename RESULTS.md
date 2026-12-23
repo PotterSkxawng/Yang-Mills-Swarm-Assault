@@ -500,6 +500,7 @@ of the Yang-Mills mass gap.
 - **Lean Human Map: formalization inventory, dependency DAG, and claim-to-open-input ledger** W37 Lean human map: 99-module public / 90-module working Lean DAG, 37 claim cards, 35/35 static+audit checks, and independent compile/axiom audits of W32D (63/63), W36B (28/28), W36D (55/55), W36Cavalry (92/92), W36C (22/22 zero-axiom), W37B2 TransferTower (26/26), W32B BlockAlgebra (11/11).
 - **Lean credit and license audit** Lean credit/license audit: no unlicensed copies found; sanitizer erases OpenAI attribution in 84 public files and 342 pending credit-bearing files unless fixed.
 - **Certified exact series and spin-network enumeration through beta^16** Exact coarse-plaquette activity through beta^16 re-certified: -3427667/11415217766400, 20,413 supports, cost-16 mixed terms 10/81 and 3/256; 2D SU(2) torus formula adjudicated; S8 erratum refuted (1/648).
+- **Certified Computation 2: exact rational PSD/spectral/interval certificates (higher-chaos, Gram margin, fibre margin, toron/free-rotor)** Exact certificates verify finite higher-chaos brackets, Gram-margin optimizer intervals, 4x4 strict-gap/fibre ledger, and toron/free-rotor constants (98 PASS/0 FAIL); actual 4D SU(2) Wilson remains OPEN.
 
 ## See also
 
