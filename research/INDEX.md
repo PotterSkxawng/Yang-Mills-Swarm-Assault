@@ -518,6 +518,7 @@ the historical working archive and are listed here for provenance only.
 | [NON_KP_MULTI_SHEET_CERT.md](NON_KP_MULTI_SHEET_CERT.md) | Certified n=11 structure-summed tail repair for the hybrid (G2-rest) certificate and sharp degree-6 obstruction to per-plaquette B(k) allocation |
 | [W38_NON_KP_POLYMER_TAIL_REPAIR.md](W38_NON_KP_POLYMER_TAIL_REPAIR.md) | Unfolding reduction bounds disconnected multi-sheet sheet components by a certified component-cluster fixed point; repairs the all-order tail and certifies beta_W=0.55 conditionally |
 | [NON_KP_POLYMER_REDTEAM.md](NON_KP_POLYMER_REDTEAM.md) | Exact 36-class n=11 cap census, exact R_11=6.276934e-8 refuting earlier report T11, parity lemma, and factorized-allocation no-go at beta=0.539 |
+| [NON_KP_REDTEAM.md](NON_KP_REDTEAM.md) | Independent exact reproduction of 78-neighbour polynomial/Sturm thresholds, earlier report tables, 36 cap translation classes with exact weight 260/27; errata E1 (26 vs 36, T_11 -> exact R_caps, 0.5398/0.5402 survive) and E2 (33240 not 33216); verified 0.5404 ceiling and conditional certificates. |
 
 ## Existence, renormalization group, and series
 
