@@ -798,6 +798,7 @@ the historical working archive and are listed here for provenance only.
 | [O4C_SHARP_RATE_AND_F2_VERIFY.md](O4C_SHARP_RATE_AND_F2_VERIFY.md) | F2 rerun 82/0 plus sharp delta0 rate and torus rate improvement |
 | [W38_C16_PRIMARY_AUDIT.md](W38_C16_PRIMARY_AUDIT.md) | Complex-B audit, exact pairing and N_b constants, scheme covariance, tail residuals; actual 4D Wilson OPEN |
 | [W38_C17_L10_MOVING_COBOUNDARY_CFN.md](W38_C17_L10_MOVING_COBOUNDARY_CFN.md) | C17 synthesis: repaired moving-CFN theorem without a_k(0)=0, exact affine-quadratic coboundary classification, stationary-vs-moving adjudication, sharp (SI+) rates, optimal Abel constant 2M, saturated transient audit; actual Wilson L10 remains OPEN. |
+| [L10_SCALAR_NONHOMOGENEITY.md](L10_SCALAR_NONHOMOGENEITY.md) | P1 C17: moving-coboundary reduction removes all delta-dependent step-dependence; only scalar B_k matters; 1/log k sharp threshold; autonomy reading of (SI+); transients, saturated B_eff=B_L, minimal lemma L_min^mov |
 
 ## See also
 
