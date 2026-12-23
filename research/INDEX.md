@@ -227,6 +227,7 @@ the historical working archive and are listed here for provenance only.
 | [O4C_LOC2_EXPLOIT.md](O4C_LOC2_EXPLOIT.md) | Opening 28 exact checks: complex-B complexification, Cauchy-min extremals, 23 pairings/463 monomials, torus split, sharp N_b extremal and log-moment improvement |
 | [ADAPTIVE_CERTIFIED_CHARACTER_TRUNCATION.md](ADAPTIVE_CERTIFIED_CHARACTER_TRUNCATION.md) | Adaptive certified SU(2) character truncation with a linear positivity law, additive Lemma T, and exact rational certificates. |
 | [CHAR_TRUNCATION_POSITIVITY_RADIUS.md](CHAR_TRUNCATION_POSITIVITY_RADIUS.md) | Independent positivity-radius asymptotics, exact N_pos thresholds, and additive Lemma T for SU(2) character truncation. |
+| [CERTIFIED_SU2_TRUNCATION.md](CERTIFIED_SU2_TRUNCATION.md) | Certified SU(2) character truncation thresholds, positivity checks, and adaptive tail bounds. |
 
 ## See also
 
