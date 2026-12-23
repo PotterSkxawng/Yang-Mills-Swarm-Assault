@@ -186,6 +186,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_PRODUCT_GAUSSIAN_COHERENCE_GRAM.md](W38_PRODUCT_GAUSSIAN_COHERENCE_GRAM.md) | Exact cross-A Gram formula, counterexample to A-seam orthogonality, C* in [1,2], exact finite tables |
 | [W38_PRODUCT_GAUSSIAN_COHERENCE_KERNEL.md](W38_PRODUCT_GAUSSIAN_COHERENCE_KERNEL.md) | Replaces the invalid cross-A orthogonality step by the exact full Gram kernel and monomial Fourier decomposition; proves structure reduction, exact channel formulas, M2 transport, and isolates one parallel-slice lemma. |
 | [COHERENCE_REPRO_MANIFEST.md](COHERENCE_REPRO_MANIFEST.md) | Independent pure-stdlib rerun (65 PASS) plus exact cross-A Gram formula certifying gap in product-Gaussian C=1 proof |
+| [FIBRE_MARGIN_DBLOCK_M2.md](FIBRE_MARGIN_DBLOCK_M2.md) | Exact fibre-factor equivalence (W)<->M2, local SU(2)xZ2 product-Wilson hidden-layer counterexample with lambda_min(D_block)->0, Gaussian/Z2/hidden spectra, and SDPI consumer constants; actual 4D SU(2) Wilson margin remains open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
