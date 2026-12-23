@@ -407,6 +407,7 @@ of the Yang-Mills mass gap.
 - **Opening 29: exact cascade, neutral tails, weighted-average calculus, and all-order flat finite-jet obstruction** Exact cascade/neutral-mode classification, forcing frontier, and flat finite-jet counterexample for Opening 29; 41/41 stdlib checks pass; actual-Wilson B_eff=B_L remains OPEN.
 - **Spectral neutral-mode classification, Dini forcing frontier, and finite-jet obstruction for c2^inf=B_L** (Opening 29 B2): exact spectral classification weakens contraction to absence of visible eigenvalue 1/semisimple unit-circle modes; scalar Dini frontier gives log-log divergence at 1/(u log u); 46/46 exact checks; actual 4D Wilson OPEN.
 - **Opening 29 adversarial: quadratic neutral modes, flat jets, exact semigroup additivity** : quadratic neutral modes/cascade, C-infinity flat jet, and exact semigroup additivity counterexamples to structural c2^inf=B_L (all model-class; actual 4D Wilson OPEN).
+- **tail attractor, forcing frontier, invisible Wilson tails** Exact local S_W^3 tail invisibility, C^infinity flat all-orders Taylor counterexample, finite shooting limit constant, and forcing phase diagram (35 checks); 4D Wilson B_eff<=B_L remains OPEN.
 
 ## See also
 
