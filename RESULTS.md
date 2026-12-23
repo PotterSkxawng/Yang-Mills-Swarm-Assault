@@ -310,6 +310,7 @@ of the Yang-Mills mass gap.
 - **Opening 14: R2 fibre margin alpha_D and lambda_min(D_block)** Exact D_block spectra on product-Haar/Gaussian chaos (lambda_min=1), scalar Gaussian, 2D Z2 4x2 and Wilson V2 trial; compression bound lambda_min(D)>=1/C_A in strong-coupling top step; vMF/compression uniform lower bound refuted in gauge-invariant class by flat-fibre (D=0) and full-support hidden-line (D<=1.9e-11), actual-Wilson uniform margin OPEN.
 - **Weighted coherence (W) vs M2 and compressed Schur: exact fibre-factor equivalence and RP leakage** : proved tau^-1 W <= n'^2 kappa <= alpha_D W with sharp factors; reconciled Wilson V2 weighted quotient to 1/64; exact RP Gaussian kappa=675/3619 and local Gaussian kappa=O(n'^-2); actual Wilson W/M2 remains OPEN.
 - **Weighted coherence vs M2: exact fibre factors, compressed Schur criteria, and RP leakage tests** : exact subspace fibre-factor sandwich for (W) vs M2, S1/S2/T_t counterexamples to compressed-defect criteria, RP Gaussian tau_T=1/16 spectrum and local Gaussian scans; 164 exact checks; actual Wilson OPEN.
+- **Weighted coherence vs M2: exact fibre-factor equivalence, compressed operator, and RP leakage** PROVED exact block-operator fibre-factor equivalence between weighted coherence and M2, chain to delta^2 via c0, alpha_D, tau, and RP Gaussian persistent-leakage test; actual 4D SU(2) Wilson remains OPEN.
 
 ## See also
 

@@ -224,6 +224,7 @@ the historical working archive and are listed here for provenance only.
 | [OPENING14_FIBRE_MARGIN_D_BLOCK.md](OPENING14_FIBRE_MARGIN_D_BLOCK.md) | Exact Gaussian-chaos, scalar-Gaussian, 2D Z2 and Wilson-trial lambda_min(D_block) spectra; compression bound; class-level counterexamples; actual-Wilson uniform margin OPEN |
 | [WEIGHTED_COHERENCE.md](WEIGHTED_COHERENCE.md) | Exact weighted/M2 equivalence up to fibre factors (c0, alpha_D, tau); compressed-operator and compressed-resolvent criteria; Wilson V2 constant 1/64; non-Wilson RP Gaussian persistent leakage vs local Gaussian O(1/n'^2) |
 | [Weighted_coherence_vs_M2_exact_fibre_factors_compressed_Schur_criteria.md](Weighted_coherence_vs_M2_exact_fibre_factors_compressed_Schur_criteria.md) | Exact sharp (W)<->M2 fibre-factor equivalence, compressed-operator criterion refutations, and non-Wilson RP/Gaussian leakage testbeds; actual 4D Wilson remains OPEN. |
+| [WEIGHTED_COHERENCE_FIBRE.md](WEIGHTED_COHERENCE_FIBRE.md) | Exact two-sided sandwich (1/lambda_max(D))L_* <= kappa <= alpha_D L_* for weighted coherence vs Schur/M2; direct compressed criterion Q T^2 Q - A^2 <= (K/n'^2)A exact; sharp rational fibre counterexamples; RP Gaussian persistent leakage tested; actual Wilson OPEN. |
 
 ## Existence, renormalization group, and series
 
