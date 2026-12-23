@@ -277,6 +277,7 @@ of the Yang-Mills mass gap.
 - **Opening 9 closure scout** Opening 9: exact [t^16]m_4=1/41472000; N-coupling exponential closure fails at t^{4(N+1)} iff mu_{N+1}!=0 (exact n=2..30); 6r_1^10=3beta^10/524288; b=2 uniquely optimal.
 - **Exact beta^16 series and area-16 spin-network enumeration closed** Closed beta^16 = -3427667/11415217766400 via exact fusion evaluation of the two higher-spin cost-16 families (10/81 and 3/256), verified 16,568 area-16 supports, and extended Borel t=2 coefficients through area 16 (bulk cumulative -8372560/pi); corrected / errata; all finite-support algebra only.
 - **Exact beta^16 series, mixed-spin cost-16 amplitudes, Borel radius and tolerance audit** Exact beta^16 series certified; mixed-spin cost-16 amplitudes 80x1/648 and 24x1/2048; Borel radius 2; tolerance audit passes.
+- **Exact beta^16/area-16 enumeration and Borel/tolerance audit** Corrected E_c1 through beta^16 = -3427667/11415217766400; area-16 sum 15007/4096; mixed cost-16 amplitudes 1/648 (x80), 1/2048 (x24) independently certified.
 
 ## See also
 

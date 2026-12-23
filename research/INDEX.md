@@ -190,6 +190,7 @@ the historical working archive and are listed here for provenance only.
 | [OPENING9_CLOSURE_SCOUT.md](OPENING9_CLOSURE_SCOUT.md) | All-N exponential closure cumulants, exact m4/t16, beta10 pair covariance, all-b trade-off |
 | [EXACT_SERIES16.md](EXACT_SERIES16.md) | Exact beta^16 coarse-activity coefficient, area-16 support counts/amplitudes, mixed-spin fusion amplitudes, and Borel t=2 table extension with tolerance audits and errata |
 | [EXACT_SERIES_SPIN_NETWORK.md](EXACT_SERIES_SPIN_NETWORK.md) | Exact rational quaternion-S3 spin-network evaluation closes the beta^16 coefficient -3427667/11415217766400, reconciles // errata, sharpens effective Borel radius to 2 and majorant window to beta<=1826855/1e8. |
+| [EXACT_SERIES_AUDIT.md](EXACT_SERIES_AUDIT.md) | Independent area-16 support enumeration, exact quaternion spin-network evaluation, corrected beta^16 series, Borel radius and tolerance audits |
 
 ## Existence, renormalization group, and series
 
