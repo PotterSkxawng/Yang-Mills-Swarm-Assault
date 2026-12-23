@@ -654,6 +654,7 @@ the historical working archive and are listed here for provenance only.
 | [POSITIVE_BETA_H2_TWISTED_SECTORS.md](POSITIVE_BETA_H2_TWISTED_SECTORS.md) | Finite-volume positive-beta full-vs-invariant H2 separation; exact twisted-flux H2 tables; toron-support block red-team |
 | [GAUGE_COMPRESSION_CONSUMER_BRIDGE.md](GAUGE_COMPRESSION_CONSUMER_BRIDGE.md) | Exact witness-splitting artifact classifier, certified 2D Z2 full-vs-gauge-invariant H2 brackets, and mass-gap and block-averaging route consumer transfer dictionary |
 | [W38_252_GAUGE_COMPRESSION_CONSUMER_BRIDGE.md](W38_252_GAUGE_COMPRESSION_CONSUMER_BRIDGE.md) | Consumer-ready C15 compression theorem/constants, exact 1D/2D/Gaussian certificates, and root-preserving acyclic consumer DAG audit (159 PASS/0 FAIL); actual 4D SU(2) Wilson OPEN |
+| [GAUGE_COMPRESSION_CORE.md](GAUGE_COMPRESSION_CORE.md) | Axiom-clean Lean core + exact Fraction certificates: 1D Z2 4->2 frontiers, 2D/3D Walsh frontiers, 4D beta=0 n'/(n'+2) separation, positive-beta exact single-link bounds, audit/errata |
 
 ## Existence, renormalization group, and series
 
