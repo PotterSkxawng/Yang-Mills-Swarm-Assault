@@ -285,6 +285,7 @@ the historical working archive and are listed here for provenance only.
 | [LINDEBERG_BOUNDARY_PRODUCT_THEOREM.md](LINDEBERG_BOUNDARY_PRODUCT_THEOREM.md) | Complete-coarse product-site all-f diagonalization: 1D/4D boundary localization constants, product-support G0/BC bounds, exact density-ratio separation vs kappa^3, external rStation comparison |
 | [LINDEBERG_CUMULANT_BOUNDARY_BUDGET.md](LINDEBERG_CUMULANT_BOUNDARY_BUDGET.md) | Independent exact checks on Lindeberg/cumulant boundary budgets: SU(2) single-plaquette series to t^7, exact v7 product-toy full-operator mixing, rectangle counterexample to kappa^3 transfer, boundary-budget arithmetic |
 | [LINDEBERG_BC_G0.md](LINDEBERG_BC_G0.md) | Exact product-measure diagonalization, 4D toy ratios vs global density-ratio cost, and an exact counterexample to the 4D product-Gaussian G0 cube-counting lemma |
+| [LINDEBERG_BOUNDARY_BUDGET.md](LINDEBERG_BOUNDARY_BUDGET.md) | Exact product-toy mode theorem for n=2,3,4, v7 normalisation reconciliation, exact first-variation localization, and boundary-vs-global budget obstructions (Opening 24). |
 
 ## Existence, renormalization group, and series
 

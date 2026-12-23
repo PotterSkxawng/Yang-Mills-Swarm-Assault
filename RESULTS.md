@@ -368,6 +368,7 @@ of the Yang-Mills mass gap.
 - **Exact product-site Lindeberg boundary localization and G0/BC bounds** Exact all-f product-site complete-coarse theorem: 1D |D|<=Var/n' sharp, 4D product-support boundary constant 4/n'+O(n'^-2) and universal 15/n' bound, C_B^min=1+O(1/n') with S(1,1) counterexample, BC |R|<=O(1/n')B, true density-ratio variance ratio 1 vs kappa^3=(p/q)^{3N}; actual 4D Wilson (G0)/(BC) remain OPEN.
 - **B2 breach-independent: exact cumulant matching, full-operator product toy, and density-ratio boundary budget** PROVED: exact SU(2) cumulant/KL series through t^7, v7 product-toy exact (CA,CB)=(1,1) at p=1/2, rectangle-relaxation counterexample to literal kappa^3 transfer, exact boundary budget separation; actual 4D Wilson BC/G0/H2 remains OPEN.
 - **Opening 24: exact 4D product-toy boundary ratios and counterexample to the product-Gaussian cube-dilation lemma** Exact 4D product-toy ratio 1-4.3e-15 vs global kappa^3=2^{48m^4}; counterexample to GAUSSIAN_4D_ALLCHAOS Lemma 2.1; Wilson BC/G0 remain open.
+- **Lindeberg/cumulant boundary budget exact product-toy spectra and normalisation reconciliation** Exact product-toy mode theorem general n,N,t, v7 normalization reconciliation, rational block-tilt first variation, SU(2) Wick 5/48, and boundary-vs-global budget arithmetic (38 PASS/0 FAIL).
 
 ## See also
 
