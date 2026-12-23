@@ -521,6 +521,7 @@ the historical working archive and are listed here for provenance only.
 | [NON_KP_REDTEAM.md](NON_KP_REDTEAM.md) | Independent exact reproduction of 78-neighbour polynomial/Sturm thresholds, earlier report tables, 36 cap translation classes with exact weight 260/27; errata E1 (26 vs 36, T_11 -> exact R_caps, 0.5398/0.5402 survive) and E2 (33240 not 33216); verified 0.5404 ceiling and conditional certificates. |
 | [MULTISHEET_TAIL_REDTEAM.md](MULTISHEET_TAIL_REDTEAM.md) | Red-team exact audit of non-KP multi-sheet tails: 36 cap classes refute earlier report T11; no multiplicative Catalan majorant closes under 5-choice growth; support-growth threshold and exact growth requirements |
 | [C07_BRIDGE_CONSUMER.md](C07_BRIDGE_CONSUMER.md) | Exact consumer bridge for C07 non-KP polymer positivity: KP-to-E portal with n_crit=783, certified 10^7-10^8 coupling separation, and block-averaging route quantifier obstruction |
+| [NON_KP_PROFILE_CEILING_BRIDGE.md](NON_KP_PROFILE_CEILING_BRIDGE.md) | Exact hybrid-profile ceiling bracket [0.55615,0.557], critical multi-sheet tail-rate brackets at beta_0, unweighted count no-go, and consumer-ready conditional (M°) certificate |
 
 ## Existence, renormalization group, and series
 
