@@ -167,6 +167,7 @@ of the Yang-Mills mass gap.
 - **Exact beta^16 coarse activity, area-16 amplitudes and spin-network reduction audit** E_c1(beta^16)=-3427667/11415217766400 PROVED; all 433 orbit reps and 20413 supports audited; cumulative Borel t=2 leading-log -8372560/pi.
 - **All-N exponential closure impossibility, exact m4/t^16, beta^10 bent-pair term, and all-b block-factor trade-off** PROVED formal germ: all-N single-plaquette exponential closure impossible via A_n=[z^n]log C(z) (order 1/4 => infinitely many nonzero); exact m4/t^16=1/41472000 (conditional on standard n=4 flat recoupling 1/125); 3-coupling kill ratio 43375/36; bent-pair 6r1^10=3beta^10/524288; b=2 optimal; beta^16 reconciled.
 - **Weighted coherence vs M2: sharp fibre factors, compressed Schur criterion, and persistent RP leakage** Exact sharp (W) vs M2 fibre-factor theorem (c0, alpha_D, tau), exact compressed Schur criterion, and generalized RP Gaussian leakage family peaking at 15/31 at legal density; actual Wilson M2 remains open.
+- **Hidden-holonomy pinning: exact cyclic-Ising certificates, Dobrushin audit** Exact Fraction certificates for the cyclic-Ising two-wall fibre mode and staggered diagnostics; rStation #10 row-sum incidence and Cohen TV Dobrushin root independently checked; actual 4D SU(2) Wilson pinning remains OPEN.
 
 ## See also
 

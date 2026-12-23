@@ -99,6 +99,7 @@ the historical working archive and are listed here for provenance only.
 | [EXACT_SERIES_AREA16_AUDIT.md](EXACT_SERIES_AREA16_AUDIT.md) | Resolves the last open beta^16 coefficient, exact higher-spin cost-16 amplitudes, full area-16 amplitude enumeration, and Borel/KP audit |
 | [ALL_N_CLOSURE_B_TRADEOFF.md](ALL_N_CLOSURE_B_TRADEOFF.md) | Formal-germ proof no finite-N single-plaquette character exponential matches the 4D SU(2) blocked marginal; exact m4/t^16=1/41472000; beta^10 bent-pair 3/524288 and factor-1024 flag resolved; b=2 optimal in all-b trade-off; beta^16 series reconciled. |
 | [WEIGHTED_COHERENCE_M2_SCHUR_BRIDGE.md](WEIGHTED_COHERENCE_M2_SCHUR_BRIDGE.md) | Exact sharp weighted-coherence/M2 fibre-factor equivalence, direct compressed-operator and Schur criterion (naive additive forms refuted), and a one-parameter persistent non-Wilson reflection-positive Gaussian leakage family |
+| [W37_153_HIDDEN_HOLONOMY_EXACT.md](W37_153_HIDDEN_HOLONOMY_EXACT.md) | Exact rational two-wall sector certificates, sector-fraction refinement, staggered diagnostics, and rStation/Cohen Dobrushin audits (toy only; Wilson OPEN) |
 
 ## Existence, renormalization group, and series
 
