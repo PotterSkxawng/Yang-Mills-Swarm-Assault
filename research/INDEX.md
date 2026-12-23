@@ -236,6 +236,7 @@ the historical working archive and are listed here for provenance only.
 | [XAVG_REFEREE.md](XAVG_REFEREE.md) | Independent replication of v7 (LD)+(SC) constants and aspect factor alpha^d; exact massive-Gaussian (SC) saturation erratum; hidden-map aspect extension; rStation #2/#11 finite spot checks |
 | [HIDDEN_HOLONOMY_CYCLIC_ISING.md](HIDDEN_HOLONOMY_CYCLIC_ISING.md) | Exact hidden-only cyclic-Ising spectral gap and two-wall growth, pinning/Dobrushin audit, explicit scale-uniform coupling failure |
 | [PINNING_CYCLIC_ISING_LADDERS_W37.md](PINNING_CYCLIC_ISING_LADDERS_W37.md) | Exact finite-volume cyclic-Ising ladder wall statistics, rare two-wall sector lower bound, Dobrushin/conditional-Poincare pinning window, and explicit scale-uniform coupling failure |
+| [HIDDEN_HOLONOMY_PINNING.md](HIDDEN_HOLONOMY_PINNING.md) | Cyclic-Ising ladder two-wall sector E'<=3M/2+12m/(m-1) (improves ), exact Jc=0 M/(4pi^2) Fourier coefficient; exact hidden-only C_A=1/[L(1-alpha_0)] vs path-coupled Dobrushin failure; verified rStation #10 beta<1/9 and Cohen exact TV-Dobrushin root beta0(4) in (0.13103,0.13104). |
 
 ## Existence, renormalization group, and series
 

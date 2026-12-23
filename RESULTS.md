@@ -322,6 +322,7 @@ of the Yang-Mills mass gap.
 - **Opening 16 referee replication: sector/layer constants, aspect bound, and massive-Gaussian erratum** Opening 16 referee card: v7 single-link C_sec limit 2(d+1-rho)/(1-rho), aspect factor (bL/n')^d, massive-Gaussian (SC) saturates at ~22.55 not infinity; Wilson (LD)/(SC) remain OPEN.
 - **Exact finite-volume cyclic-Ising ladders and hidden-holonomy pinning** Proved exact finite-volume hidden-only cyclic-Ising fibre constant C_A^min=k^2/(L D_k), D_k=(k+1)-lambda[(lambda+1)^(k+1)-(lambda-1)^(k+1)]/[(lambda+1)^(k+1)+(lambda-1)^(k+1)], two-wall growth R~3e^{4J}/((k+1)(k+2)); rStation #10 beta<1/9 and Cohen TV threshold 0.13103 audited as fixed-spacing strong-coupling only.
 - **Cyclic-Ising ladders, rare two-wall sectors, and hidden-holonomy pinning failure** Exact cyclic-Ising ladder wall statistics; conditional-independence bound C_A<=n'/M at Jh=0; exact Dobrushin window |Jh|<artanh(1/2); two-wall Fourier lower bound C_A>=M/(16pi^2) along Jh(M) (toy, not Wilson).
+- **Hidden-holonomy pinning: sharpened two-wall bound, Dobrushin separation, TV-Dobrushin audit** : cyclic-Ising ladder 2-wall bound sharpened to E'<=3M/2+12m/(m-1) (C_A>=M/(6pi^2), exact Jc=0 M/(4pi^2)); exact Dobrushin/fibre separation; rStation #10 beta<1/9 and Cohen TV-Dobrushin root beta0(4) bracket (0.13103,0.13104) verified; actual 4D Wilson remains OPEN.
 
 ## See also
 
