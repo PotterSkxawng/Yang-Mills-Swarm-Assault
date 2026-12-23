@@ -305,6 +305,7 @@ the historical working archive and are listed here for provenance only.
 | [REDTEAM_GAUGE_COMPRESSION_TORONS.md](REDTEAM_GAUGE_COMPRESSION_TORONS.md) | Red-team audit of Opening 26: exact A' compression, positive-beta full-space vs gauge-invariant H2 separation in 2D Z2 Wilson toy, toron/flux sector definitions, and 1D/2D/3D testbed limits. |
 | [REFEREE_GAUGE_TORONS.md](REFEREE_GAUGE_TORONS.md) | Independent referee replication of Opening 26: exact compression and full-space H2 separation, retraction of the mixture eps_X counterexample, correction of the flat-law toy, and an exact axial low-K covariance formula with c0=31/96. |
 | [OPENING26_SCOUT.md](OPENING26_SCOUT.md) | Opening 26 scout: exact A' compression budget, finite-beta full-space vs gauge-invariant H2 separation, toron/flux sector tables, 1D/2D/3D exact checks, and three concrete attacks. |
+| [WILSON_RIGIDITY_INTERMEDIATE_LAWS.md](WILSON_RIGIDITY_INTERMEDIATE_LAWS.md) | Bessel recurrence rigidity on decaying character laws, exact small-N positivity boundaries, proof of linear positivity radius alpha_*, and exact finite-truncation non-Wilson solutions |
 
 ## Existence, renormalization group, and series
 
