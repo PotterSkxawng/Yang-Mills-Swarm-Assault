@@ -135,6 +135,7 @@ the historical working archive and are listed here for provenance only.
 | [RATIONAL_CORE_Z2_BRACKET.md](RATIONAL_CORE_Z2_BRACKET.md) | Lean 4 exact rational transfer-spectrum core, exact trace-bound certificate bracketing the 4D Z2 2x2x2 fixed-box X(1)=1/8192 threshold in t in (1/1000,1/625), and axiom/sorry/reproducibility audit. |
 | [FIXEDBOX_TRACE_SCOUT_W38.md](FIXEDBOX_TRACE_SCOUT_W38.md) | Independent q6 verification, report quadrature-grid audit, truncation ceilings, and top three attacks for fixed-box crossover trace |
 | [PRINCIPAL_CTL_C03.md](PRINCIPAL_CTL_C03.md) | C03 chief synthesis: prime all-ray counterexample, real-variable Muntz-Laplace propagation, exact Z_q principal-box finite-atom theorem, 2D SU(2) O(N^-4) table, all-L Schatten identity, 4D Z2 1^3 bound |
+| [W38_PRINCIPAL_BOX_TIGHTNESS.md](W38_PRINCIPAL_BOX_TIGHTNESS.md) | Theorem: integer-time convergence plus small-t tightness equals (CTL)_s; sharp power-law/slow-cloud/diagonal-ray counterexamples; anisotropic all-L sector equivariance; exact 2D SU(2) and 2+1D Z2 checks. |
 
 ## Block averaging, operator inequalities, and obstructions
 
