@@ -234,6 +234,7 @@ the historical working archive and are listed here for provenance only.
 | [Opening_16_LD_SC_legal_torus_hidden_island_counterexample_long_correla.md](Opening_16_LD_SC_legal_torus_hidden_island_counterexample_long_correla.md) | Hidden-island SC failure with C_sec=n' on legal v7 tori; long-correlation Gaussian C_sec saturates (corrects ); visible-sector conditional-product lemma; exact product/aspect constants and bridge budget. |
 | [XAVG_LD_SC_AUDIT.md](XAVG_LD_SC_AUDIT.md) | Opening 16 E3 exact audit: v7 covering constants and exhaustive finite checks; anisotropic aspect optimization; exact hidden-block/hidden-fibre counterexamples; correction of long-correlation SC claim (finite limit 22.5487); exact rStation #2/#11 finite-matrix testbeds. |
 | [XAVG_REFEREE.md](XAVG_REFEREE.md) | Independent replication of v7 (LD)+(SC) constants and aspect factor alpha^d; exact massive-Gaussian (SC) saturation erratum; hidden-map aspect extension; rStation #2/#11 finite spot checks |
+| [HIDDEN_HOLONOMY_CYCLIC_ISING.md](HIDDEN_HOLONOMY_CYCLIC_ISING.md) | Exact hidden-only cyclic-Ising spectral gap and two-wall growth, pinning/Dobrushin audit, explicit scale-uniform coupling failure |
 
 ## Existence, renormalization group, and series
 
