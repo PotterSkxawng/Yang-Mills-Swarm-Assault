@@ -119,6 +119,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_K84_CERTIFIED.md](TORON_K84_CERTIFIED.md) | Certified exact-congruence Gershgorin inertia brackets for K=84 constant-mode Ritz spectrum; B_84/delta>=572.175 at beta=1, Omega_allow>=6.349445; failure for all beta>=47/500; minimal V_nz extension oscillation 3.374904 fails at beta=1; actual Wilson OPEN. |
 | [CERTIFIED_RITZ_K84_K112_TORON.md](CERTIFIED_RITZ_K84_K112_TORON.md) | Exact fraction-free inertia certificates for K=84/K=112, B/delta>574.88/586.97, Omega>6.35/6.37, and all-beta failure for beta>=0.092 in the reduced constant-mode model |
 | [C01_REDTEAM.md](C01_REDTEAM.md) | Red-team audit of C01 toron Ritz/extension claims: missing det(V) odd sector (certified improvement), shape-kappa counterexample, spectrum/compact-cutoff corrections |
+| [CERTIFIED_K84_TORON_AUDIT.md](CERTIFIED_K84_TORON_AUDIT.md) | Exact K=84 rational Bareiss certificate (B/delta>574, allowance>6.353) and adversarial audit of V_nz range, odd sector, and noncommuting determinant |
 
 ## Block averaging, operator inequalities, and obstructions
 
