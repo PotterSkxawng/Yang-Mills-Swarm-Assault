@@ -408,6 +408,7 @@ the historical working archive and are listed here for provenance only.
 | [XAVG_LD_SC.md](XAVG_LD_SC.md) | Refutes long-correlation Gaussian SC divergence (exact limit 22.5487), extends hidden-block saturation to all aspects and d=2, gives weak-seam local Gaussian and sharp product aspect constants |
 | [XAVG_LD_SC_REDTEAM.md](XAVG_LD_SC_REDTEAM.md) | Red-team audit of direct X_avg via (LD)+(SC): exact checks, 4D hidden-island counterexample, aspect constants, and long-correlation erratum. |
 | [W37_149_HIDDEN_HOLONOMY_PINNING.md](W37_149_HIDDEN_HOLONOMY_PINNING.md) | Opening 17 B2 independent analysis: exact separation-class asymptotic slope a_k(Jc) for cyclic-Ising ladders, rigorous lower bound and M<=30 full-sector data, Dobrushin pinning for q_h<3 with zero-field failure, and audit of rStation #10 / Cohen thresholds (actual 4D Wilson OPEN). |
+| [OPENING17_PINNING_SCOUT.md](OPENING17_PINNING_SCOUT.md) | Scout state map + exact sector identity + conditional-independence/Dobrushin audit for Opening 17 (toy ladder only; actual Wilson OPEN). |
 
 ## Existence, renormalization group, and series
 
