@@ -339,6 +339,7 @@ of the Yang-Mills mass gap.
 - **Opening 19 R8: fixed-margin cross-leakage, 4x4 repair, scalar extremals, R9 constant budget** Exact finite-dimensional block algebra/certificates: actual 4D SU(2) Wilson delta^2 target remains OPEN; bridge gains Cor.102 constant by exp(8K1/n0) conditionally.
 - **R8 red-team - fixed-margin cross bound, defect-excess sharpening, 4x4 certificate audit** New exact bound delta^2<=alpha_D beta (eta_-+eps)/(1-eta_-), rational scalar extremal sequence, 704/704 exact checks; actual-Wilson target OPEN
 - **R2 referee replication: fixed-margin cross/leakage bounds and exact 4x4 certificates** Proved abstract delta^2<=alpha*beta*kappa dominating prior bounds; replaced broken 4x4 check with exact rational certificates; issued W33/W36 errata; actual SU(2) inputs remain OPEN.
+- **Fixed-margin cross/leakage interpolation: sharpened defect-excess bound, scalar extremals, repaired 4x4 certificate** Sharpened defect-excess bound delta^2 <= alpha_D(eta_-+eps)(1+eps)/(1-eta_-), scalar extremal sup formula, repaired 4x4 exact certificate (two checkers); actual-Wilson delta_j^2=O(m/n) remains OPEN.
 
 ## See also
 

@@ -254,6 +254,7 @@ the historical working archive and are listed here for provenance only.
 | [Opening_19_R8_fixed_margin_cross_leakage_4x4_repair_scalar_extremals_R.md](Opening_19_R8_fixed_margin_cross_leakage_4x4_repair_scalar_extremals_R.md) | Fixed-margin cross/leakage and interpolation delta: unified sharp cross bound, exact 4x4 certificate repair, scalar extremum, quantifier audit, and exp(8K1/n0) Cor.102 constant-budget gain. |
 | [R8_REDTEAM.md](R8_REDTEAM.md) | Independent audit of delta^2<=mK2/n: new defect-excess bound, sharp scalar extremals, repaired 4x4 certificate, quantifier and public-artifact errata |
 | [REFEREE_CROSS_LEAKAGE.md](REFEREE_CROSS_LEAKAGE.md) | R2 referee card for Opening 19: sharpened delta^2<=alpha*beta*kappa bound, repaired exact rational 4x4 certificates, W29/W33/W36 errata, scalar extremals, fixed-margin quantifier audit. |
+| [R8_FIXED_MARGIN_CROSS_LEAKAGE.md](R8_FIXED_MARGIN_CROSS_LEAKAGE.md) | Opening 19 scout: new sharpened defect-excess delta^2 bound, scalar extremal classification, repaired 4x4 exact certificate with two checkers, fixed-margin quantifier audit and public repair list; actual Wilson target OPEN |
 
 ## Existence, renormalization group, and series
 
