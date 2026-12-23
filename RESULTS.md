@@ -249,6 +249,7 @@ of the Yang-Mills mass gap.
 - **Principal-box asymptotic and CTL_s: scout state map, even-L equivariance, tightness-escape classification** New PROVED abstract results: straight-path centre-twist intertwining for all L>=2 (removes odd-L restriction in earlier working reports/earlier working reports) and classification of CTL_s via uniform exponential tightness plus unique vague spectral limit; checks all PASS.
 - **Principal-box flux/twist sector splitting: exact thresholds and convention audit** Exact finite-N sector-resolved flux/twist thresholds and 2D finite-group benchmarks proved/checked (102 PASS); actual 4D SU(2) principal-box status remains OPEN.
 - **Flux/twist sector splitting: sharp cubic LP bound, exact finite-group benchmarks, convention audit** Derived sharp cubic linear-programming bounds and exact finite-group benchmarks for principal-box flux and twist sector splitting, with a convention audit; actual Wilson targets remain open.
+- **Red-team audit: flux and twist sector splitting at principal boxes** Audited flux and twist sector splitting at principal boxes; constructed a positive-sector counterexample and independently replicated the 2+1D Z2 benchmarks.
 
 ## See also
 
