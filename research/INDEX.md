@@ -799,6 +799,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_C16_PRIMARY_AUDIT.md](W38_C16_PRIMARY_AUDIT.md) | Complex-B audit, exact pairing and N_b constants, scheme covariance, tail residuals; actual 4D Wilson OPEN |
 | [W38_C17_L10_MOVING_COBOUNDARY_CFN.md](W38_C17_L10_MOVING_COBOUNDARY_CFN.md) | C17 synthesis: repaired moving-CFN theorem without a_k(0)=0, exact affine-quadratic coboundary classification, stationary-vs-moving adjudication, sharp (SI+) rates, optimal Abel constant 2M, saturated transient audit; actual Wilson L10 remains OPEN. |
 | [L10_SCALAR_NONHOMOGENEITY.md](L10_SCALAR_NONHOMOGENEITY.md) | P1 C17: moving-coboundary reduction removes all delta-dependent step-dependence; only scalar B_k matters; 1/log k sharp threshold; autonomy reading of (SI+); transients, saturated B_eff=B_L, minimal lemma L_min^mov |
+| [MOVING_COBOUNDARY_CFN.md](MOVING_COBOUNDARY_CFN.md) | Explicit moving-coboundary normal form, sharp scalar discrepancy reduction, transient control, and scope corrections for (SI+)/CFN |
 
 ## See also
 
