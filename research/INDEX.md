@@ -145,6 +145,7 @@ the historical working archive and are listed here for provenance only.
 | [CTL_TIGHTNESS_REDTEAM_W38.md](CTL_TIGHTNESS_REDTEAM_W38.md) | Corrected (CTL)_s tightness criteria, boundary-time and floor-compatibility counterexamples, and FV-LIM definition adjudication |
 | [PRINCIPAL_BOX_REFEREE.md](PRINCIPAL_BOX_REFEREE.md) | Independent replication of report and report principal-box results; new exact N^-6 2D SU(2) term and actual 2D SU(2) prime-spike all-ray convergence counterexample. |
 | [PRINCIPAL_BOX_TIGHTNESS_REDTEAM.md](PRINCIPAL_BOX_TIGHTNESS_REDTEAM.md) | Red-team sharpening of principal-box CTL/escape tightness, minimal PTE finite-sampling collisions, (P)+(B_tun) non-implication, floor compatibility, and all-L sector-equivariance assumption breaks |
+| [PRINCIPAL_CTL_CONSUMER_BRIDGE.md](PRINCIPAL_CTL_CONSUMER_BRIDGE.md) | Consumer-chain theorem with exact Wall-I constants, finite-time/equality sharpness, counting no-escape criterion, nonabelian all-L block-spin equivariance; actual 4D Wilson open |
 
 ## Block averaging, operator inequalities, and obstructions
 
