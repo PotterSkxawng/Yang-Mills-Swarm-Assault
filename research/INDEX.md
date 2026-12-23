@@ -344,6 +344,7 @@ the historical working archive and are listed here for provenance only.
 | [OPENING38_WALL_BRIDGE_REFEREE.md](OPENING38_WALL_BRIDGE_REFEREE.md) | R2 verdict card and 108-check replication for Opening 38: literal FT-W false, FT-W* proved abstract, SC-W non-equivalence/level-uniformity witness, constrained-class separators and finite-group D=15log(N_G//G/), exact FVC/twist budgets, external integration. |
 | [W37_CROSS_OPENING_B3_AUDIT.md](W37_CROSS_OPENING_B3_AUDIT.md) | B3 hostile red-team: resolves the 2D SU(2) torus weight conflict in favour of , independently replicates 58 W37 exact checks, integrates the Opening-13 C=1 vs C=2 adjudication, retires dead routes, and gives a W38 minimal-missing-lemma ledger |
 | [W37_CROSS_OPENING_SYNTHESIS.md](W37_CROSS_OPENING_SYNTHESIS.md) | Hostile cross-opening audit of W37: exact checks, errata ledger, dead routes, next-wave minimal missing lemmas, external survey integration |
+| [W37_OPENING40_REFEREE_SYNTHESIS.md](W37_OPENING40_REFEREE_SYNTHESIS.md) | Opening-40 R2 synthesis: W37 exact results replicated; no actual-Wilson breakthrough; errata, retired routes, W38 openings |
 
 ## Existence, renormalization group, and series
 
