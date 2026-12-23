@@ -125,6 +125,7 @@ the historical working archive and are listed here for provenance only.
 | [CERTIFIED_COMPUTATION_4.md](CERTIFIED_COMPUTATION_4.md) | Independent audit of /084/082/090/091/093/323 computations; flags grid-bracket threshold bug and root-bound direction defect |
 | [WILSON_RIGIDITY.md](WILSON_RIGIDITY.md) | Opening 27 (E2 bridge): exact W_n=0 rigidity for zero-free laws, explicit rational positive non-Wilson solutions, defect classification, finite-truncation and 2D-rung separators |
 | [WILSON_CURVE_RIGIDITY.md](WILSON_CURVE_RIGIDITY.md) | All-order W_n=0 rigidity for absolutely continuous SU(2) single-plaquette laws, singular center counterexamples, explicit positive finite-truncation non-Wilson laws, and blocking action |
+| [R8_FIXED_MARGIN_CROSS.md](R8_FIXED_MARGIN_CROSS.md) | Opening 19 (R8): new exact bound delta^2 <= alpha*beta*kappa, sandwich alpha(1-kappa)<=alpha_D<=alpha, dominance of leakage-only Gram branches, sharpened fixed-margin closure, repaired exact 4x4 certificate, scalar extremal classification, quantifier audit; actual Wilson inputs OPEN. |
 
 ## Existence, renormalization group, and series
 
