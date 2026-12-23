@@ -459,6 +459,7 @@ the historical working archive and are listed here for provenance only.
 | [CERTIFIED_RERUN.md](CERTIFIED_RERUN.md) | Independent CG tables, 3D intervals, Z2 orbit transfer, 4D tail ceiling |
 | [PRINCIPAL_BOX_CERTIFIED_TESTBEDS.md](PRINCIPAL_BOX_CERTIFIED_TESTBEDS.md) | Certified 2D SU(2)/Z2 thresholds, Q8 and 3D Z2 all-L equivariance, repaired Schatten-to-trace lemma, and exact P/CTL and j^2-bound counterexamples; 4D Wilson open. |
 | [FLUX_SHAPES.md](FLUX_SHAPES.md) | Exact all-shape twist-subset LP, shape-orbit trace/gap bounds, and anisotropic 2+1D Z2 transfer tables |
+| [FLUX_TWIST_ANISOTROPY.md](FLUX_TWIST_ANISOTROPY.md) | Exact anisotropic free-rotor flux/twist sectors, certified threshold switching, and sharp partial-twist LP bounds |
 
 ## Existence, renormalization group, and series
 
