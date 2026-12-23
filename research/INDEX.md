@@ -801,6 +801,7 @@ the historical working archive and are listed here for provenance only.
 | [L10_SCALAR_NONHOMOGENEITY.md](L10_SCALAR_NONHOMOGENEITY.md) | P1 C17: moving-coboundary reduction removes all delta-dependent step-dependence; only scalar B_k matters; 1/log k sharp threshold; autonomy reading of (SI+); transients, saturated B_eff=B_L, minimal lemma L_min^mov |
 | [MOVING_COBOUNDARY_CFN.md](MOVING_COBOUNDARY_CFN.md) | Explicit moving-coboundary normal form, sharp scalar discrepancy reduction, transient control, and scope corrections for (SI+)/CFN |
 | [L10_WEIGHTED_FORCING_AND_AUTONOMY.md](L10_WEIGHTED_FORCING_AND_AUTONOMY.md) | Sharp harmonic-convolution criterion for step-dependent L10 forcing, coupling-rate asymptotic (SI+) thresholds, autonomy=>SI+ reduction, and generic transient no-go for literal E1 (model-class; actual Wilson OPEN). |
+| [L10_MOVING_COBOUNDARY.md](L10_MOVING_COBOUNDARY.md) | Exact iff theorem for bounded moving coboundaries, minimal moving-CFN replacing (SI+), saturated Gaussian counterexample with B_eff=B_L, 124 exact checks; actual Wilson L10 remains OPEN. |
 
 ## See also
 
