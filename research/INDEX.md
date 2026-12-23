@@ -449,6 +449,7 @@ the historical working archive and are listed here for provenance only.
 | [EXISTENCE_SIDE_RATIONAL_SDPI_LEAN.md](EXISTENCE_SIDE_RATIONAL_SDPI_LEAN.md) | Rational dyadic/margin/two-state SDPI Lean core, boundary erratum, static Lean audit, WP0 fidelity table, consumer DAG, credit ledger and Shoal-style verification protocol |
 | [LEAN_EXISTENCE_PACKAGE_AUDIT.md](LEAN_EXISTENCE_PACKAGE_AUDIT.md) | Rational tower/margin Lean bridge, WP0 statement-fidelity table, 339-check Lean/axiom/DAG audit, integration, replay plan and credit ledger |
 | [EXISTENCE_LEAN_REDTEAM.md](EXISTENCE_LEAN_REDTEAM.md) | R1 adversarial audit of rational SDPI/transfer cores, verification protocol, WP0 statement fidelity and consumer DAG; one kappa/Lambda erratum and four verified gate bypasses. |
+| [YANG_MILLS_LEAN_REFEREE_AUDIT.md](YANG_MILLS_LEAN_REFEREE_AUDIT.md) | R2 referee replication of existence-side Lean package: 98-file public audit, 3 sorry only, standard axioms, 17/17 consumer DAG, W32D// kernel replay, tree divergence and erratum ledger |
 
 ## See also
 
