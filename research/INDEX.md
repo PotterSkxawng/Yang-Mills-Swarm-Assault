@@ -306,6 +306,7 @@ the historical working archive and are listed here for provenance only.
 | [REFEREE_GAUGE_TORONS.md](REFEREE_GAUGE_TORONS.md) | Independent referee replication of Opening 26: exact compression and full-space H2 separation, retraction of the mixture eps_X counterexample, correction of the flat-law toy, and an exact axial low-K covariance formula with c0=31/96. |
 | [OPENING26_SCOUT.md](OPENING26_SCOUT.md) | Opening 26 scout: exact A' compression budget, finite-beta full-space vs gauge-invariant H2 separation, toron/flux sector tables, 1D/2D/3D exact checks, and three concrete attacks. |
 | [WILSON_RIGIDITY_INTERMEDIATE_LAWS.md](WILSON_RIGIDITY_INTERMEDIATE_LAWS.md) | Bessel recurrence rigidity on decaying character laws, exact small-N positivity boundaries, proof of linear positivity radius alpha_*, and exact finite-truncation non-Wilson solutions |
+| [W37_239_WILSON_RIGIDITY.md](W37_239_WILSON_RIGIDITY.md) | B2 independent classification of Bessel-recurrence W_n=0 solutions: bounded positive Wilson vs central two-point exception, tail-decay rigidity, finite-truncation counterexamples, power-law/U(1)/UV checks |
 
 ## Existence, renormalization group, and series
 

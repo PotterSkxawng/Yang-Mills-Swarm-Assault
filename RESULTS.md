@@ -389,6 +389,7 @@ of the Yang-Mills mass gap.
 - **Referee/Replication: Gauge Compression, Physical Torons, Exact Low-K Constants and Errata** Exact low-K axial covariance closed form (massless c0=31/96; massive limits 98/195, 152/1155); mixture eps_X counterexample retracted; flat-law toy corrected; ramps independently replicated.
 - **Opening 26 scouting: exact gauge compression, toron/flux sectors, and finite testbeds** Exact finite-beta strict full-space vs gauge-invariant H2 separation on a 2D Z2 toy; 3D flux first-splitting and toron-sector exact checks; all 4D SU(2) Wilson targets remain OPEN.
 - **Wilson rigidity, character-RG laws, and UV positivity boundaries** Proves Wilson rigidity on the decaying positive-measure locus (with explicit period-2 counterexamples without decay), all-n leading non-Wilson residues for character-RG powers, exact Herglotz-Toeplitz/small-N positivity boundaries, the leading linear positivity radius N_pos(beta)/beta -> alpha_*=2.2334230637..., and exact rational finite-truncation non-Wilson solutions satisfying W_1=...=W_m=0.
+- **Wilson rigidity classification and non-Wilson tail separation for SU(2) single-plaquette character laws** W_n=0 all n plus r_n->0 iff Wilson among bounded positive laws; central two-point laws are exact non-Wilson counterexamples; finite truncations admit smooth positive non-Wilson laws.
 
 ## See also
 
