@@ -242,6 +242,7 @@ the historical working archive and are listed here for provenance only.
 | [Higher_chaos_exact_truncation_and_rational_PSD_certificates.md](Higher_chaos_exact_truncation_and_rational_PSD_certificates.md) | Massive m=2 exact rational PSD intervals, finite m=9 alpha counterexample, product chaos to m=12 exact table, SU(2) character positivity certificate |
 | [HIGHER_CHAOS_EXACT.md](HIGHER_CHAOS_EXACT.md) | B2 independent exact rational chaos-5+ computation, PSD certificates, and first-chaos upper-bound verdict |
 | [HIGHER_CHAOS_M5_SU2.md](HIGHER_CHAOS_M5_SU2.md) | Exact product-Gaussian chaos m=5..8 rational values and PSD/SOS certificates, independent massive m=5 validation, first-chaos upper-bound verdict, and SU(2) product-Haar character chaos. |
+| [Higher_chaos_exact_truncation_m_5_Gaussian_and_SU_2_character_PSD_cert.md](Higher_chaos_exact_truncation_m_5_Gaussian_and_SU_2_character_PSD_cert.md) | Exact rational m=5 massive/product Gaussian chaos and SU(2) character-chaos certificates; first-chaos truncation is not an upper bound. |
 
 ## Existence, renormalization group, and series
 
