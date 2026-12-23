@@ -782,6 +782,7 @@ the historical working archive and are listed here for provenance only.
 | [C09_EXACT_SERIES_BOREL_FORMALIZATION.md](C09_EXACT_SERIES_BOREL_FORMALIZATION.md) | Lean-kernel-checked beta-series/area-18/Borel arithmetic plus exact 48x48 Hessian congruence certificate and earlier report determinant-sign erratum |
 | [O4C_BEFF_CHAIN.md](O4C_BEFF_CHAIN.md) | Conditional master chain with exact 23-pairing/row-sum bounds, N_b adjudication, sharp total-contraction criterion and scheme covariance |
 | [CASCADE_RESOLVENT_THEOREM.md](CASCADE_RESOLVENT_THEOREM.md) | Resolvent-coboundary theorem for power-bounded tails with explicit O_h(1) history bound; unilateral-shift residual-spectrum and quadratic-channel counterexamples; exact B_eff-B_L residual and audit of 23/463/271 and complex-B inputs. |
+| [MONOTONE_FORCING_COBOUNDARY_BEFF.md](MONOTONE_FORCING_COBOUNDARY_BEFF.md) | Exact monotone iff for bounded residual, sharp coboundary norm, autonomous B_eff counterexample, sharp Cauchy-min, certified 23/463 constants |
 
 ## See also
 
