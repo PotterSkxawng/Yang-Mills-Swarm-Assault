@@ -148,6 +148,7 @@ the historical working archive and are listed here for provenance only.
 | [PRINCIPAL_CTL_CONSUMER_BRIDGE.md](PRINCIPAL_CTL_CONSUMER_BRIDGE.md) | Consumer-chain theorem with exact Wall-I constants, finite-time/equality sharpness, counting no-escape criterion, nonabelian all-L block-spin equivariance; actual 4D Wilson open |
 | [CTL_LEAN_CORE.md](CTL_LEAN_CORE.md) | Lean-checked finite block-spin equivariance, tightness/tail bounds, rational escape and tail-loading counterexamples, 2D SU(2) tuning certificates; 465 exact/numeric checks pass |
 | [CERTIFIED_2D_SU2_PRINCIPAL_BOX_AND_C03_REPRO.md](CERTIFIED_2D_SU2_PRINCIPAL_BOX_AND_C03_REPRO.md) | Interval-certified 2D SU(2) Wilson benchmark/thresholds; 66-check exact rerun (PTE/Thue-Morse, Newton, all-L block-spin twist lift, Z2/Z3/Q8); manifest; 4D Wilson OPEN. |
+| [PRINCIPAL_BOX_CTL_INTEGER_TIME_TIGHTNESS_AND_2D_SU2_RATE.md](PRINCIPAL_BOX_CTL_INTEGER_TIME_TIGHTNESS_AND_2D_SU2_RATE.md) | Exact (CTL)_s equivalence to uniform exponential tightness plus integer-time trace convergence, with sharpness counterexamples and a certified O(N^-4) 2D SU(2) rate. |
 
 ## Block averaging, operator inequalities, and obstructions
 
