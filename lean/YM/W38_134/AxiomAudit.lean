@@ -1,0 +1,36 @@
+import YM.W38_134.Core
+
+#print axioms YM.W38_134.a1_beta8_surface_sum
+#print axioms YM.W38_134.beta_eff_beta4
+#print axioms YM.W38_134.beta_eff_beta6
+#print axioms YM.W38_134.beta_eff_beta8
+#print axioms YM.W38_134.wilson_prediction_beta8
+#print axioms YM.W38_134.ratio_exact_over_wilson
+#print axioms YM.W38_134.mismatch_beta8
+#print axioms YM.W38_134.two_coupling_ratio
+#print axioms YM.W38_134.two_coupling_mismatch
+#print axioms YM.W38_134.cb1_linear_identity
+#print axioms YM.W38_134.cb1_linear_pos
+#print axioms YM.W38_134.cb1_quadratic_identity
+#print axioms YM.W38_134.cb1_quadratic_pos
+#print axioms YM.W38_134.rank2_psi_certificate
+#print axioms YM.W38_134.rank2_psi_pos
+#print axioms YM.W38_134.C_star_identity
+#print axioms YM.W38_134.q_lt_one
+#print axioms YM.W38_134.q_complement
+#print axioms YM.W38_134.wrapping_factor_17
+#print axioms YM.W38_134.bulk_cancellation
+#print axioms YM.W38_134.uca_literal_value
+#print axioms YM.W38_134.uca_literal_exceeds_threshold
+#print axioms YM.W38_134.n0crit19_rational_core
+#print axioms YM.W38_134.n0crit18_rational_core
+#print axioms YM.W38_134.link_tensor_spin_projector_form
+#print axioms YM.W38_134.sixj_half_half_1_half_3half_1
+#print axioms YM.W38_134.sixj_half_half_1_1_1_half
+#print axioms YM.W38_134.sixj_half_half_1_control
+#print axioms YM.W38_134.sixj_1_1_1_control
+#print axioms YM.W38_134.sixj_2_2_2_neg
+#print axioms YM.W38_134.fusion_rank
+#print axioms YM.W38_134.fusion_rank_1
+#print axioms YM.W38_134.fusion_rank_2
+#print axioms YM.W38_134.fusion_rank_3
