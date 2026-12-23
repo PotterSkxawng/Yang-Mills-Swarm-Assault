@@ -107,6 +107,7 @@ the historical working archive and are listed here for provenance only.
 | [R1_red_team_v2_fixed_box_trace_at_crossover_Opening_3.md](R1_red_team_v2_fixed_box_trace_at_crossover_Opening_3.md) | Red-team audit v2: independent finite checks, truncation/tail ceiling, /016 and repairs, reconciliation of /025/026; actual 4D SU(2) target OPEN |
 | [R2_referee_replication_Opening_3_fixed_box_trace_at_crossover.md](R2_referee_replication_Opening_3_fixed_box_trace_at_crossover.md) | Independent referee replication of Opening-3 tail/trace testbeds and external purity-bootstrap comparators; OPEN target, truncation ceiling, errata E1-E9. |
 | [Principal_box_asymptotic_and_CTL_s_tightness_UV_tail_directionality_ex.md](Principal_box_asymptotic_and_CTL_s_tightness_UV_tail_directionality_ex.md) | Opening 4 B3: exact measure/tightness criterion and UV-tail propagation theorem for (P)/(CTL)_s/(FV-LIM), all-factor anisotropic sectorwise block-spin equivariance, and exact 2D Z2/SU(2) principal-tuning phase diagrams; actual 4D SU(2) Wilson remains OPEN. |
+| [W37_042_FLUX_TWIST_SECTORS.md](W37_042_FLUX_TWIST_SECTORS.md) | Exact flux-vacuum dominance identity, sharp partial-twist covering-number thresholds across all GL(3,2) orbits, exact 2D Z_2/Z_3/Z_4 and SU(2) principal-box benchmarks, and a Misumi/rStation twist convention audit. |
 
 ## Block averaging, operator inequalities, and obstructions
 
