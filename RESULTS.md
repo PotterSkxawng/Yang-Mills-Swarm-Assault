@@ -219,6 +219,7 @@ of the Yang-Mills mass gap.
 - **Higher-chaos SDPI exact blocks: scout, chaos-2 mode blocks, and a non-Gaussian RP leakage counterexample** Scout report with reproducible checks: exact chaos-2 mode-resolved product-Gaussian blocks and exact rational non-Gaussian RP leakage witness (M=4,n=1: alpha=2, beta=7/3, delta^2=1/18, eps_D=9/16, ell=1/128); Wilson targets remain OPEN.
 - **Certified Ritz K=10-28 and exact beta>=0.21 exclusion in the constant-mode toron model** Proves (local-chart constant-mode model) certified Omega_allow 5.674-6.075 at K=10-28, failure for all beta>=0.21 (exact rational), K=28 all beta>=0.102; resolves V_nz chart dependence; actual Wilson OPEN.
 - **Corrected holonomy extrema, anisotropic shape scaling, and sector budgets** Anisotropic one-loop maximum at (1/2,1/2,1/2) proved for all shapes; corrected Ritz shape threshold log(sum exp(-kappa lambda_j)/delta); zero-flux vacuum needs oscillation >=9.837 plus flux gaps >=9.01-11 per nonzero sector.
+- **Certified fixed-box traces and truncation ceilings for fixed-box testbeds** Certified truncation-ceiling table rho_N=2 sqrt(r_N)+r_N, corrected conditional 4D 1^3 brackets, and exact-rational 2+1D Z2 boxes up to 4x4 and 4D Z2 spatial 2x2x2 (163 checks PASS; actual 4D SU(2) crossover target OPEN).
 
 ## See also
 
