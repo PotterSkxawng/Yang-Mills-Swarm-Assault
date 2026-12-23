@@ -355,6 +355,7 @@ of the Yang-Mills mass gap.
 - **Seam/offset weighted Gram: exact counts, boundary-only O(n'^4) family and L-aspect phase** Exact 16-offset seam/overlap count audit; boundary-only (Loc) product-Gaussian seam family with sharp L-aspect phase Theta(Λ^4 n'^3) and growing-aspect Theta(n'^4); actual Wilson OPEN.
 - **Seam/offset weighted Gram: unified n'^4 phase diagram, boundary-support theorem, L-aspect ledger** Unified K(alpha,beta)=960(alpha-beta)^2/... n'^4 coefficient; exact 16-offset table; polynomial erratum; boundary-support L-uniform 2n'^3 theorem.
 - **Seam/offset weighted Gram: exact 16-offset overlap matrix, boundary-support condition-number dichotomy, strict Theta(n'^4) family, and L-aspect quantifiers** Exact 16-offset seam overlap matrix and corrected row sum W_actual=64n'^3-216n'^2+248n'-97; strict boundary-support bound kappa M with sharp kappa=Theta(n') Theta(n'^4) Gaussian family lambda_max=kappa n^3/[1+(kappa-1)n^3/L^4]; L-aspect quantifier verdict matrix; 240736 exact checks pass.
+- **Seam offset weighted Gram exact spectrum** PROVED exact M_k(n'), Walsh spectrum, W(n')=96n'^3-360n'^2+504n'-255; product-case Gram bound; boundary-only exchangeable LB; hidden-fibre n'^4 is non-boundary-only/non-Wilson
 
 ## See also
 

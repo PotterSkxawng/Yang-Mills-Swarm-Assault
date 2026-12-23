@@ -272,6 +272,7 @@ the historical working archive and are listed here for provenance only.
 | [SEAM_BOUNDARY_ASPECT.md](SEAM_BOUNDARY_ASPECT.md) | Independent exact 16-offset seam enumeration (one polynomial erratum), unified Gaussian projection replication, critical s-window limit, and general-noise product-Gaussian boundary-only Theta(n'^4) family at L~n'^{5/4}; Wilson target OPEN. |
 | [SEAM_GRAM.md](SEAM_GRAM.md) | Opening 22: exact 16-offset seam counts, boundary-only O(n'^3) theorem, unified two-parameter Gaussian n'^4 counterexample family, errata and L-aspect quantifiers |
 | [SEAM_WEIGHTED_GRAM.md](SEAM_WEIGHTED_GRAM.md) | Opening 22 exact 16-offset enumeration and overlap matrix; corrects W(n') row sum to 64n'^3-216n'^2+248n'-97; proves boundary-support <= kappa M and an exact strict-boundary Theta(n'^4) family at kappa=Theta(n'); settles L-aspect quantifiers. |
+| [SEAM_OFFSET_GRAM.md](SEAM_OFFSET_GRAM.md) | Exact 16-offset overlap matrix and Walsh spectrum; product-law weighted Gram constant; boundary-only additive Gaussian checks |
 
 ## Existence, renormalization group, and series
 
