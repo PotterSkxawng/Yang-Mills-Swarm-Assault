@@ -613,6 +613,7 @@ the historical working archive and are listed here for provenance only.
 | [H2_ONLY_FAILURE_AND_TESTBED_SEPARATORS.md](H2_ONLY_FAILURE_AND_TESTBED_SEPARATORS.md) | Exact 1D/2D separators: hidden-only ladder has D_x=0 and BL=X_avg=0 while C_A^min diverges; exact D_k(λ) table; 133/133 Fraction checks. |
 | [SHARP_GAUSSIAN_XAVG_AND_BLOCK_PINNING.md](SHARP_GAUSSIAN_XAVG_AND_BLOCK_PINNING.md) | PROVED sharp Gaussian X_avg constant 1-(2/3)^d at n'=2 (4D: 65/81) and d=1 all n'; exact exhaustive certificates; block-conditional-independence pinning bound |
 | [Exact_H2_fibre_constant_C_A_1_on_the_2D_Z2_gauge_tube.md](Exact_H2_fibre_constant_C_A_1_on_the_2D_Z2_gauge_tube.md) | Certified testbed theorem: conditional-independence double-cover gives uniform C_A^min<=1 (equality at m=0) with exact rational checks and sparse C_B^sep probe |
+| [C13_TESTBED_SUITE.md](C13_TESTBED_SUITE.md) | Exact stdlib reproduction suite (57 PASS/0 FAIL), six new exact rational 2D Z2 gauge-tube certificates, structural reduction, and seam eigenvalue discrepancy audit |
 
 ## Existence, renormalization group, and series
 
