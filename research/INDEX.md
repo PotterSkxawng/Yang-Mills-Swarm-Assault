@@ -575,6 +575,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_COHERENCE_GRAM_AUDIT.md](W38_COHERENCE_GRAM_AUDIT.md) | Exact cross-A Gram formula refutes A-seam orthogonality (1/8); T-block exceeds n'^3; exhaustive/random search finds no C=1 counterexample; sharp C in [1,2] OPEN. |
 | [FIBRE_MARGIN_HIDDEN_MODE.md](FIBRE_MARGIN_HIDDEN_MODE.md) | Exact W-M2 fibre constants, SDPI consumer bridge, and a 4D local RP Gaussian staggered mode with lambda_min(D_block) tending to zero |
 | [FIBRE_MARGIN_GAUSSIAN_COUNTEREXAMPLE.md](FIBRE_MARGIN_GAUSSIAN_COUNTEREXAMPLE.md) | Proved sharp fibre-factor/SDPI sandwich, and a fixed-aspect full-support positive-definite Gaussian family with lambda_min(D_block) <= 3/L -> 0, refuting universal fibre margin in the positive-definite Gaussian class. |
+| [FIBRE_MARGIN_HIDDEN_GAUSS.md](FIBRE_MARGIN_HIDDEN_GAUSS.md) | Exact corrected product-Haar and residual-loop constants, sharp fibre-factor consumer bridge, and certified 4D local-Gaussian first-chaos tower spectra |
 
 ## Existence, renormalization group, and series
 
