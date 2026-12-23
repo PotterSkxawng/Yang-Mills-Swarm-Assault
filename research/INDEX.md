@@ -573,6 +573,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_CROSS_A_SIGN_GRAM_AND_TRANSPORT.md](W38_CROSS_A_SIGN_GRAM_AND_TRANSPORT.md) | Exact cross-A Gram formula, refutation of A-seam orthogonality, certified product-Gaussian cluster ratios, and sharp weighted-coherence to M2 transport |
 | [COHERENCE_RATIONAL_CORE.md](COHERENCE_RATIONAL_CORE.md) | Lean 4 kernel-checked finite rational core (54 theorems), clean axiom audit, and 673 exact checks for sharp C=1 coherence, Wilson V2, dense RP common mode, and seams |
 | [W38_COHERENCE_GRAM_AUDIT.md](W38_COHERENCE_GRAM_AUDIT.md) | Exact cross-A Gram formula refutes A-seam orthogonality (1/8); T-block exceeds n'^3; exhaustive/random search finds no C=1 counterexample; sharp C in [1,2] OPEN. |
+| [FIBRE_MARGIN_HIDDEN_MODE.md](FIBRE_MARGIN_HIDDEN_MODE.md) | Exact W-M2 fibre constants, SDPI consumer bridge, and a 4D local RP Gaussian staggered mode with lambda_min(D_block) tending to zero |
 
 ## Existence, renormalization group, and series
 
