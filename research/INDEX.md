@@ -327,6 +327,7 @@ the historical working archive and are listed here for provenance only.
 | [BOREL_T2_AUDIT.md](BOREL_T2_AUDIT.md) | Exact audit of Borel t=2 constants (-5008 vs -13968/pi), constrained spin-sum cancellation and SU(2) Haar erratum, sectorial quantifier repairs, legal-torus a=2 checks |
 | [BOREL_T2_SCOUT.md](BOREL_T2_SCOUT.md) | Opening 36 scout: verified external state, 40/40 exact Borel and constrained-toy checks, corrected constants, top three attacks |
 | [R11_Bessel_recurrence_Wilson_rigidity_counterexample_decay_theorem_fin.md](R11_Bessel_recurrence_Wilson_rigidity_counterexample_decay_theorem_fin.md) | Exact classification of W_n=0 for all n: centre-mixture counterexample, decay-rigidity theorem, finite-truncation AC non-Wilson solutions, and p-power blocking defect |
+| [WILSON_CURVE_RIGIDITY_WN0.md](WILSON_CURVE_RIGIDITY_WN0.md) | Classification of Wilson single-plaquette laws in the no-zero branch, singular counterexamples, non-Wilson finite truncations, and blocking action; first 4D/2D difference at beta^12. |
 
 ## Existence, renormalization group, and series
 

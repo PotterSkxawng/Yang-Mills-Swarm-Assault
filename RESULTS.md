@@ -460,6 +460,7 @@ of the Yang-Mills mass gap.
 - **Borel t=2 audit: constrained spin sums, stale constants, legal-torus checks** E3 exact audit: -5008/pi superseded by -13968/pi; SU(2)-Haar constrained spin sum uses I_1 (not I_0); 55/55 exact checks pass; legal-torus a=2 still OPEN.
 - **Borel t=2 scout: exact checks, legal-torus a=2 gap, quantifier repairs** 40/40 exact checks pass; actual 4D t=2 cancellation/persistence remains OPEN; corrected -13968/pi supersedes stale -5008/pi
 - **R11 Bessel-recurrence Wilson rigidity: counterexample, decay theorem, finite truncations, blocking action** Exact: W_n=0 all n fails Wilson rigidity without decay (two-point centre mixtures); with r_n->0 it forces Wilson beta in R; explicit AC finite-truncation non-Wilson solutions exist for every N; p-power blocking gives positive defect with exact leading coefficient.
+- **Wilson-curve rigidity W_n=0: classification, singular counterexamples, finite truncations, and blocking action** W_n rigidity PROVED in no-zero branch and COUNTEREXAMPLE on positive singular measures; exact non-Wilson finite truncations for every N; 4D one-step coefficient; 145/145 checks pass.
 
 ## See also
 

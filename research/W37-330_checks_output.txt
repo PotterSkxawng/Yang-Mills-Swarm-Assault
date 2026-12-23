@@ -1,0 +1,198 @@
+==============================================================================
+SECTION 1. Exact Wilson Bessel series: W_n(r^W)=0, blocked laws
+==============================================================================
+PASS  W_1(Wilson)=0 through beta^24 (nonzero powers: [])
+PASS  W_2(Wilson)=0 through beta^24 (nonzero powers: [])
+PASS  W_3(Wilson)=0 through beta^24 (nonzero powers: [])
+PASS  W_4(Wilson)=0 through beta^24 (nonzero powers: [])
+PASS  W_5(Wilson)=0 through beta^24 (nonzero powers: [])
+PASS  W_6(Wilson)=0 through beta^24 (nonzero powers: [])
+W_1(r^4) nonzero coefficients: [(8, '19/1769472'), (10, '-7/1769472'), (12, '373/424673280'), (14, '-155/1019215872'), (16, '37161251/1643791358361600')]
+PASS  report(r^4)[b8]=19/1769472 19/1769472
+PASS  report(r^4)[b10]=-7/1769472 -7/1769472
+PASS  report(r^4)[b12]=373/424673280 373/424673280
+PASS  report(r^4)[b14]=-155/1019215872 -155/1019215872
+W_1(4D blocked) nonzero: [(8, '19/1769472'), (10, '-7/1769472'), (12, '1183/424673280')]
+PASS  report(4D)[b8]=19/1769472 19/1769472
+PASS  report(4D)[b10]=-7/1769472 -7/1769472
+PASS  report(4D)[b12]=1183/424673280 1183/424673280
+  note: 2D rung-1 b12 = 373/424673280  4D b12 = 1183/424673280  diff = 1/524288
+
+==============================================================================
+SECTION 2. k-fold central convolution r_n -> r_n^k: leading W_n germ
+==============================================================================
+PASS  leading W_1(r^2) at beta^4 coeff=1/768
+PASS  leading W_2(r^2) at beta^8 coeff=1/442368
+PASS  leading W_3(r^2) at beta^12 coeff=1/1698693120
+PASS  leading W_4(r^2) at beta^16 coeff=1/16307453952000
+PASS  leading W_1(r^3) at beta^6 coeff=5/36864
+PASS  leading W_2(r^3) at beta^12 coeff=7/1019215872
+PASS  leading W_3(r^3) at beta^18 coeff=1/34789235097600
+PASS  leading W_4(r^3) at beta^24 coeff=11/360694789491916800000
+PASS  leading W_1(r^4) at beta^8 coeff=19/1769472
+PASS  leading W_2(r^4) at beta^16 coeff=37/2348273369088
+PASS  leading W_3(r^4) at beta^24 coeff=61/57711166318706688000
+PASS  leading W_4(r^4) at beta^32 coeff=91/7977991631898012549120000000
+PASS  leading W_1(r^5) at beta^10 coeff=65/84934656
+PASS  leading W_2(r^5) at beta^20 coeff=175/5410421842378752
+PASS  leading W_3(r^5) at beta^30 coeff=41/1181924686207112970240000
+PASS  leading W_4(r^5) at beta^40 coeff=671/176460410110973000766455808000000000
+PASS  leading W_1(r^6) at beta^12 coeff=211/4076863488
+PASS  leading W_2(r^6) at beta^24 coeff=781/12465611924840644608
+PASS  leading W_3(r^6) at beta^36 coeff=2101/1960671223455255564071731200000
+PASS  leading W_4(r^6) at beta^48 coeff=4651/3903021934998545220152776143667200000000000
+  n=1,k=4 leading = 19/1769472 (= 19/1769472)
+  n=1,k=2 leading = 1/768 (= 1/768)
+  n=2,k=4 leading = 37/2348273369088 at beta^16
+
+==============================================================================
+SECTION 3. Counterexample to unconditional rigidity: r_even=1, r_odd=a
+==============================================================================
+PASS  W_n(r)=0 all n<=20 for a=-1
+PASS  moments match alpha delta_I+(1-alpha)delta_-I for a=-1
+PASS  W_n(r)=0 all n<=20 for a=-1/2
+PASS  moments match alpha delta_I+(1-alpha)delta_-I for a=-1/2
+PASS  W_n(r)=0 all n<=20 for a=0
+PASS  moments match alpha delta_I+(1-alpha)delta_-I for a=0
+PASS  W_n(r)=0 all n<=20 for a=1/3
+PASS  moments match alpha delta_I+(1-alpha)delta_-I for a=1/3
+PASS  W_n(r)=0 all n<=20 for a=1
+PASS  moments match alpha delta_I+(1-alpha)delta_-I for a=1
+PASS  W_n(r)=0 all n<=20 for a=2
+PASS  moments match alpha delta_I+(1-alpha)delta_-I for a=2
+PASS  generic class delta x0=0.0 violates W_1 report=0.666667
+PASS  generic class delta x0=0.5 violates W_1 report=0.375
+PASS  generic class delta x0=-0.7 violates W_1 report=0.1734
+PASS  generic class delta x0=0.9 violates W_1 report=0.0240667
+PASS  G minor PSD for a=0 minors=['1', '4', '0', '0']
+PASS  G minor PSD for a=1/2 minors=['1', '3', '0', '0']
+PASS  G minor PSD for a=1 minors=['1', '0', '0', '0']
+PASS  G minor fails for a=6/5 (outside |a|<=1) minors=['1', '-44/25', '0', '0']
+PASS  G minor fails for a=-6/5 (outside |a|<=1) minors=['1', '-44/25', '0', '0']
+
+==============================================================================
+SECTION 4. Recurrence family (beta,r_1): W=0 automatically; blow-up iff B!=0
+==============================================================================
+PASS  recurrence solution beta=1, r1=1/10 has W_n=0 n<=19
+  beta=1, r1=1/10: first n with |r_n|>1 is 3 (|r_n|=3.5)
+PASS  non-Wilson recurrence beta=1 violates |r_n|<=1
+PASS  recurrence solution beta=-1, r1=1/10 has W_n=0 n<=19
+  beta=-1, r1=1/10: first n with |r_n|>1 is 2 (|r_n|=1.4)
+PASS  non-Wilson recurrence beta=-1 violates |r_n|<=1
+PASS  recurrence solution beta=1/2, r1=1/10 has W_n=0 n<=19
+  beta=1/2, r1=1/10: first n with |r_n|>1 is 3 (|r_n|=2.3)
+PASS  non-Wilson recurrence beta=1/2 violates |r_n|<=1
+PASS  numeric Wilson W_n max |W| beta=0.5 max=5.42e-20
+PASS  numeric Wilson W_n max |W| beta=1.0 max=2.08e-17
+PASS  numeric Wilson W_n max |W| beta=2.0 max=5.55e-17
+PASS  numeric Wilson W_n max |W| beta=-1.0 max=2.08e-17
+
+==============================================================================
+SECTION 5. Finite-truncation exact rational non-Wilson positive laws
+==============================================================================
+PASS  N=2 example W_1=0
+PASS  N=2 example W_2=0
+PASS  N=2 example W_3=1/256 != 0 1/256
+  N=2 density polynomial f(c) = (1) c^0 + (-3/8) c^1 + (0) c^2 + (1) c^3
+PASS  N=2 density f(-1)=3/8>0
+PASS  N=2 density f(1)=13/8>0
+PASS  N=2 density critical values 1 - c*/4 > 0 (c*^2=1/8 => c*<1) since 0<c*<1 => 1-c*/4>3/4>0
+  N=2 density numeric min on [-1,1] = 0.375000
+
+Exact rational family r_{2j-1}=a (j<=m), all other r_n=0; m=ceil((N+2)/2)
+PASS  N=1: W_1..W_1=0 exactly m=2, a=1/41, first nonzero W at n=3, W=4/1681
+PASS  N=1: density f>=1/2>0 on [-1,1] by exact bound a*B=20/41
+PASS  N=1: W_{2m-1}=4 a^2 != 0 4/1681
+PASS  N=2: W_1..W_2=0 exactly m=2, a=1/41, first nonzero W at n=3, W=4/1681
+PASS  N=2: density f>=1/2>0 on [-1,1] by exact bound a*B=20/41
+PASS  N=2: W_{2m-1}=4 a^2 != 0 4/1681
+PASS  N=3: W_1..W_3=0 exactly m=3, a=1/113, first nonzero W at n=5, W=6/12769
+PASS  N=3: density f>=1/2>0 on [-1,1] by exact bound a*B=56/113
+PASS  N=3: W_{2m-1}=6 a^2 != 0 6/12769
+PASS  N=4: W_1..W_4=0 exactly m=3, a=1/113, first nonzero W at n=5, W=6/12769
+PASS  N=4: density f>=1/2>0 on [-1,1] by exact bound a*B=56/113
+PASS  N=4: W_{2m-1}=6 a^2 != 0 6/12769
+PASS  N=5: W_1..W_5=0 exactly m=4, a=1/241, first nonzero W at n=7, W=8/58081
+PASS  N=5: density f>=1/2>0 on [-1,1] by exact bound a*B=120/241
+PASS  N=5: W_{2m-1}=8 a^2 != 0 8/58081
+PASS  N=6: W_1..W_6=0 exactly m=4, a=1/241, first nonzero W at n=7, W=8/58081
+PASS  N=6: density f>=1/2>0 on [-1,1] by exact bound a*B=120/241
+PASS  N=6: W_{2m-1}=8 a^2 != 0 8/58081
+PASS  N=7: W_1..W_7=0 exactly m=5, a=1/441, first nonzero W at n=9, W=10/194481
+PASS  N=7: density f>=1/2>0 on [-1,1] by exact bound a*B=220/441
+PASS  N=7: W_{2m-1}=10 a^2 != 0 10/194481
+PASS  N=8: W_1..W_8=0 exactly m=5, a=1/441, first nonzero W at n=9, W=10/194481
+PASS  N=8: density f>=1/2>0 on [-1,1] by exact bound a*B=220/441
+PASS  N=8: W_{2m-1}=10 a^2 != 0 10/194481
+PASS  N=9: W_1..W_9=0 exactly m=6, a=1/729, first nonzero W at n=11, W=4/177147
+PASS  N=9: density f>=1/2>0 on [-1,1] by exact bound a*B=364/729
+PASS  N=9: W_{2m-1}=12 a^2 != 0 4/177147
+PASS  N=10: W_1..W_10=0 exactly m=6, a=1/729, first nonzero W at n=11, W=4/177147
+PASS  N=10: density f>=1/2>0 on [-1,1] by exact bound a*B=364/729
+PASS  N=10: W_{2m-1}=12 a^2 != 0 4/177147
+PASS  N=2 family has m=2,a=1/41
+
+Per-N perturbation of Wilson at beta=1 (B=1e-3), keeping Wilson tail n>N+2:
+PASS  truncated Wilson perturbation N=1: |W_n|<1e-10 n<=N max=2.08e-17, W_2=9.603e-06, min f=3.256e-01
+PASS  truncated Wilson perturbation N=1: non-Wilson (W_2!=0) 9.603e-06
+PASS  truncated Wilson perturbation N=1: density min>0 0.3256
+PASS  truncated Wilson perturbation N=2: |W_n|<1e-10 n<=N max=4.16e-17, W_3=-1.960e-06, min f=3.257e-01
+PASS  truncated Wilson perturbation N=2: non-Wilson (W_3!=0) -1.960e-06
+PASS  truncated Wilson perturbation N=2: density min>0 0.3257
+PASS  truncated Wilson perturbation N=3: |W_n|<1e-10 n<=N max=4.16e-17, W_4=2.912e-07, min f=3.259e-01
+PASS  truncated Wilson perturbation N=3: non-Wilson (W_4!=0) 2.912e-07
+PASS  truncated Wilson perturbation N=3: density min>0 0.3259
+PASS  truncated Wilson perturbation N=4: |W_n|<1e-10 n<=N max=2.78e-17, W_5=-3.292e-08, min f=3.260e-01
+PASS  truncated Wilson perturbation N=4: non-Wilson (W_5!=0) -3.292e-08
+PASS  truncated Wilson perturbation N=4: density min>0 0.3260
+PASS  truncated Wilson perturbation N=5: |W_n|<1e-10 n<=N max=4.16e-17, W_6=3.982e-09, min f=3.261e-01
+PASS  truncated Wilson perturbation N=5: non-Wilson (W_6!=0) 3.982e-09
+PASS  truncated Wilson perturbation N=5: density min>0 0.3261
+PASS  truncated Wilson perturbation N=6: |W_n|<1e-10 n<=N max=5.55e-17, W_7=6.445e-10, min f=3.263e-01
+PASS  truncated Wilson perturbation N=6: non-Wilson (W_7!=0) 6.445e-10
+PASS  truncated Wilson perturbation N=6: density min>0 0.3263
+
+==============================================================================
+SECTION 6. Numeric blocking action W_n(r^4) across beta
+==============================================================================
+  W_1(r^4): 4.191e-16 1.070e-13 6.816e-10 3.829e-08 7.528e-06 7.587e-04 2.403e-02 3.092e-02 1.218e-02   all>0: True
+PASS  W_1(r^4)>0 on beta grid
+  W_2(r^4): 2.401e-32 1.567e-27 6.471e-20 2.111e-16 9.488e-12 1.615e-07 1.095e-03 1.503e-02 2.023e-02   all>0: True
+PASS  W_2(r^4)>0 on beta grid
+  W_3(r^4): 6.290e-50 1.050e-42 2.824e-31 5.405e-26 5.807e-19 1.951e-12 5.045e-06 1.289e-03 8.618e-03   all>0: True
+PASS  W_3(r^4)>0 on beta grid
+  W_4(r^4): 2.651e-68 1.133e-58 1.989e-43 2.243e-36 5.892e-27 4.243e-18 6.033e-09 4.492e-05 2.113e-03   all>0: True
+PASS  W_4(r^4)>0 on beta grid
+  tower beta0=1.0: W_1 rungs 0..3 = 2.082e-17 7.528e-06 1.502e-20 5.151e-80
+PASS  tower beta0=1.0: rung0 Wilson residual <1e-10 2.08e-17
+PASS  tower beta0=1.0: all finite blocked rungs W_1>0
+  tower beta0=2.0: W_1 rungs 0..3 = 5.551e-17 7.587e-04 2.338e-12 3.068e-47
+PASS  tower beta0=2.0: rung0 Wilson residual <1e-10 5.55e-17
+PASS  tower beta0=2.0: all finite blocked rungs W_1>0
+  tower beta0=10.0: W_1 rungs 0..3 = -3.886e-16 3.092e-02 4.587e-03 1.729e-09
+PASS  tower beta0=10.0: rung0 Wilson residual <1e-10 -3.89e-16
+PASS  tower beta0=10.0: all finite blocked rungs W_1>0
+PASS  exceptional line invariant a=-1 k=2
+PASS  exceptional line invariant a=-1 k=4
+PASS  exceptional line invariant a=-1/2 k=2
+PASS  exceptional line invariant a=-1/2 k=4
+PASS  exceptional line invariant a=1/3 k=2
+PASS  exceptional line invariant a=1/3 k=4
+PASS  exceptional line invariant a=0 k=2
+PASS  exceptional line invariant a=0 k=4
+
+==============================================================================
+SECTION 7. U(1) Wilson Bessel recurrence vs Villain/cyclic separation (earlier report)
+==============================================================================
+PASS  U(1) Wilson R1=0 at kappa=0.5 3.33e-16
+PASS  Villain/Z2 violate at kappa=0.5 Villain=-0.4898, Z2=-0.9797
+PASS  U(1) Wilson R1=0 at kappa=1.0 -1.11e-16
+PASS  Villain/Z2 violate at kappa=1.0 Villain=-0.3484, Z2=-0.9242
+PASS  U(1) Wilson R1=0 at kappa=2.0 -1.11e-16
+PASS  Villain/Z2 violate at kappa=2.0 Villain=-0.1467, Z2=-0.7616
+PASS  U(1) Wilson R1=0 at kappa=5.0 0.00e+00
+PASS  Villain/Z2 violate at kappa=5.0 Villain=-0.0323, Z2=-0.3946
+
+==============================================================================
+SUMMARY PASS=145 FAIL=0
+==============================================================================
