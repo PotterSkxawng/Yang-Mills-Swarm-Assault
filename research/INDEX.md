@@ -150,6 +150,7 @@ the historical working archive and are listed here for provenance only.
 | [OPENING31_WEIGHTED_DILATION_BRIDGE.md](OPENING31_WEIGHTED_DILATION_BRIDGE.md) | Exact weight criterion K(w) finite, sharp canonical constants, p4 log-loss theorem, positive log towers, and UPT bridge |
 | [EXISTENCE_LEAN_HYPOTHESIS_MINIMALITY.md](EXISTENCE_LEAN_HYPOTHESIS_MINIMALITY.md) | Machine-checked weakening of W32D/SDPIGram.lean (13 to 9 essential hypotheses), exact rational minimality witnesses, ChallengeV02 WP0 fidelity matrix, consumer DAG, and Shoal-style release gate. |
 | [EXISTENCE_LEAN_AUDIT_KIT.md](EXISTENCE_LEAN_AUDIT_KIT.md) | Exact rational SDPI/transfer core checks, Lean sorry/axiom audit protocol, WP0 statement-fidelity ledger, consumer DAG, and external Lean replay plan; no new 4D proof. |
+| [EXISTENCE_LEAN_VERIFICATION_SCOUT.md](EXISTENCE_LEAN_VERIFICATION_SCOUT.md) | Opening 39 scout: existence-side Lean inventory, statement-fidelity gaps, Shoal-style verification protocol, top three attacks |
 
 ## See also
 
