@@ -579,6 +579,7 @@ of the Yang-Mills mass gap.
 - **Certified exact-product SDPI Gram optimizer and finite-n thresholds** exact finite-n sharp exact-product optimizer, strict K1**>K1* threshold theorem, and 547-pass certified rational interval brackets; actual Wilson inputs remain OPEN.
 - **C12-F2: Independent reproduction and artifact audit for the SDPI-Gram-Cor.102 chain** Independent pure-stdlib C12 reproduction (71 PASS/0 FAIL) and artifact audit; exact-product thresholds K1**=0.5941737946 (p=1), 2.0834488640 (p=2), certified benchmark varpi=0.0632457; Wilson inputs remain OPEN.
 - **Sharp SDPI Gram closure, exact finite-n optimizer, and certified Cor. 102 bounds** Sharp SDPI Gram closure C_B^*=(1+K0/n)/(1-K1/n)(1+u0K1/(mn)) with exact finite-n optimizer and rational certified Cor.102 bounds (conditional; actual Wilson open).
+- **Exact all-length 2D Z2 gauge-tube theorem for X_avg and BL** Exact all-length 2D Z2 gauge-tube theorem: epsilon_X=m^4/(1+m^4+m^8), ||S||=2Lx m^4/(1+m^4+m^8) for all even Lx>=4; at m=1/2 epsilon_X=16/273 and ||S||=32Lx/273, giving an all-length (BL)-vs-(X_avg) separator (sub-legal 2D tube; 4D SU(2) Wilson remains OPEN).
 
 ## See also
 
