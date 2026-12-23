@@ -40,6 +40,7 @@ the historical working archive and are listed here for provenance only.
 | [COARSE_ACTION_REFEREE.md](COARSE_ACTION_REFEREE.md) | Independent replication of the exact transfer reduction, corrected one-step series through beta^14, two-coupling closure kill, and errata for prior reports. |
 | [SHARP_TORON_THRESHOLD.md](SHARP_TORON_THRESHOLD.md) | Explicit Weyl-even holonomy potentials showing the min-max oscillation threshold is necessary but not sharp, with sharp-threshold bounds at beta_eff = 1. |
 | [KS4D_A4_COMPLETION.md](KS4D_A4_COMPLETION.md) | Completed A=4 1^3 Kogut-Susskind sectors, showed the A=3 flux-order sign flip is a truncation artifact, and added exact twist/trace lemmas and 1x1x3 geometry. |
+| [TORON_TOWER_SCALING.md](TORON_TOWER_SCALING.md) | Full constant-mode Ritz tower to K=210, beta_c(K) scaling, exact anisotropic shape scaling law, and one-loop aspect threshold for the toron obstruction. |
 
 ## Block averaging, operator inequalities, and obstructions
 

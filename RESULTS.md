@@ -77,7 +77,10 @@ See the reports in `research/` for statements, hypotheses, and proofs.
   one-loop value, threshold window, and sector budget. The oscillation window is necessary
   but not sharp: explicit Weyl-even potentials at `beta_eff = 1` require oscillation 33.7
   (optimised 15-mode) and 359.5 (single-harmonic cosine), with a numerical upper bound near
-  21.5 (`SHARP_TORON_THRESHOLD.md`).
+  21.5 (`SHARP_TORON_THRESHOLD.md`). The constant-mode Ritz tower through `K = 210` raises
+  the allowed oscillation at `beta_eff = 1` to `6.51` and lowers `beta_c(K)` to `0.091`; the
+  exact anisotropic scaling law `kappa = 2T/V^{1/3}` shows the one-loop no-go is cubic-shape
+  specific, with aspect threshold `r* = 0.344` (`TORON_TOWER_SCALING.md`).
 - Exact-shooting maps with identical finite jets at the fixed point give opposite tuning
   behavior, so fixed-order Taylor data cannot decide trajectory pinning.
 
@@ -152,6 +155,7 @@ of the Yang-Mills mass gap.
 - **Hidden-holonomy pinning: conditional-independence bound and thresholds** Proved a conditional-independence pinning bound C_A^min <= n'/M for all M, n', J, gave the exact hidden-only n'=2 formula and tower threshold, and mapped path-coupled threshold conditions.
 - **Sharpness and extremal testbeds for the toron oscillation threshold** Built explicit Weyl-even potentials showing that the 9.84-12.09 oscillation window is necessary but not sharp: explicit single-harmonic and optimised 15-mode potentials pass the trace bound only at oscillation 359.5 and 33.71, with a numerical upper bound near 21.5.
 - **KS_4D A=4 completion on 1^3 and reversal of the flux-order truncation signal** Completed the A=4 1^3 Kogut-Susskind truncation across all eight flux sectors, showed the A=3 flux-order sign flip is a truncation artifact, and added exact twist-trace identities and 1x1x3 winding geometry.
+- **Tower, beta, L, and shape scaling of the toron holonomy obstruction** Computed the full physical constant-mode Ritz tower to K=210, raising the allowed oscillation at beta_eff=1 to 6.51 and lowering beta_c(K) to 0.091; derived the exact anisotropic scaling law kappa = 2T/V^{1/3} and a one-loop aspect threshold at r* = 0.344.
 
 ## See also
 
