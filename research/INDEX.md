@@ -655,6 +655,7 @@ the historical working archive and are listed here for provenance only.
 | [GAUGE_COMPRESSION_CONSUMER_BRIDGE.md](GAUGE_COMPRESSION_CONSUMER_BRIDGE.md) | Exact witness-splitting artifact classifier, certified 2D Z2 full-vs-gauge-invariant H2 brackets, and mass-gap and block-averaging route consumer transfer dictionary |
 | [W38_252_GAUGE_COMPRESSION_CONSUMER_BRIDGE.md](W38_252_GAUGE_COMPRESSION_CONSUMER_BRIDGE.md) | Consumer-ready C15 compression theorem/constants, exact 1D/2D/Gaussian certificates, and root-preserving acyclic consumer DAG audit (159 PASS/0 FAIL); actual 4D SU(2) Wilson OPEN |
 | [GAUGE_COMPRESSION_CORE.md](GAUGE_COMPRESSION_CORE.md) | Axiom-clean Lean core + exact Fraction certificates: 1D Z2 4->2 frontiers, 2D/3D Walsh frontiers, 4D beta=0 n'/(n'+2) separation, positive-beta exact single-link bounds, audit/errata |
+| [C15_REPRO_RERUN.md](C15_REPRO_RERUN.md) | F2 reproducibility package, exact 1D theorem, 2D BL/H2 certificates, low-K/3D/toron reruns, C15 audit |
 
 ## Existence, renormalization group, and series
 
