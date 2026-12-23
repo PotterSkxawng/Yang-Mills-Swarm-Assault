@@ -563,6 +563,7 @@ of the Yang-Mills mass gap.
 - **Principal-box tightness red-team: minimal finite-sampling collisions, propagation boundary, floor compatibility, and sector-label assumption breaks** Exact minimal finite-sampling collision pairs (M=1..5), abstract (P)+(B_tun) non-implication and endpoint oscillation counterexamples, principal-floor compatibility density formula, and sector-label assumption-break for non-straight block maps; checks 81 PASS / 0 FAIL; actual 4D SU(2) Wilson (CTL)_s/(P)/(FV-LIM) remain OPEN.
 - **Machine-checked rational core for principal-box CTL/escape/all-L block-spin** Kernel-checked Rat core for C03 all-L block-spin/tightness/escape plus 465-pass certified checks; actual 4D SU(2) principal-box CTL remains OPEN.
 - **Certified 2D SU(2) principal-box benchmark and independent C03 reproducibility audit** Interval-certified 2D SU(2) Wilson principal-box values/thresholds, exact C03 rerun 66/66, all-L block-spin twist-lift checks; actual 4D SU(2) Wilson remains OPEN.
+- **Anisotropic twisted-ratio LP classification and certified 2D SU(2) flux-sector spectra** Complete exact LP classification of all Z2^3 twist subsets for arbitrary anisotropic boxes, S2 mixed-aspect thresholds, sharp rational boundary kernels, blind-sector witnesses, and certified 2D SU(2) lattice area-only spectra across shapes (93 PASS/0 FAIL).
 
 ## See also
 
