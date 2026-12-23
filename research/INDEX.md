@@ -325,6 +325,7 @@ the historical working archive and are listed here for provenance only.
 | [UVWING_TESTBED_CERT.md](UVWING_TESTBED_CERT.md) | E3 exploit-computation: pure-integer certificate that BP(2,1/2) fails in weak-coupling 2D Z2 gauge (L=3), L=8 free-Maxwell Wick-square first-chaos barrier, and exact audits of rStation/W36 thresholds; actual 4D Wilson (GC*)/(CD-poly-W) remains OPEN. |
 | [UVWING_W37_SCOUT.md](UVWING_W37_SCOUT.md) | Opening 35 scout synthesis: W37 barrier map, external applicability, candidate witness scaling, and top three concrete attacks for (GC*)/(CD-poly-W). |
 | [BOREL_T2_AUDIT.md](BOREL_T2_AUDIT.md) | Exact audit of Borel t=2 constants (-5008 vs -13968/pi), constrained spin-sum cancellation and SU(2) Haar erratum, sectorial quantifier repairs, legal-torus a=2 checks |
+| [BOREL_T2_SCOUT.md](BOREL_T2_SCOUT.md) | Opening 36 scout: verified external state, 40/40 exact Borel and constrained-toy checks, corrected constants, top three attacks |
 
 ## Existence, renormalization group, and series
 
