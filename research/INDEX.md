@@ -249,6 +249,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_164_HIGHER_CHAOS_TRUNCATION.md](W37_164_HIGHER_CHAOS_TRUNCATION.md) | Exact rational all-m product-Gaussian chaos theorem and m=5..12 tables, m=5 PSD certificates, massive m=5 replication plus new m=6 row, SU(2) character chaos high-order/Hankel certificates; first-chaos truncation is not an upper bound |
 | [HIGHER_CHAOS_SCOUT.md](HIGHER_CHAOS_SCOUT.md) | Opening-18 scout: exact rational m=5 massive Gaussian intervals, product exact rows, SU(2) character Hankel/moment certificates, first-chaos upper-bound classification |
 | [Sharp_cross_parameter_bound_delta_2_alpha_beta_kappa_and_repaired_4x4_.md](Sharp_cross_parameter_bound_delta_2_alpha_beta_kappa_and_repaired_4x4_.md) | R8 fixed-margin cross/leakage: sharp master bound delta^2<=alpha beta kappa dominating all prior bounds, scalar extremals, 4x4 repair, and quantifier audit |
+| [FIXED_MARGIN_CROSS_DELTA.md](FIXED_MARGIN_CROSS_DELTA.md) | D-exact fibre-excess and cross bounds for delta^2, fixed-margin Gram sandwich, scalar extremal classification, compact repaired 4x4 rational certificate, and fixed-C_A^0 quantifier audit |
 
 ## Existence, renormalization group, and series
 
