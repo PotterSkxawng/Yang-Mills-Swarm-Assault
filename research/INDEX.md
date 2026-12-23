@@ -406,6 +406,7 @@ the historical working archive and are listed here for provenance only.
 | [FIBRE_MARGIN_DBLOCK.md](FIBRE_MARGIN_DBLOCK.md) | Exact lambda_min(D_block) on Gaussian chaos, 2D Z2 and counterexamples; actual Wilson OPEN |
 | [FIBRE_MARGIN_LAMBDA_MIN_D_BLOCK.md](FIBRE_MARGIN_LAMBDA_MIN_D_BLOCK.md) | Referee verdict and exact computations for lambda_min(D_block): product Gaussian =1, Wilson beta=0 gauge-invariant (1+1/n')^2, massive m<=4 and 2D Z2 >=1, Z2 lambda_min(A)->0, vMF/compression and block counterexamples; actual 4D Wilson uniform fibre margin OPEN. |
 | [XAVG_LD_SC.md](XAVG_LD_SC.md) | Refutes long-correlation Gaussian SC divergence (exact limit 22.5487), extends hidden-block saturation to all aspects and d=2, gives weak-seam local Gaussian and sharp product aspect constants |
+| [XAVG_LD_SC_REDTEAM.md](XAVG_LD_SC_REDTEAM.md) | Red-team audit of direct X_avg via (LD)+(SC): exact checks, 4D hidden-island counterexample, aspect constants, and long-correlation erratum. |
 
 ## Existence, renormalization group, and series
 
