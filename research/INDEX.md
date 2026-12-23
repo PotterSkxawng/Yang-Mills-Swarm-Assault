@@ -190,6 +190,7 @@ the historical working archive and are listed here for provenance only.
 | [GAUSSIAN_FIBRE_MARGIN.md](GAUSSIAN_FIBRE_MARGIN.md) | Proved Gaussian D_block lower bound 1/129 uniform in torus, cube and mass; certified alias spectra; fibre-factor bridge and beta-scaling erratum |
 | [W38_SDPI_N2_CLOSURE.md](W38_SDPI_N2_CLOSURE.md) | Exact n^-2 leakage closure, Cor.102 finite products, and refutation of A-seam orthogonality with exact cross-A Gram formula |
 | [X3_SDPI_REDTEAM.md](X3_SDPI_REDTEAM.md) | Exact Theorem-101/Cor.102 ratio, kink optimizer proof, coherence-margin tangency, finite-n optimizer shift and errata/counterexamples |
+| [GAUGE_COMPRESSION_C15.md](GAUGE_COMPRESSION_C15.md) | Exact full-space and gauge-invariant H2 frontiers, twisted-sector table, physicality criterion |
 
 ## Block averaging, operator inequalities, and obstructions
 
