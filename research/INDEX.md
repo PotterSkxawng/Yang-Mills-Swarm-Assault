@@ -524,6 +524,7 @@ the historical working archive and are listed here for provenance only.
 | [NON_KP_PROFILE_CEILING_BRIDGE.md](NON_KP_PROFILE_CEILING_BRIDGE.md) | Exact hybrid-profile ceiling bracket [0.55615,0.557], critical multi-sheet tail-rate brackets at beta_0, unweighted count no-go, and consumer-ready conditional (M°) certificate |
 | [MACHINE_CHECKABLE_CORE_CERTIFICATE.md](MACHINE_CHECKABLE_CORE_CERTIFICATE.md) | Exact finite/rational certificate for the cube graph, Sturm thresholds, link matching, multi-sheet family and profile arithmetic |
 | [NON_KP_REPRO_AND_BOUNDARY_AUDIT.md](NON_KP_REPRO_AND_BOUNDARY_AUDIT.md) | Independent certified rerun: corrected Np=(4,60,80,1092,2728), exact F=12/F=16 cap weights, endpoint margin, and profile ceilings |
+| [NON_KP_MULTISHEET_W38.md](NON_KP_MULTISHEET_W38.md) | Superexponential multi-sheet component family defeats unweighted tails; exact parity-profile ceilings 0.5541 and 0.5568 with feasible certificates |
 
 ## Existence, renormalization group, and series
 
