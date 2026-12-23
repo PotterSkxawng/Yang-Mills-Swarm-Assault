@@ -185,6 +185,7 @@ the historical working archive and are listed here for provenance only.
 | [EXACT_BETA18_BOREL_COST18_AUDIT.md](EXACT_BETA18_BOREL_COST18_AUDIT.md) | Exact cost-18 mixed-sector emptiness, filtered 101,616-area-18 amplitude sum, complete beta^18 and t=2 Borel constants, legal-torus t=2 consumer audit |
 | [W38_PRODUCT_GAUSSIAN_COHERENCE_GRAM.md](W38_PRODUCT_GAUSSIAN_COHERENCE_GRAM.md) | Exact cross-A Gram formula, counterexample to A-seam orthogonality, C* in [1,2], exact finite tables |
 | [W38_PRODUCT_GAUSSIAN_COHERENCE_KERNEL.md](W38_PRODUCT_GAUSSIAN_COHERENCE_KERNEL.md) | Replaces the invalid cross-A orthogonality step by the exact full Gram kernel and monomial Fourier decomposition; proves structure reduction, exact channel formulas, M2 transport, and isolates one parallel-slice lemma. |
+| [COHERENCE_REPRO_MANIFEST.md](COHERENCE_REPRO_MANIFEST.md) | Independent pure-stdlib rerun (65 PASS) plus exact cross-A Gram formula certifying gap in product-Gaussian C=1 proof |
 
 ## Block averaging, operator inequalities, and obstructions
 
