@@ -157,6 +157,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_FLUX_TWIST_ANISOTROPIC_LP.md](W38_FLUX_TWIST_ANISOTROPIC_LP.md) | Complete exact anisotropic twist-subset LP classification (127 subsets, 9 GL(3,2) orbits) with sharp thresholds, plus 55-check independent replication of flux/twist sector theorems. |
 | [FLUX_TWIST_ANISOTROPY_REDTEAM.md](FLUX_TWIST_ANISOTROPY_REDTEAM.md) | Exact anisotropic S2 partial-twist orbit LP, free-rotor twisted-ratio blindness counterexample across FVC shapes, and (P) not implying sector-resolved convergence. |
 | [FLUX_TWIST_SHAPE_CALCULUS.md](FLUX_TWIST_SHAPE_CALCULUS.md) | Exact tetragonal/cubic flux-twist orbit dictionaries, sharp partial-twist LP thresholds by shape, switching obstruction, anisotropic 2+1D Z2 table, and four-torus consumer budgets |
+| [FLUX_TWIST_LEAN_CORE.md](FLUX_TWIST_LEAN_CORE.md) | Kernel-checked Lean 4 formalization of the report cubic LP, splitting and covering-number core (124 new theorems, standard axioms, 58 exact checks). |
 
 ## Block averaging, operator inequalities, and obstructions
 
