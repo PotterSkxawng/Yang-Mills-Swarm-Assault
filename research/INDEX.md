@@ -113,6 +113,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_232_GAUGE_SECTORS.md](W37_232_GAUGE_SECTORS.md) | Exact 1-form charge sector decomposition; holonomy-support vs charge-sector Fourier duality; new 4x4->2x2 Z2 exact-orbit testbed and exterior-loop ranks |
 | [W37_PUBLIC_AUDIT.md](W37_PUBLIC_AUDIT.md) | Static audit of 118 latest candidate packages: public-gate breakdown, sanitizer gaps, metadata checks, and one Markdown math-link trap. |
 | [H2_WITHOUT_UNIFORM_BL_LOWD_SEPARATORS.md](H2_WITHOUT_UNIFORM_BL_LOWD_SEPARATORS.md) | Exact 1D Ising all-L BL divergence, boundary-rank counterexample, all-d product-block X_avg theorem, and exact rational 2D Z2 tube certificates |
+| [H2_WITHOUT_BL_W37_207.md](H2_WITHOUT_BL_W37_207.md) | Exact rational certificates for 1D Ising separators, boundary-rank counterexample, and new closed-form 2D Z2 tube constants |
 
 ## Existence, renormalization group, and series
 
