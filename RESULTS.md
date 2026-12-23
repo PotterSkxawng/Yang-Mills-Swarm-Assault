@@ -434,6 +434,7 @@ of the Yang-Mills mass gap.
 - **Opening 33: unified sigma=max(7-w,7-d) power count, exact coincidence tolerance, weight losses, and Ward/F3 scalar reconstruction** : exact sum gives raw pairing exponent sigma=max(7-w,7-d)=7-min(w,d), sigma<2 iff w>=6 and d>=6; exact d_C<=5 subtraction load-bearing; conditional scalar reconstruction chain re-verified; actual Wilson (I1)/(I2)/E OPEN.
 - **B3 adversarial audit: residual-OPE remainder insufficiency, coincident-extension resonance, and exact subtraction/margin checks** Exact channel power-margin checks plus two adversarial gaps in the conditional residual-OPE route: literal remainder bound r^-11 allows sigma=6 (need strengthened r^-5), and d_C=5 coincident subtraction needs a contact-extension/reference-scale convention; no actual-Wilson input closed.
 - **I1/I2 OPE power margin, mismatch, weight hierarchy, Ward/F3 audit** Verified exact channel-margin and dimension-mismatch bookkeeping, three-regime subtraction-error taxonomy, varpi three-scale weight-loss hierarchy, and sec3-vs-sec8 F3 disambiguation; actual Wilson (I1)/(I2)/E remain open.
+- **Channel-bottleneck law and coincident-subtraction bridge for (I1)/(I2), Ward/F3 and scalar reconstruction** : exact sigma=max(7-w,7-d) and generalized kappa/theta channel-bottleneck theorem; d_C<=5 is unique minimal subtraction cutoff; weight-loss classification and conditional Ward/F3/scalar chain, with all actual-Wilson inputs OPEN.
 
 ## See also
 
