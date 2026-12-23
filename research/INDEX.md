@@ -269,6 +269,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_188_HIGHER_CHAOS_SDPI_BLOCKS.md](W37_188_HIGHER_CHAOS_SDPI_BLOCKS.md) | Exact product-Hermite sector Gram/kappa formulas, sharp chaos-2 product-Gaussian compressed M2 constant K=1/8, non-Gaussian RP leakage obstruction |
 | [HIGHER_CHAOS_SDPI_REDTEAM.md](HIGHER_CHAOS_SDPI_REDTEAM.md) | Independent exact checks of mode-resolved Gram, product-Hermite seam blocks, product-Gaussian chaos, RP Gaussian kappa=675/3619; /090 errata; actual-Wilson SDPI and non-Gaussian RP leakage OPEN. |
 | [HIGHER_CHAOS_SDPI_REFEREE.md](HIGHER_CHAOS_SDPI_REFEREE.md) | Independent replication of product-Gaussian all-chaos SDPI blocks, mode-resolved Gram, RP-Gaussian compressed kappa, and an exact non-Gaussian RP Ising testbed; actual Wilson targets remain OPEN. |
+| [SEAM_BOUNDARY_ASPECT.md](SEAM_BOUNDARY_ASPECT.md) | Independent exact 16-offset seam enumeration (one polynomial erratum), unified Gaussian projection replication, critical s-window limit, and general-noise product-Gaussian boundary-only Theta(n'^4) family at L~n'^{5/4}; Wilson target OPEN. |
 
 ## Existence, renormalization group, and series
 
