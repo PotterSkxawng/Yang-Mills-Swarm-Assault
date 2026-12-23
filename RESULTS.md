@@ -163,6 +163,7 @@ of the Yang-Mills mass gap.
 - **Global external progress survey: Yang-Mills existence and mass gap** Curated global survey of external Yang-Mills progress as of 2026-12-23; no external result closes the 4D mass gap or supplies the open estimates.
 - **Red-team audit of principal-box (CTL)_s: cofinal convergence, sector equivariance, and escape barriers** Audited principal-box (CTL)_s: cofinal block-sequence convergence does not imply full-sequence convergence (explicit positive-transfer counterexamples); sector equivariance holds for all L >= 2; floor/quantifier repairs and exact 2D SU(2) checks given.
 - **Principal-box asymptotic and CTL_s: 2D exact O(N^-4) expansion, dense-time criterion, and cofinal/action-limit corrections** 2D SU(2) Wilson principal-box levels have exact O(N^-4) convergence with coefficient -(8/81)j(j+1)(4j(j+1)-3) after universal O(N^-2) cancellation; dense-time convergence suffices for (CTL)_s; cofinal geometric trace convergence does not imply full (CTL)_s.
+- **Independent flux/twist audit and exact sector benchmarks** Independent B2 audit resolves the 2D SU(2) torus weight conflict in favor of the (a_R/d_R)^{n^2} formula and gives sharp sector-resolved LP and flux-vacuum splitting bounds plus exact 2D and 3+1D Z2 transfer-matrix benchmarks; actual 4D Wilson remains open.
 
 ## See also
 
