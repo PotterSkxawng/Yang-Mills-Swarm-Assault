@@ -387,6 +387,7 @@ the historical working archive and are listed here for provenance only.
 | [L10_EXACT_AUDIT.md](L10_EXACT_AUDIT.md) | Exact interval audit of L10/T1-T5 thresholds and barrier erratum (h_min 417 to 1467); new second-order CFN normal-form invariant I2 and sharp (SI+) defect checks; 117 PASS 0 FAIL. |
 | [L10_REDTEAM.md](L10_REDTEAM.md) | Opening 30 red-team: counterexample to R=0-only SI+ fallback, repaired SI++ hypotheses, nonlinear-F CFN check, Lmin ledger gap, saturated counterexample, exact Fatou checks. |
 | [L10_REFEREE.md](L10_REFEREE.md) | R2 independent replication of Theorem T/(SI+) repair, CFN normal form, minimal local lemma, scale thresholds, errata and external comparator audit (113 checks, 0 fail). |
+| [DILATION_DEFECT_WEIGHTS.md](DILATION_DEFECT_WEIGHTS.md) | Weighted-space inverse T criterion K(w)<infinity, exact domination and p=4 log-loss saturation, canonical constants, and a single-orbit coexistence tower defeating every sub-quartic weight |
 
 ## See also
 

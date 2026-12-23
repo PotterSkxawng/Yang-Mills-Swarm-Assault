@@ -420,6 +420,7 @@ of the Yang-Mills mass gap.
 - **exact audit: L10 threshold certification, barrier-integral erratum, and second-order CFN invariant** : exact-certified T1-T5 thresholds, corrected barrier integral/h_min (1467), new second-order CFN invariant I2=-s-l*psi/(1-lambda), sharp (SI+) defect criterion; 117 checks pass; actual Wilson still OPEN.
 - **Literal L10 red-team: SII step-homogeneity, CFN normal form, and Lmin audit** : unconditional literal L10/E1/L10-NF remains OPEN; Theorem T conditional on repaired SI++ with 43/43 exact checks.
 - **referee verdict: L10 E1 and L10-NF with (SI+) and CFN normal form** Opening 30 referee card: Theorem T requires (SI+) step-homogeneity; CFN, L_min, transient and scale checks replicate 113/113; literal L10, E1 and L10-NF remain OPEN.
+- **Weight-criterion inverse dilation-defect theorem, p=4 endpoint saturation, and coexistence-tower obstruction** Proved an exact weight criterion K(w)<infinity for invertibility of the dilation defect T on weighted dyadic-orbit sup spaces, showed all K(w)<infinity spaces collapse to sub-quartic geometric weights and fail at p=4 for every slowly varying correction, and built a single-orbit coexistence tower violating every p<4 and every K(w)<infinity weighted residual/defect bound.
 
 ## See also
 
