@@ -168,6 +168,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_TUNED_BOX_MULTIPLICITY_CERT.md](W38_TUNED_BOX_MULTIPLICITY_CERT.md) | Exact B-degree/multiplicity-gap factorization, certified truncation sandwich, sharp rank-d obstructions, and interval-certified 2D SU(2) tuned-box ratios; 4D Wilson OPEN |
 | [TUNED_BOX_MULTIPLICITY_GAP_REDTEAM.md](TUNED_BOX_MULTIPLICITY_GAP_REDTEAM.md) | Red-team tuned-box criterion: sharp shorter-time multiplicity certificate, local gauge-invariant Z2 volume counterexample with q=a_*+eps, escaping-spectral-tail counterexample; 2D/free-gas audit. |
 | [TUNED_BOX_MULTIPLICITY_REDTEAM.md](TUNED_BOX_MULTIPLICITY_REDTEAM.md) | Exact B-degree identity g>=a_*+log kappa, certified multiplicity gaps for solvable principal-box testbeds, C06 truncation transport lemma, and red-team replication/errata |
+| [W38_TUNED_BOX_MULTIPLICITY_BRIDGE.md](W38_TUNED_BOX_MULTIPLICITY_BRIDGE.md) | Exact tuned-box identity g>=a_*+log M_eff, sharp sector-resolved convex certificate, trace-norm truncation contract, certified rotor multiplicity/gap table, and explicit Wall-I consumer chain to Smith E |
 
 ## Block averaging, operator inequalities, and obstructions
 
