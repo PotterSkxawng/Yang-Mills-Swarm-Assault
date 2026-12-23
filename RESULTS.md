@@ -496,6 +496,7 @@ of the Yang-Mills mass gap.
 - **W37 Chief Referee A audit: labels, statement fidelity, and cross-opening consistency** W37 standards audit: 360/360 reports, 0 affirmative overclaims, 0 Tier-1/secondary-tier; exact checks 66 PASS/0 FAIL; four standards errata and submission-hygiene findings for integrator.
 - **W37 cross-wave triage and global errata ledger (revised)** No top-tier/secondary-tier result; product-Gaussian coherence constant C=1 proved and C=10/9 and C=2 counterexamples refuted; revised 28-entry errata summary
 - **Statement fidelity: WP0 and consumer statements vs external Yang-Mills formalizations** No external statement is equivalent to the Jaffe-Witten/Clay target; exact mismatch matrix and four public-doc discrepancies recorded.
+- **W37 Cavalry Lean: 93 exact rational certificates (PTE, cubic twist LP, scalar blocks/RP, C_sec)** : 93 Lean 4 core declarations (57 axiom-free decide certificates + 36 universal Rat identities, standard axioms only); 6707/6707 exact stdlib checks; actual 4D Wilson OPEN.
 
 ## See also
 

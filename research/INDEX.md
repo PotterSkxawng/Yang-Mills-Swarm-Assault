@@ -357,6 +357,7 @@ the historical working archive and are listed here for provenance only.
 | [REFEREE_REGION_28_31.md](REFEREE_REGION_28_31.md) | Triage of W37 openings 28-31: all 35 existing reports are empty skeletons and is missing; 48/48 independent checks replicate baseline constants. |
 | [REGION_36_40_REFEREE_VERDICT.md](REGION_36_40_REFEREE_VERDICT.md) | Referee triage of W37 openings 36-40: exact checks, errata, and OPEN region verdict (revised to record verified and W32B one-token fix) |
 | [W37_CROSS_WAVE_TRIAGE_ERRATA.md](W37_CROSS_WAVE_TRIAGE_ERRATA.md) | Cross-wave triage of W37: 0 top-tier/0 secondary-tier; exact adjudication of product-Gaussian coherence constant C=1; 28 errata entries and public-doc flags (revised snapshot 07:30Z) |
+| [LEAN_CERTIFICATES.md](LEAN_CERTIFICATES.md) | Lean 4 core certificates and consumer map for W37 exact rational results (/040/044/045/133/134/147). |
 
 ## Existence, renormalization group, and series
 
