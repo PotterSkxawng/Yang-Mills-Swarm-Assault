@@ -303,6 +303,7 @@ of the Yang-Mills mass gap.
 - **Opening 13 scout: sharp R_coh bound, all-chaos Gaussian Hermite constants, and seam orthogonality** Opening 13 scout: exact all-chaos single-pair product-Gaussian R_coh/n'^3=(1-2^{1-m})/(1-2^{-m}) below 1 with sharp sup 1; Wilson V2 corrected quotient 1/64; seam incidence/RP alone insufficient.
 - **R2 fibre margin alpha_D and lambda_min(D_block): exact Gaussian, 2D Z2, vMF/Wilson checks and block counterexamples** PROVED alpha_D<=C_A^(A); exact Gaussian m=1/product m<=2 margins; exact 2D Z2 compression margins positive; flat-fibre gauge-invariant and abstract block counterexamples; strong-coupling Wilson lower bound 1-alpha_n'; actual weak-coupling Wilson uniform fibre margin OPEN.
 - **R2 fibre margin alpha_D and lambda_min(D_block): exact Gaussian, 2D Z2, Wilson beta=0, and RP counterexample** : product-Gaussian lambda_min(D_block)=1 (all chaos); massive chaos m<=4 alpha_D 0.9402-0.9730; Wilson beta_W=0 bracket [1,1+3/n'+1/n'^2]; RP Gaussian alpha_D->infinity; vMF single-link route loses n'^d; actual 4D Wilson OPEN.
+- **R2 fibre margin alpha_D and lambda_min(D_block): exact checks and counterexamples** Verified fibre-margin bounds in Gaussian and 2D Z2 testbeds and gave an RP counterexample; actual Wilson fibre margin remains open.
 
 ## See also
 

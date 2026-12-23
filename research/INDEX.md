@@ -217,6 +217,7 @@ the historical working archive and are listed here for provenance only.
 | [OPENING13_COHERENCE_SCOUT.md](OPENING13_COHERENCE_SCOUT.md) | Scout map for Opening 13: raw n'^2 dead, sharp n'^3 target; exact all-m single-pair product-Gaussian R_coh; corrected Wilson V2 constants; seam orthogonality and counterexamples; top three attacks. |
 | [FIBRE_MARGIN.md](FIBRE_MARGIN.md) | Exact compression fibre margin lambda_min(D_block) and Schur constant C_A^(A) on Gaussian chaos m<=4, exact 2D Z2 tori and Wilson strong-coupling/vMF tests; counterexample catalogue; weak-coupling Wilson uniform bound open. |
 | [R2_FIBRE_MARGIN_ALPHA_D.md](R2_FIBRE_MARGIN_ALPHA_D.md) | Exact lambda_min(D_block) spectra in Gaussian/Z2/Ising/Wilson beta=0 testbeds; product Gaussian =1 theorem; RP Gaussian alpha_D divergence; vMF n'^d loss; actual Wilson OPEN. |
+| [FIBRE_MARGIN_R2.md](FIBRE_MARGIN_R2.md) | Exact Gaussian, 2D Z2, Wilson beta=0, and reflection-positive counterexample checks for the fibre margin. |
 
 ## Existence, renormalization group, and series
 
