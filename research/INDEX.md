@@ -566,6 +566,7 @@ the historical working archive and are listed here for provenance only.
 | [COHERENCE_MULTIEDGE_AUDIT.md](COHERENCE_MULTIEDGE_AUDIT.md) | Cross-A Gram refutes the C=1 sign-Gram proof; exact multi-edge R_coh tables and weighted transport constant 1/4 |
 | [PRODUCT_GAUSSIAN_COHERENCE_PROOF_GAP_AUDIT.md](PRODUCT_GAUSSIAN_COHERENCE_PROOF_GAP_AUDIT.md) | Exact cross-A Gram formula refutes A-seam orthogonality; corrected pair values; C*=1 proof gap |
 | [W38_COHERENCE_GRAM_REDTEAM.md](W38_COHERENCE_GRAM_REDTEAM.md) | Cross-A Gram counterexample; exact aligned/collinear coherence; C=2 refuted; weighted/seam constants |
+| [W38_PRODUCT_GAUSSIAN_COHERENCE_REDTEAM.md](W38_PRODUCT_GAUSSIAN_COHERENCE_REDTEAM.md) | Cross-A Gram erratum, corrected transverse-pair table, exact pair/star theorems, and weighted/M2 transport red-team |
 
 ## Existence, renormalization group, and series
 
