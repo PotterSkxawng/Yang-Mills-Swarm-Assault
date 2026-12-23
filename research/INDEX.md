@@ -134,6 +134,7 @@ the historical working archive and are listed here for provenance only.
 | [FLUX_TWIST_SCOUT_W37_048.md](FLUX_TWIST_SCOUT_W37_048.md) | Opening 5 scout: exact finite-N cubic flux/twist dictionary, new Z_q 2D principal-box benchmarks, and flux/twist convention audit vs Misumi and rStation |
 | [ZERO_FREE_B_DEGREE_W37_052.md](ZERO_FREE_B_DEGREE_W37_052.md) | Exact two/multi-state PF classification for -N log(lambda1/lambda0) >= a_* vs B-degree, Herglotz strip bound, rank-d and complex-zero toys; actual Wilson evaluation OPEN |
 | [OPENING12_RG_CLOSURE_SCOUT.md](OPENING12_RG_CLOSURE_SCOUT.md) | Opening 12 scout: common (UCA*)/(CF)_SN specification, recoupling positivity ledger, (CB0)/(CB1) and exact X/psi threshold correction, O4 existence chain map and consumer constants; all actual-Wilson targets OPEN. |
+| [WEIGHTED_COHERENCE_FIBRE_FACTORS.md](WEIGHTED_COHERENCE_FIBRE_FACTORS.md) | Exact sharp weighted-coherence/M2 equivalence with fibre factors (m,M,c0,alpha_D,tau), harmonic compressed-operator criterion and coarse-only obstruction, exact one-parameter RP Gaussian persistent leakage family. |
 
 ## Existence, renormalization group, and series
 
