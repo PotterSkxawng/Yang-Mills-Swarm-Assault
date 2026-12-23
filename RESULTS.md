@@ -165,6 +165,7 @@ of the Yang-Mills mass gap.
 - **Principal-box asymptotic and CTL_s: 2D exact O(N^-4) expansion, dense-time criterion, and cofinal/action-limit corrections** 2D SU(2) Wilson principal-box levels have exact O(N^-4) convergence with coefficient -(8/81)j(j+1)(4j(j+1)-3) after universal O(N^-2) cancellation; dense-time convergence suffices for (CTL)_s; cofinal geometric trace convergence does not imply full (CTL)_s.
 - **Independent flux/twist audit and exact sector benchmarks** Independent B2 audit resolves the 2D SU(2) torus weight conflict in favor of the (a_R/d_R)^{n^2} formula and gives sharp sector-resolved LP and flux-vacuum splitting bounds plus exact 2D and 3+1D Z2 transfer-matrix benchmarks; actual 4D Wilson remains open.
 - **Exact beta^16 coarse activity, area-16 amplitudes and spin-network reduction audit** E_c1(beta^16)=-3427667/11415217766400 PROVED; all 433 orbit reps and 20413 supports audited; cumulative Borel t=2 leading-log -8372560/pi.
+- **All-N exponential closure impossibility, exact m4/t^16, beta^10 bent-pair term, and all-b block-factor trade-off** PROVED formal germ: all-N single-plaquette exponential closure impossible via A_n=[z^n]log C(z) (order 1/4 => infinitely many nonzero); exact m4/t^16=1/41472000 (conditional on standard n=4 flat recoupling 1/125); 3-coupling kill ratio 43375/36; bent-pair 6r1^10=3beta^10/524288; b=2 optimal; beta^16 reconciled.
 
 ## See also
 
