@@ -645,6 +645,7 @@ the historical working archive and are listed here for provenance only.
 | [GAUGE_COMPRESSION_COUNTEREXAMPLE.md](GAUGE_COMPRESSION_COUNTEREXAMPLE.md) | Exact four-space compression criterion and a full-support rational counterexample in a 2D Z2 gauge testbed |
 | [THREE_SECTOR_COMPRESSION.md](THREE_SECTOR_COMPRESSION.md) | Exact four-sector gauge compression theorem, counterexample to zero-block assertion, exact 1D/2D rational certificates, and artifact-vs-obstruction criterion |
 | [GAUGE_COMPRESSION_FLUX.md](GAUGE_COMPRESSION_FLUX.md) | Synthesis theorem separating pure-gauge artifacts from physical H2 obstructions plus exact rational full-space/twisted-sector frontiers on 2D Z2 |
+| [GAUGE_COMPRESSION_EXACT_TESTBEDS.md](GAUGE_COMPRESSION_EXACT_TESTBEDS.md) | Exact rational 1D finite-beta compression theorem, 2D/3D Z2 flux-sector H2 tables, covariance kernels, and inherited-constant audit |
 
 ## Existence, renormalization group, and series
 
