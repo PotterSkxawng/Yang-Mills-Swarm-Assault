@@ -298,6 +298,7 @@ of the Yang-Mills mass gap.
 - **Opening 12 R2 referee verdict: spin-network CF_SN, UCA*, terminal landing and O4** Referee verdict: 2D formula withdrawn; exact spin-network/recoupling and threshold-separation checks replicate; CF_SN/UCA*/CB0/CB1/O4c remain OPEN.
 - **Sharp full-space product-Gaussian coherence R_coh <= (10/9) n'^3 and common-mode obstruction** Sharp full-space product-Gaussian R_coh <= (10/9) n'^3 proved for all g and chaos (constant 10/9 sharp, exceeds 1 for n'>=214); common-mode shared coarse-fibre mode gives Theta(n'^4) blow-up; Wilson V2 single-plaquette < n'^3; Wilson all-g OPEN.
 - **Sharp weighted coherence R_coh <= C n'^3: full-space product-Gaussian theorem, common-mode counterexample, and Wilson V2 test** Full-space product-Gaussian R_coh<=n'^3 sharp C=1; RP all-to-all common-mode exact R_coh=M*3(N-V)/(3N-V)=Theta(n'^4); Wilson V2 ratio 1-(n'-1)/(n'(2n'-1))->1; actual Wilson OPEN.
+- **Sharp coherence R_coh <= C n'^3: all-chaos product Gaussian (C*=1), common-mode counterexample, Wilson V2 audit** Product-Gaussian all-chaos R_coh<=n'^3 with sharp C=1; R_coh~n'^4 in a nonlocal reflection-positive Gaussian with a common mode; Wilson V2 verified <n'^3 tending to n'^3 with weighted quotient 1/64; corrected C=2 pair claim.
 
 ## See also
 
