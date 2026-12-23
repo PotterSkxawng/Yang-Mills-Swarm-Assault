@@ -638,6 +638,7 @@ the historical working archive and are listed here for provenance only.
 | [FIBER_IDENTITY.md](FIBER_IDENTITY.md) | All-chaos product-Gaussian identity kappa=1-1/(beta_sdpi(1-eps_D)), exact adjacent-pair family, cancellation counterexample, and block-averaging route consumer consequences |
 | [W38_C14_BRIDGE_CONSUMER.md](W38_C14_BRIDGE_CONSUMER.md) | Refutes the earlier flat-circle density realization; certifies density rigidity, 4D blocked W1=19/884736 beta^8, exact product-Gaussian chaos blocks; consumer rules, constants, acyclic DAG. |
 | [LEAN_CORE_C14.md](LEAN_CORE_C14.md) | Kernel-checked rational core (46 Lean theorems, standard axioms only) plus 322 exact checks for C14: W_n rigidity/defect corner/finite truncation, SU(2) fusion/moment excess and positivity-failure certificates, Bessel rational bounds, and exact product-Gaussian chaos fiber certificate. |
+| [W38_C14_HIGHER_CHAOS_REPRO_PACKAGE.md](W38_C14_HIGHER_CHAOS_REPRO_PACKAGE.md) | Independent pure-stdlib exact rerun (135/135 checks) of C14 product-Gaussian higher-chaos SDPI blocks, SU(2) character certificates, Wilson rigidity/finite-truncation counterexamples, and non-Gaussian RP scale-mixture persistence; includes runnable manifest and flags a stale earlier claim and an earlier kappa typo. |
 
 ## Existence, renormalization group, and series
 
