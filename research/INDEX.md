@@ -124,6 +124,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_RITZ_CORE.md](TORON_RITZ_CORE.md) | Exact rational K=4 Ritz inertia/Taylor certificate: reduced constant-mode (B^circ) fails for all beta>=0.21; reproducibility package and audit |
 | [TORON_K84_RERUN.md](TORON_K84_RERUN.md) | Exact rational Sylvester-inertia K=84 certificate (B84>=574.88 delta, Omega>=6.354167, all-beta>=0.095 local-chart failure), independent rerun of report checks (122 PASS total), V_nz no-lift margin >19.6, and artifact manifest. |
 | [W38_C01_TORON_STATE_MAP.md](W38_C01_TORON_STATE_MAP.md) | State map, factor-2 V_nz extension correction, low-beta allowance gap, and top attacks |
+| [Sharp_Wilson_Truncation_Ceiling.md](Sharp_Wilson_Truncation_Ceiling.md) | Sharp truncation-norm theorem, certified 4D/3D cutoff table, and 2+1D SU(2) 1x1 N=1 certified testbed |
 
 ## Block averaging, operator inequalities, and obstructions
 
