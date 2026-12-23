@@ -215,6 +215,7 @@ of the Yang-Mills mass gap.
 - **Weighted coherence vs M2: exact fibre factors, harmonic criterion, RP leakage family** Weighted coherence vs direct M2: exact sharp two-sided fibre-factor equivalence using m=lambda_min(D), M=lambda_max(D), c0=(L/n)^4, alpha_D=1/m and tau<=c0; exact harmonic compression criterion; coarse-only computable obstruction; general RP Gaussian family kappa_lambda(rho)->lambda^2/(2lambda^2+2lambda+1) as rho->0.
 - **Hidden-holonomy pinning red-team: two-wall sector errata, rate repair, and Dobrushin audit** Red-team audit: corrected two-wall sector partition sum (factor 2^{m-4}), showed M^2 e^{-4Jh}->0 is insufficient for the Fourier embedding (repair e^{-4Jh}M^5->0), verified conditional-independence bound, sector Fourier lower bound, and small-beta Dobrushin scope; actual 4D Wilson pinning remains OPEN.
 - **Opening 21: higher-chaos SDPI exact blocks, compressed Hermite leakage and non-Gaussian RP counterexample** Exact rational product-Hermite compressed leakage kappa at chaos 2 and exact non-Gaussian RP lower bounds.
+- **Higher-chaos SDPI exact blocks** Exact product-Gaussian mode-resolved SDPI blocks give sharp chaos-2 compressed leakage kappa=1/[8(n+1)^2-1] (m=2 PROVED; all-m CONJECTURE) and a counterexample to delta^2<=alpha*beta*kappa; nonzero RP Ising leakage has an exact rational witness.
 
 ## See also
 
