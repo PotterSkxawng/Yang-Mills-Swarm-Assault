@@ -226,6 +226,7 @@ the historical working archive and are listed here for provenance only.
 | [Weighted_coherence_vs_M2_exact_fibre_factors_compressed_Schur_criteria.md](Weighted_coherence_vs_M2_exact_fibre_factors_compressed_Schur_criteria.md) | Exact sharp (W)<->M2 fibre-factor equivalence, compressed-operator criterion refutations, and non-Wilson RP/Gaussian leakage testbeds; actual 4D Wilson remains OPEN. |
 | [WEIGHTED_COHERENCE_FIBRE.md](WEIGHTED_COHERENCE_FIBRE.md) | Exact two-sided sandwich (1/lambda_max(D))L_* <= kappa <= alpha_D L_* for weighted coherence vs Schur/M2; direct compressed criterion Q T^2 Q - A^2 <= (K/n'^2)A exact; sharp rational fibre counterexamples; RP Gaussian persistent leakage tested; actual Wilson OPEN. |
 | [WEIGHTED_COHERENCE_SCHUR.md](WEIGHTED_COHERENCE_SCHUR.md) | Exact sharp sandwich Lambda/d_max <= kappa <= alpha_D Lambda, direct Schur criterion, exact product-Gaussian block, RP persistent leakage, and single-plaquette geometry adjudication; actual Wilson OPEN. |
+| [R1_Red_Team_weighted_coherence_vs_M2_sharp_compressed_Schur_bounds_and.md](R1_Red_Team_weighted_coherence_vs_M2_sharp_compressed_Schur_bounds_and.md) | Opening 15 red-team: exact two-sided Schur/fibre bounds for (W) vs M2, sharpened kappa<=alpha L/(1+alpha L), S1/S2 counterexamples, generalized RP Gaussian audit, local Gaussian and errata corrections; actual Wilson OPEN. |
 
 ## Existence, renormalization group, and series
 
