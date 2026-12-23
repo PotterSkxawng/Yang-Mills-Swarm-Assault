@@ -379,6 +379,7 @@ the historical working archive and are listed here for provenance only.
 | [C2_CASCADE_TAIL.md](C2_CASCADE_TAIL.md) | Opening 29 E3 exact/certified checks: determinant cascade, positive-theta finite-jet obstruction M=0..12, neutral-forcing (log N)^2 identity, log/power frontiers, interval shooting; actual 4D Wilson OPEN |
 | [OPENING29_REDTEAM.md](OPENING29_REDTEAM.md) | R1 red-team: exact determinant-cascade, neutral-mode/quadratic history counterexamples, positive finite-jet obstruction, tuning sign, peer fail diagnosis; actual 4D c2^inf=B_L remains OPEN |
 | [R2_C2_REFEREE_REPLICATION.md](R2_C2_REFEREE_REPLICATION.md) | Independent R2 replication and verdict card for Opening 29: exact SU(2) plaquette tail replica, scheme/finite-jet/transient errata, peer audit, OPEN actual-Wilson items |
+| [L10_Theorem_T_SI_CFN_constants_minimal_lemma.md](L10_Theorem_T_SI_CFN_constants_minimal_lemma.md) | Opening 30 B1: repaired conditional Theorem T core with explicit CFN constants, critical p=1 generation threshold, clause-minimal L_min, saturated B_eff=B_L counterexample, and volume/L uniformity bounds; actual 4D Wilson remains OPEN. |
 
 ## See also
 
