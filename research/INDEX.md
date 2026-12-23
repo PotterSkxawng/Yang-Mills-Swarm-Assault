@@ -507,6 +507,7 @@ the historical working archive and are listed here for provenance only.
 | [VOLUME_TRUNCATION_REDTEAM.md](VOLUME_TRUNCATION_REDTEAM.md) | Fixed-N product truncation fails volume-uniformly (Hellinger TV to 1); exact eta_N schedules, certified non-monotone positivity and polynomial-exactness counterexamples. |
 | [CERTIFIED_TRUNCATION_ENGINE.md](CERTIFIED_TRUNCATION_ENGINE.md) | Dyadic interval engine, 14 exact rational strict N_pos certificates, certified additive schedules, product-law volume theorem, and Lean Cauchy-Schwarz/geometric core |
 | [W38_101_CERTIFIED_TRUNCATION_ENGINE.md](W38_101_CERTIFIED_TRUNCATION_ENGINE.md) | Pure-stdlib 640-bit interval engine; 63/63 report certificates independently pass; fresh thresholds/tail/tuning certs; non-Wilson mixture counterexample 22<Npos<=44; product volume-uniform additive theorem. |
+| [C06_CERTIFIED_ADAPTIVE_TRUNCATION.md](C06_CERTIFIED_ADAPTIVE_TRUNCATION.md) | Exact additive operator norms, CF tail majorants, certified N_pos and product-law volume obstruction |
 
 ## Existence, renormalization group, and series
 
