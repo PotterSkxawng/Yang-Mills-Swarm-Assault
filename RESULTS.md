@@ -442,6 +442,7 @@ of the Yang-Mills mass gap.
 - **B3 breach audit: Balaban print locks, beta_B, Remark 4.7 and E1/E4** B3 audit reproduces all Balaban OCR locators (174 PASS/0 FAIL), drafts exact TeX/Lean lock patches, and proves the Lean 0<=beta_B existential does not imply a positive witness; E1/E4 remain conditional/open.
 - **UV-OS transfer and Balaban print locks: OCR primary-text locators, beta_B>0 and B4 statement locks** Balaban p.246/255-256/262-263 and CMP 122 II p.355-356/389 locators re-verified at OCR level; exact beta_B/gamma algebra, Lean existential beta_B locks registered; E,(I1),(I2),E1/E4/Wightman remain OPEN.
 - **Balaban print-lock ledger, B4+ interface and UV-OS consumer budget** Balaban print locks resolved at OCR level (CRE p.246/255/262/263, LF2 p.355/356/389, RG1 p.259); B4+ interface and E_pm constant budget show no mass-gap step closed.
+- **UV-OS transfer and Balaban print locks: locator audit, exact Remark 4.7 certificates, and E_+/- scope** Balaban (0.33)/Remark 4.7 locators verified (p.246 and p.262; T1(1/7)=15/49, T2(1/7)=15/64 exact); E_+/- scope reconciled (CRE p.264 vs LF2 p.355-356); Lemma A corrected to B4^sp; no external artifact supplies Balaban B4.
 
 ## See also
 
