@@ -566,6 +566,7 @@ of the Yang-Mills mass gap.
 - **Anisotropic twisted-ratio LP classification and certified 2D SU(2) flux-sector spectra** Complete exact LP classification of all Z2^3 twist subsets for arbitrary anisotropic boxes, S2 mixed-aspect thresholds, sharp rational boundary kernels, blind-sector witnesses, and certified 2D SU(2) lattice area-only spectra across shapes (93 PASS/0 FAIL).
 - **Shape-resolved flux/twist sector calculus and sharp covering thresholds** C04 B1: shape-resolved cubic/tetragonal flux-twist dictionaries, exact partial-twist covering table by symmetry stratum, flux-vacuum switching obstruction, anisotropic 2+1D Z2 transfer table, and certified four-torus sector budgets; actual Wilson remains OPEN.
 - **Independent reproducibility certificate for the flux/twist core, kernel extremals, 2D torus formula, and strong-coupling twisted series** Independent flux/twist reproducibility certificate (115 PASS); corrects TWIST_SERIES p1 row and restores missing report cluster artifacts.
+- **Sharp zero-free strip threshold for B-degree and certified 2D SU(2) tuned-box constants** Strip Harnack gives sharp zero-free width delta*=11/(6pi) for B-degree along Wilson tuning; certified 2D SU(2) threshold x_B=9.010852611921107... and log M_eff=3.0041895e-7; actual 4D Wilson OPEN.
 
 ## See also
 
