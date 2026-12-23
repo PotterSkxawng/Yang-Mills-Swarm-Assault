@@ -553,6 +553,7 @@ the historical working archive and are listed here for provenance only.
 | [BOREL_REDTEAM_FLUX_T2.md](BOREL_REDTEAM_FLUX_T2.md) | All-flux algebraic-integer obstruction at A=2, legal anisotropic flux counterexample A=1.99889<2, lateral-exponent erratum, and area-18 code audit |
 | [C09_REDTEAM_BETA18_LEGAL_TORUS_AUDIT.md](C09_REDTEAM_BETA18_LEGAL_TORUS_AUDIT.md) | Independent exact certification of full beta^18, area-18 amplitudes, Borel t=2 cost<=18, legal-torus audit |
 | [BOREL_CLOSURE_LEGAL_TORUS_AUDIT.md](BOREL_CLOSURE_LEGAL_TORUS_AUDIT.md) | Exact beta16/Borel recomputation, counterexample to zero-free denominator rationale plus proved convolution closure, and legal-torus U(1) t=2 audits |
+| [W38_C09_F2_RERUN_SERIES_BOREL.md](W38_C09_F2_RERUN_SERIES_BOREL.md) | Pure-stdlib rerun package: 50/0 driver plus 7 prior-slot reruns; exact beta16, partial beta18, 20,413-support/amplitude audit, Borel cumulative -8372560/pi, action-2 lifts; dependency and missing-artifact flags. |
 
 ## Existence, renormalization group, and series
 
