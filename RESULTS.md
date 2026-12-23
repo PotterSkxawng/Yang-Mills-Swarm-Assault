@@ -526,6 +526,7 @@ of the Yang-Mills mass gap.
 - **W37 Final Dossier: inventory, verdicts, constants, obstructions, errata, next-wave openings** 0 top-tier / 0 secondary-tier actual-Wilson closures; exact algebra/model-class theorems, errata ledger and W38 openings; checks.py 55 PASS/0 FAIL.
 - **W37 final synthesis and W38 opening ledger (revised)** W37 exact model-class synthesis, errata adjudications, external watch, and W38 opening ledger; no actual-Wilson closure.
 - **R7 toron addendum: holonomy-chart erratum, higher Ritz, certified constant-mode threshold beta>=0.171** Constant-mode toron model: exact rational certificate extends certified failure to beta>=0.171; holonomy-chart extension formula corrected; actual 4D Wilson remains OPEN.
+- **Zero-free to B-degree: sharp strip Herglotz constant and trace-class counterexample** PROVED sharp strip Herglotz constant pi/(2 eta) with exponential extremal; PROVED single fixed trace-class counterexample to edge-exponent B-degree criteria; 104/104 stdlib checks pass; actual 4D Wilson OPEN.
 
 ## See also
 

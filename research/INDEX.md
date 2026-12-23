@@ -99,6 +99,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_FINAL_DOSSIER.md](W37_FINAL_DOSSIER.md) | Cross-wave W37 final dossier: all actual 4D SU(2) Wilson targets remain OPEN; exact model-class results, key constants, errata and W38 openings. |
 | [FINAL_SYNTHESIS_AND_W38_LEDGER.md](FINAL_SYNTHESIS_AND_W38_LEDGER.md) | Cross-wave W37 synthesis: actual 4D SU(2) Wilson targets remain OPEN; exact model-class results, errata (C=2/10/9 refuted, C=1 restored), external survey/watch, and 27 W38 openings. |
 | [TORON_ERRATUM_RITZ.md](TORON_ERRATUM_RITZ.md) | R7 toron addendum: corrected holonomy-chart extension, K=47/64 Ritz, exact rational certificate giving local-chart constant-mode failure for beta>=0.171 |
+| [ZERO_FREE_BDEGREE_EXPLOIT.md](ZERO_FREE_BDEGREE_EXPLOIT.md) | Sharp full-strip Herglotz constant pi/2 (resolves OPEN), a single trace-class RP/PF family with maximal zero-free strip and arbitrary edge exponent yet B-degree failure, and Opening-6 audit. |
 
 ## Block averaging, operator inequalities, and obstructions
 
