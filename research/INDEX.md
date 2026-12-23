@@ -96,6 +96,7 @@ the historical working archive and are listed here for provenance only.
 | [CONSUMER_IMPLICATION_GRAPH.md](CONSUMER_IMPLICATION_GRAPH.md) | Cross-opening implication/consumer DAG, status labels, open-leaf frontier, and correction ledger for the Yang-Mills mass-gap programme. |
 | [ROUTE_MAP_OPENINGS_1_13.md](ROUTE_MAP_OPENINGS_1_13.md) | Delta ledger, adjudications, dead-route retirements and next-wave openings for W37 openings 1-13 |
 | [PURITY_BOOTSTRAP_VERIFICATION.md](PURITY_BOOTSTRAP_VERIFICATION.md) | Exact verification of total-purity recursion thresholds and 4D SU(2) Wilson crossover seed status |
+| [W37_FINAL_DOSSIER.md](W37_FINAL_DOSSIER.md) | Cross-wave W37 final dossier: all actual 4D SU(2) Wilson targets remain OPEN; exact model-class results, key constants, errata and W38 openings. |
 
 ## Block averaging, operator inequalities, and obstructions
 
