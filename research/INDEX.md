@@ -166,6 +166,7 @@ the historical working archive and are listed here for provenance only.
 | [CERTIFIED_TUNED_BOX.md](CERTIFIED_TUNED_BOX.md) | Exact dyadic interval certificates (P=320): sharp d-state/geometric/tensor multiplicity gaps, 15/15 corruption rejection, and a 2e-45 certified 2D SU(2) Wilson B-degree threshold x_B with certified positive bare-criterion failure margin; actual 4D Wilson remains OPEN. |
 | [TUNED_BOX_EFFECTIVE_MULTIPLICITY_CERTIFIED_TRUNCATION.md](TUNED_BOX_EFFECTIVE_MULTIPLICITY_CERTIFIED_TRUNCATION.md) | Effective-multiplicity edge law with sharp Renyi-2 bracket, Bessel trace-tail certificates, and exact 0+1D/2D Wilson tuned-box evaluations |
 | [W38_TUNED_BOX_MULTIPLICITY_CERT.md](W38_TUNED_BOX_MULTIPLICITY_CERT.md) | Exact B-degree/multiplicity-gap factorization, certified truncation sandwich, sharp rank-d obstructions, and interval-certified 2D SU(2) tuned-box ratios; 4D Wilson OPEN |
+| [TUNED_BOX_MULTIPLICITY_GAP_REDTEAM.md](TUNED_BOX_MULTIPLICITY_GAP_REDTEAM.md) | Red-team tuned-box criterion: sharp shorter-time multiplicity certificate, local gauge-invariant Z2 volume counterexample with q=a_*+eps, escaping-spectral-tail counterexample; 2D/free-gas audit. |
 
 ## Block averaging, operator inequalities, and obstructions
 
