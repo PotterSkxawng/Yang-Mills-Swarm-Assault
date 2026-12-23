@@ -401,6 +401,7 @@ the historical working archive and are listed here for provenance only.
 | [I1I2_REDTEAM.md](I1I2_REDTEAM.md) | R1 audit: repaired Q ranges, d_C=0 channel, total-mass budget and eta window; exact 4145-check log. |
 | [WEIGHTED_I1_REFEREE.md](WEIGHTED_I1_REFEREE.md) | R2 replication and source audit of Opening 32: bounded atom-mass admissibility, density-floor equivalence, sequential supermartingale vs martingale, exact channel sigma=7-min(dC,w), minimal dC<=5 subtraction, eta window, errata. |
 | [OPE_WARD_RECONSTRUCTION_AUDIT.md](OPE_WARD_RECONSTRUCTION_AUDIT.md) | Sharp channel-dimension table {0,4,5}, exact sigma=max(7-w,7-d_C+kappa) margin, weight-loss classification, and Ward/F3/scalar reconstruction dependency audit (conditional; actual Wilson inputs open). |
+| [I1_I2_SIGMA_WARD_RECONSTRUCTION.md](I1_I2_SIGMA_WARD_RECONSTRUCTION.md) | Independent B2 check of Opening 33: exact channel power margin sigma=max(7-w,7-d), d_C<=5 coincident subtraction threshold, exponential vs polynomial weight losses, and conditional Ward/F3 scalar reconstruction chain. |
 
 ## See also
 
