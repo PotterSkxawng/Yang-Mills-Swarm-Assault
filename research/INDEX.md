@@ -579,6 +579,7 @@ the historical working archive and are listed here for provenance only.
 | [FIBRE_MARGIN_CHAOS.md](FIBRE_MARGIN_CHAOS.md) | Chaos theorem, exact fibre minima, local Gibbs obstruction, consumer constants |
 | [FIBRE_MARGIN_D_BLOCK_CERT.md](FIBRE_MARGIN_D_BLOCK_CERT.md) | Exact fibre-factor/SDPI chain plus exact 1D Ising pair-product counterexample to uniform lambda_min(D_block), with rational certificates and erratum audit |
 | [FIBRE_MARGIN_GAUSSIAN_COLLAPSE.md](FIBRE_MARGIN_GAUSSIAN_COLLAPSE.md) | Exact rational certificates: product Gaussian lambda_min=1; N=6 exponential covariance gives lambda_min<=(1-rho)(1+rho)^2 -> 0 so alpha_D->infinity; hidden-mode anchor; consumer bridge to weighted (W)/M2. |
+| [FIBRE_MARGIN_CERTIFIED.md](FIBRE_MARGIN_CERTIFIED.md) | Exact fibre-factor theorem and consumer constants, Gaussian/Z2 spectra, erratum audit, and a local finite-range staggered-Gaussian counterexample to uniform fibre margin |
 
 ## Existence, renormalization group, and series
 

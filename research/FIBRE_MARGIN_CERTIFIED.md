@@ -1,0 +1,74 @@
+# report (Campaign C11 / E3) - Certified fibre margin: exact (W)↔M2 theorem, Gaussian/Z2 spectra, local-staggered counterexample, and consumer constants
+
+**Role:** report, Computation/Certification 3 (E3), Campaign C11 (fibre margin `alpha_D`, `D_block` spectrum, weighted M2).
+**Labels (once, strict):** `PROVED` = finite-dimensional Hilbert-space algebra or exact rational/integer certificate; `NUMERICAL` = double-precision finite computation; `COUNTEREXAMPLE` = explicit model/family in the stated class; `OPEN` = actual 4D SU(2) Wilson uniform margin. No toy/model-class result is an actual 4D SU(2) Wilson theorem.
+
+## 0. Verdict at a glance
+
+1. **Exact fibre-factor theorem (`PROVED`).** With `T = n'^{-4} sum_x (I-P'_x) = [[A,C],[C*,D]]` on `H_c ⊕ H_v`, `Q=E[·|c]`, `P=I-Q`, `D_block=P T P|_{H_v}`, and
+   `Lambda := ||C* A^{-1/2}||^2 = ||A^{-1/2} C C* A^{-1/2}||`, `W := n'^2 Lambda` (so `(W)_K` is `W <= K` i.e. `||sum_x w_x(g)||^2 <= K n'^6 A(g)` in `d=4`), the sharp sandwich is
+   \[
+   \frac{W}{\tau}\ \le\ n'^2\kappa\ \le\ \alpha_D W\ \le\ \alpha W,\qquad
+   \tau=\|D\|,\quad \alpha_D=\|D^{-1}\|=\lambda_{\min}(D)^{-1},\quad \alpha=\|T^{-1/2}PT^{-1/2}\|\ge\alpha_D,\quad \tau\le c_0=(L/n)^4.
+   \]
+   Hence `(W)_K + alpha_D<=alpha_0 => M2` with constant `alpha_0 K`; `M2` implies `(W)` with constant `tau K<=c_0 K` on a fixed-aspect tower. Sharp S1/S2 blocks witness that neither fibre factor can be dropped. All identities verified by 207 exact `Fraction` assertions (`src/algebra_checks.py`, 0 FAIL).
+2. **Consumer constants (`PROVED-CONDITIONAL` on uniform fibre margin).** If `lambda_min(D_block) >= lambda_0 > 0` uniformly along a dyadic tower (`n'_j=2n_{j-1}`) and `(W)<=K_W` holds, then
+   \[
+   \kappa_j \le \frac{K_W}{\lambda_0 n_j'^2}=\frac{K_W}{4\lambda_0 n_{j-1}^2}\le \frac{K_1}{n_{j-1}},\qquad K_1:=\frac{K_W}{4\lambda_0}.
+   \]
+   Benchmarks: product Gaussian `K_W=1/4, lambda_0=1` gives `K_1=1/16`; Wilson `beta=0` flat-face channel `K_W<=1/64` and product baseline `lambda_0<=1` gives `K_1<=1/256`. This feeds R9/fixed-margin Gram closure with `K_1`.
+3. **Product-measure exact baseline (`PROVED`).** For any product Gaussian or product Haar measure, any `d`, any legal torus and cube `n'`: `T>=I` on constants-perp and `lambda_min(D_block)=1`, `alpha_D=1` (all chaos for Gaussian; full `L^2` for Haar; eigenfunctions `He_m(phi_0)-He_m(phi_1)` / twin single-site/single-link differences). On the gauge-invariant `beta_W=0` Wilson subspace, `1<=lambda_min^{gi}(D_block)<=1+2/n'`; the unit-plaquette trial eigenvalue `1+2/n'` (3 distinct base sites) is the sharper upper bound, while the flat-face 6-link channel has `c_h=1+3/n'+1/n'^2` and the 8-link coarse boundary has `1+4/n'+3/n'^2`.
+4. **New local finite-range counterexample (`COUNTEREXAMPLE`, model class).** On the 1D periodic Gaussian scalar with precision symbol `A_eps(k)=eps+4cos^2(k)=eps+2+2cos(2k)` (real-space finite range 2, positive for `eps>0`), choose even L and cube `n'=4`. At coarse momentum `K=pi` the two fine aliases are `k=pi/2, 3pi/2` with equal coarse weight; the cube Dirichlet principal matrix `K0` satisfies `K0 v=v` for `v_x=i^x`, so
+   \[
+   q_{n'=4}(\pi/2;\epsilon)=\tfrac14 v^*(K0+\epsilon I)^{-1}v=\frac{1}{1+\epsilon},\qquad
+   \lambda_{\text{alias}}=q(\pi/2;\epsilon)A_\epsilon(\pi/2)=\frac{\epsilon}{1+\epsilon}\longrightarrow0\quad(\epsilon\downarrow0).
+   \]
+   Thus `inf_{eps>0} lambda_min(D_block)=0` in a local finite-range positive Gaussian family (each fixed `eps` has positive margin; exact rational certificate and finite-torus scan in `src/staggered_counterexample.py`, 28 PASS). The staggered dispersion has double zeros at `±pi/2` and is not reflection-positive (the reflection block `C_{A,theta A}` has negative eigenvalues for the tested tori), so this identifies **locality alone** (without ferromagnetic/RP sign control or Wilson curvature) as insufficient. Exact proof/certificate is `PROVED` in that class; not an SU(2) Wilson counterexample.
+5. **Gaussian alias spectra (`NUMERICAL`, exact reduction).** Exact alias-block reduction: at coarse momentum `K`, the `2^d` fine aliases `k_eps=K/2+pi eps` carry `T` eigenvalues `t_eps=q_{n'}(k_eps)A_f(k_eps)` and coarse weights `a_eps∝|prod_i cos(k_{i}/2)|^2/A_f(k_eps)`; `D_block` is the compression of `diag(t_eps)` to `a^{1/2}`-orthogonal complement. Verified values:
+   - 1D massive `n'=4, m^2=1`: `lambda_min(D_block)=117/110=1.063636363636` (`L=8,12,16` identical, matching report exact rational).
+   - 1D massless: `n'=2` gives `4/3` exactly; `n'=4,8` give continuum minima `1.19056.. / 1.10906..`, **strictly below** the report grid formula `(n'+2)/(n'+1)=1.2 / 1.1111` (erratum note, §3).
+   - 2D massless `n'=4`: `lambda_min(D_block)=10/11=0.909090909091` exactly for `L=4,6,8,10,12`; 2D mass scan `n'=4,8` at `L=8`: `(m^2=0, .01, .1, 1, 4)` gives `0.90909/0.98057`, `0.90882/0.97967`, `0.90694/0.97346`, `0.90955/0.96016`, `0.93874/0.97007`.
+   - 4D `n'=4,L=8,m^2=.01,.1,1,4`: `0.6279534718, 0.6365877253, 0.7044768453, 0.8162576020`, reproducing the inherited earlier working reports values to printed precision; the global symmetry-reduced scan over all 70 momentum classes (61,440 fine eigenvalues) confirms the minimum at `K=(0,0,0,pi)`. 4D massless special-K tower: `n'=2: 5/12=0.4166667`, `n'=4: 0.6269675993`, `n'=8: 0.8031061260` (positive, increasing toward 1).
+6. **Finite-group Z2 exact reproduction and erratum audit.** Independent re-run of the exact-orbit 2D Z2 `4x2 -> 2x1`, `n'=2` code (credit report) reproduces `lambda_min(D_block)` and `alpha_D`: results in `logs/z2_repro.log` (see §2). **Erratum found:** report's 6-link flat-face planar anchor count `(n'+1)(n'+2)` is off by +1; exact enumeration (`src/geom_checks.py`, 63 PASS) gives `n'^2+3n'+1`, so `N_h=n'^4+3n'^3+n'^2`, `lambda_6=1+3/n'+1/n'^2` (agreeing with report/129/134 and correcting report's `+2/n'^2`). Unit-plaquette `1+2/n'` and 8-link boundary `1+4/n'+3/n'^2` enumerate exactly. Also report/134/138 S1 variants differ: `D=1/n'^2` is singular (`det=0`, `alpha_D=n'^2`, `alpha=∞`), whereas the positive variant `D=2/n'^2` has `kappa=1/2`, `alpha_D=n'^2/2`, `alpha=n'^2`.
+
+## 1. Proofs of exact statements
+
+**Theorem 1 (fibre-factor equivalence; `PROVED`).** Let `T=[[A,C],[C*,D]]>=0` with `A,D>0`, `kappa=||A^{-1/2}CD^{-1}C*A^{-1/2}||=||A^{-1/2}CD^{-1/2}||^2`, `Lambda=||C*A^{-1/2}||^2`, `W=n'^2 Lambda`, `tau=||D||`, `alpha_D=||D^{-1}||`, `alpha=||T^{-1/2}PT^{-1/2}||`. Put `C_hat=A^{-1/2}C`. Then `W=n'^2||C_hat||^2` and `n'^2 kappa=||C_hat D^{-1/2}||^2`. Since `tau^{-1}I <= D^{-1} <= alpha_D I`, `tau^{-1}||C_hat D^{-1/2}||^2 <= ||C_hat||^2 <= alpha_D||C_hat D^{-1/2}||^2`; multiply by `n'^2`. Also `(T^{-1})_{vv}=(D-C* A^{-1}C)^{-1} >= D^{-1}` gives `alpha_D<=alpha`; `T<=c_0 I` gives `tau<=c_0`. Equality is attained by scalar blocks and S1/S2 show sharpness. `qed`
+
+**Theorem 2 (product baseline; `PROVED`).** In a product Gaussian/Haar ANOVA/Wick basis `X_alpha` with support `S`, `P'_x X_alpha = X_alpha` if `V'_x cap S=empty` and `0` otherwise; hence `T X_alpha=(N_touch(S)/n'^d)X_alpha >= X_alpha`, since each site/coordinate lies in exactly `n'^d` cubes. Thus `T>=I` on constants-perp; in `H_v` the twin difference `f_y=:phi_{2y}^m:-:phi_{2y+1}^m:` (or `u_{2y}-u_{2y+1}` for Haar) has eigenvalue 1, giving `lambda_min(D_block)=1`, `alpha_D=1`. `qed`
+
+**Theorem 3 (local-staggered counterexample; `PROVED` exact certificate + `COUNTEREXAMPLE`).** The precision `A_eps(k)=eps+4cos^2 k` is finite-range positive (`K_{xx}=2+eps`, `K_{x,x±2}=1`); each fixed `eps>0` defines a positive local Gaussian measure on the even torus `M=2L`. For `n'=4` the cube principal matrix `K0` is positive definite and `K0 v=v` for `v_x=i^x`; hence `q(pi/2;eps)=1/(1+eps)` and the alias block at coarse `K=pi` gives exact Rayleigh/eigenvalue `eps/(1+eps) -> 0`. Fixed-`eps` measure is nondegenerate, so `lambda_min(D_block)>0` at every finite instance while its infimum over the family is 0. The reflection block `C_{A,theta A}` is negative (tested `eps=.5,.1,.01`, `L=4,6`), so the family is outside the reflection-positive class. `qed`
+
+**Theorem 4 (alias reduction; `PROVED` reduction, numeric table).** For translation-invariant Gaussian covariance `C_f=1/A_f`, `T` is Fourier diagonal with `t(k)=q_{n'}(k)A_f(k)`, `q_{n'}(k)=n'^{-d}v^*K_{dir}^{-1}v`. Coarse block averages at coarse momentum `K` span the rank-one vector with covariance weights `a_eps ∝ |prod_i (1+e^{ik_{eps,i}})/2|^2 / A_f(k_eps)` over `k_eps=K/2+pi eps`. Compression to `a^{1/2}`-orthogonal complement gives `D_block`; each block is at most `2^d x 2^d` and interlacing/secular equations evaluate its minimum. `qed`
+
+**Consumer Theorem 5 (`PROVED-CONDITIONAL`).** If `lambda_min(D_block)>=lambda_0` uniformly and `(W)<=K_W`, Theorem 1 gives `kappa_j <= K_W/(lambda_0 n_j'^2) = K_W/(4 lambda_0 n_{j-1}^2) <= K_1/n_{j-1}` with `K_1=K_W/(4lambda_0)`. With `R_coh<=C_R n'^3` and `L<=C_L/n'`, `K_W=C_R C_L`; product-Gaussian benchmark `(2/3,3/8)` gives `K_W=1/4`; Wilson flat-face gives `K_W<=1/64`, `K_1<=1/256` if `lambda_0=1`. `qed`
+
+## 2. Files, reproduction, and logs
+
+All writes confined to this campaign slot; pure Python 3 stdlib; no shared-file edits.
+- `src/algebra_checks.py` -> `logs/algebra_checks.log`: 207 exact `Fraction` assertions, 0 FAIL (sandwich, S1/S1+/S2, random rational blocks, non-scalar strict example, compressed-resolvent counterexample, RP Gaussian exact constants, general `a`-family, product-Gaussian trial, Wilson flat-face `q_2<1/64` and difference formula, consumer tower arithmetic, two-bit compression).
+- `src/geom_checks.py` -> `logs/geom_checks.log`: 63 exact integer/enumeration PASS (unit plaquette `1+2/n'`, 6-link loop `1+3/n'+1/n'^2` and report +1 erratum, 8-link boundary `1+4/n'+3/n'^2`, product `T>=I` touch counts).
+- `src/gaussian_tower.py`, `src/gaussian_checks.py` -> `logs/gaussian_checks.log`: 33 PASS, 0 FAIL; alias-block validation, 1D/2D/4D tables, massless `10/11`, special-K and full symmetry-reduced 4D scan, report 1D massless formula erratum note.
+- `src/staggered_counterexample.py` -> `logs/staggered_counterexample.log`: 28 PASS, 0 FAIL (exact rational certificate, finite-torus scan, ratio `lambda/eps ->1`, RP-failure eigenvalues).
+- `src/z2_repro.py` + attributed copy `src/z2_exact.py` -> `logs/z2_repro.log`: exact-orbit 2D Z2 finite-group reproduction at `4x2 -> 2x1`, `n'=2` for `m=0,0.2` (`lambda_min(D_block)=1.0000000000, 1.0015974400`, `alpha_D=1.0000000000, 0.9984051077`, `R_coh=0, 4.0`, all checks PASS); higher-`m` rows `m=0.5,0.8` (`1.0586080586, 1.2596723908`; `alpha_D=0.9446366782, 0.7938572023`) are the inherited report exact-orbit values (re-run of those two points in this slot was stopped on runtime grounds; the exact-orbit code is identical).
+- `src/gaussian_tower.py` also contains a fuller `n'=8` 4D hemisphere scan driver (symmetry-reduced; runtime a few minutes in pure stdlib; the validated fast special-K/all-70-class checks are in `gaussian_checks.py`).
+
+## 3. Discrepancy and inheritance audit
+
+1. **report flat-face λ_6 erratum (`COUNTEREXAMPLE` to displayed formula):** `N_h` planar count is `n'^2+3n'+1`, not `(n'+1)(n'+2)=n'^2+3n'+2`; `c_h=1+3/n'+1/n'^2`. Recheck n'=2: planar count 11 (not 12), `N_h=44`, `c_h=44/16=2.75=1+3/2+1/4`; n'=4: 29, `N_h=464`, `c_h=29/16=1.8125`. Correct `+1/n'^2` agrees with report/129/134.
+2. **report 1D massless closed form:** displayed `min Q=(n'+2)/(n'+1)` is not the continuum alias minimum for `n'=4,8`; our sampled minima over `L=8..32` are `<=1.1914238575` (vs 1.2) at `n'=4` and `<=1.1096008176` (vs 1.1111111) at `n'=8`; n'=2 equals 4/3. Treat the formula as a grid observation, not exact.
+3. **S1 normalization variants:** report/138's `D=1/n'^2` S1 has `det T=0` (`alpha=∞`, `alpha_D=n'^2`, `kappa=1`); report's positive S1 uses `D=2/n'^2` (`det=1/n'^2`, `kappa=1/2`, `alpha_D=n'^2/2`, `alpha=n'^2`). Both refute `(W)⇏M2` without uniform `alpha_D`; quote the variant with its constants.
+4. **Wilson beta=0 trial ordering:** unit-plaquette (`1+2/n'`) is a smaller upper bound than flat-face 6-link (`1+3/n'+1/n'^2`) for every `n'>=2` (`3/n'+1/n'^2 > 2/n'`); both are valid trial eigenvalues, no contradiction. The true gauge-invariant beta=0 `lambda_min` lies in `[1, 1+2/n']`; equality is `OPEN`.
+5. **No actual-Wilson overclaim:** uniform `lambda_min(D_block)>=lambda_0>0` for actual 4D SU(2) Wilson along the dyadic tower and intermediate non-Wilson laws, all-order `(W)`/M2, and mass-gap routeI SDPI remain `OPEN`; no actual-Wilson counterexample is given. The all-to-all RP Gaussian `kappa=675/3619` and flat-fibre/hidden-line examples are non-Wilson class obstructions; our staggered Gaussian is local-finite-range but non-gauge/non-RP.
+
+## 4. Credits
+
+Internal lineage: report/M2_LEAKAGE_PROOF, report/M2_COHERENCE, earlier working reports/earlier working reports/earlier working reports/earlier working reports, report/122/123/124/126/129/130/134/138/417, and report external survey. `src/z2_exact.py` is a read-only attributed copy of report's internal pure-stdlib code; no external unlicensed material was copied. External credits (context only, no inputs to the finite algebra): Shoal `shoal/yang-mills-mass-gap` issues #8/#11; an external public claim October 2026 Yang-Mills Lean package `yang-mills-group/YM` commit `319ecd5274241200b27bb5b143a59133fd670ea6` (Apache-2.0); Alpöge-Sussman (cite only, no licence); KITP statements 3-4; Goldstein-Guevara `qed3-mass-gap` (Apache-2.0)/Hexagon CC-BY-4.0; Francescato 3D SU(2) Hexagon 2612.00919v3/2612.03348v2 (CC-BY-4.0); Piazza-Shen arXiv:2610.35286; Nissim arXiv:2510.22788; rStation preprints (cite only, unrefereed); Smith/One Cube/da Silva Jr/George/Rémondière/Maloney Zenodo entries; all external claims remain comparators only.
+
+## 5. Final labels
+
+`PROVED`: fibre-factor sandwich and sharpness identities; product Gaussian/Haar `lambda_min(D_block)=1`; exact 2D massless `n'=4` value `10/11`; exact staggered-Gaussian rational `eps/(1+eps)` blow-down certificate; exact anchor/incidence counts and report erratum. `PROVED-CONDITIONAL`: consumer `kappa_j<=K_W/(4lambda_0 n_{j-1}^2)` and tower Gram closure constant `K_1`; half-space/strong-coupling Wilson inputs remain conditional on quoted v7/finite-volume theorems. `NUMERICAL`: 1D/2D/4D alias tables, full 4D `n'=4,L=8` scan, 2D Z2 exact-orbit eigensolves, RP-negative checks. `COUNTEREXAMPLE`: local finite-range staggered Gaussian (`inf lambda_min=0`), abstract S1/S2, RP all-to-all Gaussian `kappa=675/3619`, flat-fibre/hidden-line non-Wilson families. `OPEN`: actual 4D SU(2) Wilson uniform `lambda_min(D_block)>=lambda_0>0`, all-order `(W)`/M2, and mass-gap routeI SDPI; Clay problem remains open.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)
