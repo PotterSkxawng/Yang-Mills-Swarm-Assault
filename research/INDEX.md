@@ -414,6 +414,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_304_BALABAN_PRINT_LOCKS.md](W37_304_BALABAN_PRINT_LOCKS.md) | Primary-text locator audit of Balaban CMP 119/122 print locks, beta_B>0 and (B4) fixes, E_+/- independence scope, and E1/E4 dependency edges. |
 | [W37_305_BALABAN_PRINT_LOCKS.md](W37_305_BALABAN_PRINT_LOCKS.md) | OCR-level Balaban print-lock ledger; B4+ interface for beta_B>0/Remark 4.7; E_pm independence and constant budget; E1/E4 dependency cost |
 | [UV_OS_PRINT_LOCKS.md](UV_OS_PRINT_LOCKS.md) | Primary-text OCR locator audit of Balaban CMP 98/99/102/109/116/119/122 and Smith TeX; exact rational certificates for beta_B/Remark 4.7; E_+/- independence scope; E1/E4 dependency edges; Lemma A full-B4 correction; raw artifact counts; print-lock ledger. |
+| [OPENING34_PRINT_LOCKS_REDTEAM.md](OPENING34_PRINT_LOCKS_REDTEAM.md) | R1 red-team of UV-OS transfer and Balaban print locks: CRE Theorem 2/Corollary 3 inherit (0.31) by reference; E+- independence from LF2 p.356; exact (4.28)/gamma_c/W1-W2/n0 checks; text-level TeX/Lean lock patches; external OpenAI/Shoal/qed3/balaban-lean audit. |
 
 ## See also
 
