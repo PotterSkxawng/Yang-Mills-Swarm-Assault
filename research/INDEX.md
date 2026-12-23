@@ -545,6 +545,7 @@ the historical working archive and are listed here for provenance only.
 | [ATYPICAL_INFINITY_AND_SIGN_DEFINITE_BOREL.md](ATYPICAL_INFINITY_AND_SIGN_DEFINITE_BOREL.md) | Every complex action is atypical at infinity on legal SU(2) Wilson tori and U(1) cube toy; positive finite-support Bessel monomials have sign-definite t=2 log |
 | [AREA18_SERIES_BOREL_SYNTHESIS.md](AREA18_SERIES_BOREL_SYNTHESIS.md) | Fresh independent area-18 enumeration (101,616 supports; 1,764 orbits), exact A18=41081/16384 with first negative amplitudes, complete beta18=-5694677477/547930452787200, cost-18 Borel cumulative -32035216/pi, synthesis of legal-torus/atypical t=2 status |
 | [EXACT_SERIES18.md](EXACT_SERIES18.md) | Certified area-18 amplitudes (including first negative orbits), complete beta^18 coefficient, exact Borel leading-log table through cost 18, and restricted legal-torus a=2 audit |
+| [AREA18_SERIES_BOREL_143.md](AREA18_SERIES_BOREL_143.md) | Exact corrected b=2 coarse activity through beta^18 with area-18 amplitudes, oriented-epsilon audit, and cost-<=18 Borel log cumulative |
 
 ## Existence, renormalization group, and series
 
