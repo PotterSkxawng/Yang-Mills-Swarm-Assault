@@ -152,6 +152,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_ANISOTROPIC_SECTOR_SWITCHING.md](W38_ANISOTROPIC_SECTOR_SWITCHING.md) | Exact anisotropic sector traces, exact GL(3,2) twist-budget constants for all twist subsets, and explicit T1/T2 anisotropy switching counterexamples in the reduced sector-scalar model |
 | [SHAPE_FLUX_TWIST_LP.md](SHAPE_FLUX_TWIST_LP.md) | Exact cubic/prism Walsh dictionaries, complete 127-subset LP classification, and reduced-rotor flux-vacuum switching roots |
 | [SHAPE_FLUX_TWIST_BUDGETS.md](SHAPE_FLUX_TWIST_BUDGETS.md) | Exact sector-defect cone/facet theorem, shape-resolved LP tables for all four Smith tori, anisotropic axial facets, certified free-energy sector budgets, free-rotor ordering theorem, and validated anisotropic 3+1D Z2 transfer tables |
+| [ANISOTROPIC_FLUX_TWIST_SIMPLEX.md](ANISOTROPIC_FLUX_TWIST_SIMPLEX.md) | Exact anisotropic Walsh-simplex LP table (9 GL(3,2) orbits), all-shape rotor ordering proof, and certified rational 3+1D Z2 flux/twist switching tables. |
 
 ## Block averaging, operator inequalities, and obstructions
 
