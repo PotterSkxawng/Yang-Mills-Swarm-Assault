@@ -623,6 +623,7 @@ the historical working archive and are listed here for provenance only.
 | [C13_LEAN_CORE.md](C13_LEAN_CORE.md) | 62 new Lean 4 theorems + exact Fraction rank/constant certificates and source/axiom audit for C13 low-D testbeds |
 | [INDEPENDENT_RERUN_C13.md](INDEPENDENT_RERUN_C13.md) | Pure-stdlib rerun: exact rational checks and earlier report n-prime-eps column erratum (factor 2) |
 | [C13_XAVG_H2_BL_LOWD_TESTBEDS.md](C13_XAVG_H2_BL_LOWD_TESTBEDS.md) | Exact 1D Ising p=1 X_avg theorem, BL separator table, 2D Z2 tube constants, pinned ladder D_k formulas, and top C13 attacks |
+| [PRODUCT_GAUSSIAN_ALLCHAOS_COHERENCE_C1.md](PRODUCT_GAUSSIAN_ALLCHAOS_COHERENCE_C1.md) | Exact block Gram formula and slack/pair certificate repair the product-Gaussian all-chaos R_coh<=n'^3 proof (sharp C=1); includes WCK rational checks and C14 ledger. |
 
 ## Existence, renormalization group, and series
 
