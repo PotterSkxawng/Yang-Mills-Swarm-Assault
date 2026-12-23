@@ -340,6 +340,7 @@ of the Yang-Mills mass gap.
 - **R8 red-team - fixed-margin cross bound, defect-excess sharpening, 4x4 certificate audit** New exact bound delta^2<=alpha_D beta (eta_-+eps)/(1-eta_-), rational scalar extremal sequence, 704/704 exact checks; actual-Wilson target OPEN
 - **R2 referee replication: fixed-margin cross/leakage bounds and exact 4x4 certificates** Proved abstract delta^2<=alpha*beta*kappa dominating prior bounds; replaced broken 4x4 check with exact rational certificates; issued W33/W36 errata; actual SU(2) inputs remain OPEN.
 - **Fixed-margin cross/leakage interpolation: sharpened defect-excess bound, scalar extremals, repaired 4x4 certificate** Sharpened defect-excess bound delta^2 <= alpha_D(eta_-+eps)(1+eps)/(1-eta_-), scalar extremal sup formula, repaired 4x4 exact certificate (two checkers); actual-Wilson delta_j^2=O(m/n) remains OPEN.
+- **R9 sharp Gram margin and tower summability** New sharp block inequality delta^2<=alpha*beta*kappa removes the 1/(1-kappa) loss in SDPI_GRAM_CLOSE Lemma 2; exact optimized Gram margin K1*=n0(1-a)^2/[4(1+a)], Kinf=K0+rK1, polynomial tower pq>1; boundary formula erratum; Wilson M1-M4 remain OPEN.
 
 ## See also
 
