@@ -120,6 +120,7 @@ the historical working archive and are listed here for provenance only.
 | [CERTIFIED_RITZ_K84_K112_TORON.md](CERTIFIED_RITZ_K84_K112_TORON.md) | Exact fraction-free inertia certificates for K=84/K=112, B/delta>574.88/586.97, Omega>6.35/6.37, and all-beta failure for beta>=0.092 in the reduced constant-mode model |
 | [C01_REDTEAM.md](C01_REDTEAM.md) | Red-team audit of C01 toron Ritz/extension claims: missing det(V) odd sector (certified improvement), shape-kappa counterexample, spectrum/compact-cutoff corrections |
 | [CERTIFIED_K84_TORON_AUDIT.md](CERTIFIED_K84_TORON_AUDIT.md) | Exact K=84 rational Bareiss certificate (B/delta>574, allowance>6.353) and adversarial audit of V_nz range, odd sector, and noncommuting determinant |
+| [W38_TORON_CONSUMER_BRIDGE.md](W38_TORON_CONSUMER_BRIDGE.md) | Exact K=84 reduced-model certificates give beta_eff>=0.268 box failure with V_nz, escape-window constraint t0>0.486 e^{C(h)}, and conditional E dyadic-box consequence |
 
 ## Block averaging, operator inequalities, and obstructions
 
