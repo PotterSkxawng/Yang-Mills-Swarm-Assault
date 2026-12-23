@@ -466,6 +466,7 @@ of the Yang-Mills mass gap.
 - **Opening 37: Bessel recurrence invariants refuted as Wilson rigidity; positive non-Wilson W_n=0 families and blocking action** R11 Wilson-curve rigidity W_n=0 for all n is false among positive SU(2) single-plaquette laws; exact positive counterexample families and exact blocking series verified.
 - **red-team: Bessel W_n rigidity, singular counterexamples, finite truncations** red-team: exact counterexamples to unconditional W_n rigidity (mixtures of beta=+-infinity Wilson endpoints), zero-free bounded rigidity proof, explicit finite-truncation positive solutions, and normalization/4D-beta_eff errata.
 - **R11 Wilson-curve rigidity, two-atom counterexample, finite truncations, blocking** Single-plaquette Bessel invariant W_n=0 characterizes Wilson densities with nonzero decaying character ratios, fails for singular two-atom measures, and is not preserved by blocking (universal positive leading W_n(r^4) at beta^{8n}).
+- **R11 Bessel recurrence rigidity: classification, singular counterexample, finite truncations, and blocking** PROVED: W_n=0 all n forces Wilson among density laws but fails for singular mu_p; every finite truncation has positive non-Wilson densities; B-fold blocking gives W_n(r^B) leading coefficient >0 for B>=2 (64 PASS stdlib checks).
 
 ## See also
 
