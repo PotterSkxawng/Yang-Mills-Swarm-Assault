@@ -230,6 +230,7 @@ the historical working archive and are listed here for provenance only.
 | [CHAR_TRUNCATION_POSITIVITY_RADIUS.md](CHAR_TRUNCATION_POSITIVITY_RADIUS.md) | Independent positivity-radius asymptotics, exact N_pos thresholds, and additive Lemma T for SU(2) character truncation. |
 | [CERTIFIED_SU2_TRUNCATION.md](CERTIFIED_SU2_TRUNCATION.md) | Certified SU(2) character truncation thresholds, positivity checks, and adaptive tail bounds. |
 | [ADAPTIVE_TRUNCATION_SHARP_RADIUS.md](ADAPTIVE_TRUNCATION_SHARP_RADIUS.md) | Sharp positivity-radius asymptotics and adaptive additive truncation Lemma T with certified finite cases. |
+| [ADAPTIVE_CHAR_TRUNCATION_CERTIFICATES.md](ADAPTIVE_CHAR_TRUNCATION_CERTIFICATES.md) | Exact N_pos certificates, refined positivity asymptotics, and additive truncation lemmas for SU(2) character truncation. |
 
 ## See also
 
