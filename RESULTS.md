@@ -522,6 +522,7 @@ of the Yang-Mills mass gap.
 - **Cavalry Polymer R12: cube independence polynomial, Shearer refinements, and (G2-rest) ceiling** R12 exact local polymer/Shearer ceilings and hybrid (G2-rest) certificates up to beta_W=0.5402 (conditional) with exact ceiling at 0.5404; no crossover.
 - **Wilson Curve Rigidity and Intermediate Laws** Wilson-curve rigidity W_n=0 classified for nonzero character ratios (Wilson plus center atoms); positive finite-truncation counterexamples for every K; 2D rung-1 and 4D blocked W_1 germs agree through beta^10 and differ at beta^12.
 - **Purity bootstrap recursion exact checks** Total-purity recursion scalar core and thresholds verified; 4D SU(2) Wilson crossover seed OPEN.
+- **Exact beta16/Borel checks, CF tail majorants, and delta_14(5) erratum** Exact beta16 = -3427667/11415217766400; cost<=16 Borel E_lim/pi=8372560; fixed delta_14(5) certificate (missing e^5 factor; conclusion <1e-2 survives).
 
 ## See also
 
