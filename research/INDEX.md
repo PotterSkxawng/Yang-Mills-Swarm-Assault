@@ -598,6 +598,7 @@ the historical working archive and are listed here for provenance only.
 | [SDPI_GRAM_EXACT_PRODUCT_CERTIFIED.md](SDPI_GRAM_EXACT_PRODUCT_CERTIFIED.md) | Rigorous interval certificates for sharp SDPI Gram closure, exact finite-n optimizer/threshold separation, and Cor. 102 gap constants; Wilson inputs remain OPEN. |
 | [EXACT_GRAM_THRESHOLD_AND_PRODUCT_OPTIMIZER.md](EXACT_GRAM_THRESHOLD_AND_PRODUCT_OPTIMIZER.md) | Necessary-sufficient general-block SDPI Gram threshold, exact finite-product optimizer for the sharp closure, and certified Cor. 102 constants |
 | [SDPI_GRAM_EXACT_FINITE_N_OPTIMIZER.md](SDPI_GRAM_EXACT_FINITE_N_OPTIMIZER.md) | Exact finite-n sharp Gram optimizer theorem, q-Pochhammer product, certified interval table, sharp scalar-block counterexample at C_A^0=1, and Cor.102 constant audit |
+| [W38_SDPI_GRAM_REDTEAM.md](W38_SDPI_GRAM_REDTEAM.md) | Sharpness of C_B*, exact finite-n optimizer and threshold, and quantifier corrections to Cor. 102 |
 
 ## Existence, renormalization group, and series
 
