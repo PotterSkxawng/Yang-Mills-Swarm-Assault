@@ -546,6 +546,7 @@ of the Yang-Mills mass gap.
 - **R2 referee replication: Opening 3 fixed-box trace at crossover** 150/150 independent checks pass; 2D SU(2) torus conflict resolved by S3 finite-group check; rStation #4 exact recursion replicated; errata E1-E9 incl. invalid upper bounds and rho_N->3 not 4; actual 4D Wilson target remains OPEN.
 - **Principal-box asymptotic and (CTL)_s: tightness, UV-tail directionality, exact block-spin equivariance, and lower-dimensional phase diagrams** Opening 4 B3: actual 4D SU(2) Wilson (CTL)_s/(P)/(FV-LIM) remain OPEN; new exact measure/tightness criterion, UV-tail directionality under (P), all-factor sectorwise block-spin equivariance classification, and exact 2D Z2/SU(2) principal-tuning phase diagrams with adversarial counterexamples.
 - **Flux-vacuum dominance, sharp partial-twist covering bounds, and exact 2D finite-group benchmarks** Proved p_0-p_e=(1/4) sum_{k.e=1} r_k (strict zero-flux dominance if r_k>0), sharp twist-subset thresholds via exact covering numbers tau_S, exact 2D finite-group thresholds, and corrected Misumi/rStation twist conventions.
+- **Opening 7: sharpened vanishing-order Herglotz transport lemma, MGF cumulant extremals, and N_closure effectivity audit** : PROVED |D(beta1)|<=8s|P2S| omega^m/(1-omega) (dominates the optimized E_ANALYTIC bound), exact SU(2) beta=0 variance strip 1/(2sqrt3 n^2) on 2S ( 1/n^2 was 3.464x too wide), sharp kappa2/3/4 bounds and real-log-MGF C*=2.682088 saturation by Rademacher sums, and N_closure/printed-Smith-error audit; Clay OPEN.
 
 ## See also
 

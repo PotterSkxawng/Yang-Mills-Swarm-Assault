@@ -108,6 +108,7 @@ the historical working archive and are listed here for provenance only.
 | [R2_referee_replication_Opening_3_fixed_box_trace_at_crossover.md](R2_referee_replication_Opening_3_fixed_box_trace_at_crossover.md) | Independent referee replication of Opening-3 tail/trace testbeds and external purity-bootstrap comparators; OPEN target, truncation ceiling, errata E1-E9. |
 | [Principal_box_asymptotic_and_CTL_s_tightness_UV_tail_directionality_ex.md](Principal_box_asymptotic_and_CTL_s_tightness_UV_tail_directionality_ex.md) | Opening 4 B3: exact measure/tightness criterion and UV-tail propagation theorem for (P)/(CTL)_s/(FV-LIM), all-factor anisotropic sectorwise block-spin equivariance, and exact 2D Z2/SU(2) principal-tuning phase diagrams; actual 4D SU(2) Wilson remains OPEN. |
 | [W37_042_FLUX_TWIST_SECTORS.md](W37_042_FLUX_TWIST_SECTORS.md) | Exact flux-vacuum dominance identity, sharp partial-twist covering-number thresholds across all GL(3,2) orbits, exact 2D Z_2/Z_3/Z_4 and SU(2) principal-box benchmarks, and a Misumi/rStation twist convention audit. |
+| [W37_063_ZERO_FREE_HERGLOTZ_TRANSPORT.md](W37_063_ZERO_FREE_HERGLOTZ_TRANSPORT.md) | Zero-free strip/disc and variance constants, sharp Herglotz/MGF extremals, a sharpened vanishing-order transport lemma dropping one factor n, and N_closure/Smith-shooting-error effectivity audit (no actual-Wilson closure). |
 
 ## Block averaging, operator inequalities, and obstructions
 
