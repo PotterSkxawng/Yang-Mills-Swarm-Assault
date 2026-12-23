@@ -188,6 +188,7 @@ the historical working archive and are listed here for provenance only.
 | [AUDIT.md](AUDIT.md) | R1 audit of R3 closure impossibility: exact m4/t^16=1/41472000, beta^10=3/524288 ( flag false), all-b planar amplitude proof and b>=3 minimality gap, Hankel-rank scope correction |
 | [R3_ALL_N_CLOSURE_REFEREE.md](R3_ALL_N_CLOSURE_REFEREE.md) | Referee/replication for Opening 9: all-N formal closure obstruction via log-density and LP+ 0F3, exact m4/t16 and N=3 kill, beta10 pair covariance 3/524288, all-b b=2 optimality, errata. |
 | [OPENING9_CLOSURE_SCOUT.md](OPENING9_CLOSURE_SCOUT.md) | All-N exponential closure cumulants, exact m4/t16, beta10 pair covariance, all-b trade-off |
+| [EXACT_SERIES16.md](EXACT_SERIES16.md) | Exact beta^16 coarse-activity coefficient, area-16 support counts/amplitudes, mixed-spin fusion amplitudes, and Borel t=2 table extension with tolerance audits and errata |
 
 ## Existence, renormalization group, and series
 

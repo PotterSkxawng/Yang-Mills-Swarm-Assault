@@ -275,6 +275,7 @@ of the Yang-Mills mass gap.
 - **Opening 9 red-team: m4/t^16, beta^10 bent-pair coefficient, all-b trade-off, and Hankel-rank scope** Exact m4/t^16=1/41472000; factor-1024 flag refuted; all-b planar amplitude J_j(b)=d_j^(1-b^2) proved; b>=3 minimal-support lemma flagged open.
 - **R2 referee: all-N closure impossibility, m4/t16, beta10 pair covariance, and all-b trade-off** : proves all-N formal impossibility of N-coupling single-plaquette exponential closure; exact m4/t16=1/41472000 and N=3 mismatch; confirms beta10 pair covariance 3/524288 ( flag spurious); b=2 optimal in all-b trade-off.
 - **Opening 9 closure scout** Opening 9: exact [t^16]m_4=1/41472000; N-coupling exponential closure fails at t^{4(N+1)} iff mu_{N+1}!=0 (exact n=2..30); 6r_1^10=3beta^10/524288; b=2 uniquely optimal.
+- **Exact beta^16 series and area-16 spin-network enumeration closed** Closed beta^16 = -3427667/11415217766400 via exact fusion evaluation of the two higher-spin cost-16 families (10/81 and 3/256), verified 16,568 area-16 supports, and extended Borel t=2 coefficients through area 16 (bulk cumulative -8372560/pi); corrected / errata; all finite-support algebra only.
 
 ## See also
 

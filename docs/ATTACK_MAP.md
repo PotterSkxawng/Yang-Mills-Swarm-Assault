@@ -2,7 +2,7 @@
 
 This page maps the mathematical structure of the archive. The goal is to solve the whole
 Clay problem: prove existence of a non-trivial four-dimensional quantum Yang-Mills theory
-for every compact simple gauge group and prove a positive mass gap. The map connects 215
+for every compact simple gauge group and prove a positive mass gap. The map connects 216
 curated reports, 20 numbered open problems, 51 primary-source claims, and 101 Lean source
 files into one view of the attack. It separates the open targets, the proved reductions
 that connect them, the testbeds and obstructions that constrain a proof, and the routes
