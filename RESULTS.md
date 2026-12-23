@@ -468,6 +468,7 @@ of the Yang-Mills mass gap.
 - **R11 Wilson-curve rigidity, two-atom counterexample, finite truncations, blocking** Single-plaquette Bessel invariant W_n=0 characterizes Wilson densities with nonzero decaying character ratios, fails for singular two-atom measures, and is not preserved by blocking (universal positive leading W_n(r^4) at beta^{8n}).
 - **R11 Bessel recurrence rigidity: classification, singular counterexample, finite truncations, and blocking** PROVED: W_n=0 all n forces Wilson among density laws but fails for singular mu_p; every finite truncation has positive non-Wilson densities; B-fold blocking gives W_n(r^B) leading coefficient >0 for B>=2 (64 PASS stdlib checks).
 - **Wall bridges after repair: sharp Gram constants, exact trace budgets, and finite-group pure-link separators** Repaired total-trace/FVC budgets sharpened; level-uniform SC-W constants improved (leading K=K0+K1+a+K1/m); finite-group pure-link separators exact E'=0 and D=15log(NG/|G|); actual 4D Wilson bridges remain OPEN.
+- **Wall bridges, exact trace-multiplicity budgets, level-uniform constants and finite-group pure-link separators** Exact multiplicity envelope g_M, exact product level-uniform constants, and finite-group pure-link separators; actual 4D Wilson bridges remain OPEN.
 
 ## See also
 
