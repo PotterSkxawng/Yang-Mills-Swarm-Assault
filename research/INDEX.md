@@ -348,6 +348,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_OPENING40_REFEREE_SYNTHESIS.md](W37_OPENING40_REFEREE_SYNTHESIS.md) | Opening-40 R2 synthesis: W37 exact results replicated; no actual-Wilson breakthrough; errata, retired routes, W38 openings |
 | [CROSS_OPENING_ERRATA_NEXT_TARGETS.md](CROSS_OPENING_ERRATA_NEXT_TARGETS.md) | Late-wave scout synthesis: exact model-class corrections, errata, and minimal missing lemmas |
 | [REGION_5-8_REFEREE.md](REGION_5-8_REFEREE.md) | Region 5-8 referee verdict: opening-5 exact flux/twist algebra, opening-6 sharp zero-free degree law, opening-7 transport/MGF constants, opening-8 N_pos and Lemma T; 2D zero-wall wrong-normalization refutation and c_log correction |
+| [REGION_9_12_REFEREE.md](REGION_9_12_REFEREE.md) | Region 9-12 referee: exact series/closure/cube/constructive-RG checks, label corrections, errata, and OPEN verdict for actual 4D SU(2) Wilson |
 
 ## Existence, renormalization group, and series
 
