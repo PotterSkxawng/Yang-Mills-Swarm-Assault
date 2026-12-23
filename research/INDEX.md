@@ -151,6 +151,7 @@ the historical working archive and are listed here for provenance only.
 | [PRINCIPAL_BOX_CTL_INTEGER_TIME_TIGHTNESS_AND_2D_SU2_RATE.md](PRINCIPAL_BOX_CTL_INTEGER_TIME_TIGHTNESS_AND_2D_SU2_RATE.md) | Exact (CTL)_s equivalence to uniform exponential tightness plus integer-time trace convergence, with sharpness counterexamples and a certified O(N^-4) 2D SU(2) rate. |
 | [W38_ANISOTROPIC_SECTOR_SWITCHING.md](W38_ANISOTROPIC_SECTOR_SWITCHING.md) | Exact anisotropic sector traces, exact GL(3,2) twist-budget constants for all twist subsets, and explicit T1/T2 anisotropy switching counterexamples in the reduced sector-scalar model |
 | [SHAPE_FLUX_TWIST_LP.md](SHAPE_FLUX_TWIST_LP.md) | Exact cubic/prism Walsh dictionaries, complete 127-subset LP classification, and reduced-rotor flux-vacuum switching roots |
+| [SHAPE_FLUX_TWIST_BUDGETS.md](SHAPE_FLUX_TWIST_BUDGETS.md) | Exact sector-defect cone/facet theorem, shape-resolved LP tables for all four Smith tori, anisotropic axial facets, certified free-energy sector budgets, free-rotor ordering theorem, and validated anisotropic 3+1D Z2 transfer tables |
 
 ## Block averaging, operator inequalities, and obstructions
 
