@@ -551,6 +551,7 @@ of the Yang-Mills mass gap.
 - **R3 all-N closure impossibility and block-factor trade-off** All-N fixed-N closure obstruction PROVED via 0F3(;2,2,2;s); exact m4/t^16=1/41472000 and N=3 kill pred/exact=43375/36; bent-pair beta^10 coefficient 3/524288 resolves flag; b=2 uniquely optimal.
 - **Opening 12 red-team: KP pressure ceiling, E does not imply (UCA*), wrapping-32 repair** Opening 12 red-team: KP torus pressure ceiling 1/(4e) gives E-not-implies-(UCA*) counterexample; 17 wrapping constant needs 32 or e^{-can0}<=1/16; exact 6j, CB0/CB1 and O4/consumer checks; all actual-Wilson targets remain OPEN.
 - **Referee replication: R_coh <= C n'^3, sharp constant 1, seam orthogonality and common-mode counterexample** Opening 13 R2: product-Gaussian full-space R_coh/n'^3 sup=1 (not 2/3); Wilson V2 q2->1/64; seam common-mode family Ray~(2B(s)/3)n^4; 3 errata to ; 4D Wilson target OPEN.
+- **Opening 14 (R2): fibre margin alpha_D and lambda_min(D_block) - exact Gaussian/Z2/Wilson-trial bounds and counterexamples** Exact product-Gaussian lambda_min(D_block)=1 and Wilson beta=0 gauge-invariant bound (1+1/n')^2; massive m<=4 and 2D Z2 lambda_min(D_block)>=1; Z2 lambda_min(A)->0; vMF/averaged-projection counterexamples; actual Wilson fibre margin OPEN.
 
 ## See also
 

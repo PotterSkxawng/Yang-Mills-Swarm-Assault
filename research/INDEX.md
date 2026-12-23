@@ -404,6 +404,7 @@ the historical working archive and are listed here for provenance only.
 | [OPENING12_REDTEAM.md](OPENING12_REDTEAM.md) | Red-team audit of Opening 12: KP torus pressure ceiling 1/(4e), explicit E-not-implies-(UCA*) tower counterexample, wrapping factor 17 vs 32 repair, (CF)_SN reference absorption, exact 6j/CB0/CB1/O4/consumer-constant checks. |
 | [Referee_replication_R_coh_C_n_3_sharp_constant_1_seam_orthogonality_an.md](Referee_replication_R_coh_C_n_3_sharp_constant_1_seam_orthogonality_an.md) | Opening 13 R2 referee: independent exact replication of product-Gaussian full-space R_coh (sharp constant 1), Wilson V2/weighted ratios with factor-4 erratum, exact seam counts and asymmetric-fibre common-mode counterexample; actual Wilson target OPEN. |
 | [FIBRE_MARGIN_DBLOCK.md](FIBRE_MARGIN_DBLOCK.md) | Exact lambda_min(D_block) on Gaussian chaos, 2D Z2 and counterexamples; actual Wilson OPEN |
+| [FIBRE_MARGIN_LAMBDA_MIN_D_BLOCK.md](FIBRE_MARGIN_LAMBDA_MIN_D_BLOCK.md) | Referee verdict and exact computations for lambda_min(D_block): product Gaussian =1, Wilson beta=0 gauge-invariant (1+1/n')^2, massive m<=4 and 2D Z2 >=1, Z2 lambda_min(A)->0, vMF/compression and block counterexamples; actual 4D Wilson uniform fibre margin OPEN. |
 
 ## Existence, renormalization group, and series
 
