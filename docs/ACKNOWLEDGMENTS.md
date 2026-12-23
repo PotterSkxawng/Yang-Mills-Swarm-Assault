@@ -14,6 +14,25 @@ not imply endorsement of the statements made here.
   Cited for reference only. The repository has no license, so no files from it are copied
   or redistributed here.
 
+## Additional related projects and sources
+
+- **Goldstein-Guevara 3D abelian Higgs/scalar QED3** (`marikgoldstein/qed3-mass-gap`,
+  Apache-2.0) and **scottnarmstrong/balaban-lean** (Apache-2.0): adjacent-dimension and
+  formalization context; no files copied.
+- **scottnarmstrong/yang-mills-informalization** (Apache-2.0) and
+  **scottnarmstrong/humanise-yang-mills** (Apache-2.0 / CC-BY-4.0): informalization and
+  statement-fidelity maps, cited for context.
+- **bharathsrivats/fisher-lorentz-formalization** (Apache-2.0) and
+  **ColinBundschu/mass-gap** (Apache-2.0): related formalization projects, cited only.
+- **rStation Yang-Mills papers** (<https://rstation.ai/problems/yang_mills/papers>):
+  unrefereed AI-generated preprints, cited as external claims only.
+- **Yi Yu**, Zenodo `25530047` (no licence, cite only); **Misumi** arXiv:2612.00849;
+  **Shen** arXiv:2611.39042; **Piazza-Shen** arXiv:2610.35286; **Nissim**
+  arXiv:2510.22788. These are cited for context and provenance only.
+- Unlicensed repositories, including Alpoge-Sussman and arhancanli/yang-mills-mass-gap,
+  are cited only; no files from them are copied or redistributed here.
+
+
 ## Scope
 
 These external works are independent of this archive and are credited as sources and related

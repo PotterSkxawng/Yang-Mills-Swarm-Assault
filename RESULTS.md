@@ -160,6 +160,7 @@ of the Yang-Mills mass gap.
 - **H2 extremizer audit: corrected Cholesky congruence and spectra** Corrected the Cholesky congruence used in the small-torus extremizer analysis; the reported C_A^min beta-growth and flat frontier are artifacts, with corrected 4x4 C_A^min near 2.006-2.009 and small genuine C_B excesses at beta=2.
 - **Principal-box flux splitting and pinned-core Lean formalization** Formalized principal-box flux splitting, twist identities, and pinned-core statements in pure-core Lean 4 with 28 declarations and standard axioms only.
 - **Low-dimensional gauge testbeds: reconciled ledger and errata** Reconciled low-dimensional gauge testbed constants and errata, including corrected SU(2) coarse-loop trial weights and convention locks for base-link versus site-cube geometries.
+- **Global external progress survey: Yang-Mills existence and mass gap** Curated global survey of external Yang-Mills progress as of 2026-12-23; no external result closes the 4D mass gap or supplies the open estimates.
 
 ## See also
 
