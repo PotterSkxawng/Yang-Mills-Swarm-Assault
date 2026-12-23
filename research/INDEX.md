@@ -371,6 +371,7 @@ the historical working archive and are listed here for provenance only.
 | [H2_SDPI_CONSUMER_CHAIN_AUDIT.md](H2_SDPI_CONSUMER_CHAIN_AUDIT.md) | Exact audit of coherence/fibre-margin/Gram/cross-leakage to BP_loc/H2/X_avg, with threshold errata and 344 checks |
 | [CONSUMER_CHAIN_LEAN_AUDIT.md](CONSUMER_CHAIN_LEAN_AUDIT.md) | Statement-fidelity and axiom audit of the public Lean consumer chain: full re-audit of all 279 pure-core theorems, W37 candidate pre-checks, public sanitizer/path corruption findings and fixes. |
 | [OPS_SAFETY_AUDIT.md](OPS_SAFETY_AUDIT.md) | Resource, repository integrity, outside-repository path, unlicensed-copy provenance, and untrusted-content safety audit with reproducible stdlib checker. |
+| [R1_COHERENCE_WEIGHTED_GRAM_SYNTHESIS.md](R1_COHERENCE_WEIGHTED_GRAM_SYNTHESIS.md) | Exact product-Gaussian coherence constant C=2 (repairs C=1 reports), weighted (W)-M2 fibre equivalence, seam/offset overlap corrections and boundary-layer theorem |
 
 ## Existence, renormalization group, and series
 
