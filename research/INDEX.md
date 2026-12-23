@@ -791,6 +791,7 @@ the historical working archive and are listed here for provenance only.
 | [WEIGHTED_AVERAGE_CRITERION.md](WEIGHTED_AVERAGE_CRITERION.md) | Proof of the exact 1/log N boundedness criterion for monotone excess, sharp Abel partial-sum constant, certified O4c combinatorics, and torus-rate erratum |
 | [W38_C16_REDTEAM_MULTIPLICITY_AUDIT.md](W38_C16_REDTEAM_MULTIPLICITY_AUDIT.md) | New multiplicity>=2 repeated-angle counterexample/correction for B_eff history independence, earlier-wave bulk counterexample corroboration, exponent audit; actual Wilson OPEN |
 | [X2_red_team_C16_replication_errata_and_Cauchy_min_closure.md](X2_red_team_C16_replication_errata_and_Cauchy_min_closure.md) | Independent exact replication of C16 combinatorics/plaquette/Wick/scheme/neutral/forcing results; PROVED uniform Cauchy-min constant 4/(3R); complex-B printed-source downgrade; exact errata; actual 4D Wilson targets OPEN |
+| [W38_O4C_QUADRATIC_CHANNEL_REDTEAM.md](W38_O4C_QUADRATIC_CHANNEL_REDTEAM.md) | Affine-quadratic tail classification, explicit (SI+)-compatible local Gaussian model straddling B_L, fixed-g to g^2 coefficient quantifier trap, complex-B source audit |
 
 ## See also
 
