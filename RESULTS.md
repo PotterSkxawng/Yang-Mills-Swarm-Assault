@@ -205,6 +205,7 @@ of the Yang-Mills mass gap.
 - **Bessel-recurrence Wilson rigidity and explicit positive non-Wilson defect laws** Bessel-recurrence Wilson rigidity holds on zero-free sequences but fails on an exact rational positive defect law at r3=0 (A=1/25 corner); finite truncations never force Wilson.
 - **Wilson-curve rigidity via Bessel recurrence: classification, center counterexamples, finite truncations, blocking** W_n=0 for all n characterizes Haar/Wilson among absolutely continuous SU(2) single-plaquette laws; center mixtures are singular counterexamples and every finite truncation admits explicit positive non-Wilson solutions.
 - **Sharpened cross/leakage bound and fixed-margin Gram closure for delta^2** Exact operator bound delta^2 <= alpha*beta*kappa strictly improves prior cross-parameter bounds; fixed-margin closure constant loses the (1-kappa_0)^{-1} factor; 4x4 strict-gap certificate repaired with exact rational checks (226 PASS); actual Wilson inputs remain OPEN.
+- **O4c/LOC2 exploit: Cauchy-min extremals, 463 monomials, and sharp N_b pointwise bounds** 126 pure-stdlib checks PASS; sharp N_b pointwise extremal and max-Gaussian moment sharpen O4AB/Smith N_b powers; C14 counterexample refuted; no closure of O4c or mass gap.
 
 ## See also
 
