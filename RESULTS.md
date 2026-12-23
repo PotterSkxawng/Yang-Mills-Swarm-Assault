@@ -333,6 +333,7 @@ of the Yang-Mills mass gap.
 - **Higher-chaos exact truncation: massive m>=5/6 rational PSD brackets and first-chaos audit** First exact rational PSD brackets at massive chaos m=5 and m=6 (M=6 toy); 110 PASS exact checks; no 4D Wilson claim.
 - **R2 referee: exact higher-chaos truncation (m>=5) and rational PSD certificates** Product-Gaussian m=5..12 exact rationals (beta=29/28, delta^2=559/117600, ell=79/6144), exact m=5 PSD certificates, massive m=6 row, SU(2) D<=1 Hankel non-PSD certificate.
 - **Higher-chaos exact truncation: certified m=5 Gaussian intervals, SU(2) character certificates, and first-chaos upper bounds** Exact rational m=5 massive Gaussian intervals (L=2) and L=4 m=2 intervals, product exact m=5..8 rows, SU(2) character Hankel non-PSD certificate at beta=2, and first-chaos upper-bound classification.
+- **Sharp cross-parameter bound delta^2 <= alpha beta kappa and repaired 4x4 certificates** New exact sharp bound delta^2 <= alpha*beta*kappa dominates W29/W33// cross bounds; clean rational 4x4 strict-gap certificate C_B^min(2)=8/5<2<573/280 and independent W34/W36 certificate audit; actual Wilson fixed-margin target remains OPEN.
 
 ## See also
 
