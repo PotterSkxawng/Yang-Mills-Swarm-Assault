@@ -191,6 +191,7 @@ the historical working archive and are listed here for provenance only.
 | [EXACT_SERIES16.md](EXACT_SERIES16.md) | Exact beta^16 coarse-activity coefficient, area-16 support counts/amplitudes, mixed-spin fusion amplitudes, and Borel t=2 table extension with tolerance audits and errata |
 | [EXACT_SERIES_SPIN_NETWORK.md](EXACT_SERIES_SPIN_NETWORK.md) | Exact rational quaternion-S3 spin-network evaluation closes the beta^16 coefficient -3427667/11415217766400, reconciles // errata, sharpens effective Borel radius to 2 and majorant window to beta<=1826855/1e8. |
 | [EXACT_SERIES_AUDIT.md](EXACT_SERIES_AUDIT.md) | Independent area-16 support enumeration, exact quaternion spin-network evaluation, corrected beta^16 series, Borel radius and tolerance audits |
+| [EXACT_SERIES_BETA16_AREA16.md](EXACT_SERIES_BETA16_AREA16.md) | Resolves higher-spin cost-16 amplitudes, proves E_c1 beta16, re-evaluates all area-16 orbit reps, extends Borel t=2 and majorant window. |
 
 ## Existence, renormalization group, and series
 
