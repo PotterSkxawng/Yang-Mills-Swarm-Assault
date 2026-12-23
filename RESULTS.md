@@ -253,6 +253,7 @@ of the Yang-Mills mass gap.
 - **Sector-resolved flux/twist thresholds at a principal box: R2 replication and convention audit** Independent replication confirms sector-resolved flux and twist thresholds at a principal box and records a convention audit; actual Wilson targets remain open.
 - **Zero-free to B-degree criterion: analytic Perron-Frobenius classification and Wilson tuning** Classified analytic Perron-Frobenius families for the zero-free to B-degree criterion, determined the sharp threshold, and evaluated the Wilson tuning case.
 - **Sharp zero-free to B-degree criterion for analytic Perron-Frobenius families** Exact two-state and sharp multistate B-degree criterion a_*+log(d-1) for analytic PSD Perron-Frobenius families; zero-free strips/AF running cannot imply it; actual Wilson weak-coupling criterion remains OPEN.
+- **Zero-free to B-degree criterion: two/multi-state classification and Wilson tuning evaluation** Exact classification of the zero-free/B-degree transfer criterion: two-state iff a_*=9.0108523115..., multi-state refutation by maximal-strip tensor powers, sharp corrected threshold a_*+log(M-1), AF-rescaled strip identity delta*=11/(6pi), and exact 2D Wilson shift 3.004e-7; 4D Wilson remains open.
 
 ## See also
 
