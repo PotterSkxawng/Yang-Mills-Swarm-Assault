@@ -292,6 +292,7 @@ of the Yang-Mills mass gap.
 - **Non-KP cube-polymer frontier: exact compatibility polynomial and G2-rest local ceiling** Exact Sturm root brackets for the 78-neighbour cube independence polynomial; support data through area 16 audited; optimistic (G2-rest) hybrid profile boosted to 0.5402 and proved infeasible at beta_W=0.54036 (conditional on open multi-sheet tail repair).
 - **Precise (CF)_SN/(UCA*) common specification, S8 recoupling proof and terminal-landing audit** supplies a fixed-reference common specification of (CF)_SN/(UCA*) with exact reference-smallness and literal-(UCA) counterexamples, an exact S8 recoupling proof reconciling , terminal-landing separations, and O4 chain DAG isolation; all actual-Wilson targets remain OPEN.
 - **Opening 12 B2: (CF)_SN/(UCA*) specification, recoupling signs, terminal landing and O4 chain audit** Opening 12 B2: 59/59 stdlib checks pass; literal (UCA) counterexample and 17C vs 32C wrapping repair; exact negative 6j examples; exact 4D one-step 8/27 Wilson mismatch and surface enumeration; 463 exact O4 monomials; actual 4D SU(2) E/(CF)_SN/(UCA*)/(CB0)/(CB1)/O4 remain OPEN.
+- **Opening 12: beta^10 connected terminal-landing term** PROVED exact order-beta^10 connected bent-loop residual 3/524288; actual-Wilson CF_SN/UCA/CB0/CB1/O4c remain OPEN.
 
 ## See also
 

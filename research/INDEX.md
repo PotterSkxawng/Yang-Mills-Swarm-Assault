@@ -205,6 +205,7 @@ the historical working archive and are listed here for provenance only.
 | [R2_referee_replication_Opening_11_G2_rest_audit.md](R2_referee_replication_Opening_11_G2_rest_audit.md) | Exact replication of cube polynomial and arithmetic; parity lemma and profile ceilings; Lemma-3 gap. |
 | [NON_KP_CUBE_POLYMER_W37.md](NON_KP_CUBE_POLYMER_W37.md) | Exact 78-neighbour cube compatibility polynomial and Sturm roots, Shearer/clique thresholds, support-table audit, multi-sheet count counterexample, and exact optimistic (G2-rest) profile ceiling beta_W<0.54036 |
 | [CONSTRUCTIVE_RG_B2.md](CONSTRUCTIVE_RG_B2.md) | Non-circular (CF)_SN/(UCA*) common specification, exact 6j recoupling sign obstruction, exact 4D one-step/CB0-CB1 arithmetic, and O4 chain link/consumer-constant audit |
+| [Opening_12_beta_10_connected_terminal_landing_term.md](Opening_12_beta_10_connected_terminal_landing_term.md) | Exact beta^10 connected two-coarse-plaquette residual 3/524288; precise UCA/CF specification; recoupling signs; O4 chain constants and 437-to-463 erratum. |
 
 ## Existence, renormalization group, and series
 
