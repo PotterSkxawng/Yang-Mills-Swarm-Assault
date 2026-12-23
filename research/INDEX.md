@@ -218,6 +218,7 @@ the historical working archive and are listed here for provenance only.
 | [FIBRE_MARGIN.md](FIBRE_MARGIN.md) | Exact compression fibre margin lambda_min(D_block) and Schur constant C_A^(A) on Gaussian chaos m<=4, exact 2D Z2 tori and Wilson strong-coupling/vMF tests; counterexample catalogue; weak-coupling Wilson uniform bound open. |
 | [R2_FIBRE_MARGIN_ALPHA_D.md](R2_FIBRE_MARGIN_ALPHA_D.md) | Exact lambda_min(D_block) spectra in Gaussian/Z2/Ising/Wilson beta=0 testbeds; product Gaussian =1 theorem; RP Gaussian alpha_D divergence; vMF n'^d loss; actual Wilson OPEN. |
 | [FIBRE_MARGIN_R2.md](FIBRE_MARGIN_R2.md) | Exact Gaussian, 2D Z2, Wilson beta=0, and reflection-positive counterexample checks for the fibre margin. |
+| [W37_125_FIBRE_MARGIN.md](W37_125_FIBRE_MARGIN.md) | Exact lambda_min(D_block)=1 for product Gaussian chaos m>=1; 2D Z2 finite spectrum; corrected base-in-cube Gaussian block; vMF/compression obstructions and hidden-global-mode counterexample |
 
 ## Existence, renormalization group, and series
 
