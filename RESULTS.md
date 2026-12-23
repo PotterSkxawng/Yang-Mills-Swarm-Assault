@@ -287,6 +287,7 @@ of the Yang-Mills mass gap.
 - **R12 non-KP cube polymer frontier: exact graph, hard-core ceilings, and finite-support audit** New exact biregular clique-tree threshold beta=1.9920276846 (activity 0.0259374246); corrected N_p(12,16)=(80,2728) matching v4; exact zero new connected mod2 support classes from 6-cube fillings through area 16.
 - **R12 non-KP polymer frontier: exact 78-neighbour polynomial, FP zero-free ceiling 1.4541, corrected n=11 census and 0.540 conditional certificate** 78-neighbour cube independence/4-orbit/bivariate polynomials verified; FP radius R=0.005674545247 gives beta_FP=1.454086144; n=11 missing support sector adds 4.65e-6 to R_non; corrected 0.540 certificate margin 8.8e-6; Lemma-3 multi-sheet gap and 0.600203 ceiling remain.
 - **R12 non-KP polymer frontier: exact cube compatibility polynomial, support-search audit, and G2-rest ceiling** Verified exact cube compatibility/Sturm roots, corrected support counts (N_p(12)=80, N_p(16)=2728), and proved the hybrid 5-choice (G2-rest) profile cannot close at 0.600203; 0.539 remains gapped on the multi-sheet count.
+- **: exact cube compatibility graph, missed n=11 sheet term, and 0.5398 local ceiling** Corrected support classification adds a 3.1e-8 F=12 term; 0.5398 conditional certificate; exact local ceiling at 0.5404.
 
 ## See also
 
