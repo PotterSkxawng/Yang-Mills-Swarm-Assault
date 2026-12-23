@@ -582,6 +582,7 @@ the historical working archive and are listed here for provenance only.
 | [FIBRE_MARGIN_GAUSSIAN_COLLAPSE.md](FIBRE_MARGIN_GAUSSIAN_COLLAPSE.md) | Exact rational certificates: product Gaussian lambda_min=1; N=6 exponential covariance gives lambda_min<=(1-rho)(1+rho)^2 -> 0 so alpha_D->infinity; hidden-mode anchor; consumer bridge to weighted (W)/M2. |
 | [FIBRE_MARGIN_CERTIFIED.md](FIBRE_MARGIN_CERTIFIED.md) | Exact fibre-factor theorem and consumer constants, Gaussian/Z2 spectra, erratum audit, and a local finite-range staggered-Gaussian counterexample to uniform fibre margin |
 | [FIBRE_MARGIN_REDTEAM_180.md](FIBRE_MARGIN_REDTEAM_180.md) | Refutes active-subspace factor, proves sharp beta_R replacement, gives exact local AR(1) Gaussian fibre-gap collapse |
+| [FIBRE_MARGIN_REDTEAM_181.md](FIBRE_MARGIN_REDTEAM_181.md) | Red-team 2 replication of C11: exact Gaussian spectra, corrected PSD checker, T=c0(I-G) bridge, and local RP hard-constraint fibre zero mode |
 
 ## Existence, renormalization group, and series
 
