@@ -501,6 +501,7 @@ of the Yang-Mills mass gap.
 - **Lean credit and license audit** Lean credit/license audit: no unlicensed copies found; sanitizer erases OpenAI attribution in 84 public files and 342 pending credit-bearing files unless fixed.
 - **Certified exact series and spin-network enumeration through beta^16** Exact coarse-plaquette activity through beta^16 re-certified: -3427667/11415217766400, 20,413 supports, cost-16 mixed terms 10/81 and 3/256; 2D SU(2) torus formula adjudicated; S8 erratum refuted (1/648).
 - **Certified Computation 2: exact rational PSD/spectral/interval certificates (higher-chaos, Gram margin, fibre margin, toron/free-rotor)** Exact certificates verify finite higher-chaos brackets, Gram-margin optimizer intervals, 4x4 strict-gap/fibre ledger, and toron/free-rotor constants (98 PASS/0 FAIL); actual 4D SU(2) Wilson remains OPEN.
+- **Certified Computation 3: Exact low-dimensional testbeds and 2D SU(2) torus adjudication** Exact testbed replication (74 PASS): 2D SU(2) torus weight is (a_m/(m+1))^{n^2}, confirming /062 and refuting ; beta^10 coefficient 3/524288 is correct ( factor-1024 flag false).
 
 ## See also
 
