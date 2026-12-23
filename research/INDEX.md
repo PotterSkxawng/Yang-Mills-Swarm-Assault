@@ -155,6 +155,7 @@ the historical working archive and are listed here for provenance only.
 | [ANISOTROPIC_FLUX_TWIST_SIMPLEX.md](ANISOTROPIC_FLUX_TWIST_SIMPLEX.md) | Exact anisotropic Walsh-simplex LP table (9 GL(3,2) orbits), all-shape rotor ordering proof, and certified rational 3+1D Z2 flux/twist switching tables. |
 | [FLUX_TWIST_SHAPE_STRATIFIED.md](FLUX_TWIST_SHAPE_STRATIFIED.md) | Exact cubic/tetragonal/orthorhombic flux-twist dictionaries and sharp partial-twist LP tables; explicit positive-kernel counterexamples showing cubic one-twist/factor-3/r_c constants fail on tetragonal boxes; time-depth root-positivity audit and errata. |
 | [W38_FLUX_TWIST_ANISOTROPIC_LP.md](W38_FLUX_TWIST_ANISOTROPIC_LP.md) | Complete exact anisotropic twist-subset LP classification (127 subsets, 9 GL(3,2) orbits) with sharp thresholds, plus 55-check independent replication of flux/twist sector theorems. |
+| [FLUX_TWIST_ANISOTROPY_REDTEAM.md](FLUX_TWIST_ANISOTROPY_REDTEAM.md) | Exact anisotropic S2 partial-twist orbit LP, free-rotor twisted-ratio blindness counterexample across FVC shapes, and (P) not implying sector-resolved convergence. |
 
 ## Block averaging, operator inequalities, and obstructions
 
