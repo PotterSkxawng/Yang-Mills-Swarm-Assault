@@ -543,6 +543,7 @@ the historical working archive and are listed here for provenance only.
 | [AREA18_SERIES_BOREL.md](AREA18_SERIES_BOREL.md) | Exact area-18 SU(2) support/amplitude census, complete beta^18 coarse-activity coefficient, Borel t=2 cumulative and first negative Möbius amplitudes; legal-torus status open |
 | [NEGATIVE_AREA18_AND_BETA18.md](NEGATIVE_AREA18_AND_BETA18.md) | Independent check finds 128 negative area-18 all-half amplitudes (-1/262144) confirmed by a second evaluator; exact beta^18 (known mixed) and cumulative t=2 log numerator -32035216 |
 | [ATYPICAL_INFINITY_AND_SIGN_DEFINITE_BOREL.md](ATYPICAL_INFINITY_AND_SIGN_DEFINITE_BOREL.md) | Every complex action is atypical at infinity on legal SU(2) Wilson tori and U(1) cube toy; positive finite-support Bessel monomials have sign-definite t=2 log |
+| [AREA18_SERIES_BOREL_SYNTHESIS.md](AREA18_SERIES_BOREL_SYNTHESIS.md) | Fresh independent area-18 enumeration (101,616 supports; 1,764 orbits), exact A18=41081/16384 with first negative amplitudes, complete beta18=-5694677477/547930452787200, cost-18 Borel cumulative -32035216/pi, synthesis of legal-torus/atypical t=2 status |
 
 ## Existence, renormalization group, and series
 
