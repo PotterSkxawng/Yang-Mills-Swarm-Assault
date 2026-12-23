@@ -1,0 +1,9 @@
+NEG beta=5 N=9 x=-1 bits=120 depth=40: ok=True upper=-3.290661e-03 (exact hi numerator ~ 111 bits)
+NEG beta=10 N=21 x=-1 bits=140 depth=40: ok=True upper=-1.228765e-07 (exact hi numerator ~ 118 bits)
+NEG beta=20 N=43 x=-1 bits=160 depth=40: ok=True upper=-2.258771e-15 (exact hi numerator ~ 112 bits)
+NEG beta=50 N=111 x=-1 bits=300 depth=100: ok=True upper=-1.540760e-41 (exact hi numerator ~ 165 bits)
+NEG tolerance point beta=20 N=36 x=-9929/10000: ok=True upper=-1.358694e-11
+NEG tolerance point beta=50 N=56 x=-9967/10000: ok=True upper=-1.693543e-11
+POS-BERNSTEIN beta=5 N=10 bits=120: ok=True nodes=7
+POS-BERNSTEIN beta=10 N=22 bits=160: ok=True nodes=7
+POS-BERNSTEIN beta=20 N=44 bits=200: ok=True nodes=11
