@@ -796,6 +796,7 @@ the historical working archive and are listed here for provenance only.
 | [C16_BRIDGE_MASTER_TAIL_OBSTRUCTION.md](C16_BRIDGE_MASTER_TAIL_OBSTRUCTION.md) | Consumer-ready O4c/LOC2 plus tail-attractor closure theorem with exact R1/R2/R3 residual split, certified constants, and explicit l2 tail counterexamples to finite-dimensional spectral weakening |
 | [C16_RATIONAL_LEAN_CORE.md](C16_RATIONAL_LEAN_CORE.md) | Lean 4 rational core (38 theorems, standard axioms) plus 44-check exact certificate and read-only Lean audit |
 | [O4C_SHARP_RATE_AND_F2_VERIFY.md](O4C_SHARP_RATE_AND_F2_VERIFY.md) | F2 rerun 82/0 plus sharp delta0 rate and torus rate improvement |
+| [W38_C16_PRIMARY_AUDIT.md](W38_C16_PRIMARY_AUDIT.md) | Complex-B audit, exact pairing and N_b constants, scheme covariance, tail residuals; actual 4D Wilson OPEN |
 
 ## See also
 
