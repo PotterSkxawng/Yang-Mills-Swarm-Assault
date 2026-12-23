@@ -103,6 +103,7 @@ the historical working archive and are listed here for provenance only.
 | [LINDEBERG_BOUNDARY_AUDIT.md](LINDEBERG_BOUNDARY_AUDIT.md) | Red-team audit of Opening 24: corrected SU(2) density-ratio exponent, latent Gaussian chi-squared, B-form aspect factor, product-toy normalization, and strong-coupling comparator scope. |
 | [W37_107_CONSTRUCTIVE_RG_BRIDGE.md](W37_107_CONSTRUCTIVE_RG_BRIDGE.md) | Opening 12 E2 bridge: precise (CF)_SN/(UCA*) common specification, exact implication ledger, recoupling sign/positivity checks, terminal-landing and O4 consumer constants |
 | [W37_184_SDPI_HIGHER_CHAOS.md](W37_184_SDPI_HIGHER_CHAOS.md) | Exact mode-resolved product-Hermite SDPI and compressed-kappa blocks, chaos 2+ defects, and non-Gaussian RP scale-mixture leakage. |
+| [UVWING_REDTEAM.md](UVWING_REDTEAM.md) | Hostile audit of the UV-wing (GC*)/(CD-poly-W) chain: conditional status on unrefereed Cor. 166, RP 3-state and rational-certificate errata, barrier status, external claims audit and open targets. |
 
 ## Existence, renormalization group, and series
 

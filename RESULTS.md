@@ -175,6 +175,7 @@ of the Yang-Mills mass gap.
 - **Higher-chaos SDPI exact blocks in product Gibbs/Hermite sectors** Proved all-chaos alpha=1 for product Gaussian; exact m=2..4 SDPI and compressed kappa formulas; non-Gaussian RP mixture persists kappa>=675/3619; actual Wilson OPEN.
 - **R10 weighted (I1')_varpi: exact admissibility, varpi density obstruction, and channel power** Classified admissible (I1')_varpi weights and sequential martingales; showed Smith's literal varpi history weight is asymptotically too large to be a lower density floor (primary large-field bound decays strictly faster than varpi); proved exact connected d_C<=5 subtraction {4,5}, harmless order-m=1 w=6 parity count, and kappa<1 / eta in (0,1-kappa] window.
 - **Exact I1/I2 channel power margin and Ward/F3 scalar reconstruction chain** Exact I1/I2 channel power-margin law sigma=max(7-w,7-d)=7-min(w,d); sharp subtraction frontier (d_min=6 -> sigma=1; d_min=7 -> sigma=0 for w>=7); first-order weight-6 harmless count; weight-loss taxonomy; source-verified Ward/F3 and scalar reconstruction chain; actual Wilson inputs remain OPEN.
+- **UV-wing GC*/CD-poly-W: red-team audit, errata and barriers** Red-team audit of Opening 35: actual-Wilson (GC*)/(CD-poly-W) remains OPEN; new exact errata in 3-state RP normalization and rational-weight certificate; all barriers and conditional implications verified (304/304 checks).
 
 ## See also
 
