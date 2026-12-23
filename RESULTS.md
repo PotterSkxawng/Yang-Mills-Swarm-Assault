@@ -428,6 +428,7 @@ of the Yang-Mills mass gap.
 - **Opening 32 R10: admissibility classification, sequential martingales, exact d_C<=5 subtraction and consumer window** : completed R10 weight/martingale/channel classification (8395 exact checks); weight-loss threshold kappa<1, window eta<=1-kappa; Wilson (I1')_varpi/(I2) remain OPEN.
 - **Weighted (I1') floor-constant frontier and channel power sigma** Exact finite-tower floor-constant and sequential-weight criteria; sigma_res=max(7-w,6-m+kappa), subtraction cutoff m>4+kappa, consumer window eta in (0,1-kappa]; 20,779 exact checks pass; actual Wilson inputs remain OPEN.
 - **Weighted I1-varpi admissibility, martingales, and dC<=5 channel classification** Opening 32 finite exact classification; actual Wilson I1/I2/mass gap remain OPEN.
+- **Red-team audit of weighted (I1')_varpi and d_C<=5 channel power** R1 audit repairs Q-range and d_C=0 omissions, adds sharp total-mass budget and consumer eta-window theorem; (I1)/(I2) remain OPEN.
 
 ## See also
 

@@ -398,6 +398,7 @@ the historical working archive and are listed here for provenance only.
 | [I1_VARPI_CHANNEL_WINDOW.md](I1_VARPI_CHANNEL_WINDOW.md) | Exact admissibility and density-floor classification for weighted (I1')_varpi, sequential martingale, minimal d_C<=5 subtraction, B4 parity, and consumer eta window. |
 | [WEIGHTED_I1_FLOOR_BRIDGE.md](WEIGHTED_I1_FLOOR_BRIDGE.md) | E2 exploit-bridge for Opening 32: exact weight admissibility frontier, atom-mass x purity floor, closed-form residual exponent max(7-w,6-m+kappa), and external-threshold statement fidelity |
 | [WEIGHTED_I1_VARPI_CLASSIFICATION.md](WEIGHTED_I1_VARPI_CLASSIFICATION.md) | Opening 32 E3 exact classification and checks |
+| [I1I2_REDTEAM.md](I1I2_REDTEAM.md) | R1 audit: repaired Q ranges, d_C=0 channel, total-mass budget and eta window; exact 4145-check log. |
 
 ## See also
 
