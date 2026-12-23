@@ -415,6 +415,7 @@ of the Yang-Mills mass gap.
 - **L10 Theorem T (SI+), CFN constants, minimal lemma** L10 conditional core tightened: explicit CFN constants C=2^{M+2}C_e, p=1 critical generation rate, exact (SI+) clause-minimal models, and saturated B_eff=B_L/volume/L thresholds; actual Wilson still OPEN.
 - **L10 step heterogeneity: sharp summability threshold and sharpened CFN constants** Proves in model classes and conditionally sharpens CFN constants and isolates threshold alpha>=1 vs alpha<1 for step heterogeneity; actual 4D Wilson L10/(SI+)/B_eff remain OPEN.
 - **Centered-feedback normal form under (SI+): moving coboundaries, sharp constants, and L10 obstructions** : bounded moving coboundary gives fixed-coefficient CFN; sharp cohomology constants; periodic theta_k rescued with mean B; block-drift counterexample; actual Wilson literal L10 still OPEN.
+- **E1: Theorem T under (SI+), CFN constants, non-homogeneity dichotomy and T1-T6** Theorem T conditional on (SI+); CFN constants/uniqueness; (SI+) sharp dichotomy; L_min+; T6 depth-torus threshold; actual Wilson L10 remains OPEN.
 
 ## See also
 

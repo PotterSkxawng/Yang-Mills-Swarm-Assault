@@ -382,6 +382,7 @@ the historical working archive and are listed here for provenance only.
 | [L10_Theorem_T_SI_CFN_constants_minimal_lemma.md](L10_Theorem_T_SI_CFN_constants_minimal_lemma.md) | Opening 30 B1: repaired conditional Theorem T core with explicit CFN constants, critical p=1 generation threshold, clause-minimal L_min, saturated B_eff=B_L counterexample, and volume/L uniformity bounds; actual 4D Wilson remains OPEN. |
 | [L10_HETEROGENEITY.md](L10_HETEROGENEITY.md) | Existence-side literal L10: independent CFN potential/constants, sharp log-log heterogeneity threshold replacing (SI+) for containment, and minimal local lemma refinement. |
 | [Centered_feedback_normal_form_under_SI_moving_coboundaries_sharp_const.md](Centered_feedback_normal_form_under_SI_moving_coboundaries_sharp_const.md) | Opening 30 B3: moving-coboundary CFN, sharp cohomology constants, transient-layer erratum, periodic-rescue and block-drift counterexamples; literal L10 for actual Wilson remains OPEN. |
+| [CFN_SI_DICHOTOMY.md](CFN_SI_DICHOTOMY.md) | Conditional repair of Theorem T under (SI+) step-homogeneity; sharp CFN constants and uniqueness; bounded-primitive vs pointwise non-homogeneity dichotomy; minimal local lemma L_min+; T1-T5 reproduced and new T6 torus-depth threshold; 90 exact checks. |
 
 ## See also
 
