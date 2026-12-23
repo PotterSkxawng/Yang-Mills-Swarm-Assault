@@ -618,6 +618,7 @@ the historical working archive and are listed here for provenance only.
 | [XAVG_HIDDEN_PAIR_REDTEAM.md](XAVG_HIDDEN_PAIR_REDTEAM.md) | Corrects product singleton-max status (earlier report Lemma D false, matching earlier report), keeps exact correlated-pair theorem/full-support failure, Dobrushin threshold erratum, and low-D audit. |
 | [XAVG_H2_PINNING_REFEREE_W38.md](XAVG_H2_PINNING_REFEREE_W38.md) | Independent audit, exact checks, and fixed-aspect pinning correction for C13 |
 | [WALLII_TESTBEDS.md](WALLII_TESTBEDS.md) | Exact Gaussian SC range (8,24], Sector2 active-fraction theorem, fixed-aspect C_A table and n'/M pinning failure outside J_h=0 |
+| [WALL_II_CONSUMER_BRIDGE.md](WALL_II_CONSUMER_BRIDGE.md) | Consumer-chain transfer constants for (BL)/p=1 (X_avg)/H2, uniform e^{2+sqrt2} dyadic product bound, and C13 independence/AR(1) layer-route audit |
 
 ## Existence, renormalization group, and series
 
