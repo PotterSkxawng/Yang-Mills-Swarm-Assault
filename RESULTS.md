@@ -456,6 +456,7 @@ of the Yang-Mills mass gap.
 - **UV-wing W37 scout: target ledger, barriers, and three attacks** Scout synthesis only: (GC*_1)/(CD-poly-W) remain OPEN for actual Wilson; exact checks 78 PASS/0 FAIL; no secondary-tier claim.
 - **Borel t=2: exact action-2 Morse saddle, all-N constrained spin sums, and quantifier repair** Exact action-2 Hessian/Morse result on non-legal 4D (2,2,1,1) torus yields a physical t=2 branch; all-N constrained spin sums cancel t=2 with t_min formula; corrected -13968/pi confirmed; U(1) 4D variation corrected to divergence form.
 - **Opening 36 B2: Borel t=2 cancellation, connectivity and consumer repair** B2: independent 1D connectivity theorem; U(1) cube partition erratum; corrected -13968/pi; Q1-Q4 consumer repairs; 67/67 checks PASS.
+- **Opening 36 Borel t=2: exact spin-log coefficients, rational complex-saddle counterexample, and consumer repairs** : exact Borel t=2 log coefficients (q_N tables) show 5R1/2-6R3/2+R5/2 leaves A2=-15/pi, A3=-25545/(8pi); exact rational complex-saddle-at-2 disconnected toy; stale -5008/pi superseded by -13968/pi; legal-torus a=2 OPEN.
 
 ## See also
 

@@ -87,6 +87,7 @@ the historical working archive and are listed here for provenance only.
 | [CONSTRUCTIVE_RG_COMMON_SPEC.md](CONSTRUCTIVE_RG_COMMON_SPEC.md) | Opening 12: fixed-reference (CF)_SN/(UCA*) specification and equivalence, reference-smallness obstruction, exact S8 seam amplitude, (CB0)/(CB1)/(UPT) separations, O4 DAG audit |
 | [OPENING12_R2_REFEREE_VERDICT.md](OPENING12_R2_REFEREE_VERDICT.md) | Independent R2 replication/verdict for Opening 12: 2D torus adjudication, spin-network amplitudes, recoupling signs, precise UCA*/CF_SN spec, threshold separation, O4 chain; all actual-4D targets OPEN |
 | [OPENING36_B2.md](OPENING36_B2.md) | Independent B2 audit: 1D connectivity theorem, constrained spin-sum toys and erratum, -13968/pi correction, legal-torus channels, Q1-Q4 repair |
+| [BOREL_T2_EXACT_AND_CONSUMER_AUDIT.md](BOREL_T2_EXACT_AND_CONSUMER_AUDIT.md) | B3: exact all-order Borel t=2 log coefficients refute 's four-order cancellation; exact rational disconnected complex-saddle-at-2 toy; stale -5008/pi superseded by -13968/pi; legal-torus a=2 remains OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
