@@ -394,6 +394,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_277_DILATION_DEFECT_WEIGHTS.md](W37_277_DILATION_DEFECT_WEIGHTS.md) | Exact weighted T inverse criterion K(w)<inf, slowly-varying and p=4 log-loss endpoint saturation, canonical range, and arbitrary-growth positive tent towers |
 | [DILATION_DEFECT_REDTEAM.md](DILATION_DEFECT_REDTEAM.md) | Opening 31 red-team: complete K(w) classification, p above 4 surjectivity correction, repaired D_N in [0,1] tower, exact two-state coexistence tower. |
 | [WEIGHTED_I1_DENSITY_FLOOR.md](WEIGHTED_I1_DENSITY_FLOOR.md) | Exact layer-cake atom-mass floor profile, purity-adjusted sequential martingale criterion, absolute-budget sequential retention correction, exact d_C<=5 sigma/log/tail certificates, and log-endpoint qualification. |
+| [Opening_32_R10_admissibility_classification_sequential_martingales_exa.md](Opening_32_R10_admissibility_classification_sequential_martingales_exa.md) | Complete finite/abstract admissibility and martingale classification; exact channel power sigma=7-min(d,w), kappa<1 margin, eta in (0,1-kappa]; errata; actual Wilson (I1')/(I2) OPEN. |
 
 ## See also
 
