@@ -550,6 +550,7 @@ of the Yang-Mills mass gap.
 - **R2 referee replication: zero-free strip, Herglotz constants, MGF extremals, transport effectivity** replicates zero-free strip pi/(2P), sharp Herglotz 2M/4M constants, beta-dependent and wide-strip toy counterexamples, exact rho-optimisation, N_closure~7.13e8-2.55e9, and finite rStation corner-inequality tests; issues errata on mixed 2M status, MGF table grid artifacts, and logB_opt -1.0 underflow; no 4D Wilson input, Clay OPEN.
 - **R3 all-N closure impossibility and block-factor trade-off** All-N fixed-N closure obstruction PROVED via 0F3(;2,2,2;s); exact m4/t^16=1/41472000 and N=3 kill pred/exact=43375/36; bent-pair beta^10 coefficient 3/524288 resolves flag; b=2 uniquely optimal.
 - **Opening 12 red-team: KP pressure ceiling, E does not imply (UCA*), wrapping-32 repair** Opening 12 red-team: KP torus pressure ceiling 1/(4e) gives E-not-implies-(UCA*) counterexample; 17 wrapping constant needs 32 or e^{-can0}<=1/16; exact 6j, CB0/CB1 and O4/consumer checks; all actual-Wilson targets remain OPEN.
+- **Referee replication: R_coh <= C n'^3, sharp constant 1, seam orthogonality and common-mode counterexample** Opening 13 R2: product-Gaussian full-space R_coh/n'^3 sup=1 (not 2/3); Wilson V2 q2->1/64; seam common-mode family Ray~(2B(s)/3)n^4; 3 errata to ; 4D Wilson target OPEN.
 
 ## See also
 
