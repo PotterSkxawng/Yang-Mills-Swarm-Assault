@@ -238,6 +238,7 @@ the historical working archive and are listed here for provenance only.
 | [PINNING_CYCLIC_ISING_LADDERS_W37.md](PINNING_CYCLIC_ISING_LADDERS_W37.md) | Exact finite-volume cyclic-Ising ladder wall statistics, rare two-wall sector lower bound, Dobrushin/conditional-Poincare pinning window, and explicit scale-uniform coupling failure |
 | [HIDDEN_HOLONOMY_PINNING.md](HIDDEN_HOLONOMY_PINNING.md) | Cyclic-Ising ladder two-wall sector E'<=3M/2+12m/(m-1) (improves ), exact Jc=0 M/(4pi^2) Fourier coefficient; exact hidden-only C_A=1/[L(1-alpha_0)] vs path-coupled Dobrushin failure; verified rStation #10 beta<1/9 and Cohen exact TV-Dobrushin root beta0(4) in (0.13103,0.13104). |
 | [W37_152_HIDDEN_HOLONOMY_PINNING.md](W37_152_HIDDEN_HOLONOMY_PINNING.md) | Exact ladder transfer matrix/wall-sector formulas, single-site Dobrushin phase diagram, two-wall Fourier scaling correction, conditional-independence bound, staggered Neel counterexample and external Dobrushin scope for Opening 17. |
+| [HIDDEN_HOLONOMY_REFEREE.md](HIDDEN_HOLONOMY_REFEREE.md) | Independent replication and verdict card for Opening 17 |
 
 ## Existence, renormalization group, and series
 
