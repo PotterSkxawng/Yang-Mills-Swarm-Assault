@@ -631,6 +631,7 @@ the historical working archive and are listed here for provenance only.
 | [PRODUCT_GAUSSIAN_ALL_CHAOS_D2_STABILIZATION.md](PRODUCT_GAUSSIAN_ALL_CHAOS_D2_STABILIZATION.md) | Exact rational proof of cumulative maxima (1,15/14,1/100,1/16,1/48,1/71) for every chaos degree, with certified support-type formulas |
 | [ZERO_PATTERN_RIGIDITY.md](ZERO_PATTERN_RIGIDITY.md) | Exact rational W_n=0 zero-pattern obstructions |
 | [product_gaussian_kappa_and_mixed_wilson_law.md](product_gaussian_kappa_and_mixed_wilson_law.md) | Exact sharp kappa<=1/(2 n'^2) for every product-Gaussian block sector, plus exact mixed positive SU(2) laws with W_n=0 |
+| [SDPI_SECTOR_CLASSIFICATION.md](SDPI_SECTOR_CLASSIFICATION.md) | Exact all-chaos maxima at L=4 and all-m proof of D=2 stabilization. |
 
 ## Existence, renormalization group, and series
 
