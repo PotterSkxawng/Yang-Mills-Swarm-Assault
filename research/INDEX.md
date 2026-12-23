@@ -172,6 +172,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_082_TUNED_BOX_MULTIPLICITY_GAP.md](W38_082_TUNED_BOX_MULTIPLICITY_GAP.md) | Exact multiplicity-gap identity q_T=a_*+log M_eff, Weyl-thermal free-field thresholds, 2D SU(2) certified root, tensor-power strip counterexample, and consumer-ready B_tun=>E constants |
 | [ZERO_FREE_BDEGREE_LEAN_CORE.md](ZERO_FREE_BDEGREE_LEAN_CORE.md) | 24 kernel-checked rational theorems, exact delta/a_* enclosures, multiplicity-gap and C06 truncation interface |
 | [C05_REPRODUCIBILITY.md](C05_REPRODUCIBILITY.md) | Independent pure-stdlib certified rerun of tuned-box constants, master identity, 2D SU(2)/Z2 and scalar-gas thresholds, positive-kernel counterexample, and adaptive truncation checks. |
+| [W38_085_TUNED_BOX_MULTIPLICITY_GAP.md](W38_085_TUNED_BOX_MULTIPLICITY_GAP.md) | Exact identity d_B=d_edge-log M_eff, uniform-gap multiplicity obstruction, certified free-scalar tuned-box thresholds and single-plaquette adaptive-truncation transfer benchmarks |
 
 ## Block averaging, operator inequalities, and obstructions
 
