@@ -419,6 +419,7 @@ of the Yang-Mills mass gap.
 - **Opening 30 E2 bridge: CFN under (SI+), L_min+, transient separation, and scale budget** Opening 30 E2 bridge: CFN/L_min repaired under (SI+); averaged coboundary bound and scale/nonuniformity budget; all actual-Wilson L10 clauses remain OPEN.
 - **exact audit: L10 threshold certification, barrier-integral erratum, and second-order CFN invariant** : exact-certified T1-T5 thresholds, corrected barrier integral/h_min (1467), new second-order CFN invariant I2=-s-l*psi/(1-lambda), sharp (SI+) defect criterion; 117 checks pass; actual Wilson still OPEN.
 - **Literal L10 red-team: SII step-homogeneity, CFN normal form, and Lmin audit** : unconditional literal L10/E1/L10-NF remains OPEN; Theorem T conditional on repaired SI++ with 43/43 exact checks.
+- **referee verdict: L10 E1 and L10-NF with (SI+) and CFN normal form** Opening 30 referee card: Theorem T requires (SI+) step-homogeneity; CFN, L_min, transient and scale checks replicate 113/113; literal L10, E1 and L10-NF remain OPEN.
 
 ## See also
 

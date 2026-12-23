@@ -386,6 +386,7 @@ the historical working archive and are listed here for provenance only.
 | [CFN_LMIN_BRIDGE.md](CFN_LMIN_BRIDGE.md) | E2 bridge for Opening 30 (Literal L10/E1/L10-NF): CFN repaired under (SI+), sharp O(1/u) weakening, explicit L_min+ constants, saturated transient counterexample gallery, averaged coboundary lemma, scale/volume budget, and consumer map; actual-Wilson L10 remains OPEN. |
 | [L10_EXACT_AUDIT.md](L10_EXACT_AUDIT.md) | Exact interval audit of L10/T1-T5 thresholds and barrier erratum (h_min 417 to 1467); new second-order CFN normal-form invariant I2 and sharp (SI+) defect checks; 117 PASS 0 FAIL. |
 | [L10_REDTEAM.md](L10_REDTEAM.md) | Opening 30 red-team: counterexample to R=0-only SI+ fallback, repaired SI++ hypotheses, nonlinear-F CFN check, Lmin ledger gap, saturated counterexample, exact Fatou checks. |
+| [L10_REFEREE.md](L10_REFEREE.md) | R2 independent replication of Theorem T/(SI+) repair, CFN normal form, minimal local lemma, scale thresholds, errata and external comparator audit (113 checks, 0 fail). |
 
 ## See also
 
