@@ -377,6 +377,7 @@ of the Yang-Mills mass gap.
 - **: independent spin-channel and S3-moment audit for Opening 25** All 16 sign patterns T_s=identity in orthonormal spin-channel basis; independent S3-moment + variable-elimination evaluator matches sn_v3 on all 29 weight<=10 orbits and 238 F=2 supports; 0 negatives; global I(A)>=0 OPEN.
 - **: spin-channel selection, deterministic degree-2 loop formula, and global-sign searches** Exact spin-channel selection rule (14,784 mixed-spin zeros), deterministic loop formula on 1432 degree-2 supports, exact amplitude spectrum through weight 10, and no negative lattice activity found in exhaustive/random searches; abstract F=2 counterexample has 12 negatives (-1/2,-1/3).
 - **Spin-channel positivity, seam gluing, and weight-8/10/16 sign tests** Proved all-spin Amp=min(d,e)/(d^L2 e^L2) for plane seam towers and product formulas for single-link seams; re-verified all 4888 2^4 supports <=10 have no negative fundamental amplitude; exact positive weight-16 (1,5,5,5) mixed amplitudes; global I(A)>=0 remains open.
+- **Opening 25 bridge: orientation-audited spin-network sign census through weight 14 and canonical gas budget** 22/22 exact bridge checks pass; 575/575 fundamental and 243 mixed (193 pos,50 zero,0 neg) weight<=14 orbits nonnegative; weight-10 class (4,6) all-spin positivity PROVED; beta_KP=0.006749667119.
 
 ## See also
 
