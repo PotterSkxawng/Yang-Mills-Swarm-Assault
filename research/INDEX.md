@@ -121,6 +121,7 @@ the historical working archive and are listed here for provenance only.
 | [C01_REDTEAM.md](C01_REDTEAM.md) | Red-team audit of C01 toron Ritz/extension claims: missing det(V) odd sector (certified improvement), shape-kappa counterexample, spectrum/compact-cutoff corrections |
 | [CERTIFIED_K84_TORON_AUDIT.md](CERTIFIED_K84_TORON_AUDIT.md) | Exact K=84 rational Bareiss certificate (B/delta>574, allowance>6.353) and adversarial audit of V_nz range, odd sector, and noncommuting determinant |
 | [W38_TORON_CONSUMER_BRIDGE.md](W38_TORON_CONSUMER_BRIDGE.md) | Exact K=84 reduced-model certificates give beta_eff>=0.268 box failure with V_nz, escape-window constraint t0>0.486 e^{C(h)}, and conditional E dyadic-box consequence |
+| [TORON_RITZ_CORE.md](TORON_RITZ_CORE.md) | Exact rational K=4 Ritz inertia/Taylor certificate: reduced constant-mode (B^circ) fails for all beta>=0.21; reproducibility package and audit |
 
 ## Block averaging, operator inequalities, and obstructions
 
