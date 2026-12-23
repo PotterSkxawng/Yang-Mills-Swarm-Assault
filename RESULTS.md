@@ -394,6 +394,7 @@ of the Yang-Mills mass gap.
 - **Wilson-curve rigidity for SU(2) single-plaquette laws and finite-truncation non-Wilson solutions** Rigidity: V_n(r)=0 for all n characterizes absolutely continuous SU(2) single-plaquette Wilson laws; finite truncations have explicit positive non-Wilson solutions; exact N=1,2 UV positivity boundaries and strict N=32 threshold 15.0929442.
 - **Intermediate-law classification and Wilson rigidity: Bessel-recurrence theorems, finite-truncation counterexamples, and UV positivity boundaries** Bessel-recurrence W_n=0 rigidity proved for positive SU(2)/U(1) single-plaquette densities; every finite order admits positive non-Wilson solutions; exact UV thresholds beta_1, beta_2 and alpha_* certified; W_1 factor-2 convention erratum.
 - **Opening 27 red-team: Wilson rigidity, UV positivity and tail separation** Repaired Wilson-rigidity theorem for W_n=0 (centre-mixture counterexamples require decay/L1), exact rung-1 and corrected 4D beta_eff series, high-precision N_pos corrections (44,112), and explicit finite-truncation non-Wilson densities.
+- **R2 referee: Wilson Bessel recurrence rigidity, tail counterexamples, and exact replication** R2 referee replication of opening-27 Wilson Bessel rigidity: 41/41 exact/numeric checks pass; W_n=0 alone is non-rigid (positive atom-mixture counterexamples), tail+nonvanishing gives Wilson (PROVED-CONDITIONAL); strict N_pos(20,50) are 44,112 not 36,56.
 
 ## See also
 

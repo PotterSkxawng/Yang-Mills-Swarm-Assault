@@ -311,6 +311,7 @@ the historical working archive and are listed here for provenance only.
 | [Wilson_curve_rigidity_for_SU_2_single_plaquette_laws_and_finite_trunca.md](Wilson_curve_rigidity_for_SU_2_single_plaquette_laws_and_finite_trunca.md) | Infinite Bessel-recurrence hierarchy characterizes a.c. Wilson single-plaquette laws; every finite truncation admits positive non-Wilson solutions; exact UV positivity boundaries. |
 | [INTERMEDIATE_LAW_WILSON_RIGIDITY.md](INTERMEDIATE_LAW_WILSON_RIGIDITY.md) | Exact Bessel-recurrence rigidity theorem for positive SU(2)/U(1) single-plaquette densities, finite-truncation non-Wilson counterexamples, 2D character-RG/Villain/cyclic separation, and UV positivity thresholds. |
 | [OPENING27_WILSON_RIGIDITY_REDTEAM.md](OPENING27_WILSON_RIGIDITY_REDTEAM.md) | Audit of Bessel recurrence W_n=0 rigidity (centre-mixture counterexamples, repaired theorem), rung-1 and 4D beta_eff exact series errata, N_pos corrections, UV positivity thresholds, finite-truncation non-Wilson solutions |
+| [OPENING27_REFEREE.md](OPENING27_REFEREE.md) | Independent R2 replication (41 PASS/0 FAIL) of W36 opening-17 Bessel-rigidity and UV positivity results; proves W_n=0 rigidity needs tail/nonvanishing hypotheses, with atom-mixture counterexamples and strict-vs-tolerance N_pos errata. |
 
 ## Existence, renormalization group, and series
 
