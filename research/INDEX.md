@@ -675,6 +675,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_CONSTRUCTIVE_RG_CB1_REPAIR_AND_DEGREE2_POSITIVITY.md](W38_CONSTRUCTIVE_RG_CB1_REPAIR_AND_DEGREE2_POSITIVITY.md) | Sharp transfer-spectrum theorem repairing CB1 thresholds, exact cumulant/KP conditional chain, and proved degree-2 orientable spin-network positivity plus sign census |
 | [CONSTRUCTIVE_RG_CONSUMER_BRIDGE.md](CONSTRUCTIVE_RG_CONSUMER_BRIDGE.md) | Z7 counterexample (UCA* not imply character-basis CF_SN); exact X/psi extremum; certified 49-node consumer DAG and constants |
 | [W38_CONSTRUCTIVE_RG_FORMALIZATION_AUDIT.md](W38_CONSTRUCTIVE_RG_FORMALIZATION_AUDIT.md) | Init-only Lean formalization of the Opening-12 rational core, 43-check exact certificate, and public Lean tree audit |
+| [C09_EXACT_SERIES_BOREL_FORMALIZATION.md](C09_EXACT_SERIES_BOREL_FORMALIZATION.md) | Lean-kernel-checked beta-series/area-18/Borel arithmetic plus exact 48x48 Hessian congruence certificate and earlier report determinant-sign erratum |
 
 ## See also
 
