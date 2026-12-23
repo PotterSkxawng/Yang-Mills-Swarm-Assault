@@ -538,6 +538,7 @@ the historical working archive and are listed here for provenance only.
 | [CONSTRUCTIVE_RG_X3_REDTEAM.md](CONSTRUCTIVE_RG_X3_REDTEAM.md) | Sharp rank-dependent X_T/psi_T theorem, (CF)_SN basis counterexample, KP budget and cubical spin-network checks |
 | [CONSTRUCTIVE_RG_BRIDGE_ENVELOPE_AND_BETA10_CUMULANT.md](CONSTRUCTIVE_RG_BRIDGE_ENVELOPE_AND_BETA10_CUMULANT.md) | Exact q-dependent defect envelope, norm separation, and independent bent two-plaquette connected cumulant at beta^10 |
 | [C08_F2_independent_pure_stdlib_rerun_manifest_and_audit_of_constructiv.md](C08_F2_independent_pure_stdlib_rerun_manifest_and_audit_of_constructiv.md) | Independent 62/62 PASS reproduction of C08 series, 2D torus, KP thresholds, 6j/link tensor, spin-network amplitudes, UCA/spectral/constant checks, with dependency manifest and errata flags |
+| [CONSTRUCTIVE_RG_SCOUT.md](CONSTRUCTIVE_RG_SCOUT.md) | C08 scout: exact meeting-seam amplitudes, orientation audit, state map, and top attacks |
 
 ## Existence, renormalization group, and series
 
