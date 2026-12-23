@@ -321,6 +321,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_WING_BARRIERS.md](UV_WING_BARRIERS.md) | UV-wing (GC*)/(CD-poly-W): rank-one nonlinear Gaussian barrier, quantitative SPIN truncation, flat-connection BE obstruction, and external audit |
 | [UVWING_OPERATOR_BARRIERS.md](UVWING_OPERATOR_BARRIERS.md) | Opening 35 E2 bridge: operator criterion, product-measure barrier, Wick identity, toy soft mode. |
 | [UVWING_TESTBED_CERT.md](UVWING_TESTBED_CERT.md) | E3 exploit-computation: pure-integer certificate that BP(2,1/2) fails in weak-coupling 2D Z2 gauge (L=3), L=8 free-Maxwell Wick-square first-chaos barrier, and exact audits of rStation/W36 thresholds; actual 4D Wilson (GC*)/(CD-poly-W) remains OPEN. |
+| [UVWING_W37_SCOUT.md](UVWING_W37_SCOUT.md) | Opening 35 scout synthesis: W37 barrier map, external applicability, candidate witness scaling, and top three concrete attacks for (GC*)/(CD-poly-W). |
 
 ## Existence, renormalization group, and series
 
