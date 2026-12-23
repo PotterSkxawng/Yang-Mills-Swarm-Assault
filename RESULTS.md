@@ -236,6 +236,7 @@ of the Yang-Mills mass gap.
 - **Corrected one-loop holonomy extrema, thick-torus anisotropy, and sharpened flux-vacuum budgets** Independent Ewald/theta checks (128 PASS/0 FAIL): corrected one-loop extrema 2.066494; anisotropic escape roots r=0.343995 and 14.75256 (thick-torus completion); zero-flux vacuum strictly cheapest; balanced flux-gap floor log(7/delta)=10.9568; window (9.837230643,12.091537311).
 - **Anisotropic holonomy extrema, shape scaling, and sector budgets** Exact anisotropic one-loop extrema (all shapes), needle Gt^2 / pancake (pi^2/24)t^8 scaling, anisotropy-induced flux-sector ordering flip, and sharpened sector budget; actual 4D Wilson remains OPEN.
 - **Corrected holonomy extrema, anisotropic shape, and sharpened flux/vacuum sector budgets** Proved exact holonomy extrema for all anisotropic shapes (Omega_1l=2.066494150942 at principal aspect), sharpened the sector-resolved flux/vacuum budget, and re-verified the 9.8372-12.0915 window and Weyl-cell constants.
+- **Anisotropic one-loop holonomy extrema and sharpened flux/vacuum budgets (revised)** Reduced-model exact anisotropic one-loop extrema and shape scaling; sector-vacuum bound overturns sector-only nonzero-flux thresholds (12.3516 vs 9.9568 at beta=1); corrected 9.84-12.09 window and Weyl cell; actual Wilson OPEN.
 
 ## See also
 
