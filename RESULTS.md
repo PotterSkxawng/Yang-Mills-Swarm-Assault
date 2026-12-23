@@ -529,6 +529,7 @@ of the Yang-Mills mass gap.
 - **Zero-free to B-degree: sharp strip Herglotz constant and trace-class counterexample** PROVED sharp strip Herglotz constant pi/(2 eta) with exponential extremal; PROVED single fixed trace-class counterexample to edge-exponent B-degree criteria; 104/104 stdlib checks pass; actual 4D Wilson OPEN.
 - **R12 non-KP polymer frontier: mixed-sheet erratum, hybrid certificates to 0.5403, and exact cube-graph Shearer/clique thresholds** Exact mixed-sheet F=12 erratum/repair and hybrid profile ceiling bracket [0.5403,0.5404]; no actual-Wilson or mass-gap claim.
 - **Exact purity/trace inequalities and 4D Z2 fixed-box crossover interval** PROVED sharp purity-gap theorem G(1/450)=2log(15+4sqrt14) and exact rank-R purity maxima M_R(delta); EXACT/CERTIFIED 4D Z2 2x2x2 fixed-box crossing beta in [0.003189328703,0.003189330703]; finite Z2 testbed, actual 4D SU(2) Wilson remains OPEN.
+- **Rectangular-torus S2 flux/twist thresholds and sector benchmarks** PROVED finite-N S2 orbit dictionary and sharp LP thresholds (K_S=3/2,5/4,1,7/8; 11 blind subsets), E-necessary rectangular-torus sector gaps, and exact S2 sharpness kernels; actual 4D SU(2) Wilson remains OPEN.
 
 ## See also
 
