@@ -290,6 +290,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_216_LINDEBERG_BOUNDARY_BUDGET.md](W37_216_LINDEBERG_BOUNDARY_BUDGET.md) | Exact rational weak-coupling series for SU(2) single-plaquette cumulants/KL and quartic-matched surrogate (5/48 confirmed; 679/1280 correction), generalized site-dependent product-toy diagonalization with global-vs-localized tilt ratios, and audits of inherited Opening-24 budget numbers. |
 | [R2_Referee_Replication_Lindeberg_cumulant_boundary_budget_Opening_24.md](R2_Referee_Replication_Lindeberg_cumulant_boundary_budget_Opening_24.md) | Independent replication of exact product-toy Lindeberg calculation, counterexamples to unqualified CA-min formula, SU(2) 5/48 and tuning-table checks, errata and OPEN items; rStation #10 comparator. |
 | [LINDEBERG_PRODUCT_TOY_W37.md](LINDEBERG_PRODUCT_TOY_W37.md) | Exact product-block Lindeberg diagonalisation, 1D phase diagram and 4D single-site optimality; corrects ratio formula; OPEN actual Wilson |
+| [Opening_25_orientation_corrected_spin_network_amplitudes_6j_link_tenso.md](Opening_25_orientation_corrected_spin_network_amplitudes_6j_link_tenso.md) | : retracts S_8 erratum (legacy orientation bug), confirms 1/648 and all-spin seam positivity, resolves 6j -1/3 vs -1/2 and Ubar link-tensor conventions, audits global sign status |
 
 ## Existence, renormalization group, and series
 

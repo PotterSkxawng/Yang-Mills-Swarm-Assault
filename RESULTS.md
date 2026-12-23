@@ -373,6 +373,7 @@ of the Yang-Mills mass gap.
 - **Lindeberg boundary budget: exact cumulant matching and product-toy localization ratios** Exact rational series confirm D(p||g)=5/(48 beta^2)+... and give quartic-matched D(p||q4)=679/(1280 beta^4)+... (correcting the quoted 0.5220); exact product toy separates localized/boundary tilts (C_A ratio 1, C_B=1-O(1/N)) from global tilts (ratio 9/10, kappa^3=2^{3N}).
 - **R2 Referee/Replication: Lindeberg/cumulant boundary budget (Opening 24)** Exact toy replication 281 PASS/0 FAIL; counterexamples to eq. (0.2); repaired labels/constants; actual 4D SU(2) Wilson inputs remain OPEN.
 - **Exact product-block Lindeberg toy: 1D/4D extremal supports and correction of the (1+tau)/2 ratio** Exact product-toy theorem (186 1D + 255 2D checks) and 1D/4D extremal phase diagram; (1+tau)/2 ratio needs regime restriction; actual Wilson OPEN.
+- **Opening 25: orientation-corrected spin-network amplitudes, 6j/link-tensor conventions, and seam positivity** corrects the weight-8 S8 amplitude to 1/648 ('s 98/6561 was a legacy orientation-bug artifact), resolves exact 6j -1/3 and -1/2 conventions and Ubar link-tensor conventions, proves all-spin positivity for weight-8/10 single-seam families; global I(A)>=0 remains OPEN.
 
 ## See also
 
