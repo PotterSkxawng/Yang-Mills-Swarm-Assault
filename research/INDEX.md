@@ -181,6 +181,7 @@ the historical working archive and are listed here for provenance only.
 | [Non_KP_multi_sheet_count_obstruction_and_parity_repaired_tail_criterio.md](Non_KP_multi_sheet_count_obstruction_and_parity_repaired_tail_criterio.md) | Arbitrary-ratio multi-sheet counterexample to 3*5^(F-1); parity-improved repaired 0.539/0.5395 certificates with explicit multi-sheet residual budget |
 | [SPIN_NETWORK_BLOCK_POSITIVITY.md](SPIN_NETWORK_BLOCK_POSITIVITY.md) | Exact all-spin formulas proving nonnegativity for all 1824 trivalent connected supports of weight 9-10 on the 2^4 torus, plus exact block-collapsed evaluator and 17/17 checks |
 | [W38_CONSTRUCTIVE_RG_BETA12.md](W38_CONSTRUCTIVE_RG_BETA12.md) | Certified beta^12 coarse marginals, new mixed-spin term at beta^10, and connected two-plaquette residual through beta^12; inherited constants audited. |
+| [W38_C09_BOREL_STOKES_TRANSFER.md](W38_C09_BOREL_STOKES_TRANSFER.md) | Exact subleading Borel coefficient -360278232/pi, composition rule for H2-type descendants, explicit unbounded level-set family at a=2 on legal tori, and conditional block-averaging route transfer constants. |
 
 ## Block averaging, operator inequalities, and obstructions
 
