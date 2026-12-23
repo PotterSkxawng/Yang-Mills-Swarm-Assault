@@ -107,6 +107,7 @@ the historical working archive and are listed here for provenance only.
 | [BOREL_T2_REDTEAM.md](BOREL_T2_REDTEAM.md) | Adversarial audit of Borel t=2/worldsheet cancellation: exact hypergeometric coefficients, normalized finite-combination no-go theorem, constrained-toy checks, and Q2/density/stale-constant repairs |
 | [WALL_BRIDGES_CUBIC_BUDGET_SEPARATORS.md](WALL_BRIDGES_CUBIC_BUDGET_SEPARATORS.md) | E2 Exploit-Bridge: cubic-box FT-W budget delta_*=0.002715, sharp SC-W* Gram constants, finite-group pure-link separators, exact trace budgets |
 | [TRACE_MULTIPLICITY_BUDGET.md](TRACE_MULTIPLICITY_BUDGET.md) | Opening 38 scout: exact gap+total-trace extremal, sharp FT-W** budget, state map and external audit |
+| [SEAM_GRAM_ASPECT_W37.md](SEAM_GRAM_ASPECT_W37.md) | Exact cross-offset seam overlaps; full product-Gaussian bound with grid lower; L-aspect quantifiers settled; Wilson OPEN |
 
 ## Existence, renormalization group, and series
 
