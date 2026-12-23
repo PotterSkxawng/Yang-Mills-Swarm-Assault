@@ -601,6 +601,7 @@ the historical working archive and are listed here for provenance only.
 | [SDPI_GRAM_EXACT_FINITE_N_OPTIMIZER.md](SDPI_GRAM_EXACT_FINITE_N_OPTIMIZER.md) | Exact finite-n sharp Gram optimizer theorem, q-Pochhammer product, certified interval table, sharp scalar-block counterexample at C_A^0=1, and Cor.102 constant audit |
 | [W38_SDPI_GRAM_REDTEAM.md](W38_SDPI_GRAM_REDTEAM.md) | Sharpness of C_B*, exact finite-n optimizer and threshold, and quantifier corrections to Cor. 102 |
 | [SDPI_SHARP_REDTEAM.md](SDPI_SHARP_REDTEAM.md) | Independent replication and exact optimality of the sharp delta^2<=alpha*beta*kappa block closure, finite-n product optimizer refinement, tower summability, and audit of earlier reports constants. |
+| [SDPI_GRAM_EXTREMALITY.md](SDPI_GRAM_EXTREMALITY.md) | Exact optimal block closure, certified exact-product Cor. 102 constants, and the block-averaging route consumer bridge |
 
 ## Existence, renormalization group, and series
 
