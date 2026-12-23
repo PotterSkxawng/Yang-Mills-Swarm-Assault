@@ -135,6 +135,7 @@ the historical working archive and are listed here for provenance only.
 | [ZERO_FREE_B_DEGREE_W37_052.md](ZERO_FREE_B_DEGREE_W37_052.md) | Exact two/multi-state PF classification for -N log(lambda1/lambda0) >= a_* vs B-degree, Herglotz strip bound, rank-d and complex-zero toys; actual Wilson evaluation OPEN |
 | [OPENING12_RG_CLOSURE_SCOUT.md](OPENING12_RG_CLOSURE_SCOUT.md) | Opening 12 scout: common (UCA*)/(CF)_SN specification, recoupling positivity ledger, (CB0)/(CB1) and exact X/psi threshold correction, O4 existence chain map and consumer constants; all actual-Wilson targets OPEN. |
 | [WEIGHTED_COHERENCE_FIBRE_FACTORS.md](WEIGHTED_COHERENCE_FIBRE_FACTORS.md) | Exact sharp weighted-coherence/M2 equivalence with fibre factors (m,M,c0,alpha_D,tau), harmonic compressed-operator criterion and coarse-only obstruction, exact one-parameter RP Gaussian persistent leakage family. |
+| [PINNING_AUDIT.md](PINNING_AUDIT.md) | Red-team audit of cyclic-Ising hidden-holonomy pinning: exact sector partition-sum correction, finite-Jh projection-leakage rate repair, Fourier linear lower bound, and rStation/Cohen Dobrushin hypothesis audit. |
 
 ## Existence, renormalization group, and series
 
