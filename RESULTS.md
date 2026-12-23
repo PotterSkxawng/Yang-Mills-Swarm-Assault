@@ -541,6 +541,7 @@ of the Yang-Mills mass gap.
 - **Coherence/fibre obstructions: RP Gaussian R_coh ~ n'^4 and product-measure fibre margin** PROVED: kappa between Lambda/tau and alpha_D Lambda (sharp); product measures give lambda_min(D)>=1, alpha_D<=1; RP Gaussian linear sector has R_coh=3N(N-V)/(3N-V) with R_coh/n'^3~(45/47)n'->infinity, while kappa>=675/3619 and Lambda=675/69184 at rho=1/16; all are non-Wilson results, Wilson targets OPEN.
 - **W37 Hostile Synthesis: false errata, stale OPEN items, and adjudications** Adjudicated 10 cross-report conflicts with 55/0 pure-stdlib checks; no actual 4D Wilson target changes.
 - **Opening 2: holonomy extrema and anisotropic shape** Proved the global one-loop holonomy maximum for all anisotropic rectangular tori; corrected anisotropic non-adiabatic scaling and verified the 9.84-12.09 window/sector budgets (reduced model; 4D Wilson open).
+- **Certified 4D Z2 box trace, 2D torus resolution, and tail audit** Certified 4D Z2 (2x2x2) X(1) intervals and threshold bracket beta*_1 in (0.0031746,0.0032001); resolved 2D SU(2) torus formula conflict; audited tail/quadrature ceilings; actual 4D SU(2) crossover trace remains OPEN.
 
 ## See also
 

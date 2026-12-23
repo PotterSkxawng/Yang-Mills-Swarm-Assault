@@ -103,6 +103,7 @@ the historical working archive and are listed here for provenance only.
 | [PURITY_TRACE_AND_Z2_CROSSOVER.md](PURITY_TRACE_AND_Z2_CROSSOVER.md) | Sharp thermal-purity bounds, exact trace/purity maxima at X<=1/8192, and exact 4D Z2 2x2x2 crossover bracket beta in [0.003189328703, 0.003189330703] |
 | [HOSTILE_SYNTHESIS_W37.md](HOSTILE_SYNTHESIS_W37.md) | Cross-opening hostile red-team: false erratum; C=2 refuted; sharper closure; 2D SU(2) torus resolved; bounded; public-doc errata. |
 | [OPENING2_HOLONOMY_EXTREMA_SHAPE.md](OPENING2_HOLONOMY_EXTREMA_SHAPE.md) | Exact one-loop holonomy max for all shapes (proved), anisotropic scaling audit and erratum, sector budgets |
+| [Certified_4D_Z2_box_trace_2D_torus_resolution_and_tail_audit.md](Certified_4D_Z2_box_trace_2D_torus_resolution_and_tail_audit.md) | Opening 3: certified rational intervals for the 4D Z2 2x2x2 box trace and threshold, 2D SU(2) torus formula adjudication, and truncation/tail ceilings |
 
 ## Block averaging, operator inequalities, and obstructions
 
