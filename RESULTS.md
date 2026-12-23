@@ -536,6 +536,7 @@ of the Yang-Mills mass gap.
 - **Weighted I1-prime and OPE reserve: Lp weight classification, maximal history weight, B4/DF verification, log trichotomy, and Ward/reconstruction audit** New exact Lp weighted operator-norm classification (no p>1 density-floor shortcut), maximal coarse-history weight vs Smith varpi, exact B4/DF character computation, log-power trichotomy P/P+1/0, and Ward/F3/reconstruction open-leaf audit; all actual 4D Wilson targets remain OPEN.
 - **Balaban CRE page-image verification and UV-OS print locks** CRE pp.246/255/256/262/263 page-image verified; beta_B feasibility iff beta_B>0; kappa_*>=7; full 14-site Lean 0<=betaB patch proposed
 - **Borel t=2 critical-manifold exponents for constrained SU(2) worldsheets** Exact Hessian proof of simple-pole nearest singularities for C_m (m>=5), C_4 triple-intersection log-squared correction, and overflow/errata fixes; actual 4D legal-torus a=2 cancellation remains open.
+- **Aggregate-trace allocation, multiplicity-aware split/twist FVC budgets, and finite-group flat defects** : sharp aggregate-trace allocation theorem T*=e^{1/1096}-1, multiplicity-aware split/twist FVC envelopes, and exact finite-group c4 defect formula/table (209 PASS checks).
 
 ## See also
 

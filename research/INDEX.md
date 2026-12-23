@@ -388,6 +388,7 @@ the historical working archive and are listed here for provenance only.
 | [Rectangular_torus_S2_flux_twist_thresholds_and_sector_benchmarks.md](Rectangular_torus_S2_flux_twist_thresholds_and_sector_benchmarks.md) | Exact S2 (rectangular-torus) flux/twist orbit calculus, sharp orbit-subset LP thresholds, E-necessary sector-resolved gaps on all four Smith tori, exact S2 kernels/no-go, and anisotropic product-Z2^3 benchmark. |
 | [Balaban_CRE_page_image_verification_and_UV_OS_print_locks.md](Balaban_CRE_page_image_verification_and_UV_OS_print_locks.md) | Page-image verification of Balaban CRE (2.6)-(2.9),(2.44)-(2.46), exact beta_B/kappa_* fixes, Lean/TeX print-lock patches |
 | [BOREL_T2_CONSTRAINED_WORLDSHEETS.md](BOREL_T2_CONSTRAINED_WORLDSHEETS.md) | Exact Hessian nondegeneracy and nearest Borel singularity types for solvable constrained SU(2) worldsheets C_m; C_4 log-squared resolution correction; legal-torus a=2 remains open |
+| [AGGREGATE_TRACE_SPLIT_TWIST_FVC_FINITE_GROUP.md](AGGREGATE_TRACE_SPLIT_TWIST_FVC_FINITE_GROUP.md) | Sharp aggregate-trace FVC budget, multiplicity-aware split neutral/flux and twist budgets, and exact finite-group commuting-4-tuple defect table. |
 
 ## Existence, renormalization group, and series
 
