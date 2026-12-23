@@ -533,6 +533,7 @@ the historical working archive and are listed here for provenance only.
 | [SPIN_NETWORK_SEAM_SIGN_AUDIT_W16.md](SPIN_NETWORK_SEAM_SIGN_AUDIT_W16.md) | Corrected orientation-aware evaluation of all 3216 Z4 seam supports; weight-16 meeting-seam erratum; positivity through weight 16 |
 | [WEIGHT12_SPINNET_POSITIVITY_AND_LANDING_CONSTANTS.md](WEIGHT12_SPINNET_POSITIVITY_AND_LANDING_CONSTANTS.md) | Exact all-spin amplitude formula and positivity for a weight-12 deg-6 seam support on the 2^4 torus; triangle 5/4608; wrapping-32 and CB1 rank-2 constant certificates; 6j scan |
 | [CUBE_SEAM_CERTIFIED.md](CUBE_SEAM_CERTIFIED.md) | Exact all-spin cube-seam factorization including a 4-cube cyclic lattice support (Amp=2^-16), plus certified CB1 rank-2 and KP/wrapping/UCA rational checks. |
+| [C08_X1_red_team_sharp_B_M_spectral_trade_off_and_fundamental_cube_seam.md](C08_X1_red_team_sharp_B_M_spectral_trade_off_and_fundamental_cube_seam.md) | Sharp spectral trade-off (M°)⇒(B°) with rank-2 counterexample; proved fundamental cube-seam constancy and tree-of-cubes amplitude 16^{-m}; exact cycle/mixed-spin tests; C08 sign and terminal-landing audit |
 
 ## Existence, renormalization group, and series
 
