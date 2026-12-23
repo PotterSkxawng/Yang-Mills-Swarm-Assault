@@ -214,6 +214,7 @@ the historical working archive and are listed here for provenance only.
 | [R1_COHERENCE.md](R1_COHERENCE.md) | Product-Gaussian full-space proof of R_coh bound for all chaos; sharp exponent; Wilson V2; seam isolation. |
 | [COHERENCE_R1.md](COHERENCE_R1.md) | Proves product-Gaussian full-space R_coh<=n'^3 with sharp C=1 (elementary <=2; sign-Gram <=1; collinear pair attains 1), isolates common-mode failure (dense RP Gaussian R_coh~n'^4), audits Wilson V2 and corrects sibling constants. |
 | [RCOH_REDTEAM.md](RCOH_REDTEAM.md) | Red-team of Opening 13 R_coh<=C n'^3: exact single-path all-chaos c_m=(2^m-2)/(2^m-1)->1, full-space multi-Hermite diagonalization, adjacent-pair saturation R_coh=n'^3, Wilson V2 audit, (U) gap, seam erratum. |
+| [OPENING13_COHERENCE_SCOUT.md](OPENING13_COHERENCE_SCOUT.md) | Scout map for Opening 13: raw n'^2 dead, sharp n'^3 target; exact all-m single-pair product-Gaussian R_coh; corrected Wilson V2 constants; seam orthogonality and counterexamples; top three attacks. |
 
 ## Existence, renormalization group, and series
 

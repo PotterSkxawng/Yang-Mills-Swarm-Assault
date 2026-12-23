@@ -300,6 +300,7 @@ of the Yang-Mills mass gap.
 - **Sharp weighted coherence R_coh <= C n'^3: full-space product-Gaussian theorem, common-mode counterexample, and Wilson V2 test** Full-space product-Gaussian R_coh<=n'^3 sharp C=1; RP all-to-all common-mode exact R_coh=M*3(N-V)/(3N-V)=Theta(n'^4); Wilson V2 ratio 1-(n'-1)/(n'(2n'-1))->1; actual Wilson OPEN.
 - **Sharp coherence R_coh <= C n'^3: all-chaos product Gaussian (C*=1), common-mode counterexample, Wilson V2 audit** Product-Gaussian all-chaos R_coh<=n'^3 with sharp C=1; R_coh~n'^4 in a nonlocal reflection-positive Gaussian with a common mode; Wilson V2 verified <n'^3 tending to n'^3 with weighted quotient 1/64; corrected C=2 pair claim.
 - **R1 red-team: product-Gaussian all-chaos R_coh and Wilson V2 audit** Sharp product-Gaussian all-chaos single-path R_coh=c_m n'^3 with c_m->1; adjacent longitudinal pair attains R_coh=n'^3; exact multi-Hermite diagonalization; Wilson V2 expansion and (U) insufficiency; R_w polynomial erratum.
+- **Opening 13 scout: sharp R_coh bound, all-chaos Gaussian Hermite constants, and seam orthogonality** Opening 13 scout: exact all-chaos single-pair product-Gaussian R_coh/n'^3=(1-2^{1-m})/(1-2^{-m}) below 1 with sharp sup 1; Wilson V2 corrected quotient 1/64; seam incidence/RP alone insufficient.
 
 ## See also
 
