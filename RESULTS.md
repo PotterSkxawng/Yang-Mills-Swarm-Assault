@@ -262,6 +262,7 @@ of the Yang-Mills mass gap.
 - **Zero-free strips, Herglotz bounds, and optimized transport effectivity** Derived optimized zero-free strip and Herglotz bounds with improved transport effectivity for the zero-free analytic route.
 - **Zero-free 2D wall retraction and transport audit** Retracted the 2D zero-wall claim and audited the zero-free strip and transport estimates for the analytic route.
 - **Opening 7 scout: zero-free strip, Herglotz source bounds, transport effectivity** Mapped zero-free strip bounds, Herglotz source constants, and transport effectivity thresholds for the analytic route; actual Wilson targets remain open.
+- **Adaptive certified SU(2) character truncation: linear positivity law, additive Lemma T, exact certificates** Derived the linear positivity law and additive truncation lemma for SU(2) character truncation, with exact certificates for finite cutoff thresholds.
 
 ## See also
 
