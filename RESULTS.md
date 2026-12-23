@@ -416,6 +416,7 @@ of the Yang-Mills mass gap.
 - **L10 step heterogeneity: sharp summability threshold and sharpened CFN constants** Proves in model classes and conditionally sharpens CFN constants and isolates threshold alpha>=1 vs alpha<1 for step heterogeneity; actual 4D Wilson L10/(SI+)/B_eff remain OPEN.
 - **Centered-feedback normal form under (SI+): moving coboundaries, sharp constants, and L10 obstructions** : bounded moving coboundary gives fixed-coefficient CFN; sharp cohomology constants; periodic theta_k rescued with mean B; block-drift counterexample; actual Wilson literal L10 still OPEN.
 - **E1: Theorem T under (SI+), CFN constants, non-homogeneity dichotomy and T1-T6** Theorem T conditional on (SI+); CFN constants/uniqueness; (SI+) sharp dichotomy; L_min+; T6 depth-torus threshold; actual Wilson L10 remains OPEN.
+- **Opening 30 E2 bridge: CFN under (SI+), L_min+, transient separation, and scale budget** Opening 30 E2 bridge: CFN/L_min repaired under (SI+); averaged coboundary bound and scale/nonuniformity budget; all actual-Wilson L10 clauses remain OPEN.
 
 ## See also
 

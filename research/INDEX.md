@@ -383,6 +383,7 @@ the historical working archive and are listed here for provenance only.
 | [L10_HETEROGENEITY.md](L10_HETEROGENEITY.md) | Existence-side literal L10: independent CFN potential/constants, sharp log-log heterogeneity threshold replacing (SI+) for containment, and minimal local lemma refinement. |
 | [Centered_feedback_normal_form_under_SI_moving_coboundaries_sharp_const.md](Centered_feedback_normal_form_under_SI_moving_coboundaries_sharp_const.md) | Opening 30 B3: moving-coboundary CFN, sharp cohomology constants, transient-layer erratum, periodic-rescue and block-drift counterexamples; literal L10 for actual Wilson remains OPEN. |
 | [CFN_SI_DICHOTOMY.md](CFN_SI_DICHOTOMY.md) | Conditional repair of Theorem T under (SI+) step-homogeneity; sharp CFN constants and uniqueness; bounded-primitive vs pointwise non-homogeneity dichotomy; minimal local lemma L_min+; T1-T5 reproduced and new T6 torus-depth threshold; 90 exact checks. |
+| [CFN_LMIN_BRIDGE.md](CFN_LMIN_BRIDGE.md) | E2 bridge for Opening 30 (Literal L10/E1/L10-NF): CFN repaired under (SI+), sharp O(1/u) weakening, explicit L_min+ constants, saturated transient counterexample gallery, averaged coboundary lemma, scale/volume budget, and consumer map; actual-Wilson L10 remains OPEN. |
 
 ## See also
 
