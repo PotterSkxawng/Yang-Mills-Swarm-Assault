@@ -619,6 +619,7 @@ the historical working archive and are listed here for provenance only.
 | [XAVG_H2_PINNING_REFEREE_W38.md](XAVG_H2_PINNING_REFEREE_W38.md) | Independent audit, exact checks, and fixed-aspect pinning correction for C13 |
 | [WALLII_TESTBEDS.md](WALLII_TESTBEDS.md) | Exact Gaussian SC range (8,24], Sector2 active-fraction theorem, fixed-aspect C_A table and n'/M pinning failure outside J_h=0 |
 | [WALL_II_CONSUMER_BRIDGE.md](WALL_II_CONSUMER_BRIDGE.md) | Consumer-chain transfer constants for (BL)/p=1 (X_avg)/H2, uniform e^{2+sqrt2} dyadic product bound, and C13 independence/AR(1) layer-route audit |
+| [PRODUCT_COVERING_ERRATUM_AND_TWO_LINK_TAIL.md](PRODUCT_COVERING_ERRATUM_AND_TWO_LINK_TAIL.md) | Counterexample to earlier report Lemma D; exact all-d two-link tail dominance; block-averaging route consumer bridge |
 
 ## Existence, renormalization group, and series
 
