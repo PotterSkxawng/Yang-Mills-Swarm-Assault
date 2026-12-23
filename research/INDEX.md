@@ -144,6 +144,7 @@ the historical working archive and are listed here for provenance only.
 | [2D_SU2_PRINCIPAL_BOX_CERTIFIED_ASYMPTOTICS.md](2D_SU2_PRINCIPAL_BOX_CERTIFIED_ASYMPTOTICS.md) | 2D SU(2) O(N^-4) trace expansion with exact cancellation, explicit uniform exponential tightness, exact finite-group principal-box spectra/rates, and s* erratum |
 | [CTL_TIGHTNESS_REDTEAM_W38.md](CTL_TIGHTNESS_REDTEAM_W38.md) | Corrected (CTL)_s tightness criteria, boundary-time and floor-compatibility counterexamples, and FV-LIM definition adjudication |
 | [PRINCIPAL_BOX_REFEREE.md](PRINCIPAL_BOX_REFEREE.md) | Independent replication of report and report principal-box results; new exact N^-6 2D SU(2) term and actual 2D SU(2) prime-spike all-ray convergence counterexample. |
+| [PRINCIPAL_BOX_TIGHTNESS_REDTEAM.md](PRINCIPAL_BOX_TIGHTNESS_REDTEAM.md) | Red-team sharpening of principal-box CTL/escape tightness, minimal PTE finite-sampling collisions, (P)+(B_tun) non-implication, floor compatibility, and all-L sector-equivariance assumption breaks |
 
 ## Block averaging, operator inequalities, and obstructions
 
