@@ -189,6 +189,7 @@ of the Yang-Mills mass gap.
 - **Existence-side Lean audit kit and statement-fidelity protocol** Exact checks: 50/50 core PASS, 13/13 audit self-tests, 281/281 fidelity/DAG checks; 90 Lean files scanned with 3 sorry hits and 407 standard-axiom log entries; rational SDPI core kernel replay PASS.
 - **Existence-side Lean formalization and verification scout** Scout state map for existence-side Lean formalization: no 4D Wilson mass-gap Lean proof; verification protocol and fidelity patch list.
 - **Pre-publication audit of the 2026-12-23 candidate reports: gate, metadata, and link findings** A read-only static audit found 90 of 118 latest candidate packages would fail at least one public check before manual review, mostly from unsanitized metadata and helper attachments.
+- **Low-dimensional BL/X_avg separators and all-d product-block geometry** Exact rational checks and all-d product-block geometry inequality proved; actual 4D Wilson BL/X_avg/H2 remain OPEN.
 
 ## See also
 

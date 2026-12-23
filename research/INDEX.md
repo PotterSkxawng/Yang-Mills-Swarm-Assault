@@ -112,6 +112,7 @@ the historical working archive and are listed here for provenance only.
 | [SPIN_NETWORK_ORIENTATION_SIGN.md](SPIN_NETWORK_ORIENTATION_SIGN.md) | Corrected orientation evaluator: negative abstract F=2 amplitudes, 6j clarification, weight-8/10 seam amplitudes, and open global sign test |
 | [W37_232_GAUGE_SECTORS.md](W37_232_GAUGE_SECTORS.md) | Exact 1-form charge sector decomposition; holonomy-support vs charge-sector Fourier duality; new 4x4->2x2 Z2 exact-orbit testbed and exterior-loop ranks |
 | [W37_PUBLIC_AUDIT.md](W37_PUBLIC_AUDIT.md) | Static audit of 118 latest candidate packages: public-gate breakdown, sanitizer gaps, metadata checks, and one Markdown math-link trap. |
+| [H2_WITHOUT_UNIFORM_BL_LOWD_SEPARATORS.md](H2_WITHOUT_UNIFORM_BL_LOWD_SEPARATORS.md) | Exact 1D Ising all-L BL divergence, boundary-rank counterexample, all-d product-block X_avg theorem, and exact rational 2D Z2 tube certificates |
 
 ## Existence, renormalization group, and series
 
