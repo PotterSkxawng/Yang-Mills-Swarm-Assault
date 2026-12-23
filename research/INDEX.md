@@ -178,6 +178,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_092_CERTIFIED_ADAPTIVE_TRUNCATION_ENGINE.md](W38_092_CERTIFIED_ADAPTIVE_TRUNCATION_ENGINE.md) | Exact additive truncation theorem, volume-uniform multi-plaquette telescoping, Bernstein strict N_pos certificates, tail majorants and non-Wilson schedule counterexample |
 | [C06_BRIDGE_ADDITIVE_TAIL_TRANSFERS.md](C06_BRIDGE_ADDITIVE_TAIL_TRANSFERS.md) | Sharp additive truncation transfer, certified consumer schedules/constants, R9/ULBL/trace-purity bridges, and exact Poisson-kernel counterexample to tail-free volume uniformity |
 | [W38_099_CERTIFIED_ADAPTIVE_TRUNCATION.md](W38_099_CERTIFIED_ADAPTIVE_TRUNCATION.md) | Exact additive tail constants, conditional volume-uniform truncation theorem, closed-surface SU(2) formulas, Bernstein positivity certificates, and critical-window counterexample |
+| [Non_KP_multi_sheet_count_obstruction_and_parity_repaired_tail_criterio.md](Non_KP_multi_sheet_count_obstruction_and_parity_repaired_tail_criterio.md) | Arbitrary-ratio multi-sheet counterexample to 3*5^(F-1); parity-improved repaired 0.539/0.5395 certificates with explicit multi-sheet residual budget |
 
 ## Block averaging, operator inequalities, and obstructions
 
