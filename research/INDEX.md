@@ -104,6 +104,7 @@ the historical working archive and are listed here for provenance only.
 | [HOSTILE_SYNTHESIS_W37.md](HOSTILE_SYNTHESIS_W37.md) | Cross-opening hostile red-team: false erratum; C=2 refuted; sharper closure; 2D SU(2) torus resolved; bounded; public-doc errata. |
 | [OPENING2_HOLONOMY_EXTREMA_SHAPE.md](OPENING2_HOLONOMY_EXTREMA_SHAPE.md) | Exact one-loop holonomy max for all shapes (proved), anisotropic scaling audit and erratum, sector budgets |
 | [Certified_4D_Z2_box_trace_2D_torus_resolution_and_tail_audit.md](Certified_4D_Z2_box_trace_2D_torus_resolution_and_tail_audit.md) | Opening 3: certified rational intervals for the 4D Z2 2x2x2 box trace and threshold, 2D SU(2) torus formula adjudication, and truncation/tail ceilings |
+| [R1_red_team_v2_fixed_box_trace_at_crossover_Opening_3.md](R1_red_team_v2_fixed_box_trace_at_crossover_Opening_3.md) | Red-team audit v2: independent finite checks, truncation/tail ceiling, /016 and repairs, reconciliation of /025/026; actual 4D SU(2) target OPEN |
 
 ## Block averaging, operator inequalities, and obstructions
 
