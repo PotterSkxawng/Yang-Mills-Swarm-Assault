@@ -409,6 +409,7 @@ the historical working archive and are listed here for provenance only.
 | [XAVG_LD_SC_REDTEAM.md](XAVG_LD_SC_REDTEAM.md) | Red-team audit of direct X_avg via (LD)+(SC): exact checks, 4D hidden-island counterexample, aspect constants, and long-correlation erratum. |
 | [W37_149_HIDDEN_HOLONOMY_PINNING.md](W37_149_HIDDEN_HOLONOMY_PINNING.md) | Opening 17 B2 independent analysis: exact separation-class asymptotic slope a_k(Jc) for cyclic-Ising ladders, rigorous lower bound and M<=30 full-sector data, Dobrushin pinning for q_h<3 with zero-field failure, and audit of rStation #10 / Cohen thresholds (actual 4D Wilson OPEN). |
 | [OPENING17_PINNING_SCOUT.md](OPENING17_PINNING_SCOUT.md) | Scout state map + exact sector identity + conditional-independence/Dobrushin audit for Opening 17 (toy ladder only; actual Wilson OPEN). |
+| [Sharp_cross_leakage_bound_alpha_beta_kappa_repaired_4x4_certificate_an.md](Sharp_cross_leakage_bound_alpha_beta_kappa_repaired_4x4_certificate_an.md) | Exact operator bound delta^2 <= alpha*beta*kappa sharpening /138; repaired exact 4x4 interval certificate (old 2.0677 rejected); sharp fixed-margin K2 and quantifier audit; SU(2) numeric check of rStation corner inequality |
 
 ## Existence, renormalization group, and series
 

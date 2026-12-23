@@ -556,6 +556,7 @@ of the Yang-Mills mass gap.
 - **Opening 16 red-team: (LD)+(SC) audit, 4D hidden-island counterexample, and long-correlation erratum** Layer algebra verified; d=1 product singleton extremality proved () and audited; 4D hidden-island C_sec=n' on v7 torus; long-correlation erratum confirmed; Wilson (LD)/(SC)/(X_avg)/(BL) remain OPEN.
 - **Hidden-holonomy pinning: exact two-wall-sector slope, Dobrushin threshold, and scale-uniform coupling failure** Exact separation-class slope a_2(Jc) for the two-wall cyclic-Ising ladder (e.g. 1/(2pi^2) at Jc=0, 5/(7pi^2) as Jc->infinity), rigorous lower bound for the full sector, and a Dobrushin pinning theorem for 0<=q_h<3 with exact threshold q_h=3.
 - **Opening 17 scout: hidden-holonomy pinning, two-wall sectors, and Dobrushin audit** Scout note: exact sector identity K_eff=Jh+half log cosh(2Jc) and Z_w/Z_0=C(m,w)e^{-2K_eff w}; two-wall sector dominates tested wall hierarchy; external Dobrushin thresholds audited as fixed-spacing calibration only.
+- **Sharp cross-leakage bound alpha beta kappa, repaired 4x4 certificate, and fixed-margin scalar extremals** New sharp cross/leakage bound delta^2 <= beta*||R-D^-1|| <= alpha*beta*kappa (equality scalar/RP Gaussian), exact repaired 4x4 certificate, sharp fixed-margin scalar K2; actual Wilson OPEN.
 
 ## See also
 
