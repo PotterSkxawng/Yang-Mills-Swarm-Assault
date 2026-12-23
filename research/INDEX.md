@@ -466,6 +466,7 @@ the historical working archive and are listed here for provenance only.
 | [LEAN_EXISTENCE_PACKAGE_AUDIT.md](LEAN_EXISTENCE_PACKAGE_AUDIT.md) | Rational tower/margin Lean bridge, WP0 statement-fidelity table, 339-check Lean/axiom/DAG audit, integration, replay plan and credit ledger |
 | [EXISTENCE_LEAN_REDTEAM.md](EXISTENCE_LEAN_REDTEAM.md) | R1 adversarial audit of rational SDPI/transfer cores, verification protocol, WP0 statement fidelity and consumer DAG; one kappa/Lambda erratum and four verified gate bypasses. |
 | [YANG_MILLS_LEAN_REFEREE_AUDIT.md](YANG_MILLS_LEAN_REFEREE_AUDIT.md) | R2 referee replication of existence-side Lean package: 98-file public audit, 3 sorry only, standard axioms, 17/17 consumer DAG, W32D// kernel replay, tree divergence and erratum ledger |
+| [STATEMENT_FIDELITY_WP0_EXTERNAL.md](STATEMENT_FIDELITY_WP0_EXTERNAL.md) | Clause-by-clause statement-fidelity audit of our WP0/consumer statements against OpenAI Oct/Nov, Alpoge-Sussman, Shoal, rStation and Cohen; exact mismatches and public-doc errata. |
 
 ## See also
 

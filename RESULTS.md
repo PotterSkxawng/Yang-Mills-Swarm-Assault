@@ -495,6 +495,7 @@ of the Yang-Mills mass gap.
 - **Region 36-40 referee verdict (revised): Borel t=2, Bessel rigidity, wall bridges, Lean audit** 57/57 plus 23/23 exact stdlib checks pass; repaired; actual 4D SU(2) Wilson mass gap remains OPEN.
 - **W37 Chief Referee A audit: labels, statement fidelity, and cross-opening consistency** W37 standards audit: 360/360 reports, 0 affirmative overclaims, 0 Tier-1/secondary-tier; exact checks 66 PASS/0 FAIL; four standards errata and submission-hygiene findings for integrator.
 - **W37 cross-wave triage and global errata ledger (revised)** No top-tier/secondary-tier result; product-Gaussian coherence constant C=1 proved and C=10/9 and C=2 counterexamples refuted; revised 28-entry errata summary
+- **Statement fidelity: WP0 and consumer statements vs external Yang-Mills formalizations** No external statement is equivalent to the Jaffe-Witten/Clay target; exact mismatch matrix and four public-doc discrepancies recorded.
 
 ## See also
 
