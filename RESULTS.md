@@ -539,6 +539,7 @@ of the Yang-Mills mass gap.
 - **Aggregate-trace allocation, multiplicity-aware split/twist FVC budgets, and finite-group flat defects** : sharp aggregate-trace allocation theorem T*=e^{1/1096}-1, multiplicity-aware split/twist FVC envelopes, and exact finite-group c4 defect formula/table (209 PASS checks).
 - **Lean rational cores: 4x4 strict-gap certificate and erratum** Two self-contained Lean 4 rational cores compile with standard axioms only: boundary-regime erratum core and 4x4 strict-gap certificate (valid lower bound > 2, old claimed lower bound lies above true upper bound); independent replay confirms 256 standard-axiom and 23 axiom-free declarations in the new pure-core corpus.
 - **Coherence/fibre obstructions: RP Gaussian R_coh ~ n'^4 and product-measure fibre margin** PROVED: kappa between Lambda/tau and alpha_D Lambda (sharp); product measures give lambda_min(D)>=1, alpha_D<=1; RP Gaussian linear sector has R_coh=3N(N-V)/(3N-V) with R_coh/n'^3~(45/47)n'->infinity, while kappa>=675/3619 and Lambda=675/69184 at rho=1/16; all are non-Wilson results, Wilson targets OPEN.
+- **W37 Hostile Synthesis: false errata, stale OPEN items, and adjudications** Adjudicated 10 cross-report conflicts with 55/0 pure-stdlib checks; no actual 4D Wilson target changes.
 
 ## See also
 
