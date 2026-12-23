@@ -469,6 +469,7 @@ of the Yang-Mills mass gap.
 - **R11 Bessel recurrence rigidity: classification, singular counterexample, finite truncations, and blocking** PROVED: W_n=0 all n forces Wilson among density laws but fails for singular mu_p; every finite truncation has positive non-Wilson densities; B-fold blocking gives W_n(r^B) leading coefficient >0 for B>=2 (64 PASS stdlib checks).
 - **Wall bridges after repair: sharp Gram constants, exact trace budgets, and finite-group pure-link separators** Repaired total-trace/FVC budgets sharpened; level-uniform SC-W constants improved (leading K=K0+K1+a+K1/m); finite-group pure-link separators exact E'=0 and D=15log(NG/|G|); actual 4D Wilson bridges remain OPEN.
 - **Wall bridges, exact trace-multiplicity budgets, level-uniform constants and finite-group pure-link separators** Exact multiplicity envelope g_M, exact product level-uniform constants, and finite-group pure-link separators; actual 4D Wilson bridges remain OPEN.
+- **: Wall Bridge Audit, Finite-Group Separators, and Exact Trace Budgets** : verified 78 exact checks; universal D>=15log2 for every nontrivial finite group; literal FT-W counterexamples; repaired FT-W*/SC-W* remain OPEN for actual Wilson.
 
 ## See also
 
