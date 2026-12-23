@@ -221,6 +221,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_125_FIBRE_MARGIN.md](W37_125_FIBRE_MARGIN.md) | Exact lambda_min(D_block)=1 for product Gaussian chaos m>=1; 2D Z2 finite spectrum; corrected base-in-cube Gaussian block; vMF/compression obstructions and hidden-global-mode counterexample |
 | [Fibre_margin_lambda_min_D_block_exact_Gaussian_2D_Z2_RP_and_Wilson_tri.md](Fibre_margin_lambda_min_D_block_exact_Gaussian_2D_Z2_RP_and_Wilson_tri.md) | Opening 14 R2 fibre margin alpha_D/lambda_min(D_block): exact product-Gaussian value 1, 4D alias Gaussian 1.5709..., 2D Z2 spectra, RP Gaussian formula and L-uniformity counterexample, vMF/compression bounds. |
 | [FIBRE_MARGIN_REDTEAM.md](FIBRE_MARGIN_REDTEAM.md) | Red-team of Opening 14: alpha_D vs sharp Schur threshold alpha_S; exact Gaussian chaos m<=4, 2D Z2 and Wilson V2 fibre eigenvalues; vMF variance and block counterexamples; actual Wilson fibre margin OPEN |
+| [OPENING14_FIBRE_MARGIN_D_BLOCK.md](OPENING14_FIBRE_MARGIN_D_BLOCK.md) | Exact Gaussian-chaos, scalar-Gaussian, 2D Z2 and Wilson-trial lambda_min(D_block) spectra; compression bound; class-level counterexamples; actual-Wilson uniform margin OPEN |
 
 ## Existence, renormalization group, and series
 
