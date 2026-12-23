@@ -1,0 +1,85 @@
+## A. Beta scan 4x4->2x2 L2 (4x4 fine cube side 2, coarse cube side 1)
+
+| beta | file | M(shipped) | corrected CAmin | corrected RB raw | source CAmin | source RB raw |
+|---:|---|---:|---:|---:|---:|---:|
+| 0.0 | `run_4x4_b0_L2_M300k_T_exactHaar.out` | 300000 | 2.006080 | 1.000015 | 2.00509164 | 1.00101969 |
+| 0.25 | `run_4x4_b0.25_L2_M200k_T.out` | 200000 | 2.009276 | 1.000024 | 2.27898651 | 1.00203865 |
+| 0.5 | `run_4x4_b0.5_L2_M300k_T.out` | 300000 | 2.007468 | 1.000019 | 2.64728591 | 1.00220192 |
+| 1.0 | `run_4x4_b1.0_L2_M200k_T.out` | 200000 | 2.008872 | 1.000026 | 4.01816628 | 1.0014874 |
+| 2.0 | `run_4x4_b2.0_L2_M200k_T.out` | 200000 | 2.009428 | 1.003145 | 13.88863089 | 1.00207839 |
+
+Matched beta=0 exact-Haar baselines: 300k_T RB=1.00001487; 200k_T RB=1.00003023.
+Corrected excess (beta minus matched baseline): 0.25: -6.40e-06; 0.5: +3.68e-06; 1.0: -4.54e-06; 2.0: +3.11e-03.
+
+## B. Basis convergence at beta=0.5 (4x4 L2/L3) and beta=2 L2+rect
+
+| point | file | N | header M | corrected CAmin | corrected RB | source CAmin | source RB |
+|---|---|---:|---:|---:|---:|---:|---:|
+| L1 beta=0 exact | `run_4x4_b0_L1_M300k_T_exactHaar.out` | 28 | 300000 | 2.002959 | 1.000010 | 2.00296227 | 1.00000537 |
+| L1 beta=0.5 | `run_4x4_b0.5_L1_M300k_T.out` | 28 | 300000 | 2.005654 | 1.000008 | 2.00561358 | 1.00000823 |
+| L2 beta=0 exact | `run_4x4_b0_L2_M300k_T_exactHaar.out` | 56 | 300000 | 2.006080 | 1.000015 | 2.00509164 | 1.00101969 |
+| L2 beta=0.5 | `run_4x4_b0.5_L2_M300k_T.out` | 56 | 300000 | 2.007468 | 1.000019 | 2.64728591 | 1.00220192 |
+| L3 beta=0 exact | `run_4x4_b0_L3_M20k_T_exactHaar.out` | 104 | 20000 | 2.022881 | 1.000508 | 2.02208881 | 1.00592209 |
+| L3 beta=0.5 | `run_4x4_b0.5_L3_M20k_T.out` | 104 | 20000 | 2.035636 | 1.000369 | 2.66741614 | 1.01169086 |
+| L2+rect beta=2 | `run_4x4_b2.0_L2r2_M100k.out` | 88 | 200000 | 2.009153 | 1.002991 | 14.04275585 | 1.00557873 |
+
+Corrected matched beta=0.5 minus beta=0 excess: L1 300k_T: -1.85e-06; L2 300k_T: +3.68e-06; L3 20k_T: -1.39e-04.
+
+## C. Volume/aspect L1 (source table used only L1, so mostly unaffected)
+
+| torus | beta | file | corrected CAmin | corrected RB |
+|---|---:|---|---:|---:|
+| 4x2 | 0.0 | `run_4x2_b0_L1_M300k_T_exactHaar.out` | 2.003738 | 1.000003 |
+| 4x2 | 0.5 | `run_4x2_b0.5_L1_M300k_T.out` | 2.001571 | 1.000456 |
+| 4x4 | 0.0 | `run_4x4_b0_L1_M300k_T_exactHaar.out` | 2.002959 | 1.000010 |
+| 4x4 | 0.5 | `run_4x4_b0.5_L1_M300k_T.out` | 2.005654 | 1.000008 |
+| 4x6 | 0.0 | `run_4x6_b0_L1_M100k_T_exactHaar.out` | 3.018155 | 1.000024 |
+| 4x6 | 0.5 | `run_4x6_b0.5_L1_M100k_T.out` | 3.026500 | 1.000056 |
+
+## D. M-convergence of corrected CAmin/RB (4x4 L2)
+
+| beta | family | file | header M | corrected CAmin | corrected RB |
+|---:|---|---|---:|---:|---:|
+| 0 exactHaar non-T | 1 | `run_4x4_b0.0_L2_M20k.out` | 20000 | 2.095401 | 1.003185 |
+| 0 exactHaar non-T | 1 | `run_4x4_b0_L2_M40k_exactHaar.out` | 40000 | 2.074118 | 1.001323 |
+| 0 exactHaar non-T | 1 | `run_4x4_b0_L2_M200k_exactHaar.out` | 200000 | 2.027067 | 1.000281 |
+| 0 exactHaar non-T | 1 | `run_4x4_b0_L2_M1M_exactHaar.out` | 1000000 | 2.014041 | 1.000034 |
+| 0 exactHaar non-T | 1 | `run_4x4_b0_L2_M2M_exactHaar.out` | 2000000 | 2.009123 | 1.000026 |
+| 0 exactHaar T | 1 | `run_4x4_b0_L2_M200k_T_exactHaar.out` | 200000 | 2.008041 | 1.000030 |
+| 0 exactHaar T | 1 | `run_4x4_b0_L2_M300k_T_exactHaar.out` | 300000 | 2.006080 | 1.000015 |
+| 0.5 | 1 | `run_4x4_b0.5_L2.out` | 10000 | 2.132233 | 1.005301 |
+| 0.5 | 2 | `run_4x4_b0.5_L2_M100k.out` | 100000 | 2.047461 | 1.000528 |
+| 0.5 | 1 | `run_4x4_b0.5_L2_M300k_T.out` | 300000 | 2.007468 | 1.000019 |
+| 0.5 | 2 | `run_4x4_b0.5_L2_M500k.out` | 500000 | 2.018051 | 1.000090 |
+| 0.5 | 1 | `run_4x4_b0.5_L2_M2M.out` | 2000000 | 2.008430 | 1.000025 |
+| 1.0 | 2 | `run_4x4_b1.0_L2_M100k.out` | 100000 | 2.039089 | 1.000574 |
+| 1.0 | 1 | `run_4x4_b1.0_L2_M200k_T.out` | 200000 | 2.008872 | 1.000026 |
+| 1.0 | 1 | `run_4x4_b1.0_L2_M2M.out` | 2000000 | 2.009453 | 1.000052 |
+| 2.0 | 2 | `run_4x4_b2.0_L2_M100k.out` | 100000 | 2.038637 | 1.003205 |
+| 2.0 | 1 | `run_4x4_b2.0_L2_M200k_T.out` | 200000 | 2.009428 | 1.003145 |
+
+## E. Independent re-runs made by earlier report (copied su2_h2_mc.c; different seeds)
+
+| torus | basis | beta | file | seed | gap | header M | corrected CAmin | corrected RB | CB at 1.02*CAmin |
+|---|---|---:|---|---:|---:|---:|---:|---:|---:|
+| 4x4 | L2 | 0.5 | `indep_b0.5_M100k_s999.out` | 999 | 1 | 100000 | 2.013989 | 1.000043 | 1.000704 |
+| 4x4 | L2 | 0.0 | `indep_b0_M100k_s999.out` | 999 | 1 | 100000 | 2.010206 | 1.000049 | 1.000953 |
+| 4x4 | L2 | 0.0 | `indep_b0_M400k_s999.out` | 999 | 1 | 400000 | 2.005266 | 1.000009 | 1.000181 |
+| 4x4 | L2 | 1.0 | `indep_b1_M200k_s999.out` | 999 | 1 | 200000 | 2.008330 | 1.000047 | 1.000834 |
+| 4x4 | L2 | 2.0 | `indep_b2_M100k_g2_s4242.out` | 4242 | 2 | 100000 | 2.012529 | 1.002595 | 1.056680 |
+| 4x4 | L2 | 2.0 | `indep_b2_M100k_s999.out` | 999 | 1 | 100000 | 2.010328 | 1.002831 | 1.062125 |
+| 4x4 | L2 | 2.0 | `indep_b2_M200k_s4242.out` | 4242 | 1 | 200000 | 2.007877 | 1.002742 | 1.055537 |
+| 4x4 | L2 | 2.0 | `indep_b2_M400k_s999.out` | 999 | 1 | 400000 | 2.005257 | 1.002490 | 1.060702 |
+| 4x4 | L2 | 0.5 | `bench.out` | 777(bench) | 1 | 20000 | 2.027976 | 1.000179 | 1.002638 |
+| 4x2 | L1 | 0.5 | `indep_4x2_b0.5_L1_M300k_s777.out` | 777 | 1 | 300000 | 2.000711 | 1.000518 | 1.013438 |
+| 4x2 | L2 | 0.5 | `indep_4x2_b0.5_L2_M200k_s777.out` | 777 | 1 | 200000 | 2.005443 | 1.000525 | 1.013517 |
+| 4x2 | L1 | 0.0 | `indep_4x2_b0_L1_M300k_s777.out` | 777 | 1 | 300000 | 2.002982 | 1.000007 | 1.000169 |
+| 4x2 | L2 | 1.0 | `indep_4x2_b1.0_L2_M200k_s777.out` | 777 | 1 | 200000 | 2.003330 | 1.006495 | 1.161783 |
+| 4x4 | L1 | 0.0 | `indep_4x4_b0_L1_M200k_s777.out` | 777 | 1 | 200000 | 2.005292 | 1.000017 | 1.000375 |
+| 4x4 | L1 | 2.0 | `indep_4x4_b2_L1_M200k_s777.out` | 777 | 1 | 200000 | 2.006238 | 1.002612 | 1.062910 |
+| 4x4 | L1 | 2.0 | `indep_4x4_b2_L1_M400k_s777.out` | 777 | 1 | 400000 | 2.003196 | 1.002637 | 1.063680 |
+
+Note: `bench.out` (4x4, beta=0.5, seed 777, M=20k) is the 20k benchmark; all `indep_*` runs use the shipped C sampler with fresh seeds.
+Key independent confirmations: 4x4 beta<=1 L1/L2 CB excess vs matched beta=0 baseline is <=5e-5; 4x4 beta=2 CB excess is ~0.0025-0.0031 in both L1 and L2 and is M-stable (L1 M200k 1.00261, M400k 1.00264; L2 M100k 1.00283, M400k 1.00249); 4x2 beta=0.5 L1/L2 excess ~5e-4 and beta=1 L2 excess ~6.5e-3 (aspect/finite-volume effect).
+Empty shipped file skipped: `run_4x4_b0_L2_M1M_T_exactHaar.out` (0 bytes).
+Provenance mismatch: `run_4x4_b2.0_L2r2_M100k.out` filename says M100k but header nmeas=200000 (source table labels it 200k_T).

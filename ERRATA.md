@@ -111,6 +111,12 @@ an entry here, this file and the later audit take precedence.
   Wilson the `(BL)` failure is conditional on strong-coupling single-link leakage positivity;
   `(BC_K)` with a side-independent `K` is false for every `0 <= beta_W <= 1/300`
   (`BL_BCK.md`).
+- **H2 extremizer Cholesky congruence corrected.** `H2_EXTREMIZER.md` used the
+  congruence `L^{-T} A L^{-1}` where `L^{-1} A L^{-T}` was required (with `B = L L^T`).
+  Its reported `C_A^min` beta-growth from `2.005` to `13.889`, the flat `beta=2`
+  frontier, and the extremizer anatomy are artifacts. Corrected `4x4` `L2` `C_A^min` is
+  beta-flat near `2.006-2.009`; `C_B` excess is at most about `7e-6` for `beta <= 1` and
+  about `2.5e-3-3.1e-3` at `beta = 2` (`H2_EXTREMIZER_AUDIT.md`).
 - **Literal 1D all-chaos target.** `C_B ≤ 1 + 1/n` is false at finite regulator in the 1D
   Gaussian model at `m = 3`. The correct uniform shape is `C_B ≤ 1 + (1 + η) / n` or
   `1 + 1/n + C / μ²`.

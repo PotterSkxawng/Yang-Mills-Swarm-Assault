@@ -157,6 +157,7 @@ of the Yang-Mills mass gap.
 - **KS_4D A=4 completion on 1^3 and reversal of the flux-order truncation signal** Completed the A=4 1^3 Kogut-Susskind truncation across all eight flux sectors, showed the A=3 flux-order sign flip is a truncation artifact, and added exact twist-trace identities and 1x1x3 winding geometry.
 - **Tower, beta, L, and shape scaling of the toron holonomy obstruction** Computed the full physical constant-mode Ritz tower to K=210, raising the allowed oscillation at beta_eff=1 to 6.51 and lowering beta_c(K) to 0.091; derived the exact anisotropic scaling law kappa = 2T/V^{1/3} and a one-loop aspect threshold at r* = 0.344.
 - **Gram-corrected coarse activity, KP roots, and boundary-layer trials** Corrected the exact coarse activity through beta^14 and the area-16 amplitude after Gram evaluation, updated KP roots and boundary-layer trial coefficients, and left beta^16 open.
+- **H2 extremizer audit: corrected Cholesky congruence and spectra** Corrected the Cholesky congruence used in the small-torus extremizer analysis; the reported C_A^min beta-growth and flat frontier are artifacts, with corrected 4x4 C_A^min near 2.006-2.009 and small genuine C_B excesses at beta=2.
 
 ## See also
 
