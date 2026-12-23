@@ -577,6 +577,7 @@ the historical working archive and are listed here for provenance only.
 | [FIBRE_MARGIN_GAUSSIAN_COUNTEREXAMPLE.md](FIBRE_MARGIN_GAUSSIAN_COUNTEREXAMPLE.md) | Proved sharp fibre-factor/SDPI sandwich, and a fixed-aspect full-support positive-definite Gaussian family with lambda_min(D_block) <= 3/L -> 0, refuting universal fibre margin in the positive-definite Gaussian class. |
 | [FIBRE_MARGIN_HIDDEN_GAUSS.md](FIBRE_MARGIN_HIDDEN_GAUSS.md) | Exact corrected product-Haar and residual-loop constants, sharp fibre-factor consumer bridge, and certified 4D local-Gaussian first-chaos tower spectra |
 | [FIBRE_MARGIN_CHAOS.md](FIBRE_MARGIN_CHAOS.md) | Chaos theorem, exact fibre minima, local Gibbs obstruction, consumer constants |
+| [FIBRE_MARGIN_D_BLOCK_CERT.md](FIBRE_MARGIN_D_BLOCK_CERT.md) | Exact fibre-factor/SDPI chain plus exact 1D Ising pair-product counterexample to uniform lambda_min(D_block), with rational certificates and erratum audit |
 
 ## Existence, renormalization group, and series
 
