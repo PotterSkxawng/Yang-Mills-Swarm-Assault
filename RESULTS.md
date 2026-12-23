@@ -568,6 +568,7 @@ of the Yang-Mills mass gap.
 - **Independent reproducibility certificate for the flux/twist core, kernel extremals, 2D torus formula, and strong-coupling twisted series** Independent flux/twist reproducibility certificate (115 PASS); corrects TWIST_SERIES p1 row and restores missing report cluster artifacts.
 - **Sharp zero-free strip threshold for B-degree and certified 2D SU(2) tuned-box constants** Strip Harnack gives sharp zero-free width delta*=11/(6pi) for B-degree along Wilson tuning; certified 2D SU(2) threshold x_B=9.010852611921107... and log M_eff=3.0041895e-7; actual 4D Wilson OPEN.
 - **Tuned-box multiplicity gap: exact criterion, uniform-gap obstruction, and certified free-gas and adaptive-truncation benchmarks** Tuned-box multiplicity identity, uniform-gap obstruction, and certified free-gas/adaptive-truncation benchmarks (actual 4D Wilson remains OPEN).
+- **Certified adaptive truncation, local perturbation lemma, and tail-majorant engine** C06: local additive substitution lemma proof, exact polynomial truncation order, certified N_pos at beta=5..150 via Bernstein intervals, report eta erratum, global volume-uniform counterexample.
 
 ## See also
 
