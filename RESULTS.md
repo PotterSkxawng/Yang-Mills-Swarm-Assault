@@ -180,6 +180,7 @@ of the Yang-Mills mass gap.
 - **Wall bridges SC-W/FT-W: cubic total-trace budget, sharp level-uniform constants, and finite-group pure-link separators** PROVED algebra/separators only: actual 4D SU(2) Wilson E/H1/H2/P stay OPEN; cubic trace threshold delta_*=2.715e-3 (5.578x four-torus eta_*), K=Kb+Kd/m and Gamma<=exp(K/n0), every nontrivial finite group reverse separator D>=15ln(5/2).
 - **Exact trace-multiplicity budget for the repaired FT-W bridge** Exact gap+total-trace threshold Theta_E*=max(x_*^alpha,e^{m tau}x_m), x_*=0.000486854994185; up to 305x sharper than the FVC uniform trace budget; exact finite-group and forward-separator checks (34 PASS).
 - **Existence-side Lean formalization and rational tower-product audit** Added a rational dyadic tower-product Lean core, audited the 98-file public Lean tree, and identified a one-token compile fix in BlockAlgebra.lean.
+- **Low-D BL vs H2/X_avg separators: exact all-L 2D Z2 tube solution** PROVED: exact all-Lx Z2 tube eps_X=delta(m), ||S||=2Lx delta(m); exact rational PSD certificates; BL/X_avg separators consolidated; actual 4D Wilson OPEN.
 
 ## See also
 

@@ -108,6 +108,7 @@ the historical working archive and are listed here for provenance only.
 | [WALL_BRIDGES_CUBIC_BUDGET_SEPARATORS.md](WALL_BRIDGES_CUBIC_BUDGET_SEPARATORS.md) | E2 Exploit-Bridge: cubic-box FT-W budget delta_*=0.002715, sharp SC-W* Gram constants, finite-group pure-link separators, exact trace budgets |
 | [TRACE_MULTIPLICITY_BUDGET.md](TRACE_MULTIPLICITY_BUDGET.md) | Opening 38 scout: exact gap+total-trace extremal, sharp FT-W** budget, state map and external audit |
 | [SEAM_GRAM_ASPECT_W37.md](SEAM_GRAM_ASPECT_W37.md) | Exact cross-offset seam overlaps; full product-Gaussian bound with grid lower; L-aspect quantifiers settled; Wilson OPEN |
+| [LOWD_BL_H2_SEPARATORS.md](LOWD_BL_H2_SEPARATORS.md) | Exact all-Lx 2D Z2 gauge tube theorem delta=m^4/(1+m^4+m^8), rational certificates, and consolidated BL vs X_avg/H2 low-D separators |
 
 ## Existence, renormalization group, and series
 
