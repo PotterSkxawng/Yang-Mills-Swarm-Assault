@@ -128,6 +128,7 @@ the historical working archive and are listed here for provenance only.
 | [FIXED_BOX_N1_CERTIFIED.md](FIXED_BOX_N1_CERTIFIED.md) | Exact rational-interval proof that X(1)>1/600>13/8192 on the actual fixed (1,1,1) Wilson transfer operator for all beta in [0.05,0.80] |
 | [CEILINGS_AND_TCERT.md](CEILINGS_AND_TCERT.md) | P3 C02: proved fixed-box no-go thresholds and report op-norm truncation ceilings; exact rational verification of T_cert(beta=2,nmax=4)=78 and two-tail bottleneck |
 | [FIXEDBOX_CEILING_AND_3D_SU2_THRESHOLD.md](FIXEDBOX_CEILING_AND_3D_SU2_THRESHOLD.md) | Exact monotone norm-tail ceiling (rho_N=2sqrt(I_{N+2}/I_1)+I_{N+2}/I_1), exact rational-certified 3D SU(2) single-plaquette threshold bracket (41/168000,11/44800), finite-truncation false-pass counterexample, and synthesis showing fixed-box route cannot certify X_cont<=1/8192 |
+| [FIXEDBOX_SHARP_PSD_TRACE_BRACKETS.md](FIXEDBOX_SHARP_PSD_TRACE_BRACKETS.md) | Sharp PSD compression eigenvalue lemma raises the beta=2 flux-gap lower bracket from 0.1345 to 0.3757 and lowers T_cert(2) from 78 to 30; fixes N5/N6 quadrature-grid mismatch; exact truncation-ceiling table and purity-trace consolidation |
 
 ## Block averaging, operator inequalities, and obstructions
 
