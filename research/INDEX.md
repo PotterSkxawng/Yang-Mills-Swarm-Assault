@@ -102,6 +102,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_153_HIDDEN_HOLONOMY_EXACT.md](W37_153_HIDDEN_HOLONOMY_EXACT.md) | Exact rational two-wall sector certificates, sector-fraction refinement, staggered diagnostics, and rStation/Cohen Dobrushin audits (toy only; Wilson OPEN) |
 | [LINDEBERG_BOUNDARY_AUDIT.md](LINDEBERG_BOUNDARY_AUDIT.md) | Red-team audit of Opening 24: corrected SU(2) density-ratio exponent, latent Gaussian chi-squared, B-form aspect factor, product-toy normalization, and strong-coupling comparator scope. |
 | [W37_107_CONSTRUCTIVE_RG_BRIDGE.md](W37_107_CONSTRUCTIVE_RG_BRIDGE.md) | Opening 12 E2 bridge: precise (CF)_SN/(UCA*) common specification, exact implication ledger, recoupling sign/positivity checks, terminal-landing and O4 consumer constants |
+| [W37_184_SDPI_HIGHER_CHAOS.md](W37_184_SDPI_HIGHER_CHAOS.md) | Exact mode-resolved product-Hermite SDPI and compressed-kappa blocks, chaos 2+ defects, and non-Gaussian RP scale-mixture leakage. |
 
 ## Existence, renormalization group, and series
 

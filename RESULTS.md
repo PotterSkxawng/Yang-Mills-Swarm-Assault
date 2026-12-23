@@ -172,6 +172,7 @@ of the Yang-Mills mass gap.
 - **Opening 30: repaired Theorem T, asymptotic step-homogeneity, and external audit** Conditional refinement: exact c_{2,k}≡c_2 can be weakened to tube-uniform O(g_k^2 polylog), sharp; no external B_eff input.
 - **Weighted inverse dilation-defect criterion, sharp p=4 log loss, and coexistence towers** Proved a general weighted inverse-T criterion K(w)<inf with sharp constant 16+R(w); sharp p=4 one-log loss 1/[16(gamma-1)]; coexistence/endpoint-saturation towers; exact-orbit and canonical-vs-defect constants.
 - **Constructive RG closing: (CF)_SN/(UCA*) common spec, recoupling signs and terminal constants** Opening 12 synthesis: repaired common specifications and implication chain (CF)_SN=>UCA*=>E, exact lattice spin-network amplitudes up to 18 faces, exact 6j sign data, terminal mismatch 8/27 and CB1 identities, and O4/Smith consumer separation; actual 4D SU(2) targets remain OPEN.
+- **Higher-chaos SDPI exact blocks in product Gibbs/Hermite sectors** Proved all-chaos alpha=1 for product Gaussian; exact m=2..4 SDPI and compressed kappa formulas; non-Gaussian RP mixture persists kappa>=675/3619; actual Wilson OPEN.
 
 ## See also
 
