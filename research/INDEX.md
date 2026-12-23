@@ -366,6 +366,7 @@ the historical working archive and are listed here for provenance only.
 | [TESTBEDS.md](TESTBEDS.md) | Exact replication of 1D Ising, 2D Z2 gauge, Gaussian, finite-group, and 2D SU(2) torus testbeds; resolves W36 2D torus normalization conflict and factor-1024 flag |
 | [W37_REPRODUCIBILITY_INDEX.md](W37_REPRODUCIBILITY_INDEX.md) | Pure-stdlib audit of W37 reports, 2483 Python files, 1445 logs: non-stdlib dependencies, missing artifacts, tracebacks, and 43 sandbox check-script replays |
 | [ERRATA_REGISTER.md](ERRATA_REGISTER.md) | Coordinated W37 errata register (E37-01..E37-12) with exact primary checks; six public-facing stale claims in toron scaling, CTL odd-L, SDPI Gram validity, Wilson V2 quotient, corner covariance, positivity thresholds |
+| [EXTERNAL_WATCH_DELTA_2026-12-23.md](EXTERNAL_WATCH_DELTA_2026-12-23.md) | Post-survey external watch: no new 4D YM proof; active conditional arXiv-adjacent repo updates, box-test obstructions, new fixed-spacing strong-coupling leads, alphaXiv item |
 
 ## Existence, renormalization group, and series
 

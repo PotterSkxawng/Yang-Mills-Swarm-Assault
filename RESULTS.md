@@ -507,6 +507,7 @@ of the Yang-Mills mass gap.
 - **Route-Map Synthesis after the 2026-12-23 Wave** Final route-map synthesis across 40 openings with confirmed errata register and candidate summary-document updates.
 - **Cross-opening implication and consumer graph (December 2026 snapshot)** Cross-opening consumer graph (81 nodes, 88 edges; 15 primitive open Wilson leaves) plus exact-checked correction ledger; all actual 4D SU(2) Wilson targets remain OPEN.
 - **External watch snapshot: Shoal, OpenAI, Alpoge-Sussman, Cohen, humanise, Lean repos** No external change to 4D YM status; logged exact commits/licenses and candidate coarse-variable obstruction.
+- **External watch delta: 23 Dec 2026 04:20-07:15 UTC** No new 4D pure Yang-Mills proof in the 04:20-07:15 UTC watch window; arhancanli repo adds box-test flux/local-response obstructions and a claimed 43-file Lean implication; new unrefereed fixed-spacing SU(2) strong-coupling leads reach beta~0.81 (cite only; no continuum claim).
 
 ## See also
 
