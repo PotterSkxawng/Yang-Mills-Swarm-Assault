@@ -459,6 +459,7 @@ of the Yang-Mills mass gap.
 - **Opening 36 Borel t=2: exact spin-log coefficients, rational complex-saddle counterexample, and consumer repairs** : exact Borel t=2 log coefficients (q_N tables) show 5R1/2-6R3/2+R5/2 leaves A2=-15/pi, A3=-25545/(8pi); exact rational complex-saddle-at-2 disconnected toy; stale -5008/pi superseded by -13968/pi; legal-torus a=2 OPEN.
 - **Borel t=2 audit: constrained spin sums, stale constants, legal-torus checks** E3 exact audit: -5008/pi superseded by -13968/pi; SU(2)-Haar constrained spin sum uses I_1 (not I_0); 55/55 exact checks pass; legal-torus a=2 still OPEN.
 - **Borel t=2 scout: exact checks, legal-torus a=2 gap, quantifier repairs** 40/40 exact checks pass; actual 4D t=2 cancellation/persistence remains OPEN; corrected -13968/pi supersedes stale -5008/pi
+- **R11 Bessel-recurrence Wilson rigidity: counterexample, decay theorem, finite truncations, blocking action** Exact: W_n=0 all n fails Wilson rigidity without decay (two-point centre mixtures); with r_n->0 it forces Wilson beta in R; explicit AC finite-truncation non-Wilson solutions exist for every N; p-power blocking gives positive defect with exact leading coefficient.
 
 ## See also
 

@@ -326,6 +326,7 @@ the historical working archive and are listed here for provenance only.
 | [UVWING_W37_SCOUT.md](UVWING_W37_SCOUT.md) | Opening 35 scout synthesis: W37 barrier map, external applicability, candidate witness scaling, and top three concrete attacks for (GC*)/(CD-poly-W). |
 | [BOREL_T2_AUDIT.md](BOREL_T2_AUDIT.md) | Exact audit of Borel t=2 constants (-5008 vs -13968/pi), constrained spin-sum cancellation and SU(2) Haar erratum, sectorial quantifier repairs, legal-torus a=2 checks |
 | [BOREL_T2_SCOUT.md](BOREL_T2_SCOUT.md) | Opening 36 scout: verified external state, 40/40 exact Borel and constrained-toy checks, corrected constants, top three attacks |
+| [R11_Bessel_recurrence_Wilson_rigidity_counterexample_decay_theorem_fin.md](R11_Bessel_recurrence_Wilson_rigidity_counterexample_decay_theorem_fin.md) | Exact classification of W_n=0 for all n: centre-mixture counterexample, decay-rigidity theorem, finite-truncation AC non-Wilson solutions, and p-power blocking defect |
 
 ## Existence, renormalization group, and series
 
