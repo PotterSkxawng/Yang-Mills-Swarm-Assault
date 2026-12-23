@@ -403,6 +403,7 @@ the historical working archive and are listed here for provenance only.
 | [OPE_WARD_RECONSTRUCTION_AUDIT.md](OPE_WARD_RECONSTRUCTION_AUDIT.md) | Sharp channel-dimension table {0,4,5}, exact sigma=max(7-w,7-d_C+kappa) margin, weight-loss classification, and Ward/F3/scalar reconstruction dependency audit (conditional; actual Wilson inputs open). |
 | [I1_I2_SIGMA_WARD_RECONSTRUCTION.md](I1_I2_SIGMA_WARD_RECONSTRUCTION.md) | Independent B2 check of Opening 33: exact channel power margin sigma=max(7-w,7-d), d_C<=5 coincident subtraction threshold, exponential vs polynomial weight losses, and conditional Ward/F3 scalar reconstruction chain. |
 | [I1_I2_REMAINDER_CRITIQUE.md](I1_I2_REMAINDER_CRITIQUE.md) | Opening 33 B3 constructive/adversarial audit: exact sigma=max(7-w,7-d) and weighted margin checks; literal H-OPE-ext remainder r^-11 is power-insufficient (allowed R=r^-10 gives sigma=6, need r^-5); resonant d_C=5 contact-extension convention and channel-multiplicity uniformity missing; Ward/F3 scalar chain audit and external comparators (no discharge). |
+| [I1_I2_OPE_WARD_F3.md](I1_I2_OPE_WARD_F3.md) | Exact sigma=max(7-w,7-d) channel margin, dimension-mismatch diagnostic, imperfect-subtraction taxonomy, varpi weight-loss hierarchy, and Smith sec3/sec8 F3 disambiguation for Opening 33. |
 
 ## See also
 
