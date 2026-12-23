@@ -434,6 +434,7 @@ the historical working archive and are listed here for provenance only.
 | [Sharp_cross_leakage_bound_alpha_beta_kappa_repaired_4x4_certificate_an.md](Sharp_cross_leakage_bound_alpha_beta_kappa_repaired_4x4_certificate_an.md) | Exact operator bound delta^2 <= alpha*beta*kappa sharpening /138; repaired exact 4x4 interval certificate (old 2.0677 rejected); sharp fixed-margin K2 and quantifier audit; SU(2) numeric check of rStation corner inequality |
 | [TORON_COMPACT_CERT_AUDIT.md](TORON_COMPACT_CERT_AUDIT.md) | Certified compact-chart K=7 cutoff Ritz bound B/delta>=1.89057 at beta=0.21 and all-beta>=0.21 dilation transfer for flat constant-mode torus; independent K=7/K=84 audit and V_nz extension errata |
 | [W38_C02_FIXED_BOX_TRACE_CEILINGS.md](W38_C02_FIXED_BOX_TRACE_CEILINGS.md) | Sharp two-block compression theorem and sector trace-tail all-T certificates on the 4D SU(2) (1,1,1) slice at beta=1.5,2.0 |
+| [FIXEDBOX_SECTOR_TRACE_TAIL.md](FIXEDBOX_SECTOR_TRACE_TAIL.md) | X1 red-team: sector trace-tail lowers T_cert(2) 78 to 30 on exact 1^3 truncated toy; rho_N->3 correction; actual Wilson OPEN. |
 
 ## Existence, renormalization group, and series
 
