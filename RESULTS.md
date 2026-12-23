@@ -255,6 +255,7 @@ of the Yang-Mills mass gap.
 - **Sharp zero-free to B-degree criterion for analytic Perron-Frobenius families** Exact two-state and sharp multistate B-degree criterion a_*+log(d-1) for analytic PSD Perron-Frobenius families; zero-free strips/AF running cannot imply it; actual Wilson weak-coupling criterion remains OPEN.
 - **Zero-free to B-degree criterion: two/multi-state classification and Wilson tuning evaluation** Exact classification of the zero-free/B-degree transfer criterion: two-state iff a_*=9.0108523115..., multi-state refutation by maximal-strip tensor powers, sharp corrected threshold a_*+log(M-1), AF-rescaled strip identity delta*=11/(6pi), and exact 2D Wilson shift 3.004e-7; 4D Wilson remains open.
 - **Zero-free to B-degree criterion: two and multi-state Perron-Frobenius classification** Classified two-state and multi-state Perron-Frobenius families for the zero-free to B-degree criterion and evaluated exact thresholds and Wilson tuning checks.
+- **Referee report: zero-free to B-degree criterion and Wilson tuning** Referee review confirms the multi-state threshold and Wilson tuning checks for the zero-free to B-degree criterion; actual Wilson weak-coupling target remains open.
 
 ## See also
 
