@@ -110,6 +110,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_042_FLUX_TWIST_SECTORS.md](W37_042_FLUX_TWIST_SECTORS.md) | Exact flux-vacuum dominance identity, sharp partial-twist covering-number thresholds across all GL(3,2) orbits, exact 2D Z_2/Z_3/Z_4 and SU(2) principal-box benchmarks, and a Misumi/rStation twist convention audit. |
 | [W37_063_ZERO_FREE_HERGLOTZ_TRANSPORT.md](W37_063_ZERO_FREE_HERGLOTZ_TRANSPORT.md) | Zero-free strip/disc and variance constants, sharp Herglotz/MGF extremals, a sharpened vanishing-order transport lemma dropping one factor n, and N_closure/Smith-shooting-error effectivity audit (no actual-Wilson closure). |
 | [W38_CERTIFIED_K84_TORON_RITZ_AND_EXTENSIONS.md](W38_CERTIFIED_K84_TORON_RITZ_AND_EXTENSIONS.md) | Exact rational K=84 constant-mode Ritz certificate, (B°) obstruction for all beta>=0.092 on the local chart, canonical row-norm V_nz extension and noncommuting-lift obstruction |
+| [TORON_K47_SHAPE_VNZ.md](TORON_K47_SHAPE_VNZ.md) | Certified K=47 constant-mode Ritz (B/delta>81.28, allowance 4.398, all beta>=0.171/0.21), exact anisotropic shape equivalence beta_eff=beta V/(8T^3), and sharp minimal-oscillation/C1 obstruction for V_nz extensions |
 
 ## Block averaging, operator inequalities, and obstructions
 
