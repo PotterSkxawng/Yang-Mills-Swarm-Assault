@@ -298,6 +298,7 @@ the historical working archive and are listed here for provenance only.
 | [SPIN_NETWORK_SIGN.md](SPIN_NETWORK_SIGN.md) | Corrected spin-network evaluator audit; refutes S8/parity claims; exact 6j -1/3 vs -1/2; seam spin-channel decomposition; weight-8/10 positive amplitude checks; first legacy diff at weight 12; global I(A)>=0 open |
 | [R1_Red_Team_Opening_25_spin_network_loop_gas_conventions_sign_census_a.md](R1_Red_Team_Opening_25_spin_network_loop_gas_conventions_sign_census_a.md) | Adversarial audit of nonlocal spin-network/loop gas and global sign: resolves Tdag/Tconj conventions, corrects three claims, reproduces abstract negatives and extends positive lattice census to weight 12-16 cycles |
 | [SPIN_NETWORK_REFEREE.md](SPIN_NETWORK_REFEREE.md) | R2 referee replication for Opening 25: corrected orientation evaluator, exact S_8=1/648, abstract -1/2/-1/8 counterexamples, full 4888-support 2^4 census (0 negatives), errata, global I(A)>=0 OPEN. |
+| [GAUGE_COMPRESSION_TORONS.md](GAUGE_COMPRESSION_TORONS.md) | Opening 26: sharp beta_W=0 full-space H2 frontier (1,1) vs invariant (n'/(n'+2),1); factor-2 errata for /; exact S3 1D class-weight testbed; toron rotor flux-sector low-K covariance. |
 
 ## Existence, renormalization group, and series
 
