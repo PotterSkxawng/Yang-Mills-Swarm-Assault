@@ -133,6 +133,7 @@ the historical working archive and are listed here for provenance only.
 | [EXACT_N1_SLICE_ENGINE.md](EXACT_N1_SLICE_ENGINE.md) | Exact quaternion-moment engine, corrected commutator polynomial, exact rational pair matrices, and obstruction to finite character closure at nmax=1 |
 | [C02_CONSUMER_BRIDGE.md](C02_CONSUMER_BRIDGE.md) | Consumer statements, constants, counterexamples |
 | [RATIONAL_CORE_Z2_BRACKET.md](RATIONAL_CORE_Z2_BRACKET.md) | Lean 4 exact rational transfer-spectrum core, exact trace-bound certificate bracketing the 4D Z2 2x2x2 fixed-box X(1)=1/8192 threshold in t in (1/1000,1/625), and axiom/sorry/reproducibility audit. |
+| [FIXEDBOX_TRACE_SCOUT_W38.md](FIXEDBOX_TRACE_SCOUT_W38.md) | Independent q6 verification, report quadrature-grid audit, truncation ceilings, and top three attacks for fixed-box crossover trace |
 
 ## Block averaging, operator inequalities, and obstructions
 
