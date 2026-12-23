@@ -164,6 +164,7 @@ the historical working archive and are listed here for provenance only.
 | [OPENING31_SCOUT.md](OPENING31_SCOUT.md) | Final Opening 31 scout: exact weighted criterion K(w)<inf and q-general/tail-domination classification, curved-log just-over-one boundary, regularly varying one-log-loss accounting, repaired positive critical tower, coexistence saturation, UPT bridge audit and OPEN actual-Wilson inputs |
 | [I1_VARPI_SCOUT.md](I1_VARPI_SCOUT.md) | Scout synthesis for Opening 32: weight admissibility and atom-mass density floor, sequential martingales, exact d_C<=5 subtraction, channel power sigma, and exact (IB_eta) endpoint window; actual Wilson inputs remain OPEN. |
 | [BOREL_T2_POSITIVE_AXIS.md](BOREL_T2_POSITIVE_AXIS.md) | Opening 36: exact Borel hypergeometric/area arithmetic, positive-axis real-saddle theorem, 2D SU(2) torus formula adjudication, constrained spin-sum errata, legal-torus a=2 exclusions, quantifier repairs |
+| [BOREL_T2_REFEREE.md](BOREL_T2_REFEREE.md) | R2 referee replication of finite-support Borel t=2 algebra, constrained spin-sum toys, complex-saddle connectivity, legal-torus a=2 exclusions, and quantifier repairs, with errata and OPEN ledger |
 
 ## See also
 

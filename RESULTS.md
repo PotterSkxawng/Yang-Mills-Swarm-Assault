@@ -199,6 +199,7 @@ of the Yang-Mills mass gap.
 - **Rigorous linear positivity law and adaptive additive truncation for SU(2) Wilson characters** Single-plaquette SU(2) character truncation: N_pos/N_tail asymptotic theorem proved, adaptive additive truncation Lemma T proved with schedule 24→33, tolerance threshold asymptotic vs strict, exact rational certificates β=10..200; actual 4D non-Wilson tail remains OPEN.
 - **Truncation R4: additive Lemma T, certified Npos thresholds, parity asymptotics** Proved sharp additive truncation bound eta_N=||E_q-E_qN||_(L2)*; geometric tail majorants; directed-rounding interval certificates N_pos(10)=22, N_pos(50)=112, N_pos(100)=224; 47/47 self-checks.
 - **Borel t=2 positive-axis criterion, 2D torus adjudication, and exact Opening-36 checks** Positive-axis t=2 singularities require real critical points at action 2 (complex saddles only affect off-axis disk/contour analyticity); corrected 2D SU(2) torus formula and stale -5008/pi -> -13968/pi flagged.
+- **Borel t=2 referee report: independent replication, errata, and legal-torus a=2 open question** Independently replicated the finite-support Borel t=2 obstruction and corrected area arithmetic, certified constrained worldsheet/cube toys and legal-torus real-sector a=2 exclusions, flagged errata in the constrained-spin normalization and Q2 accumulation example, and confirmed actual 4D SU(2) cancellation and legal-torus a=2 membership remain open.
 
 ## See also
 
