@@ -242,6 +242,7 @@ of the Yang-Mills mass gap.
 - **Fixed-box trace at crossover: independent exact Z2, purity, and 4D tail certificates** Independent exact Z2 purity calculation shows failure of the small-box thresholds, and corrected 4D (1,1,1) full-operator trace brackets remain more than 319 times above the threshold.
 - **Fixed-box trace bridge: purity-defect dictionary and exact Z2 certificates** PROVED trace-purity sandwich and Smith/Grover/rStation/George/da Silva threshold conversions (exact slacks; actual 4D Wilson OPEN); 70/70 checks pass; exact rational 2+1D Z2 crossings and 4D Z2 purity.
 - **Certified fixed-box traces at the crossover: 4D Z2, 2+1D Z2 and SU(2) (1,1,1) truncation-tail certificates** 4D Z2 2x2x2 at crossover t=13/60: certified X(1) in [2.9952378303,2.9952379483]=24537c; 2+1D Z2 principal 4x4,T=2 certified pass at t=1/10 (X2<5.53e-5<c) and fail at t=3/20 (>10.9c); SU(2) (1,1,1) exact rational tail table; 51/51 checks pass; actual 4D SU(2) Wilson remains OPEN.
+- **Principal-box CTL_s: slab free energy, tightness, UV pile-up, and purity sandwich** Derived twisted free-energy and purity-defect dictionaries, all-L block equivariance, tightness-escape classification, and a UV multiplicity counterexample for the principal-box CTL_s problem.
 
 ## See also
 

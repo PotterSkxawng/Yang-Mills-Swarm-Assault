@@ -66,6 +66,7 @@ the historical working archive and are listed here for provenance only.
 | [HOLONOMY_REDTEAM.md](HOLONOMY_REDTEAM.md) | R1 audit of Opening 2: verifies anisotropic one-loop extrema/scaling and thin-torus C=1.4377455; refutes C=0.50832, factor-2 asymptotics and Hessian, and anisotropic zero-flux-cheapest claim |
 | [FIXEDBOX_TRACE_CERTIFICATES.md](FIXEDBOX_TRACE_CERTIFICATES.md) | Certified rational-interval 3D SU(2) fixed-box trace certificates, independent 4D tail audit, and explicit truncation ceilings. |
 | [FIXEDBOX_TRACE_INDEPENDENT.md](FIXEDBOX_TRACE_INDEPENDENT.md) | Independent exact Z2 purity audit, certified 2+1D Z2 spectra, and repaired 4D (1,1,1) tail intervals; the 4D crossover trace remains open. |
+| [PRINCIPAL_BOX_TIGHTNESS_PURITY.md](PRINCIPAL_BOX_TIGHTNESS_PURITY.md) | Independent B2 results on principal-box (CTL)_s: twisted free-energy dictionary, anisotropic block equivariance, tightness escape classification, UV multiplicity counterexample, and purity-defect sandwich. |
 
 ## Block averaging, operator inequalities, and obstructions
 
