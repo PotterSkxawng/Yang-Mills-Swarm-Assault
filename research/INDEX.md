@@ -69,6 +69,7 @@ the historical working archive and are listed here for provenance only.
 | [PRINCIPAL_BOX_TIGHTNESS_PURITY.md](PRINCIPAL_BOX_TIGHTNESS_PURITY.md) | Independent B2 results on principal-box (CTL)_s: twisted free-energy dictionary, anisotropic block equivariance, tightness escape classification, UV multiplicity counterexample, and purity-defect sandwich. |
 | [PRINCIPAL_BOX_CTLS_BARRIER.md](PRINCIPAL_BOX_CTLS_BARRIER.md) | Exact all-L sectorwise block-spin equivariance, counting-measure classification of (CTL)_s vs (P)/(FV-LIM), finite-sum escape test and independence counterexample; actual 4D principal-tuned Wilson remains OPEN |
 | [PRINCIPAL_TIGHTNESS_BARRIERS.md](PRINCIPAL_TIGHTNESS_BARRIERS.md) | Exact finite-sampling PTE barriers, rank-K Newton tightness, (CTL)_s escape dichotomy, and all-L block-spin sector equivariance for principal-box traces. |
+| [CTL_S_REFEREE.md](CTL_S_REFEREE.md) | R2 replication of principal-box CTL_s results, escape and equivariance barriers, two errata, and audit of external comparators. |
 
 ## Block averaging, operator inequalities, and obstructions
 

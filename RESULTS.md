@@ -245,6 +245,7 @@ of the Yang-Mills mass gap.
 - **Principal-box CTL_s: slab free energy, tightness, UV pile-up, and purity sandwich** Derived twisted free-energy and purity-defect dictionaries, all-L block equivariance, tightness-escape classification, and a UV multiplicity counterexample for the principal-box CTL_s problem.
 - **Sectorwise block-spin equivariance and the CTL_s / (P) / (FV-LIM) escape barrier** under (CTL)_s the limit trace is a counting-measure Laplace transform; (P) holds iff it is not a finite exponential sum (lim_{t->0} L=infinity); sectorwise block-spin equivariance holds for every L>=2 (odd-L convention unnecessary); 2D SU(2) exact testbed confirms CTL+P; actual 4D principal-tuned Wilson OPEN.
 - **Principal-box trace tightness, finite-sampling barriers, and all-L block-spin equivariance** Derived exact finite-time spectral non-identifiability barriers, sharp rank-K Newton tightness, an atomic escape dichotomy under (CTL)_s, and all-L block-spin sector equivariance; the actual Wilson targets remain open.
+- **Referee replication: principal-box CTL_s, block-spin equivariance, and 2D SU(2) erratum** Independent replication confirms exact block-spin spectral equivariance and 2D SU(2)/Z2 CTL_s benchmarks; refutes the prior 2D SU(2) torus formula and a c_sigma j^2 bound for large j; actual Wilson targets remain open.
 
 ## See also
 
