@@ -429,6 +429,7 @@ of the Yang-Mills mass gap.
 - **Weighted (I1') floor-constant frontier and channel power sigma** Exact finite-tower floor-constant and sequential-weight criteria; sigma_res=max(7-w,6-m+kappa), subtraction cutoff m>4+kappa, consumer window eta in (0,1-kappa]; 20,779 exact checks pass; actual Wilson inputs remain OPEN.
 - **Weighted I1-varpi admissibility, martingales, and dC<=5 channel classification** Opening 32 finite exact classification; actual Wilson I1/I2/mass gap remain OPEN.
 - **Red-team audit of weighted (I1')_varpi and d_C<=5 channel power** R1 audit repairs Q-range and d_C=0 omissions, adds sharp total-mass budget and consumer eta-window theorem; (I1)/(I2) remain OPEN.
+- **Weighted I1-varpi referee replication: admissibility, density floor, sequential supermartingale, exact dC<=5 subtraction** Independent R2 replication (509 exact checks): bounded atom-mass admissibility; w_* is a supermartingale ( erratum); dC<=5 subtraction unique minimal; sigma=1<2 for w>=6; eta in (0,1).
 
 ## See also
 

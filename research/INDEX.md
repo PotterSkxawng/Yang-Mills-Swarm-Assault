@@ -399,6 +399,7 @@ the historical working archive and are listed here for provenance only.
 | [WEIGHTED_I1_FLOOR_BRIDGE.md](WEIGHTED_I1_FLOOR_BRIDGE.md) | E2 exploit-bridge for Opening 32: exact weight admissibility frontier, atom-mass x purity floor, closed-form residual exponent max(7-w,6-m+kappa), and external-threshold statement fidelity |
 | [WEIGHTED_I1_VARPI_CLASSIFICATION.md](WEIGHTED_I1_VARPI_CLASSIFICATION.md) | Opening 32 E3 exact classification and checks |
 | [I1I2_REDTEAM.md](I1I2_REDTEAM.md) | R1 audit: repaired Q ranges, d_C=0 channel, total-mass budget and eta window; exact 4145-check log. |
+| [WEIGHTED_I1_REFEREE.md](WEIGHTED_I1_REFEREE.md) | R2 replication and source audit of Opening 32: bounded atom-mass admissibility, density-floor equivalence, sequential supermartingale vs martingale, exact channel sigma=7-min(dC,w), minimal dC<=5 subtraction, eta window, errata. |
 
 ## See also
 
