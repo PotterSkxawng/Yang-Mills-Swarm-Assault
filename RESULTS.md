@@ -228,6 +228,7 @@ of the Yang-Mills mass gap.
 - **R7 toron near-threshold decision (K up to 23 Ritz, scaling, V_nz extension)** R7 reduced-model decision: constant-mode Hamiltonian fails for all beta>=0.21 (beta_c=0.1730 with K=23); V_nz oscillation 3.374904 is below every K=4..23 allowance (K=23 allows any Omega<4.2719); actual 4D Wilson remains OPEN.
 - **R7 toron near-threshold decision: V_nz invariant extension and K=34 Ritz** Reduced-model R7: V_nz osc 3.374904 admits minimal SO(3)-invariant extension; certified K=34 B/delta>79.63 at beta=1 and >1.8509 at beta=0.21; H_cl fails (B0) for all beta>=0.21 in local chart; actual Wilson OPEN.
 - **R7 toron near-threshold decision: full-G Ritz K=7-28, V_nz extension, beta>=0.21 exclusion** Exact rational Ritz certificates K=7..28 at beta=1 and beta=0.21 (63/63 checks PASS); row-scalar allowance understated; V_nz invariant extension resolved.
+- **R7 toron near-threshold: periodic V_nz resolution and Ritz K=11-20 certificates** V_nz periodic oscillation 3.374904 is below K=4/K=7/K=11 allowances; exact rational Ritz K=11 gives B/delta>=64.36 at beta=1 and >=1.627 at beta=0.21; K=16 B/delta=1.061 at beta=0.18 (threshold ~0.1775).
 
 ## See also
 

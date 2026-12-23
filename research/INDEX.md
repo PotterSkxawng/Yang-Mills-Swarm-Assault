@@ -147,6 +147,7 @@ the historical working archive and are listed here for provenance only.
 | [OPENING21_HIGHER_CHAOS_SDPI_SCOUT.md](OPENING21_HIGHER_CHAOS_SDPI_SCOUT.md) | S scout for Opening 21: state map, exact chaos-2 product-Gaussian mode blocks (kappa=1/71 saturated odd sectors), exact non-Gaussian product-Bernoulli RP leakage (alpha=2,beta=7/3), and top three attacks. |
 | [FLUX_TWIST_CALCULUS.md](FLUX_TWIST_CALCULUS.md) | Cubic-symmetry twist/flux identities, sharp weighted twist criterion and compensated counterexample to necessity of uniform thresholds; certified finite-group/2D thresholds, flux-vacuum splittings; Misumi/rStation convention audit |
 | [R7_TORON_DECISION.md](R7_TORON_DECISION.md) | Exact LOE Ritz engine; K=11/16/20/23 certificates; exact beta-scaling excludes constant-mode model for all beta>=0.21; SO(3)-invariant V_nz extension (osc 3.3749) cannot lift at beta=1. |
+| [R7_VNZ_RITZ.md](R7_VNZ_RITZ.md) | Resolves V_nz chart oscillation vs K=4/K=7 allowances; exact Wishart-MGF Ritz K=11/16/20; constant-mode failure for all beta>=0.21 |
 
 ## Existence, renormalization group, and series
 
