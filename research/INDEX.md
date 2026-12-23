@@ -635,6 +635,7 @@ the historical working archive and are listed here for provenance only.
 | [EXOTIC_WILSON_RIGIDITY_COUNTEREXAMPLE.md](EXOTIC_WILSON_RIGIDITY_COUNTEREXAMPLE.md) | Exact p=3 positive-measure family, earlier-wave errata, even-first-zero endpoint obstruction, 56 PASS checks |
 | [HIGHER_CHAOS_PRODUCT_GAUSSIAN_ALL_M.md](HIGHER_CHAOS_PRODUCT_GAUSSIAN_ALL_M.md) | All-m closed forms and global kappa=1/71 on the standard product-Gaussian torus, with C14 red-team verdict |
 | [W38_C14_ZERO_BRANCH_RIGIDITY_REDTEAM.md](W38_C14_ZERO_BRANCH_RIGIDITY_REDTEAM.md) | Explicit positive zero-branch measures with W_n=0, character-chaos monotonicity counterexample, and exact product-Gaussian higher-chaos erratum |
+| [FIBER_IDENTITY.md](FIBER_IDENTITY.md) | All-chaos product-Gaussian identity kappa=1-1/(beta_sdpi(1-eps_D)), exact adjacent-pair family, cancellation counterexample, and block-averaging route consumer consequences |
 
 ## Existence, renormalization group, and series
 
