@@ -72,6 +72,7 @@ the historical working archive and are listed here for provenance only.
 | [CTL_S_REFEREE.md](CTL_S_REFEREE.md) | R2 replication of principal-box CTL_s results, escape and equivariance barriers, two errata, and audit of external comparators. |
 | [PRINCIPAL_BOX_CTL_SCOUT.md](PRINCIPAL_BOX_CTL_SCOUT.md) | Scout synthesis for Opening 4: actual 4D CTL_s/P/FV-LIM remain OPEN; exact even-L sectorwise block-spin equivariance correction and tightness-escape theorem with counterexample dictionary and external statement audits. |
 | [W37_040_FLUX_TWIST_SPLITTING.md](W37_040_FLUX_TWIST_SPLITTING.md) | Exact general-M all-twist thresholds, strict zero-flux sector dominance, cubic linear twist facet and orbit LP table, 2D Z_q/SU(2)/SU(3) benchmarks, and Misumi/rStation convention audit |
+| [FLUX_TWIST_SECTORS.md](FLUX_TWIST_SECTORS.md) | Exact cubic-orbit flux/twist thresholds, sharp linear-programming bounds, finite-group benchmarks, and convention audit for principal boxes. |
 
 ## Block averaging, operator inequalities, and obstructions
 

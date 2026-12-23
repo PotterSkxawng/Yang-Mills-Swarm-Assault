@@ -248,6 +248,7 @@ of the Yang-Mills mass gap.
 - **Referee replication: principal-box CTL_s, block-spin equivariance, and 2D SU(2) erratum** Independent replication confirms exact block-spin spectral equivariance and 2D SU(2)/Z2 CTL_s benchmarks; refutes the prior 2D SU(2) torus formula and a c_sigma j^2 bound for large j; actual Wilson targets remain open.
 - **Principal-box asymptotic and CTL_s: scout state map, even-L equivariance, tightness-escape classification** New PROVED abstract results: straight-path centre-twist intertwining for all L>=2 (removes odd-L restriction in earlier working reports/earlier working reports) and classification of CTL_s via uniform exponential tightness plus unique vague spectral limit; checks all PASS.
 - **Principal-box flux/twist sector splitting: exact thresholds and convention audit** Exact finite-N sector-resolved flux/twist thresholds and 2D finite-group benchmarks proved/checked (102 PASS); actual 4D SU(2) principal-box status remains OPEN.
+- **Flux/twist sector splitting: sharp cubic LP bound, exact finite-group benchmarks, convention audit** Derived sharp cubic linear-programming bounds and exact finite-group benchmarks for principal-box flux and twist sector splitting, with a convention audit; actual Wilson targets remain open.
 
 ## See also
 
