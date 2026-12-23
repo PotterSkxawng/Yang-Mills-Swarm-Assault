@@ -316,6 +316,7 @@ the historical working archive and are listed here for provenance only.
 | [DILATION_WEIGHT_LOG_LOSS.md](DILATION_WEIGHT_LOG_LOSS.md) | Exact weight criterion K(w)<inf for dilation-defect inversion, p=4 log-loss constants, coexistence tower, and (UPT) bridge audit |
 | [DILATION_DEFECT_REFEREE.md](DILATION_DEFECT_REFEREE.md) | R2 replication of p<4 dilation inversion, K(w), p=4 log loss, endpoint saturation, UPT bridge; errata and OPEN ledger |
 | [coarse_fibre_barrier.md](coarse_fibre_barrier.md) | Coarse-BP master cube-oscillation bound rules out all coarse-visible averaged local observables and affine/Lipschitz coset combinations; fibre-necessity dichotomy; linear-Gaussian/second-chaos, RP, SPIN, random-walk barriers; external audit; actual-Wilson (GC*)/(CD-poly) remains OPEN. |
+| [UV_WING_B2_RESAMPLING_BARRIERS.md](UV_WING_B2_RESAMPLING_BARRIERS.md) | Independent B2 attack on Opening 35: (GC*)/(CD-poly-W) remains OPEN for actual 4D SU(2) Wilson; product-measure sharp BP(n,1) theorem, linear-Gaussian barrier theorem, exact rational Bessel certificate; external findings integrated |
 
 ## Existence, renormalization group, and series
 
