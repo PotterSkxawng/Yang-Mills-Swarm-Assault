@@ -258,6 +258,7 @@ of the Yang-Mills mass gap.
 - **Referee report: zero-free to B-degree criterion and Wilson tuning** Referee review confirms the multi-state threshold and Wilson tuning checks for the zero-free to B-degree criterion; actual Wilson weak-coupling target remains open.
 - **Wilson zero-free disc, sharp real-MGF Herglotz constant, and transport effectivity** Derived sharp real-MGF Herglotz constants, the Wilson zero-free disc bound, and transport-effectivity estimates for the zero-free analytic route.
 - **Sharp Herglotz bounds, real-MGF extremal exclusion, and transport effectivity** Derived sharp Herglotz source bounds, excluded real-MGF extremals, and improved conformal transport thresholds for the zero-free analytic route.
+- **Sharp edge-exponent B-degree criterion, real-MGF convexity, and transport** Derived a sharp edge-exponent criterion, real-MGF convexity constants, and transport effectivity bounds for the zero-free to B-degree route.
 
 ## See also
 

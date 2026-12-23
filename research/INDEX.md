@@ -81,6 +81,7 @@ the historical working archive and are listed here for provenance only.
 | [ZERO_FREE_B_DEGREE_REDTEAM.md](ZERO_FREE_B_DEGREE_REDTEAM.md) | Two-state edge criterion exact; multi-state refuted; Wilson tuning OPEN |
 | [ZERO_FREE_BDEGREE_REFEREE.md](ZERO_FREE_BDEGREE_REFEREE.md) | Independent referee review of the zero-free to B-degree criterion, multi-state threshold, and Wilson tuning evaluation. |
 | [ZERO_FREE_HERGLOTZ_BOUNDS.md](ZERO_FREE_HERGLOTZ_BOUNDS.md) | Sharp Herglotz source bounds, real log-MGF extremal exclusion, and improved conformal-transport thresholds. |
+| [EDGE_MGF_HERGLOTZ_TRANSPORT.md](EDGE_MGF_HERGLOTZ_TRANSPORT.md) | Sharp edge-exponent B-degree criterion, real-MGF convexity constant, and transport effectivity for analytic Perron-Frobenius families. |
 
 ## Block averaging, operator inequalities, and obstructions
 
