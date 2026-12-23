@@ -265,6 +265,7 @@ the historical working archive and are listed here for provenance only.
 | [R2_Referee_Replication_R9_optimized_Gram_margin_and_tower_summability.md](R2_Referee_Replication_R9_optimized_Gram_margin_and_tower_summability.md) | R2 replication of ; errata; operator-level sharpened Gram closure CB_op |
 | [R9_optimized_Gram_margin_polynomial_tower_summability_and_Cor_102_marg.md](R9_optimized_Gram_margin_polynomial_tower_summability_and_Cor_102_marg.md) | Scout audit of R9: exact K1*, m*, varpi_max, errata, polynomial pq>1 summability, general-tower and n^-2 optimizers, Cor. 102 propagation and target margins |
 | [HIGHER_CHAOS_SDPI_EXACT_BLOCKS.md](HIGHER_CHAOS_SDPI_EXACT_BLOCKS.md) | Exact 1D product-Gaussian Hermite-fiber SDPI blocks, chaos-2+ defect/truncation counterexamples, exact compressed kappa 1/[2(n'+2)^2-1] at adjacent-pair mode, and non-Gaussian RP leakage kappa=675/3619 |
+| [W37_186_HIGHER_CHAOS_SDPI_BLOCKS.md](W37_186_HIGHER_CHAOS_SDPI_BLOCKS.md) | Exact mode-resolved product-Hermite SDPI fiber formulas and scalar frontier; chaos-2 compressed kappa asymptotics (d+1)/(16n^2); d=1 chaos-4 ring defect K->1/8; non-Gaussian RP scale-mixture persistent kappa=675/3619. |
 
 ## Existence, renormalization group, and series
 
