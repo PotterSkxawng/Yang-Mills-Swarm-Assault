@@ -477,6 +477,7 @@ of the Yang-Mills mass gap.
 - **Rational SDPI/transfer core in Lean: margin-scale optimizer and dyadic summability** Kernel-checked W37D rational margin-scale optimizer (K1*=n0(1-a)^2/(16(1+a))), dyadic geometric-sum core, and replay of public SDPI upgrades; conditional chain only, actual Wilson inputs OPEN.
 - **Existence-side theorem package: rational SDPI/transfer Lean core, axiom audit, fidelity and replay protocol** New Init-only Lean core (14 capstones, standard axioms), 291/291 exact checks, boundary erratum formalized, campaign static audit finds 3 code-level sorry placeholders; actual Wilson gap remains OPEN.
 - **Existence theorem package: rational tower bridge and Lean verification protocol** : Init-only rational tower-product and margin-threshold Lean bridge with 339/0 exact audit and WP0 fidelity ledger.
+- **Opening 39 existence-side Lean package red-team: gate bypasses and exact errata** Red-team audit of the Opening 39 existence-side Lean package: 26/26 reproduced checks; exact product-Gaussian kappa/Lambda erratum, non-gating/circular audit gate with char-literal and sorryAx bypasses, and WP0 checklist substitution flagged; 4D Wilson targets remain OPEN.
 
 ## See also
 
