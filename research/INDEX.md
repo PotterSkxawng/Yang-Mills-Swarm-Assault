@@ -502,6 +502,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_CERTIFIED_ADAPTIVE_TRUNCATION.md](W38_CERTIFIED_ADAPTIVE_TRUNCATION.md) | Exact interval Bernstein certificates for all 19 strict N_pos values, sharpened tail majorants/schedules, finite-volume additive truncation comparison theorem, and exact multi-plaquette character-algebra tests. |
 | [ADAPTIVE_TRUNCATION_REDTEAM.md](ADAPTIVE_TRUNCATION_REDTEAM.md) | Exact tensor-product truncation norm and volume non-uniformity; tuned two-loop tower additive slopes; PROVED N_pos(5)=10, N_pos(20)=44 via exact Bernstein certificates; report errata. |
 | [X2_CERTIFIED_TRUNCATION_PRODUCT_BOX.md](X2_CERTIFIED_TRUNCATION_PRODUCT_BOX.md) | Independent Decimal/Bernstein certification of N_pos(5..100), exact product-box L2 blow-up theorem, and explicit q_rho intermediate-law counterexamples |
+| [VOLUME_TRUNCATION_REDTEAM.md](VOLUME_TRUNCATION_REDTEAM.md) | Fixed-N product truncation fails volume-uniformly (Hellinger TV to 1); exact eta_N schedules, certified non-monotone positivity and polynomial-exactness counterexamples. |
 
 ## Existence, renormalization group, and series
 
