@@ -534,6 +534,7 @@ of the Yang-Mills mass gap.
 - **L10 Theorem T (SI+) and CFN normal form: repair, exact counterexamples, minimal local lemma** Repaired CFN under (SI+) plus fixed contraction; exact counterexamples settle dependence on a single c2, fixed tail map F, O(1/u) generation, and transient centering; actual 4D SU(2) Wilson remains OPEN.
 - **Opening 29 harmonic-transform calculus and tail-cascade classification** Exact finite-dimensional tail-cascade classification and corrections to Opening 29 weighted-calculus lemmas; actual 4D Wilson c2=B_L remains OPEN.
 - **Weighted I1-prime and OPE reserve: Lp weight classification, maximal history weight, B4/DF verification, log trichotomy, and Ward/reconstruction audit** New exact Lp weighted operator-norm classification (no p>1 density-floor shortcut), maximal coarse-history weight vs Smith varpi, exact B4/DF character computation, log-power trichotomy P/P+1/0, and Ward/F3/reconstruction open-leaf audit; all actual 4D Wilson targets remain OPEN.
+- **Balaban CRE page-image verification and UV-OS print locks** CRE pp.246/255/256/262/263 page-image verified; beta_B feasibility iff beta_B>0; kappa_*>=7; full 14-site Lean 0<=betaB patch proposed
 
 ## See also
 

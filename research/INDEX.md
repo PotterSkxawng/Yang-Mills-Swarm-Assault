@@ -386,6 +386,7 @@ the historical working archive and are listed here for provenance only.
 | [CAVALRY_TAIL_MAJORANTS.md](CAVALRY_TAIL_MAJORANTS.md) | Exact beta16 coefficient and cost-16 Borel log coefficients, 3-term continued-fraction tail majorant, and e^beta normalization erratum. |
 | [R12_POLYMER_MIXED_AND_SHEARER.md](R12_POLYMER_MIXED_AND_SHEARER.md) | Exact 78-neighbour cube graph/clique/Shearer thresholds; missing mixed-sheet F=12 term (2160 a1 u^10) in the hybrid G2-rest list; exact repaired profile certificates 0.539-0.5403 and exact ceiling bracket [0.5403,0.5404]; Lemma-3 and F=14/16 completeness remain OPEN. |
 | [Rectangular_torus_S2_flux_twist_thresholds_and_sector_benchmarks.md](Rectangular_torus_S2_flux_twist_thresholds_and_sector_benchmarks.md) | Exact S2 (rectangular-torus) flux/twist orbit calculus, sharp orbit-subset LP thresholds, E-necessary sector-resolved gaps on all four Smith tori, exact S2 kernels/no-go, and anisotropic product-Z2^3 benchmark. |
+| [Balaban_CRE_page_image_verification_and_UV_OS_print_locks.md](Balaban_CRE_page_image_verification_and_UV_OS_print_locks.md) | Page-image verification of Balaban CRE (2.6)-(2.9),(2.44)-(2.46), exact beta_B/kappa_* fixes, Lean/TeX print-lock patches |
 
 ## Existence, renormalization group, and series
 
