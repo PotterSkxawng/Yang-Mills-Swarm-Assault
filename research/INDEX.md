@@ -341,6 +341,7 @@ the historical working archive and are listed here for provenance only.
 | [WALL_BRIDGES_EXACT.md](WALL_BRIDGES_EXACT.md) | Exact rational counterexamples to literal FT-W, sharp trace/multiplicity budgets, universal finite-group flat-refinement separators, and exact-product level-uniform growth optimisation (actual Wilson bridges OPEN). |
 | [WALL_BRIDGES_REDTEAM.md](WALL_BRIDGES_REDTEAM.md) | Red-team of SC-W/FT-W wall bridges, separators, exact trace budgets, level-uniform constants, and independent Walsh/LP verification. |
 | [OPENING38_WALL_BRIDGE_REFEREE.md](OPENING38_WALL_BRIDGE_REFEREE.md) | R2 verdict card and 108-check replication for Opening 38: literal FT-W false, FT-W* proved abstract, SC-W non-equivalence/level-uniformity witness, constrained-class separators and finite-group D=15log(N_G//G/), exact FVC/twist budgets, external integration. |
+| [W37_CROSS_OPENING_B3_AUDIT.md](W37_CROSS_OPENING_B3_AUDIT.md) | B3 hostile red-team: resolves the 2D SU(2) torus weight conflict in favour of , independently replicates 58 W37 exact checks, integrates the Opening-13 C=1 vs C=2 adjudication, retires dead routes, and gives a W38 minimal-missing-lemma ledger |
 
 ## Existence, renormalization group, and series
 
