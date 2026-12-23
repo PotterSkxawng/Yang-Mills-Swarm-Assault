@@ -437,6 +437,7 @@ the historical working archive and are listed here for provenance only.
 | [FIXEDBOX_SECTOR_TRACE_TAIL.md](FIXEDBOX_SECTOR_TRACE_TAIL.md) | X1 red-team: sector trace-tail lowers T_cert(2) 78 to 30 on exact 1^3 truncated toy; rho_N->3 correction; actual Wilson OPEN. |
 | [SHARP_TAIL_AND_Z2_REPLICATION.md](SHARP_TAIL_AND_Z2_REPLICATION.md) | Exact sharp norm-tail theorem delta_N -> delta_N/(4-r_N), certified improved N_min table, and independent exact 2+1D Z2 replication; actual 4D Wilson target remains OPEN. |
 | [FINITEBOX_CEILINGS.md](FINITEBOX_CEILINGS.md) | Exact 2D fixed-box divergence ceilings, 4D 1^3 truncation-tail floor/erratum, and nmax>=8 gap bottleneck |
+| [W38_FIXEDBOX_TRACE_CONSUMER_BRIDGE.md](W38_FIXEDBOX_TRACE_CONSUMER_BRIDGE.md) | Sector trace-tail gap tightening on the 1^3 slice (0.1343 to 0.3434 at beta=2), purity-trace sandwich, and exact mass-gap route/block-averaging route consumer constants |
 
 ## Existence, renormalization group, and series
 
