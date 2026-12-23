@@ -246,6 +246,7 @@ the historical working archive and are listed here for provenance only.
 | [Higher_chaos_truncation_m_5_and_SU_2_character_chaos.md](Higher_chaos_truncation_m_5_and_SU_2_character_chaos.md) | Massive Gaussian chaos m=5, exact product Gaussian m=5,6 rational PSD sector certificates, SU(2) character fusion/moment/Hankel certificates, and first-chaos upper-bound verdict |
 | [HIGHER_CHAOS_M5.md](HIGHER_CHAOS_M5.md) | Massive/product Gaussian chaos m=5 constants and SU(2) character chaos; exact rational m=1 PSD + m=5 counterexample, first-chaos truncation not an upper bound |
 | [Higher_chaos_exact_truncation_massive_m_5_6_rational_PSD_brackets_and_.md](Higher_chaos_exact_truncation_massive_m_5_6_rational_PSD_brackets_and_.md) | Red-team audit: orthogonal chaos lower-bound theorem; exact massive m=5,6 rational PSD brackets; product m>=5 exact audit; SU(2) character chaos positivity certificate |
+| [W37_164_HIGHER_CHAOS_TRUNCATION.md](W37_164_HIGHER_CHAOS_TRUNCATION.md) | Exact rational all-m product-Gaussian chaos theorem and m=5..12 tables, m=5 PSD certificates, massive m=5 replication plus new m=6 row, SU(2) character chaos high-order/Hankel certificates; first-chaos truncation is not an upper bound |
 
 ## Existence, renormalization group, and series
 
