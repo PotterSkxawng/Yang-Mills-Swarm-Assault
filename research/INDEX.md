@@ -376,6 +376,7 @@ the historical working archive and are listed here for provenance only.
 | [Opening_29_adversarial_quadratic_neutral_modes_flat_jets_exact_semigro.md](Opening_29_adversarial_quadratic_neutral_modes_flat_jets_exact_semigro.md) | Opening 29 B3 breach: quadratic neutral-mode obstruction, C-infinity all-jet flatness, exact composable semigroup with free c_*, stationary Q(f(S_W)) scaling, 106 exact checks. |
 | [C2_TAIL_ATTRACTOR.md](C2_TAIL_ATTRACTOR.md) | Opening 29: exact tail invisibility S_W^3, C^infinity all-orders jet counterexample, shooting limit constant, forcing phase diagram; actual B_eff<=B_L OPEN |
 | [NEUTRAL_TAIL_BRIDGE.md](NEUTRAL_TAIL_BRIDGE.md) | Exact neutral-mode trichotomy, total-contraction criterion, nonlinear normal-form remainder, and tuning-detection depth for the c2^inf=B_L / tail-attractor consumer |
+| [C2_CASCADE_TAIL.md](C2_CASCADE_TAIL.md) | Opening 29 E3 exact/certified checks: determinant cascade, positive-theta finite-jet obstruction M=0..12, neutral-forcing (log N)^2 identity, log/power frontiers, interval shooting; actual 4D Wilson OPEN |
 
 ## See also
 
