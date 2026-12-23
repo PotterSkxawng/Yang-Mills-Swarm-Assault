@@ -510,6 +510,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_101_CERTIFIED_TRUNCATION_ENGINE.md](W38_101_CERTIFIED_TRUNCATION_ENGINE.md) | Pure-stdlib 640-bit interval engine; 63/63 report certificates independently pass; fresh thresholds/tail/tuning certs; non-Wilson mixture counterexample 22<Npos<=44; product volume-uniform additive theorem. |
 | [C06_CERTIFIED_ADAPTIVE_TRUNCATION.md](C06_CERTIFIED_ADAPTIVE_TRUNCATION.md) | Exact additive operator norms, CF tail majorants, certified N_pos and product-law volume obstruction |
 | [C07_NON_KP_POLYMER_FRONTIER_W38.md](C07_NON_KP_POLYMER_FRONTIER_W38.md) | Exact parity-profile ceilings below 0.600203, superexponential unweighted multi-sheet obstruction, exact degree-2 link matching bound, and C07 to mass-gap route portal |
+| [NONKP_EXCESS_TAIL.md](NONKP_EXCESS_TAIL.md) | Weighted (4/9)^E bound for connected multi-sheet unfolded components; omitted n=11 report terms lower the parity/start-24 profile ceiling below 0.600203 |
 
 ## Existence, renormalization group, and series
 
