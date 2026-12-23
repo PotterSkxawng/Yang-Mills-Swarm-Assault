@@ -399,6 +399,7 @@ of the Yang-Mills mass gap.
 - **O4c/LOC2 audit: sharp Cauchy-min, 463 monomials, complex-B, K2 constants** Opening 28 audit sharpens Cauchy-min constant by factor 2 with exact extremal, reproduces 463 monomials, clarifies RG2 complex-B reading, and sharpens N_b^3 Wick constants; O4c/LOC2 remain PROVED-CONDITIONAL/OPEN.
 - **: Independent O4c/LOC2 audit - exact 463-monomial tree bound, sharp Cauchy-min, improved torus split** Exact 23-pairing/463-monomial certificates, sharpened Cauchy-min (4/r0, sharp extremal), polynomial-free C5 bound, and c0<=2 torus split (l^8, kappa_V=min(kappa0/2,3delta0/16)); O4c unconditionally still OPEN.
 - **Sharp Cauchy-min and linear N_b bounds for O4c/LOC2 (B3 breach-constructive)** Sharp Cauchy-min constant/exponent, exact 463 monomials, linear N_b row-sum bounds under LOC2*, and O4c log exponent 32 to 20 (conditional on the four named LOC2* readings).
+- **O4c/LOC2 audit: printed complex-B holomorphy, sharp Cauchy-min extremal, and 23/463 Wick bounds** Audited opening-28 O4c/LOC2 constants: printed RG2 complex-B holomorphy (secondary missing note no longer needed), sharp Cauchy-min 1/R constant, sharp O(N_b) F_2 expectation bound replacing O(N_b^3), exact 463 monomials ( 437 erratum), torus-split repairs; O4c and mass gap remain OPEN.
 
 ## See also
 

@@ -366,6 +366,7 @@ the historical working archive and are listed here for provenance only.
 | [O4C_LOC2_AUDIT.md](O4C_LOC2_AUDIT.md) | Opening 28 audit: sharpened Cauchy-min extremal, exact 23-pairing/463-monomial enumeration, complex-B RG2 reading, N_b^3 moment bounds, torus split constants |
 | [O4C_LOC2_INDEPENDENT.md](O4C_LOC2_INDEPENDENT.md) | B2 independent audit of O4c/LOC2: printed RG2 complex-B analysis, exact 23 pairings/463 monomials, polynomial-free spanning-tree kernel constant, sharp Cauchy-min extremal, and c0<=2 torus split with improved exponent |
 | [O4C_LOC2_B3_BREACH.md](O4C_LOC2_B3_BREACH.md) | Opening 28 B3 audit: sharp centered Cauchy-min, exact 23/463 Wick counts, linear N_b row-sum theorem, pointwise N_b^{3/2} extremal, torus split checks |
+| [W37_250_O4C_LOC2_AUDIT.md](W37_250_O4C_LOC2_AUDIT.md) | Complex-B holomorphy from printed RG2 proof body; sharp Cauchy-min constant and extremal; O(N_b) sharp expectation bound for F_2 vs O(N_b^3) pointwise extremal; 463-monomial erratum; torus-split repairs; conditional O4c verdict |
 
 ## See also
 
