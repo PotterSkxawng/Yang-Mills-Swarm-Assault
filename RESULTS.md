@@ -587,6 +587,7 @@ of the Yang-Mills mass gap.
 - **Infinite-dimensional cascade theorem, sharp history obstructions, and exact B_eff residual** Proved infinite-dimensional resolvent-coboundary cascade theorem (power-bounded M, 1 not in spectrum) with explicit O_h(1) bound; residual-spectrum shift and quadratic-channel counterexamples; exact B_eff-B_L residual; actual Wilson B_eff=B_L OPEN.
 - **Harmonic Tauberian criterion, Cesaro counterexample, and shortest C16 renormalization chain** Proves harmonic (not Cesaro) Tauberian criterion for B_eff, gives explicit block counterexample, records an earlier-wave Lemma 1 proof/hypothesis erratum, compresses the C16 chain to three residuals; all finite checks 34/34, actual 4D Wilson OPEN.
 - **Certified Wick/LOC2 arithmetic and proved coupled neutral-forcing cascade asymptotic** Proved the coupled neutral-forcing D_N asymptotic (theta g/(2 A^2))(log N)^2+O(log N loglog N), certified 463 exact Wick monomials, and interval-certified coupled shooting.
+- **Periodic non-centered moving-CFN: orbit-average B, exact counterexamples, and local SU(2) plaquette cascade audits** Exact periodic-orbit moving-coboundary theorem (orbit-average B_orb), abstract/local SU(2) counterexamples to centered period-mean inference, exact rational audit 46 PASS/0 FAIL, O4c torus polynomial erratum l^24->l^30; actual Wilson remains OPEN.
 
 ## See also
 
