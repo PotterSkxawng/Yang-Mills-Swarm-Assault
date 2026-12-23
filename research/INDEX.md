@@ -188,6 +188,7 @@ the historical working archive and are listed here for provenance only.
 | [COHERENCE_REPRO_MANIFEST.md](COHERENCE_REPRO_MANIFEST.md) | Independent pure-stdlib rerun (65 PASS) plus exact cross-A Gram formula certifying gap in product-Gaussian C=1 proof |
 | [FIBRE_MARGIN_DBLOCK_M2.md](FIBRE_MARGIN_DBLOCK_M2.md) | Exact fibre-factor equivalence (W)<->M2, local SU(2)xZ2 product-Wilson hidden-layer counterexample with lambda_min(D_block)->0, Gaussian/Z2/hidden spectra, and SDPI consumer constants; actual 4D SU(2) Wilson margin remains open. |
 | [GAUSSIAN_FIBRE_MARGIN.md](GAUSSIAN_FIBRE_MARGIN.md) | Proved Gaussian D_block lower bound 1/129 uniform in torus, cube and mass; certified alias spectra; fibre-factor bridge and beta-scaling erratum |
+| [W38_SDPI_N2_CLOSURE.md](W38_SDPI_N2_CLOSURE.md) | Exact n^-2 leakage closure, Cor.102 finite products, and refutation of A-seam orthogonality with exact cross-A Gram formula |
 
 ## Block averaging, operator inequalities, and obstructions
 
