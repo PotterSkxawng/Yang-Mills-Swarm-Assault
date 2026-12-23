@@ -571,6 +571,7 @@ of the Yang-Mills mass gap.
 - **Certified adaptive truncation, local perturbation lemma, and tail-majorant engine** C06: local additive substitution lemma proof, exact polynomial truncation order, certified N_pos at beta=5..150 via Bernstein intervals, report eta erratum, global volume-uniform counterexample.
 - **Volume-uniform additive character truncation: sharp L2/Hellinger theorem, certified counterexamples, and adaptive engine** : product-plaquette fixed-N truncation is not volume-uniform (TV->1 via Hellinger); exact eta_N log-V schedules; certified beta=2 positivity non-monotonicity and polynomial-exactness counterexamples.
 - **C08 X1 red-team: sharp (B°)/(M°) spectral trade-off and fundamental cube-seam positivity** X1: exact spectral theorem f(X)≤ψ≤2X gives X_*≈0.00012204797∈(1/8194,1/8192), strict (M°)⇒(B°) and rank-2 counterexample to (B°)⇒(M°); proved cube edge-holonomy constancy F≡1/16 and tree-of-cubes amplitude 16^{-m}>0; exact 3-cube cycle mixed-spin amplitudes ∏(a_i+1)^{-4}; actual 4D Wilson C08 targets remain OPEN.
+- **C08 F2: independent pure-stdlib rerun, manifest, and audit of constructive RG key computations** Independent C08 reproducibility package: 62/62 pure-stdlib checks PASS, byte-identical rerun via manifest, wrapping 17/32 and X-vs-psi calibration audited; actual Wilson targets remain OPEN.
 
 ## See also
 
