@@ -317,6 +317,7 @@ of the Yang-Mills mass gap.
 - **Weighted coherence vs M2: exact fibre factors, bilinear criterion, RP leakage** : exact fibre-factor equivalence (c0,alpha_D,tau), bilinear compressed criterion, corrected Wilson V2 normalization (A0->1, quotient->1/64), and dense RP leakage kappa=675/3619 (6 models); 130/130 checks pass; actual Wilson M2 open.
 - **Opening 16: product sector covering, Gaussian erratum, hidden-fibre LD, rStation matrices** Opening 16 exact checks: d=1 product (SC) single-link extremality proved; 1D massive-Gaussian (SC) limit finite (erratum); hidden-fibre (LD) fails exponentially; rStation #2/#11 matrices reproduced as CLAIMED comparators.
 - **Product sector-covering theorem, v7 hidden-island ceiling, and rStation finite checks for (LD)+(SC)** PROVED all-d product-measure singleton-max theorem (exact C_sec^(1)); exact v7 2-link hidden island attains trivial ceiling C_sec=n'; single-link to all-layer (LD) loses |S_r| in squared constant; rStation #2/#11 finite matrices reproduced.
+- **Opening 16 (LD)+(SC): legal-torus hidden-island counterexample, long-correlation correction, and sector-visibility lemma** Actual Wilson (LD)/(SC)/X_avg remain OPEN; 64/64 exact checks pass.
 
 ## See also
 

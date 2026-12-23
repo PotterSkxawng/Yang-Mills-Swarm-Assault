@@ -231,6 +231,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_138_WEIGHTED_COHERENCE_FIBRE_FACTORS.md](W37_138_WEIGHTED_COHERENCE_FIBRE_FACTORS.md) | Opening 15 scout: sharp c0/tau/alpha_D chain between weighted coherence and Schur M2, exact bilinear compressed-operator criterion, Wilson V2 A0/1/64 correction, dense RP Gaussian kappa=675/3619 across 6 models; actual Wilson open. |
 | [XAVG_DIRECT_LD_SC.md](XAVG_DIRECT_LD_SC.md) | Direct X_avg via (LD)+(SC): d=1 product single-link extremality and chain theorem; long-correlation Gaussian erratum; hidden-fibre LD exponential failure; rStation #2/#11 finite-matrix checks |
 | [LAYER_COVER_AND_ISLAND.md](LAYER_COVER_AND_ISLAND.md) | Closing the product-measure singleton-max lemma in all dimensions; exact v7 hidden-island law saturating C_sec=n'; exact Gaussian single-link/all-layer (LD) separation; aspect/rho constants and rStation #2/#11 finite-matrix checks. |
+| [Opening_16_LD_SC_legal_torus_hidden_island_counterexample_long_correla.md](Opening_16_LD_SC_legal_torus_hidden_island_counterexample_long_correla.md) | Hidden-island SC failure with C_sec=n' on legal v7 tori; long-correlation Gaussian C_sec saturates (corrects ); visible-sector conditional-product lemma; exact product/aspect constants and bridge budget. |
 
 ## Existence, renormalization group, and series
 
