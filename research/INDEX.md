@@ -383,6 +383,7 @@ the historical working archive and are listed here for provenance only.
 | [POLYMER_R12.md](POLYMER_R12.md) | Exact 78-neighbour cube independence polynomial and Sturm zero bracket; Shearer/clique ceilings; exact (G2-rest) certificates at 0.54/0.5402 and ceiling at 0.5404. |
 | [W37_412_WILSON_RIGIDITY.md](W37_412_WILSON_RIGIDITY.md) | Bessel-recurrence rigidity theorem, center-atom and finite-truncation counterexamples, and exact 2D/4D intermediate-law separations |
 | [CAVALRY_TAIL_MAJORANTS.md](CAVALRY_TAIL_MAJORANTS.md) | Exact beta16 coefficient and cost-16 Borel log coefficients, 3-term continued-fraction tail majorant, and e^beta normalization erratum. |
+| [R12_POLYMER_MIXED_AND_SHEARER.md](R12_POLYMER_MIXED_AND_SHEARER.md) | Exact 78-neighbour cube graph/clique/Shearer thresholds; missing mixed-sheet F=12 term (2160 a1 u^10) in the hybrid G2-rest list; exact repaired profile certificates 0.539-0.5403 and exact ceiling bracket [0.5403,0.5404]; Lemma-3 and F=14/16 completeness remain OPEN. |
 
 ## Existence, renormalization group, and series
 
