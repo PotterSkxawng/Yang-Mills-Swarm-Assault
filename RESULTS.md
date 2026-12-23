@@ -247,6 +247,7 @@ of the Yang-Mills mass gap.
 - **Principal-box trace tightness, finite-sampling barriers, and all-L block-spin equivariance** Derived exact finite-time spectral non-identifiability barriers, sharp rank-K Newton tightness, an atomic escape dichotomy under (CTL)_s, and all-L block-spin sector equivariance; the actual Wilson targets remain open.
 - **Referee replication: principal-box CTL_s, block-spin equivariance, and 2D SU(2) erratum** Independent replication confirms exact block-spin spectral equivariance and 2D SU(2)/Z2 CTL_s benchmarks; refutes the prior 2D SU(2) torus formula and a c_sigma j^2 bound for large j; actual Wilson targets remain open.
 - **Principal-box asymptotic and CTL_s: scout state map, even-L equivariance, tightness-escape classification** New PROVED abstract results: straight-path centre-twist intertwining for all L>=2 (removes odd-L restriction in earlier working reports/earlier working reports) and classification of CTL_s via uniform exponential tightness plus unique vague spectral limit; checks all PASS.
+- **Principal-box flux/twist sector splitting: exact thresholds and convention audit** Exact finite-N sector-resolved flux/twist thresholds and 2D finite-group benchmarks proved/checked (102 PASS); actual 4D SU(2) principal-box status remains OPEN.
 
 ## See also
 
