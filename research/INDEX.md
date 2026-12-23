@@ -639,6 +639,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_C14_BRIDGE_CONSUMER.md](W38_C14_BRIDGE_CONSUMER.md) | Refutes the earlier flat-circle density realization; certifies density rigidity, 4D blocked W1=19/884736 beta^8, exact product-Gaussian chaos blocks; consumer rules, constants, acyclic DAG. |
 | [LEAN_CORE_C14.md](LEAN_CORE_C14.md) | Kernel-checked rational core (46 Lean theorems, standard axioms only) plus 322 exact checks for C14: W_n rigidity/defect corner/finite truncation, SU(2) fusion/moment excess and positivity-failure certificates, Bessel rational bounds, and exact product-Gaussian chaos fiber certificate. |
 | [W38_C14_HIGHER_CHAOS_REPRO_PACKAGE.md](W38_C14_HIGHER_CHAOS_REPRO_PACKAGE.md) | Independent pure-stdlib exact rerun (135/135 checks) of C14 product-Gaussian higher-chaos SDPI blocks, SU(2) character certificates, Wilson rigidity/finite-truncation counterexamples, and non-Gaussian RP scale-mixture persistence; includes runnable manifest and flags a stale earlier claim and an earlier kappa typo. |
+| [W38_C14_CROSS_GRAM_REPAIR.md](W38_C14_CROSS_GRAM_REPAIR.md) | Exact cross-A Gram formula, corrected pair tables, and transverse-pair proof for product-Gaussian coherence; C14 state map and attacks |
 
 ## Existence, renormalization group, and series
 
