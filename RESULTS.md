@@ -231,6 +231,7 @@ of the Yang-Mills mass gap.
 - **R7 toron near-threshold: periodic V_nz resolution and Ritz K=11-20 certificates** V_nz periodic oscillation 3.374904 is below K=4/K=7/K=11 allowances; exact rational Ritz K=11 gives B/delta>=64.36 at beta=1 and >=1.627 at beta=0.21; K=16 B/delta=1.061 at beta=0.18 (threshold ~0.1775).
 - **: Rigorous K=11/16/20 Ritz certificates and V_nz chart resolution for the toron near-threshold decision** Certified exact-moment Ritz K=11/16/20 lower bounds and proved constant-mode failure for all beta>=0.18 via scaling; resolved V_nz Weyl-cell (3.3749) vs doubled-chart (10.8828) oscillation against K=4/7/10-23 allowances.
 - **Toron R7 red-team: V_nz oscillation, Ritz K=11-23, and constant-mode failure for beta >= 0.21** Red-team audit confirms V_nz oscillation 3.374904 below beta=1 Ritz allowances, pushes optimized Ritz K=11/16/23 (Omega_allow 4.167/4.211/4.272), proves H_cl(beta)=beta^{-1/3}H_cl(1) giving failure for all beta>=0.21 locally, and flags a=1 point (B/delta=0.6635<1).
+- **R7 toron referee: V_nz chart, K11/16 Ritz, beta threshold** R7 toron decision: period-pi V_nz oscillation 3.374904 cannot lift at beta=1; exact rational K=11/K=16 Ritz certificates plus dilation monotonicity prove flat-chart constant-mode failure for all beta>=0.21.
 
 ## See also
 
