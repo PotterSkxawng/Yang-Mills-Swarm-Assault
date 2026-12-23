@@ -238,6 +238,7 @@ of the Yang-Mills mass gap.
 - **Corrected holonomy extrema, anisotropic shape, and sharpened flux/vacuum sector budgets** Proved exact holonomy extrema for all anisotropic shapes (Omega_1l=2.066494150942 at principal aspect), sharpened the sector-resolved flux/vacuum budget, and re-verified the 9.8372-12.0915 window and Weyl-cell constants.
 - **Anisotropic one-loop holonomy extrema and sharpened flux/vacuum budgets (revised)** Reduced-model exact anisotropic one-loop extrema and shape scaling; sector-vacuum bound overturns sector-only nonzero-flux thresholds (12.3516 vs 9.9568 at beta=1); corrected 9.84-12.09 window and Weyl cell; actual Wilson OPEN.
 - **Opening 2 red-team: anisotropic holonomy extrema, thin-torus constant, and sector-budget corrections** R1 red-team Opening 2: all core reduced-model results verified; three substantive peer errata identified; actual Wilson OPEN.
+- **Exact 3D SU(2) fixed-box trace certificates, 4D tail audit, and truncation ceiling** New exact rational-interval 3D SU(2) single-plaquette trace certificates with tail bounds, an independent 4D (1,1,1) tail audit, and finite-box truncation ceiling; the 4D crossover trace remains open.
 
 ## See also
 

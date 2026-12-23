@@ -64,6 +64,7 @@ the historical working archive and are listed here for provenance only.
 | [ANISOTROPIC_HOLONOMY.md](ANISOTROPIC_HOLONOMY.md) | Exact anisotropic one-loop holonomy extrema and shape scaling; flux/vacuum sector budgets; corrected 9.84-12.09 window and Weyl-cell check |
 | [HOLONOMY_ANISOTROPIC_BUDGETS.md](HOLONOMY_ANISOTROPIC_BUDGETS.md) | Reduced-model proof of anisotropic one-loop extrema, shape scaling, and a sharpened sector-vacuum oscillation bound; corrected 9.84-12.09 window and Weyl-cell audit. |
 | [HOLONOMY_REDTEAM.md](HOLONOMY_REDTEAM.md) | R1 audit of Opening 2: verifies anisotropic one-loop extrema/scaling and thin-torus C=1.4377455; refutes C=0.50832, factor-2 asymptotics and Hessian, and anisotropic zero-flux-cheapest claim |
+| [FIXEDBOX_TRACE_CERTIFICATES.md](FIXEDBOX_TRACE_CERTIFICATES.md) | Certified rational-interval 3D SU(2) fixed-box trace certificates, independent 4D tail audit, and explicit truncation ceilings. |
 
 ## Block averaging, operator inequalities, and obstructions
 
