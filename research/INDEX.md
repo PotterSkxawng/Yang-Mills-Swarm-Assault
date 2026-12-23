@@ -517,6 +517,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_C07_PARITY_CEILING_CERTIFICATES.md](W38_C07_PARITY_CEILING_CERTIFICATES.md) | Certified local ceiling brackets for the (G2-rest) parity hybrid profile (F1/F3/F4/F5), exact endpoint witness at 0.600203, new F=16 cap shell, corruption tests |
 | [NON_KP_MULTI_SHEET_CERT.md](NON_KP_MULTI_SHEET_CERT.md) | Certified n=11 structure-summed tail repair for the hybrid (G2-rest) certificate and sharp degree-6 obstruction to per-plaquette B(k) allocation |
 | [W38_NON_KP_POLYMER_TAIL_REPAIR.md](W38_NON_KP_POLYMER_TAIL_REPAIR.md) | Unfolding reduction bounds disconnected multi-sheet sheet components by a certified component-cluster fixed point; repairs the all-order tail and certifies beta_W=0.55 conditionally |
+| [NON_KP_POLYMER_REDTEAM.md](NON_KP_POLYMER_REDTEAM.md) | Exact 36-class n=11 cap census, exact R_11=6.276934e-8 refuting earlier report T11, parity lemma, and factorized-allocation no-go at beta=0.539 |
 
 ## Existence, renormalization group, and series
 
