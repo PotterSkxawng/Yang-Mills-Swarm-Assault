@@ -554,6 +554,7 @@ of the Yang-Mills mass gap.
 - **Opening 14 (R2): fibre margin alpha_D and lambda_min(D_block) - exact Gaussian/Z2/Wilson-trial bounds and counterexamples** Exact product-Gaussian lambda_min(D_block)=1 and Wilson beta=0 gauge-invariant bound (1+1/n')^2; massive m<=4 and 2D Z2 lambda_min(D_block)>=1; Z2 lambda_min(A)->0; vMF/averaged-projection counterexamples; actual Wilson fibre margin OPEN.
 - **XAVG LD SC erratum and aspect constants** Exact limit 22.5487056 refutes the 3.3 sqrt(V) claim; aspect factor (bL/n')^d asymptotically sharp on product measures.
 - **Opening 16 red-team: (LD)+(SC) audit, 4D hidden-island counterexample, and long-correlation erratum** Layer algebra verified; d=1 product singleton extremality proved () and audited; 4D hidden-island C_sec=n' on v7 torus; long-correlation erratum confirmed; Wilson (LD)/(SC)/(X_avg)/(BL) remain OPEN.
+- **Hidden-holonomy pinning: exact two-wall-sector slope, Dobrushin threshold, and scale-uniform coupling failure** Exact separation-class slope a_2(Jc) for the two-wall cyclic-Ising ladder (e.g. 1/(2pi^2) at Jc=0, 5/(7pi^2) as Jc->infinity), rigorous lower bound for the full sector, and a Dobrushin pinning theorem for 0<=q_h<3 with exact threshold q_h=3.
 
 ## See also
 
