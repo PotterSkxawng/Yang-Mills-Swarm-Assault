@@ -183,6 +183,7 @@ of the Yang-Mills mass gap.
 - **Low-D BL vs H2/X_avg separators: exact all-L 2D Z2 tube solution** PROVED: exact all-Lx Z2 tube eps_X=delta(m), ||S||=2Lx delta(m); exact rational PSD certificates; BL/X_avg separators consolidated; actual 4D Wilson OPEN.
 - **Orientation-sign audit for SU(2) spin-network loop-gas amplitudes** Orientation-sign audit resolves the SU(2) spin-network contraction convention, records 12 negative abstract F=2 amplitudes and corrected weight-8 seam amplitudes (1/128, 1/648, 1/2187), and leaves lattice I_beta(A)>=0 open.
 - **Gauge-invariant sectors, toron duality, and exact 2D Z2 compression testbeds** Exact 1-form symmetry block decomposition (finite abelian toy) and nondegenerate 4x4->2x2 Z2 sector-resolved BL/X_avg constants; remains TOY/no 4D Wilson claim.
+- **Opening 29 scout: c2 infinity, history, and the Gaussian-determinant tail attractor** Exact local matrix-cascade Q cross-terms (rank-one block), c2(0) scheme non-invariance, and slow-drift log-divergence frontier; actual 4D c2^inf=B_L remains OPEN.
 
 ## See also
 
