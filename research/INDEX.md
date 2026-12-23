@@ -542,6 +542,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_C09_EXACT_SERIES_BOREL.md](W38_C09_EXACT_SERIES_BOREL.md) | Exact beta-series ledger through cost 16, Borel t=2 log coefficients (-8372560/pi), corrected area-16 amplitudes, legal-torus real exclusions, and C_m atypicality |
 | [AREA18_SERIES_BOREL.md](AREA18_SERIES_BOREL.md) | Exact area-18 SU(2) support/amplitude census, complete beta^18 coarse-activity coefficient, Borel t=2 cumulative and first negative Möbius amplitudes; legal-torus status open |
 | [NEGATIVE_AREA18_AND_BETA18.md](NEGATIVE_AREA18_AND_BETA18.md) | Independent check finds 128 negative area-18 all-half amplitudes (-1/262144) confirmed by a second evaluator; exact beta^18 (known mixed) and cumulative t=2 log numerator -32035216 |
+| [ATYPICAL_INFINITY_AND_SIGN_DEFINITE_BOREL.md](ATYPICAL_INFINITY_AND_SIGN_DEFINITE_BOREL.md) | Every complex action is atypical at infinity on legal SU(2) Wilson tori and U(1) cube toy; positive finite-support Bessel monomials have sign-definite t=2 log |
 
 ## Existence, renormalization group, and series
 
