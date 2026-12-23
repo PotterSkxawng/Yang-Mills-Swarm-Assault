@@ -138,6 +138,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_PRINCIPAL_BOX_TIGHTNESS.md](W38_PRINCIPAL_BOX_TIGHTNESS.md) | Theorem: integer-time convergence plus small-t tightness equals (CTL)_s; sharp power-law/slow-cloud/diagonal-ray counterexamples; anisotropic all-L sector equivariance; exact 2D SU(2) and 2+1D Z2 checks. |
 | [PRINCIPAL_BOX_MOMENT_TIGHTNESS_EQUIVARIANCE.md](PRINCIPAL_BOX_MOMENT_TIGHTNESS_EQUIVARIANCE.md) | Hausdorff-moment CTL criterion with tightness exponent T*, exact Hankel (P) test, all-L anisotropic sector block-spin equivariance, and certified 2D SU(2)/3D Z2 checks |
 | [UV_TAIL_SCHATTEN.md](UV_TAIL_SCHATTEN.md) | Schatten-tail propagation proof, sharp tightness exponent, 2D U(1)/SU(2) gauge counterexamples, and exact 2D U(1) Wilson theta benchmark |
+| [COARSE_ACTION_MOMENT_UV_TAIL.md](COARSE_ACTION_MOMENT_UV_TAIL.md) | Rigorous coarse-action limit theorem with sharp UV-tail moment bounds, all-L equivariance synthesis, exact 2D SU(2)/finite-group checks |
 
 ## Block averaging, operator inequalities, and obstructions
 
