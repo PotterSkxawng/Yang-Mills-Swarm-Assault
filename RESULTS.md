@@ -357,6 +357,7 @@ of the Yang-Mills mass gap.
 - **Seam/offset weighted Gram: exact 16-offset overlap matrix, boundary-support condition-number dichotomy, strict Theta(n'^4) family, and L-aspect quantifiers** Exact 16-offset seam overlap matrix and corrected row sum W_actual=64n'^3-216n'^2+248n'-97; strict boundary-support bound kappa M with sharp kappa=Theta(n') Theta(n'^4) Gaussian family lambda_max=kappa n^3/[1+(kappa-1)n^3/L^4]; L-aspect quantifier verdict matrix; 240736 exact checks pass.
 - **Seam offset weighted Gram exact spectrum** PROVED exact M_k(n'), Walsh spectrum, W(n')=96n'^3-360n'^2+504n'-255; product-case Gram bound; boundary-only exchangeable LB; hidden-fibre n'^4 is non-boundary-only/non-Wilson
 - **Opening 22: v7 base-in-cube 16-offset seam table, boundary-layer O(n'^4) overlap, and L-aspect quantifiers** Exact v7 16-offset geometry and 16x16 overlap rows; B(x) boundary-layer overlap is Theta(n'^4) (v7 formula verified n'=4,6 -> 16(n')^4); product-Gaussian L-aspect classification Theta(Lambda^4 n'^3); actual Wilson (BL) still OPEN.
+- **Red-Team: seam/offset geometry, row sums, linear constants, and boundary-vs-bulk O(n'^4)** Exact corrections: 16-offset seam counts differ between closed-link and v7 base-in-cube; W(n') is not the fixed-cube row sum (47/1535 vs 81/2145); expansion erratum; bounded-aspect n'^4 in the asymmetric-fibre model is bulk-exterior-driven.
 
 ## See also
 
