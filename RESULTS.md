@@ -544,6 +544,7 @@ of the Yang-Mills mass gap.
 - **Certified 4D Z2 box trace, 2D torus resolution, and tail audit** Certified 4D Z2 (2x2x2) X(1) intervals and threshold bracket beta*_1 in (0.0031746,0.0032001); resolved 2D SU(2) torus formula conflict; audited tail/quadrature ceilings; actual 4D SU(2) crossover trace remains OPEN.
 - **R1 red-team v2: fixed-box trace at crossover (Opening 3)** v2 supersedes v1 (same dest); adds sibling /025/026 reconciliation and R7 normalization/code-bug adjudication; R3 Jensen bound and R4 norm-sharpness claim repaired/refuted.
 - **R2 referee replication: Opening 3 fixed-box trace at crossover** 150/150 independent checks pass; 2D SU(2) torus conflict resolved by S3 finite-group check; rStation #4 exact recursion replicated; errata E1-E9 incl. invalid upper bounds and rho_N->3 not 4; actual 4D Wilson target remains OPEN.
+- **Principal-box asymptotic and (CTL)_s: tightness, UV-tail directionality, exact block-spin equivariance, and lower-dimensional phase diagrams** Opening 4 B3: actual 4D SU(2) Wilson (CTL)_s/(P)/(FV-LIM) remain OPEN; new exact measure/tightness criterion, UV-tail directionality under (P), all-factor sectorwise block-spin equivariance classification, and exact 2D Z2/SU(2) principal-tuning phase diagrams with adversarial counterexamples.
 
 ## See also
 

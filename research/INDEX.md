@@ -106,6 +106,7 @@ the historical working archive and are listed here for provenance only.
 | [Certified_4D_Z2_box_trace_2D_torus_resolution_and_tail_audit.md](Certified_4D_Z2_box_trace_2D_torus_resolution_and_tail_audit.md) | Opening 3: certified rational intervals for the 4D Z2 2x2x2 box trace and threshold, 2D SU(2) torus formula adjudication, and truncation/tail ceilings |
 | [R1_red_team_v2_fixed_box_trace_at_crossover_Opening_3.md](R1_red_team_v2_fixed_box_trace_at_crossover_Opening_3.md) | Red-team audit v2: independent finite checks, truncation/tail ceiling, /016 and repairs, reconciliation of /025/026; actual 4D SU(2) target OPEN |
 | [R2_referee_replication_Opening_3_fixed_box_trace_at_crossover.md](R2_referee_replication_Opening_3_fixed_box_trace_at_crossover.md) | Independent referee replication of Opening-3 tail/trace testbeds and external purity-bootstrap comparators; OPEN target, truncation ceiling, errata E1-E9. |
+| [Principal_box_asymptotic_and_CTL_s_tightness_UV_tail_directionality_ex.md](Principal_box_asymptotic_and_CTL_s_tightness_UV_tail_directionality_ex.md) | Opening 4 B3: exact measure/tightness criterion and UV-tail propagation theorem for (P)/(CTL)_s/(FV-LIM), all-factor anisotropic sectorwise block-spin equivariance, and exact 2D Z2/SU(2) principal-tuning phase diagrams; actual 4D SU(2) Wilson remains OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
