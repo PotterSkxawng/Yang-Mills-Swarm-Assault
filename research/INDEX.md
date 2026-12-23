@@ -226,6 +226,7 @@ the historical working archive and are listed here for provenance only.
 | [BOREL_T2_REFEREE.md](BOREL_T2_REFEREE.md) | R2 referee replication of finite-support Borel t=2 algebra, constrained spin-sum toys, complex-saddle connectivity, legal-torus a=2 exclusions, and quantifier repairs, with errata and OPEN ledger |
 | [O4C_LOC2_EXPLOIT.md](O4C_LOC2_EXPLOIT.md) | Opening 28 exact checks: complex-B complexification, Cauchy-min extremals, 23 pairings/463 monomials, torus split, sharp N_b extremal and log-moment improvement |
 | [ADAPTIVE_CERTIFIED_CHARACTER_TRUNCATION.md](ADAPTIVE_CERTIFIED_CHARACTER_TRUNCATION.md) | Adaptive certified SU(2) character truncation with a linear positivity law, additive Lemma T, and exact rational certificates. |
+| [CHAR_TRUNCATION_POSITIVITY_RADIUS.md](CHAR_TRUNCATION_POSITIVITY_RADIUS.md) | Independent positivity-radius asymptotics, exact N_pos thresholds, and additive Lemma T for SU(2) character truncation. |
 
 ## See also
 
