@@ -485,6 +485,7 @@ of the Yang-Mills mass gap.
 - **W37 hostile referee verdict, errata and next-wave openings** 121 PASS/0 FAIL independent stdlib checks; Wall-I/II remain OPEN.
 - **Cross-opening exact corrections and next-step targets** Exact corrections to product-Gaussian coherence, Wilson-curve rigidity, B-degree criteria, and seam constants; actual four-dimensional targets remain open.
 - **W37 Region 1-4 referee report: Opening 1-4 triage, errata, replication** Referee region 1-4: 28/28 independent stdlib checks pass; key corrections E1 (thin-torus constant 1.437745544888) and E2 ( convention); actual Wilson remains OPEN.
+- **W37 Region 5-8 referee report: flux/twist, zero-free B-degree, Herglotz transport, character truncation triage and errata** Region 5-8 referee: 46 independent stdlib checks pass; 2D SU(2) zero-wall normalization error (/041) and c_log error flagged; all actual 4D Wilson targets remain OPEN.
 
 ## See also
 
