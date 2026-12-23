@@ -391,6 +391,7 @@ of the Yang-Mills mass gap.
 - **Wilson rigidity, character-RG laws, and UV positivity boundaries** Proves Wilson rigidity on the decaying positive-measure locus (with explicit period-2 counterexamples without decay), all-n leading non-Wilson residues for character-RG powers, exact Herglotz-Toeplitz/small-N positivity boundaries, the leading linear positivity radius N_pos(beta)/beta -> alpha_*=2.2334230637..., and exact rational finite-truncation non-Wilson solutions satisfying W_1=...=W_m=0.
 - **Wilson rigidity classification and non-Wilson tail separation for SU(2) single-plaquette character laws** W_n=0 all n plus r_n->0 iff Wilson among bounded positive laws; central two-point laws are exact non-Wilson counterexamples; finite truncations admit smooth positive non-Wilson laws.
 - **Bessel-recurrence Wilson rigidity: sharp classification, Z2-tail exception, UV and finite-truncation separation** PROVED: for absolutely continuous single-plaquette laws W_n=0 all n forces Wilson/Haar; all-measure rigidity fails only via the singular center-supported Z2-tail family; finite-M identities have smooth positive non-Wilson solutions.
+- **Wilson-curve rigidity for SU(2) single-plaquette laws and finite-truncation non-Wilson solutions** Rigidity: V_n(r)=0 for all n characterizes absolutely continuous SU(2) single-plaquette Wilson laws; finite truncations have explicit positive non-Wilson solutions; exact N=1,2 UV positivity boundaries and strict N=32 threshold 15.0929442.
 
 ## See also
 
