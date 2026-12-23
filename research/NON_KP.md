@@ -1,0 +1,50 @@
+# report - Campaign C07 P3: Certified n=11 cap census, exact parity-profile ceiling, and degree-6 allocation obstruction
+
+**Slot:** report (Campaign C07, Proof/Breach 3) · **Wave:** report · **Date:** 2026-12-23
+**Scope:** fixed-coupling strong-coupling / exact finite arithmetic only. No actual 4D SU(2) Wilson mass-gap, tuning, or continuum theorem is claimed; Clay remains `OPEN`.
+
+## 0. Result card
+
+1. **Exact n=11 closed-support census resolved (`PROVED`, independent finite enumeration).** There are **36 translation classes** of closed connected 11-plaquette supports in `Z^4`, all with link-degree profile `(16 links degree 2, 4 links degree 3)`, all equal to a 10-plaquette sphere plus its unique cap plaquette. Counts: **66** rooted supports through a fixed plaquette orientation `(0,1)` and **180** through a fixed lattice link in each of the four directions (`[180,180,180,180]`, total links over classes `720 = 36·20`). report's `closed_corrected_n11.json` (17 rooted classes) rotates to only **30** translation classes; **6 classes are missing**. report's "26 translation classes" is a conflation of 26 rooted-canonical classes with translation classes (its axis totals `[144,116,116,144]` are not axis-symmetric); report's 30/150/55 counts inherit the missing 6. report's 36 cap classes are independently reproduced exactly.
+2. **Exact cap weight/correction (`PROVED` finite + exact Fraction arithmetic).** Every one of the 36 cap supports has unique admissible low-weight sheet assignment `k=(1,1,2)` (`F=12`), connected weight `260/27` per class (`32` states), and through-link activity
+   `R_caps(x)=Σ_classes (L0(S)/4) (260/27) a_1 u^10 q_eff^11 Ψ^20 = (5200/3) a_1 u^10 q_eff^11 Ψ^20`.
+   At `β=0.539, F_s=61/4000, q_s=1001/1000`: exact Fraction upper `R_caps = 6.2769335424×10⁻⁸` (margin scale `4.3×10⁻⁴`; factor `6839` smaller). At `β=0.534`: `6.2090971370×10⁻⁸`. This replaces report's `3.11×10⁻⁸` bound (144 rootings/26 classes, underestimate) and report's `4.65×10⁻⁶` bound (30/150 classes, overestimate) by the exact 36-class cap contribution.
+3. **Exact parity-profile ceiling theorem at `β=5541/10000` (`PROVED` exact rational interval subdivision; method-scoped no-go).** Consider the optimistic hybrid `(G2-rest)` profile with exact embedded counts `N_p(6,10,12,14,16)=(4,60,90,1092,2772)` through `F≤16`, the Lemma-117 embedded tail from `n≥18` (`12κ(μx)^18/(1−(μx)^2)`), and the parity-improved single-sheet tail `(12/5)(5x)^18/(1−25x^2)` (multi-sheet terms omitted, so this is an optimistic lower bound). For **every** `F_s∈(0,1)` and `q_s>1`, the profile inequality fails at `β=5541/10000=0.5541`. Proof: `x=u q_s/[(1−F_s)^2(1−2F_s/3)^2]` is increasing in `q_s` and `F_s`; use exact Bessel lower enclosure `u_lo=I_2/I_1` (`M=25`, positive geometric tail), so inf over `q_s>1` is at `q_s→1`; adaptive exact rational subdivision of `F_s∈(0,1)` certifies `total_lower(a)>b` on every subinterval `[a,b]` (`101` cells, `98` splits; cells with `5x≥1` or `μx≥1` are infeasible immediately). Hence this parity/exact16 profile has ceiling **`<0.5541`**, compatible with the float maximum `≈0.55400` (report). This strengthens report's exact `0.54036` ceiling to the parity-improved profile and certifies that no multi-sheet repair or further constant tuning of this profile can reach `0.600203` or crossover `2.2`.
+4. **Sharp obstruction to the report uniform allocation repair (`COUNTEREXAMPLE`/`PROVED` finite inequality).** report proposed per-plaquette weights `B(k)` with `C_{m_ℓ}≤∏_{p∋ℓ}B(k_p)` and closed the degree≤4 case with `B(2)≈1.934`. At a degree-6 link with six `k=2` labels (`m=6`, `C_6=132`) admissibility requires `B(2)^6≥132`, i.e. `B(2)≥132^{1/6}=2.2562`; then `(ρ(2)/u)B(2)^4≥0.1004567·25.91=2.603>1/(5x)=1.4255` at `β=0.539` (`x=0.14028`). Degree-5 all-`k=2` already gives `B(2)≥42^{1/5}=2.1118` and `(ρ(2)/u)B(2)^4≥1.998>1.4255`. Thus the uniform per-plaquette allocation route cannot close the multi-sheet tail as proposed; the all-order multi-sheet lemma remains `OPEN`.
+5. **Corrected conditional arithmetic with the even single-sheet tail (`PROVED` arithmetic; overall `PROVED-CONDITIONAL` only on the named open inputs).** Using the exact 36-class `R_caps` and the single-sheet even tail (valid only for all-`k=1` single-sheet components) at `β=0.539, F_s=61/4000, q_s=1001/1000`: `S_emb=0.0012549794243`, `R_caps=6.2769×10⁻⁸`, `R_tail^single=(12/5)(5x)^18/(1−25x^2)=0.0079731373832`, total `=0.0092281795769<0.01525`, margin `6.02182×10⁻³`; at `β=0.534` total `=0.0092013960846`, margin `6.04860×10⁻³`. The multi-sheet `F≥18` sector is **not** included in this arithmetic bound; the remaining named inputs are (i) a valid all-order multi-sheet tail, (ii) `(FC≤16)` completeness beyond the 36 cap classes (and non-mod-2 `F=14,16` classes), (iii) quoted v4 tree identities. The exact arithmetic is `PROVED`; the `(G2-rest)` conclusion remains conditional.
+
+## 1. Independent n=11 census and weigh-in
+
+`src/n11_audit.py` loads only report's n=10 and n=11 JSON lists, canonicalises by translation, applies all `4!=24` axis permutations, and enumerates every cap plaquette whose four links lie in the support. Outputs (`logs/n11_audit.log`):
+- n10 input `26`, all-rotation translation classes `36`;
+- cap-constructed n11 translation classes **36** (equals report's `n11_caps.json` exactly);
+- `through p0 orientation (0,1)=66`, `through fixed link dir0=180`, all four directions `[180,180,180,180]`;
+- unique profile `(16 deg2, 4 deg3)` for all 36; exactly one cap per support (`caps per support: {1:36}`);
+- report n11 input `17` rotates to `30` classes, subset of caps, **missing 6**.
+The cap weight `260/27` is independently reproduced by report's evaluator (all 36 entries in `n11_weights.json` have `conn_w=260/27`, `tot_w=12`, `32` states, `(1,2):20,(1,0):10,(2,4):2`); the report cross-check matches. The three report reports' discrepancies are therefore fully reconciled: 36 translation classes = 180 through-link rootings = 66 through fixed `p0` orientation = 26 rooted-canonical classes after full point symmetry.
+
+## 2. Exact profile ceiling proof details
+
+`src/ceiling_check.py`:
+- Bessel interval `I_n(β)=Σ_{m=0}^{M}(β/2)^{n+2m}/(m!(m+n)!)+tail`, `M=25`, positive rational terms plus geometric tail; `u_lo=I_2/I_1` (lower).
+- `x(F)=u_lo/[(1-F)(1−2F/3)]^2`; `S_emb_lower(x)=48x^6+720x^10+12(90x^12+1092x^14+2772x^16)+12κ(μx)^18/(1−(μx)^2)`; `R_tail_even(x)=(12/5)(5x)^18/(1−25x^2)`.
+- At `β=5541/10000`, `u_lo` is exact Fraction; exact rational adaptive subdivision on `F_s∈(0,1)` (initial cells `(0,1/10),(1/10,11/100),(11/100,1)`) certifies `S_emb_lower+R_tail_even > b` at `F=a` for every cell `[a,b]` (`100` cells, `98` splits). Since `u≥u_lo` and `q_s>1` only increase `x`, this is a rigorous infeasibility proof for all `q_s>1`.
+This ceiling is for the *optimistic profile family* (multi-sheet omitted, caps omitted because positive); it is not a universal no-go for arbitrary non-KP/resummed methods, and adding a valid multi-sheet tail only makes infeasibility stronger.
+
+## 3. Degree-5/6 allocation obstruction
+
+The refined sum formula (report/v4 Prop. A26) gives
+`Σ_{π,μ}w_0(K) ≤ 4 ∏_p ρ(k_p) ∏_ℓ C_{m_ℓ}`, `ρ(k)=(k+1)a_{k/2}(2k-1)!!/(k!2^k)`, `C_m=binom(2m,m)/(m+1)`.
+A uniform per-plaquette allocation `C_{m_ℓ}≤∏_{p∋ℓ}B(k_p)` must at a degree-`d` link with all `k_p=2` satisfy `B(2)^d≥C_{2d}`. For `d=5,6`: `B(2)≥42^{1/5}=2.1118` or `132^{1/6}=2.2562`; at `β=0.539` (`x=0.14028`, `ρ(2)/u=0.1004567`) the resulting per-plaquette factor is `y_2B(2)^4=x·(ρ(2)/u)B(2)^4=x·1.998=0.2803` (d=5) or `x·2.603=0.3653` (d=6); multiplied by the 5-choice support growth `5`, these are `1.401>1` and `1.826>1`. Equivalently the allowance `(ρ(2)/u)B(2)^4<1/(5x)=1.4255` fails (`1.998,2.603`). Even the degree≤4 `B(2)≥14^{1/4}=1.934` used by report is not beaten; the proposed route is blocked already at degree 5/6. This is a finite exact algebraic obstruction, not a proof that no other multi-sheet bound exists.
+
+## 4. Consumer / red-team audit and files
+
+- **Consumer bridge:** items 1-3 feed C07/C06/C10 directly: the corrected cap term changes the `(G2-rest)` low-`F` ledger (still `≤6.3×10⁻⁸`, harmless to `0.539/0.534` margins); the exact `0.5541` ceiling kills any claim that parity+exact16+L2 tails can reach `0.600203`; the allocation obstruction isolates the load-bearing open lemma as the **all-order multi-sheet tail**, not finite counts. No actual Wilson statement is obtained at fixed `β` (see report portal).
+- **Red-team checks:** independent `n11_audit.py` reproduces 36/66/180 and the 6 missing classes; `certify_table.py` reproduces the report `S_emb` numbers to displayed precision and the exact 36-class `R_caps`; `ceiling_check.py` certifies infeasibility at `0.5541` with exact Fractions, while float scans place the boundary at `≈0.55400` (`margin +1.4×10⁻⁶` at `0.5540`). No contradiction with report's numerical profile table.
+- **Files:** `src/n11_audit.py`, `src/w38_106_checks.py`, `src/ceiling_check.py`, `src/certify_table.py`, logs `logs/n11_audit.log`, `logs/ceiling_5541.log`, `logs/certify_table.log`; reproduce from `the working archive` with `python3 src/n11_audit.py; python3 src/certify_table.py; python3 -u src/ceiling_check.py 5541 10000` (pure Python 3 stdlib, exact Fraction decisions; no third-party packages).
+
+**Labels (once):** `PROVED` - 36-class n=11 census/rooting counts, exact cap weight `260/27` and `R_caps` arithmetic, exact profile infeasibility at `β=5541/10000`, degree-5/6 allocation obstruction, `0.539/0.534` conditional-table arithmetic. `PROVED-CONDITIONAL` - any `(G2-rest)/(M°)` reading of the `0.539/0.534/0.55/0.556` certificates, conditional on a valid all-order multi-sheet tail, `(FC≤16)` completeness, and quoted v4 tree identities. `OPEN` - all-order multi-sheet tail, `(FC≤16)`, non-mod-2 `F=14,16`, crossover `2.2`, actual 4D SU(2) Wilson mass gap/tuning/continuum.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)
