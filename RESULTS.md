@@ -283,6 +283,7 @@ of the Yang-Mills mass gap.
 - **Exact beta^16/area-16 spin-network enumeration and series reconciliation** Exact full E_c1 beta^16 coefficient -3427667/11415217766400 proved via exact mixed-spin amplitudes; area-16 support count 16568 independently enumerated; Borel cost-16 cumulative -8372560/pi.
 - **Exact coarse-activity beta^16 series and spin-network evaluator audit** Exact beta^16 coarse activity certified; / conflict resolved; 52 orbit reps = 1,976 mismatching supports.
 - **Referee/Replication: exact beta^16 series and area-16 spin-network enumeration** Closing the β¹⁶ OPEN: exact mixed-spin cost-16 amplitudes 1/648 (80 supports) and 1/2048 (24 supports) give full E_c1 β¹⁶ = -3427667/11415217766400; all-half area-16 sum 15007/4096 and majorant window β≤0.018268 independently replicated.
+- **Non-KP cube compatibility polynomial, local ceilings, and hybrid G2-rest certificate at beta_W=0.5402** Conditional strong-coupling (M°) window pushed from 0.539 to 0.5402 (T0=52439); exact local zero ceiling 1.96162 < 2.2; support audit corrects omitted n=11 F=12 family.
 
 ## See also
 
