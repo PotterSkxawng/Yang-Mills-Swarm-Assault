@@ -356,6 +356,7 @@ the historical working archive and are listed here for provenance only.
 | [REGION_25_27_REFEREE.md](REGION_25_27_REFEREE.md) | Triage of W37 openings 25-27 with exact referee checks, cross-report errata, and OPEN region verdict |
 | [REFEREE_REGION_28_31.md](REFEREE_REGION_28_31.md) | Triage of W37 openings 28-31: all 35 existing reports are empty skeletons and is missing; 48/48 independent checks replicate baseline constants. |
 | [REGION_36_40_REFEREE_VERDICT.md](REGION_36_40_REFEREE_VERDICT.md) | Referee triage of W37 openings 36-40: exact checks, errata, and OPEN region verdict (revised to record verified and W32B one-token fix) |
+| [W37_CROSS_WAVE_TRIAGE_ERRATA.md](W37_CROSS_WAVE_TRIAGE_ERRATA.md) | Cross-wave triage of W37: 0 top-tier/0 secondary-tier; exact adjudication of product-Gaussian coherence constant C=1; 28 errata entries and public-doc flags (revised snapshot 07:30Z) |
 
 ## Existence, renormalization group, and series
 
