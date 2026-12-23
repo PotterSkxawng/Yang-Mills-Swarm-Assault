@@ -378,6 +378,7 @@ the historical working archive and are listed here for provenance only.
 | [NEUTRAL_TAIL_BRIDGE.md](NEUTRAL_TAIL_BRIDGE.md) | Exact neutral-mode trichotomy, total-contraction criterion, nonlinear normal-form remainder, and tuning-detection depth for the c2^inf=B_L / tail-attractor consumer |
 | [C2_CASCADE_TAIL.md](C2_CASCADE_TAIL.md) | Opening 29 E3 exact/certified checks: determinant cascade, positive-theta finite-jet obstruction M=0..12, neutral-forcing (log N)^2 identity, log/power frontiers, interval shooting; actual 4D Wilson OPEN |
 | [OPENING29_REDTEAM.md](OPENING29_REDTEAM.md) | R1 red-team: exact determinant-cascade, neutral-mode/quadratic history counterexamples, positive finite-jet obstruction, tuning sign, peer fail diagnosis; actual 4D c2^inf=B_L remains OPEN |
+| [R2_C2_REFEREE_REPLICATION.md](R2_C2_REFEREE_REPLICATION.md) | Independent R2 replication and verdict card for Opening 29: exact SU(2) plaquette tail replica, scheme/finite-jet/transient errata, peer audit, OPEN actual-Wilson items |
 
 ## See also
 
