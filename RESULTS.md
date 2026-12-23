@@ -481,6 +481,7 @@ of the Yang-Mills mass gap.
 - **Independent referee audit: Lean trees, axiom/sorry protocol, consumer DAG, external replay ledger** Independent kernel replay: W32D 63/63, 36/36, 16/16 standard-axiom theorems; the public repository has 8 modules absent from private lean/YM and 4 proof-patched files; boundary formula erratum 4K1.
 - **Cross-opening B3 audit: 2D SU(2) torus erratum and independent W37 exact checks** Exact 2D SU(2) torus formula () confirmed; no-dimension formula refuted by SU(2) n=1 series, finite S3 torus enumeration, and n=3 crossing 2.7251 vs 1.1275.
 - **W37 cross-opening synthesis: verified status, errata, and next-wave openings** W37 cross-opening synthesis: no actual-Wilson breakthrough; scalar R_coh constant C*=1 verified; C>=2 sharpness withdrawn; W36/W37 errata consolidated; 130/130 exact checks.
+- **W37 cross-opening hostile audit, route-map update, and next-wave openings** Cross-opening audit: no actual 4D Wilson closure; product-Gaussian all-g coherence sharp C=1 proved (C=2 and 10/9 claims refuted); closed-link seam row sum 1535 exact; 168 stdlib checks PASS.
 
 ## See also
 
