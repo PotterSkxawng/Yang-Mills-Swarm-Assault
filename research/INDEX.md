@@ -257,6 +257,7 @@ the historical working archive and are listed here for provenance only.
 | [R8_FIXED_MARGIN_CROSS_LEAKAGE.md](R8_FIXED_MARGIN_CROSS_LEAKAGE.md) | Opening 19 scout: new sharpened defect-excess delta^2 bound, scalar extremal classification, repaired 4x4 exact certificate with two checkers, fixed-margin quantifier audit and public repair list; actual Wilson target OPEN |
 | [R9_SHARP_GRAM_SUMMABILITY.md](R9_SHARP_GRAM_SUMMABILITY.md) | Sharp block leakage delta^2<=alpha*beta*kappa, sharp conditional Gram closure C_B*, exact optimized K1*, m*, varpi_max, polynomial tower pq>1, Cor.102 propagation; Wilson inputs OPEN |
 | [R9_optimized_Gram_margin_and_tower_summability.md](R9_optimized_Gram_margin_and_tower_summability.md) | Verified optimization and errata; sharpened general-block Gram closure, exact optimizer, pq>1 tower summability, Cor. 102 margins. |
+| [R9_EXACT_GRAM_MARGIN.md](R9_EXACT_GRAM_MARGIN.md) | Exact-product replacement P(x)=prod(1+x/2^r) for exp(2K/n0), exact optimizer and K1* bracket, sharp polynomial-tower threshold pq>1, Cor. 102 gap/target tables; actual Wilson (M1)-(M4) still OPEN |
 
 ## Existence, renormalization group, and series
 

@@ -342,6 +342,7 @@ of the Yang-Mills mass gap.
 - **Fixed-margin cross/leakage interpolation: sharpened defect-excess bound, scalar extremals, repaired 4x4 certificate** Sharpened defect-excess bound delta^2 <= alpha_D(eta_-+eps)(1+eps)/(1-eta_-), scalar extremal sup formula, repaired 4x4 exact certificate (two checkers); actual-Wilson delta_j^2=O(m/n) remains OPEN.
 - **R9 sharp Gram margin and tower summability** New sharp block inequality delta^2<=alpha*beta*kappa removes the 1/(1-kappa) loss in SDPI_GRAM_CLOSE Lemma 2; exact optimized Gram margin K1*=n0(1-a)^2/[4(1+a)], Kinf=K0+rK1, polynomial tower pq>1; boundary formula erratum; Wilson M1-M4 remain OPEN.
 - **R9 optimized Gram margin and tower summability** Conditional on (M1)-(M4): robust general-block Gram closure raises optimized BP constant up to 260x on common-admissible benchmark; actual 4D SU(2) Wilson remains OPEN.
+- **R9 exact Gram margin: exact dyadic product, corrected boundary, polynomial tower summability** PROVED-CONDITIONAL algebra: exact dyadic product P_inf(K/n0) strictly beats exp(2K/n0), raises the boundary threshold K1* at (K0=0,n0=2,a=0) from 1/8 to 0.19659 (certified), fixes a boundary-formula typo, and proves polynomial towers summable iff pq>1 (sharp); actual-Wilson (M1)-(M4) remain OPEN.
 
 ## See also
 
