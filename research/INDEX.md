@@ -602,6 +602,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_SDPI_GRAM_REDTEAM.md](W38_SDPI_GRAM_REDTEAM.md) | Sharpness of C_B*, exact finite-n optimizer and threshold, and quantifier corrections to Cor. 102 |
 | [SDPI_SHARP_REDTEAM.md](SDPI_SHARP_REDTEAM.md) | Independent replication and exact optimality of the sharp delta^2<=alpha*beta*kappa block closure, finite-n product optimizer refinement, tower summability, and audit of earlier reports constants. |
 | [SDPI_GRAM_EXTREMALITY.md](SDPI_GRAM_EXTREMALITY.md) | Exact optimal block closure, certified exact-product Cor. 102 constants, and the block-averaging route consumer bridge |
+| [SDPI_GRAM_CONSUMER_CLOSURE.md](SDPI_GRAM_CONSUMER_CLOSURE.md) | Sharp exact Gram constants for mixed and vanishing margins, summability exponent thresholds, Schur-vs-Gram strictness, and consumer-ready Cor. 102 DAG (abstract/conditional; actual Wilson open). |
 
 ## Existence, renormalization group, and series
 
