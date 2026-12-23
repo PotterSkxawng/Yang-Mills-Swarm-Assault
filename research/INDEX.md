@@ -170,6 +170,7 @@ the historical working archive and are listed here for provenance only.
 | [TUNED_BOX_MULTIPLICITY_REDTEAM.md](TUNED_BOX_MULTIPLICITY_REDTEAM.md) | Exact B-degree identity g>=a_*+log kappa, certified multiplicity gaps for solvable principal-box testbeds, C06 truncation transport lemma, and red-team replication/errata |
 | [W38_TUNED_BOX_MULTIPLICITY_BRIDGE.md](W38_TUNED_BOX_MULTIPLICITY_BRIDGE.md) | Exact tuned-box identity g>=a_*+log M_eff, sharp sector-resolved convex certificate, trace-norm truncation contract, certified rotor multiplicity/gap table, and explicit Wall-I consumer chain to Smith E |
 | [W38_082_TUNED_BOX_MULTIPLICITY_GAP.md](W38_082_TUNED_BOX_MULTIPLICITY_GAP.md) | Exact multiplicity-gap identity q_T=a_*+log M_eff, Weyl-thermal free-field thresholds, 2D SU(2) certified root, tensor-power strip counterexample, and consumer-ready B_tun=>E constants |
+| [ZERO_FREE_BDEGREE_LEAN_CORE.md](ZERO_FREE_BDEGREE_LEAN_CORE.md) | 24 kernel-checked rational theorems, exact delta/a_* enclosures, multiplicity-gap and C06 truncation interface |
 
 ## Block averaging, operator inequalities, and obstructions
 
