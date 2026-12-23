@@ -417,6 +417,7 @@ of the Yang-Mills mass gap.
 - **Centered-feedback normal form under (SI+): moving coboundaries, sharp constants, and L10 obstructions** : bounded moving coboundary gives fixed-coefficient CFN; sharp cohomology constants; periodic theta_k rescued with mean B; block-drift counterexample; actual Wilson literal L10 still OPEN.
 - **E1: Theorem T under (SI+), CFN constants, non-homogeneity dichotomy and T1-T6** Theorem T conditional on (SI+); CFN constants/uniqueness; (SI+) sharp dichotomy; L_min+; T6 depth-torus threshold; actual Wilson L10 remains OPEN.
 - **Opening 30 E2 bridge: CFN under (SI+), L_min+, transient separation, and scale budget** Opening 30 E2 bridge: CFN/L_min repaired under (SI+); averaged coboundary bound and scale/nonuniformity budget; all actual-Wilson L10 clauses remain OPEN.
+- **exact audit: L10 threshold certification, barrier-integral erratum, and second-order CFN invariant** : exact-certified T1-T5 thresholds, corrected barrier integral/h_min (1467), new second-order CFN invariant I2=-s-l*psi/(1-lambda), sharp (SI+) defect criterion; 117 checks pass; actual Wilson still OPEN.
 
 ## See also
 
