@@ -458,6 +458,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_FIXEDBOX_TRACE_CONSUMER_BRIDGE.md](W38_FIXEDBOX_TRACE_CONSUMER_BRIDGE.md) | Sector trace-tail gap tightening on the 1^3 slice (0.1343 to 0.3434 at beta=2), purity-trace sandwich, and exact mass-gap route/block-averaging route consumer constants |
 | [CERTIFIED_RERUN.md](CERTIFIED_RERUN.md) | Independent CG tables, 3D intervals, Z2 orbit transfer, 4D tail ceiling |
 | [PRINCIPAL_BOX_CERTIFIED_TESTBEDS.md](PRINCIPAL_BOX_CERTIFIED_TESTBEDS.md) | Certified 2D SU(2)/Z2 thresholds, Q8 and 3D Z2 all-L equivariance, repaired Schatten-to-trace lemma, and exact P/CTL and j^2-bound counterexamples; 4D Wilson open. |
+| [FLUX_SHAPES.md](FLUX_SHAPES.md) | Exact all-shape twist-subset LP, shape-orbit trace/gap bounds, and anisotropic 2+1D Z2 transfer tables |
 
 ## Existence, renormalization group, and series
 
