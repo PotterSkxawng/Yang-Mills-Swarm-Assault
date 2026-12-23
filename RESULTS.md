@@ -410,6 +410,7 @@ of the Yang-Mills mass gap.
 - **tail attractor, forcing frontier, invisible Wilson tails** Exact local S_W^3 tail invisibility, C^infinity flat all-orders Taylor counterexample, finite shooting limit constant, and forcing phase diagram (35 checks); 4D Wilson B_eff<=B_L remains OPEN.
 - **Neutral modes, total contraction, and nonlinear cohomology for c2^inf=B_L** Weighted-harmonic total-contraction criterion and nonlinear cohomological normal-form remainder with explicit M=0 constant budget; actual 4D B_eff remains OPEN.
 - **Exact cascade, finite-jet and log-frontier checks for c2 infinity = B_L** Exact rational determinant-cascade, positive-theta finite-jet obstruction and neutral-forcing (log N)^2 identities certified (91/91 checks); actual 4D SU(2) Wilson c2^inf=B_L remains OPEN.
+- **Opening 29 red-team: c2^inf=B_L, history, tail attractor, neutral modes** R1 red-team certifies the finite-dimensional cascade/finite-jet/shooting algebra (99 PASS), corrects peer rate/test defects, and leaves actual 4D Wilson c2^inf=B_L and tail attractor OPEN.
 
 ## See also
 
