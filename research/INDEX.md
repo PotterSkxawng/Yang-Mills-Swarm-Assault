@@ -643,6 +643,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_C14_HIGHER_CHAOS_REPRO_PACKAGE.md](W38_C14_HIGHER_CHAOS_REPRO_PACKAGE.md) | Independent pure-stdlib exact rerun (135/135 checks) of C14 product-Gaussian higher-chaos SDPI blocks, SU(2) character certificates, Wilson rigidity/finite-truncation counterexamples, and non-Gaussian RP scale-mixture persistence; includes runnable manifest and flags a stale earlier claim and an earlier kappa typo. |
 | [W38_C14_CROSS_GRAM_REPAIR.md](W38_C14_CROSS_GRAM_REPAIR.md) | Exact cross-A Gram formula, corrected pair tables, and transverse-pair proof for product-Gaussian coherence; C14 state map and attacks |
 | [GAUGE_COMPRESSION_COUNTEREXAMPLE.md](GAUGE_COMPRESSION_COUNTEREXAMPLE.md) | Exact four-space compression criterion and a full-support rational counterexample in a 2D Z2 gauge testbed |
+| [THREE_SECTOR_COMPRESSION.md](THREE_SECTOR_COMPRESSION.md) | Exact four-sector gauge compression theorem, counterexample to zero-block assertion, exact 1D/2D rational certificates, and artifact-vs-obstruction criterion |
 
 ## Existence, renormalization group, and series
 
