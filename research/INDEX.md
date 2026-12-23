@@ -136,6 +136,7 @@ the historical working archive and are listed here for provenance only.
 | [FIXEDBOX_TRACE_SCOUT_W38.md](FIXEDBOX_TRACE_SCOUT_W38.md) | Independent q6 verification, report quadrature-grid audit, truncation ceilings, and top three attacks for fixed-box crossover trace |
 | [PRINCIPAL_CTL_C03.md](PRINCIPAL_CTL_C03.md) | C03 chief synthesis: prime all-ray counterexample, real-variable Muntz-Laplace propagation, exact Z_q principal-box finite-atom theorem, 2D SU(2) O(N^-4) table, all-L Schatten identity, 4D Z2 1^3 bound |
 | [W38_PRINCIPAL_BOX_TIGHTNESS.md](W38_PRINCIPAL_BOX_TIGHTNESS.md) | Theorem: integer-time convergence plus small-t tightness equals (CTL)_s; sharp power-law/slow-cloud/diagonal-ray counterexamples; anisotropic all-L sector equivariance; exact 2D SU(2) and 2+1D Z2 checks. |
+| [PRINCIPAL_BOX_MOMENT_TIGHTNESS_EQUIVARIANCE.md](PRINCIPAL_BOX_MOMENT_TIGHTNESS_EQUIVARIANCE.md) | Hausdorff-moment CTL criterion with tightness exponent T*, exact Hankel (P) test, all-L anisotropic sector block-spin equivariance, and certified 2D SU(2)/3D Z2 checks |
 
 ## Block averaging, operator inequalities, and obstructions
 
