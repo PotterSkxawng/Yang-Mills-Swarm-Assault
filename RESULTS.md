@@ -239,6 +239,7 @@ of the Yang-Mills mass gap.
 - **Anisotropic one-loop holonomy extrema and sharpened flux/vacuum budgets (revised)** Reduced-model exact anisotropic one-loop extrema and shape scaling; sector-vacuum bound overturns sector-only nonzero-flux thresholds (12.3516 vs 9.9568 at beta=1); corrected 9.84-12.09 window and Weyl cell; actual Wilson OPEN.
 - **Opening 2 red-team: anisotropic holonomy extrema, thin-torus constant, and sector-budget corrections** R1 red-team Opening 2: all core reduced-model results verified; three substantive peer errata identified; actual Wilson OPEN.
 - **Exact 3D SU(2) fixed-box trace certificates, 4D tail audit, and truncation ceiling** New exact rational-interval 3D SU(2) single-plaquette trace certificates with tail bounds, an independent 4D (1,1,1) tail audit, and finite-box truncation ceiling; the 4D crossover trace remains open.
+- **Fixed-box trace at crossover: independent exact Z2, purity, and 4D tail certificates** Independent exact Z2 purity calculation shows failure of the small-box thresholds, and corrected 4D (1,1,1) full-operator trace brackets remain more than 319 times above the threshold.
 
 ## See also
 
