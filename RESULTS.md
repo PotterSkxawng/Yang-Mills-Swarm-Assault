@@ -299,6 +299,7 @@ of the Yang-Mills mass gap.
 - **Sharp full-space product-Gaussian coherence R_coh <= (10/9) n'^3 and common-mode obstruction** Sharp full-space product-Gaussian R_coh <= (10/9) n'^3 proved for all g and chaos (constant 10/9 sharp, exceeds 1 for n'>=214); common-mode shared coarse-fibre mode gives Theta(n'^4) blow-up; Wilson V2 single-plaquette < n'^3; Wilson all-g OPEN.
 - **Sharp weighted coherence R_coh <= C n'^3: full-space product-Gaussian theorem, common-mode counterexample, and Wilson V2 test** Full-space product-Gaussian R_coh<=n'^3 sharp C=1; RP all-to-all common-mode exact R_coh=M*3(N-V)/(3N-V)=Theta(n'^4); Wilson V2 ratio 1-(n'-1)/(n'(2n'-1))->1; actual Wilson OPEN.
 - **Sharp coherence R_coh <= C n'^3: all-chaos product Gaussian (C*=1), common-mode counterexample, Wilson V2 audit** Product-Gaussian all-chaos R_coh<=n'^3 with sharp C=1; R_coh~n'^4 in a nonlocal reflection-positive Gaussian with a common mode; Wilson V2 verified <n'^3 tending to n'^3 with weighted quotient 1/64; corrected C=2 pair claim.
+- **R1 red-team: product-Gaussian all-chaos R_coh and Wilson V2 audit** Sharp product-Gaussian all-chaos single-path R_coh=c_m n'^3 with c_m->1; adjacent longitudinal pair attains R_coh=n'^3; exact multi-Hermite diagonalization; Wilson V2 expansion and (U) insufficiency; R_w polynomial erratum.
 
 ## See also
 
