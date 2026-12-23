@@ -432,6 +432,7 @@ of the Yang-Mills mass gap.
 - **Weighted I1-varpi referee replication: admissibility, density floor, sequential supermartingale, exact dC<=5 subtraction** Independent R2 replication (509 exact checks): bounded atom-mass admissibility; w_* is a supermartingale ( erratum); dC<=5 subtraction unique minimal; sigma=1<2 for w>=6; eta in (0,1).
 - **Exact Coincident Subtraction, Channel Power Margin, and Conditional Ward/Reconstruction Chain** Exact kinematic subtraction/power table and weight-loss classification; conditional chain (H-I1-ext)+(H-OPE-ext) => sigma<2 => Ward/F3 => scalar E1/Wightman; actual 4D Wilson inputs remain OPEN.
 - **Opening 33: unified sigma=max(7-w,7-d) power count, exact coincidence tolerance, weight losses, and Ward/F3 scalar reconstruction** : exact sum gives raw pairing exponent sigma=max(7-w,7-d)=7-min(w,d), sigma<2 iff w>=6 and d>=6; exact d_C<=5 subtraction load-bearing; conditional scalar reconstruction chain re-verified; actual Wilson (I1)/(I2)/E OPEN.
+- **B3 adversarial audit: residual-OPE remainder insufficiency, coincident-extension resonance, and exact subtraction/margin checks** Exact channel power-margin checks plus two adversarial gaps in the conditional residual-OPE route: literal remainder bound r^-11 allows sigma=6 (need strengthened r^-5), and d_C=5 coincident subtraction needs a contact-extension/reference-scale convention; no actual-Wilson input closed.
 
 ## See also
 
