@@ -136,6 +136,7 @@ the historical working archive and are listed here for provenance only.
 | [OPENING12_RG_CLOSURE_SCOUT.md](OPENING12_RG_CLOSURE_SCOUT.md) | Opening 12 scout: common (UCA*)/(CF)_SN specification, recoupling positivity ledger, (CB0)/(CB1) and exact X/psi threshold correction, O4 existence chain map and consumer constants; all actual-Wilson targets OPEN. |
 | [WEIGHTED_COHERENCE_FIBRE_FACTORS.md](WEIGHTED_COHERENCE_FIBRE_FACTORS.md) | Exact sharp weighted-coherence/M2 equivalence with fibre factors (m,M,c0,alpha_D,tau), harmonic compressed-operator criterion and coarse-only obstruction, exact one-parameter RP Gaussian persistent leakage family. |
 | [PINNING_AUDIT.md](PINNING_AUDIT.md) | Red-team audit of cyclic-Ising hidden-holonomy pinning: exact sector partition-sum correction, finite-Jh projection-leakage rate repair, Fourier linear lower bound, and rStation/Cohen Dobrushin hypothesis audit. |
+| [HIGHER_CHAOS_SDPI_BLOCKS.md](HIGHER_CHAOS_SDPI_BLOCKS.md) | Exact product-Hermite chaos blocks for compressed leakage kappa/L*, chaos-2 theorem kappa_2=1/(8(n+1)^2-1), block-momentum orbit dims, and exact non-Gaussian RP finite-state leakage |
 
 ## Existence, renormalization group, and series
 
