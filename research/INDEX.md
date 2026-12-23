@@ -584,6 +584,7 @@ the historical working archive and are listed here for provenance only.
 | [FIBRE_MARGIN_REDTEAM_180.md](FIBRE_MARGIN_REDTEAM_180.md) | Refutes active-subspace factor, proves sharp beta_R replacement, gives exact local AR(1) Gaussian fibre-gap collapse |
 | [FIBRE_MARGIN_REDTEAM_181.md](FIBRE_MARGIN_REDTEAM_181.md) | Red-team 2 replication of C11: exact Gaussian spectra, corrected PSD checker, T=c0(I-G) bridge, and local RP hard-constraint fibre zero mode |
 | [LOCAL_HIDDEN_PHASE_FIBRE_MARGIN.md](LOCAL_HIDDEN_PHASE_FIBRE_MARGIN.md) | 1D local full-support Gibbs family with bounded aspect has lambda_min(D_block)->0 and alpha_D->infinity; exact fibre/SDPI boundary cases and audit |
+| [FIBRE_MARGIN_GRAM_CLOSURE.md](FIBRE_MARGIN_GRAM_CLOSURE.md) | Sharp fibre-margin-only SDPI closure, weighted-coherence n^-2 transfer, exact consumer tables, and earlier report beta erratum |
 
 ## Existence, renormalization group, and series
 

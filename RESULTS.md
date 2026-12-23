@@ -573,6 +573,7 @@ of the Yang-Mills mass gap.
 - **C08 X1 red-team: sharp (B°)/(M°) spectral trade-off and fundamental cube-seam positivity** X1: exact spectral theorem f(X)≤ψ≤2X gives X_*≈0.00012204797∈(1/8194,1/8192), strict (M°)⇒(B°) and rank-2 counterexample to (B°)⇒(M°); proved cube edge-holonomy constancy F≡1/16 and tree-of-cubes amplitude 16^{-m}>0; exact 3-cube cycle mixed-spin amplitudes ∏(a_i+1)^{-4}; actual 4D Wilson C08 targets remain OPEN.
 - **C08 F2: independent pure-stdlib rerun, manifest, and audit of constructive RG key computations** Independent C08 reproducibility package: 62/62 pure-stdlib checks PASS, byte-identical rerun via manifest, wrapping 17/32 and X-vs-psi calibration audited; actual Wilson targets remain OPEN.
 - **Exact area-18 series, beta^18 coefficient, Borel t=2 table, and legal-torus audit** exact area-18 amplitudes A18=41081/16384 with 128 negative supports in 4 size-32 orbits; full beta^18 coefficient -5694677477/547930452787200; Borel t=2 cumulative C_num=-32035216; restricted legal-torus a=2 exclusions; full legal-torus/Borel cancellation remains OPEN.
+- **Fibre-margin Gram closure and weighted M2 consumer constants** New sharp fibre-margin Gram closure C_B^fib=(1+K0/n)/(1-rK1/n); fibre-only α_D vs two-α cost only O(K1^2/n0^2); weighted (W) branch exact n^-2 closure; 718 exact/decimal checks pass; actual Wilson OPEN.
 
 ## See also
 
