@@ -209,6 +209,7 @@ of the Yang-Mills mass gap.
 - **C01 consumer bridge: certified toron thresholds, independence countermodel, and public DAG** C01 consumer bridge: certified Omega_crit(0.21)=9.509613594 for all beta>=0.21, transfer theorem conditional on (P)+(R_hol), and independence countermodel showing reduced-model failure alone does not decide (B_tun) or Smith E.
 - **Sharp compression tail and certified truncation ceilings for 4D SU(2) Wilson slice** Sharp compression norm tail sup=M a^2 b/(2a-b); Wilson (1,1,1) operator tail sharpens by 4-r_N; exact rational ceilings and recertified conditional intervals; actual 4D principal-box crossover remains OPEN.
 - **Flux/twist sector splitting: exact thresholds and 2D benchmarks** Exact finite-N flux-vacuum-twist inequalities and 2D finite-group benchmarks (Z2,Z3,Z4,Z2xZ2,S3,D4); actual Wilson OPEN.
+- **Flux/twist sector splitting scout: finite-group 2D benchmarks and convention audit** 85 PASS/0 FAIL exact checks; finite-group Z_q principal-box thresholds and twist-ratio sharpness; convention audit; actual 4D Wilson OPEN.
 
 ## See also
 
