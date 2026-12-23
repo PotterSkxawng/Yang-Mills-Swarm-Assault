@@ -565,6 +565,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_WEIGHTED_COHERENCE_CERT.md](W38_WEIGHTED_COHERENCE_CERT.md) | Exact all-chaos coherence formulas; C=1 certified; weighted coherence exceeds 5/6 (naive 1/4 refuted); seam arithmetic certified; actual Wilson OPEN |
 | [COHERENCE_MULTIEDGE_AUDIT.md](COHERENCE_MULTIEDGE_AUDIT.md) | Cross-A Gram refutes the C=1 sign-Gram proof; exact multi-edge R_coh tables and weighted transport constant 1/4 |
 | [PRODUCT_GAUSSIAN_COHERENCE_PROOF_GAP_AUDIT.md](PRODUCT_GAUSSIAN_COHERENCE_PROOF_GAP_AUDIT.md) | Exact cross-A Gram formula refutes A-seam orthogonality; corrected pair values; C*=1 proof gap |
+| [W38_COHERENCE_GRAM_REDTEAM.md](W38_COHERENCE_GRAM_REDTEAM.md) | Cross-A Gram counterexample; exact aligned/collinear coherence; C=2 refuted; weighted/seam constants |
 
 ## Existence, renormalization group, and series
 
