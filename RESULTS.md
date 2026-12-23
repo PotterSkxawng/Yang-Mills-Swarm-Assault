@@ -169,6 +169,7 @@ of the Yang-Mills mass gap.
 - **Weighted coherence vs M2: sharp fibre factors, compressed Schur criterion, and persistent RP leakage** Exact sharp (W) vs M2 fibre-factor theorem (c0, alpha_D, tau), exact compressed Schur criterion, and generalized RP Gaussian leakage family peaking at 15/31 at legal density; actual Wilson M2 remains open.
 - **Hidden-holonomy pinning: exact cyclic-Ising certificates, Dobrushin audit** Exact Fraction certificates for the cyclic-Ising two-wall fibre mode and staggered diagnostics; rStation #10 row-sum incidence and Cohen TV Dobrushin root independently checked; actual 4D SU(2) Wilson pinning remains OPEN.
 - **Lindeberg boundary budget red-team audit and corrected formulas** Red-team audit corrects the single-plaquette log-density-ratio exponent, latent-Gaussian chi-squared, and B-form aspect factor in the Lindeberg boundary-budget route; actual Wilson (BC)/(G0) remain OPEN.
+- **Opening 30: repaired Theorem T, asymptotic step-homogeneity, and external audit** Conditional refinement: exact c_{2,k}≡c_2 can be weakened to tube-uniform O(g_k^2 polylog), sharp; no external B_eff input.
 
 ## See also
 
