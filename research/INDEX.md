@@ -59,6 +59,7 @@ the historical working archive and are listed here for provenance only.
 | [ZERO_FREE_DEGREE_CRITERION.md](ZERO_FREE_DEGREE_CRITERION.md) | Opening 6 B2: exact criterion q_M - log M_eff >= a_*; two-state exact, multi-state/maximal-strip/product counterexamples; Wilson comparators |
 | [ZERO_FREE_HERGLOTZ_TRANSPORT.md](ZERO_FREE_HERGLOTZ_TRANSPORT.md) | Sharp higher-order Caratheodory-Schwarz transport bound 8s/P/omega^m/(1-omega^m), Herglotz/MGF constants, single-plaquette exact strip, N_closure audit, rStation comparators |
 | [TORON_NEAR_THRESHOLD.md](TORON_NEAR_THRESHOLD.md) | Exact rational Ritz K=16 failure for all beta>=0.18 by scaling; K=10-23 optimized allowances; V_nz chart oscillation resolved |
+| [TORON_R7_REDTEAM.md](TORON_R7_REDTEAM.md) | Independent exact-moment Ritz K=11-23, V_nz periodic oscillation vs allowances, scaling proof of constant-mode failure for all beta >= 0.21, and reconciliation/audit |
 
 ## Block averaging, operator inequalities, and obstructions
 
