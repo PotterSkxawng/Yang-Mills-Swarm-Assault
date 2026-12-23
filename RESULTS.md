@@ -533,6 +533,7 @@ of the Yang-Mills mass gap.
 - **Reserve 6 O4c: polydisc N_b extremal adjudication, sharp 15, 49-orbit Wick quotient** 54/54 stdlib checks; polydisc N_b sharp, 15 optimal, 463->49 orbits; no unconditional O4c or mass-gap claim.
 - **L10 Theorem T (SI+) and CFN normal form: repair, exact counterexamples, minimal local lemma** Repaired CFN under (SI+) plus fixed contraction; exact counterexamples settle dependence on a single c2, fixed tail map F, O(1/u) generation, and transient centering; actual 4D SU(2) Wilson remains OPEN.
 - **Opening 29 harmonic-transform calculus and tail-cascade classification** Exact finite-dimensional tail-cascade classification and corrections to Opening 29 weighted-calculus lemmas; actual 4D Wilson c2=B_L remains OPEN.
+- **Weighted I1-prime and OPE reserve: Lp weight classification, maximal history weight, B4/DF verification, log trichotomy, and Ward/reconstruction audit** New exact Lp weighted operator-norm classification (no p>1 density-floor shortcut), maximal coarse-history weight vs Smith varpi, exact B4/DF character computation, log-power trichotomy P/P+1/0, and Ward/F3/reconstruction open-leaf audit; all actual 4D Wilson targets remain OPEN.
 
 ## See also
 

@@ -504,6 +504,7 @@ the historical working archive and are listed here for provenance only.
 | [O4C_RESERVE6.md](O4C_RESERVE6.md) | Resolves W37 N_b pointwise conflict (polydisc vs Euclidean ball), corrects K_exp slack, proves 15 sharp, quotients 463 labeled Wick terms to 49 decorated orbits; O4c remains conditional/OPEN. |
 | [L10_SI_CFN_EXACT.md](L10_SI_CFN_EXACT.md) | Repairs CFN with (SI+) and fixed contraction; exact counterexamples for step-dependent c2, alternating F_k, generation exponent alpha<1, and fixed-theta Gaussian T3 failure; minimal local lemma and strict T0-T3 hierarchy. |
 | [OPENING29_HARMONIC_CASCADE_CLASSIFICATION.md](OPENING29_HARMONIC_CASCADE_CLASSIFICATION.md) | Corrected weighted-harmonic Toeplitz lemma, theta=pi and Jordan-block errata, exact affine tail-cascade classification; 45/45 exact checks |
+| [WEIGHTED_I1_OPE_LINKS.md](WEIGHTED_I1_OPE_LINKS.md) | Reserve 9 exact exploitation of weighted I1-prime, d_C<=5 channel sums, B4/DF representation checks, log-power trichotomy, and Ward/F3/reconstruction dependency audit |
 
 ## See also
 
