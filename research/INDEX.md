@@ -513,6 +513,7 @@ the historical working archive and are listed here for provenance only.
 | [NONKP_EXCESS_TAIL.md](NONKP_EXCESS_TAIL.md) | Weighted (4/9)^E bound for connected multi-sheet unfolded components; omitted n=11 report terms lower the parity/start-24 profile ceiling below 0.600203 |
 | [NON_KP.md](NON_KP.md) | Certified 36-class n=11 cap census/weights, exact 0.5541 profile ceiling, and degree-5/6 allocation obstruction |
 | [NON_KP_POLYMER_SYNTHESIS.md](NON_KP_POLYMER_SYNTHESIS.md) | Certified translation-deduplicated support census N_p=(4,60,80,1092,2728), a new all-order bound removing embedded-support multi-sheet tails, and an exact interval proof that the parity 5-choice profile cannot reach beta_0=0.600203 from F<=22 |
+| [NON_KP_MULTISHEET_TAIL.md](NON_KP_MULTISHEET_TAIL.md) | Exact rational repair certificate with separate single-sheet tail, multi-sheet growth threshold mu_crit, factorized B(k) no-go, and support BFS through n=13 |
 
 ## Existence, renormalization group, and series
 
