@@ -503,6 +503,7 @@ the historical working archive and are listed here for provenance only.
 | [EXISTENCE_L10_CONSUMER_CHAIN.md](EXISTENCE_L10_CONSUMER_CHAIN.md) | Audits O4c/c2/T/(SI+)/CFN/p-dilation/I1/OPE/UV-OS/Ward: 72-node acyclic DAG, 445 exact checks, missing implications and circularity blockers |
 | [O4C_RESERVE6.md](O4C_RESERVE6.md) | Resolves W37 N_b pointwise conflict (polydisc vs Euclidean ball), corrects K_exp slack, proves 15 sharp, quotients 463 labeled Wick terms to 49 decorated orbits; O4c remains conditional/OPEN. |
 | [L10_SI_CFN_EXACT.md](L10_SI_CFN_EXACT.md) | Repairs CFN with (SI+) and fixed contraction; exact counterexamples for step-dependent c2, alternating F_k, generation exponent alpha<1, and fixed-theta Gaussian T3 failure; minimal local lemma and strict T0-T3 hierarchy. |
+| [OPENING29_HARMONIC_CASCADE_CLASSIFICATION.md](OPENING29_HARMONIC_CASCADE_CLASSIFICATION.md) | Corrected weighted-harmonic Toeplitz lemma, theta=pi and Jordan-block errata, exact affine tail-cascade classification; 45/45 exact checks |
 
 ## See also
 

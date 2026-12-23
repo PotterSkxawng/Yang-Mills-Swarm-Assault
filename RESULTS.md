@@ -532,6 +532,7 @@ of the Yang-Mills mass gap.
 - **Rectangular-torus S2 flux/twist thresholds and sector benchmarks** PROVED finite-N S2 orbit dictionary and sharp LP thresholds (K_S=3/2,5/4,1,7/8; 11 blind subsets), E-necessary rectangular-torus sector gaps, and exact S2 sharpness kernels; actual 4D SU(2) Wilson remains OPEN.
 - **Reserve 6 O4c: polydisc N_b extremal adjudication, sharp 15, 49-orbit Wick quotient** 54/54 stdlib checks; polydisc N_b sharp, 15 optimal, 463->49 orbits; no unconditional O4c or mass-gap claim.
 - **L10 Theorem T (SI+) and CFN normal form: repair, exact counterexamples, minimal local lemma** Repaired CFN under (SI+) plus fixed contraction; exact counterexamples settle dependence on a single c2, fixed tail map F, O(1/u) generation, and transient centering; actual 4D SU(2) Wilson remains OPEN.
+- **Opening 29 harmonic-transform calculus and tail-cascade classification** Exact finite-dimensional tail-cascade classification and corrections to Opening 29 weighted-calculus lemmas; actual 4D Wilson c2=B_L remains OPEN.
 
 ## See also
 
