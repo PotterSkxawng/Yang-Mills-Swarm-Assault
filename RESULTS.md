@@ -366,6 +366,7 @@ of the Yang-Mills mass gap.
 - **Referee Replication: H2 without uniform BL and low-D separators** Exact rational certificates for 2D Z2 tube normS=32Lx/273, eps_X=16/273 at Lx=4,6 (m=1/2), plus exact 1D Ising formula/rank checks; no 4D Wilson theorem.
 - **Opening 23 scout: H2 without uniform BL, exact 1D Ising and 2D Z2 certificates** Opening 23 scout: exact rational certificates for 2D Z2 tube at m=1/2 (Lx=4,6) and exact 1D Ising/Gaussian checks; 4D Wilson H2/BL remain OPEN.
 - **Exact product-site Lindeberg boundary localization and G0/BC bounds** Exact all-f product-site complete-coarse theorem: 1D |D|<=Var/n' sharp, 4D product-support boundary constant 4/n'+O(n'^-2) and universal 15/n' bound, C_B^min=1+O(1/n') with S(1,1) counterexample, BC |R|<=O(1/n')B, true density-ratio variance ratio 1 vs kappa^3=(p/q)^{3N}; actual 4D Wilson (G0)/(BC) remain OPEN.
+- **B2 breach-independent: exact cumulant matching, full-operator product toy, and density-ratio boundary budget** PROVED: exact SU(2) cumulant/KL series through t^7, v7 product-toy exact (CA,CB)=(1,1) at p=1/2, rectangle-relaxation counterexample to literal kappa^3 transfer, exact boundary budget separation; actual 4D Wilson BC/G0/H2 remains OPEN.
 
 ## See also
 
