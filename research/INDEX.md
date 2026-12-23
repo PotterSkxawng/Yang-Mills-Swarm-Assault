@@ -286,6 +286,7 @@ the historical working archive and are listed here for provenance only.
 | [LINDEBERG_CUMULANT_BOUNDARY_BUDGET.md](LINDEBERG_CUMULANT_BOUNDARY_BUDGET.md) | Independent exact checks on Lindeberg/cumulant boundary budgets: SU(2) single-plaquette series to t^7, exact v7 product-toy full-operator mixing, rectangle counterexample to kappa^3 transfer, boundary-budget arithmetic |
 | [LINDEBERG_BC_G0.md](LINDEBERG_BC_G0.md) | Exact product-measure diagonalization, 4D toy ratios vs global density-ratio cost, and an exact counterexample to the 4D product-Gaussian G0 cube-counting lemma |
 | [LINDEBERG_BOUNDARY_BUDGET.md](LINDEBERG_BOUNDARY_BUDGET.md) | Exact product-toy mode theorem for n=2,3,4, v7 normalisation reconciliation, exact first-variation localization, and boundary-vs-global budget obstructions (Opening 24). |
+| [H2_LINDEBERG_BOUNDARY_BRIDGE.md](H2_LINDEBERG_BOUNDARY_BRIDGE.md) | Opening 24 bridge: exact d-dimensional product-spin diagonalization, 4D transfer/global density-ratio separation, all-order cumulant-matching obstruction, and degree-weighted operator BC lemma; actual Wilson H2 OPEN. |
 
 ## Existence, renormalization group, and series
 
