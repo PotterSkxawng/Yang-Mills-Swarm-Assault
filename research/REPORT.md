@@ -1,325 +1,119 @@
-# Corrected holonomy extrema, anisotropic shape scaling, and sector budgets
+# R2 holonomy replication
 
-**Slot:** report (E1 Exploit-Recent, Opening 2) · **Wave:** report · **Date:** 2026-12-23
-**Labels:** `PROVED` (analytic theorem/algebra proved here or quoted), `PROVED-CONDITIONAL` (transfer under a named open reduction), `NUMERICAL` (deterministic floating-point evaluation), `QUOTE`, `COUNTEREXAMPLE` (reduced model only), `OPEN`. Every statement about actual 4D SU(2) Wilson lattice Yang-Mills at the principal crossover remains `OPEN`; no breakthrough claim is made is made.
-
----
-
-## 0. Verdict at a glance
-
-1. **`PROVED` - exact anisotropic one-loop holonomy extrema for every rectangular torus.** For spatial periods \(L_1,L_2,L_3>0\), Euclidean time extent \(T>0\), \(V=L_1L_2L_3\), and holonomy coordinate \(d=\alpha/\pi\in\mathbb R^3/\mathbb Z^3\), the continuum one-loop charged-gluon holonomy potential
-   \[
-   U_T(d;L):=\frac{2TV}{\pi^2}\sum_{m\in\mathbb Z^3\setminus\{0\}}
-   \frac{1-\cos(2\pi m\cdot d)}
-   {\bigl(m_1^2L_1^2+m_2^2L_2^2+m_3^2L_3^2\bigr)^2}
-   \tag{0.1}
-   \]
-   has the exact global minimum \(U_T(0;L)=0\) at \(d\in\mathbb Z^3\), and the exact global maximum
-   \[
-   \Omega_{1\ell}(L,T):=U_T\bigl(\tfrac12,\tfrac12,\tfrac12;L\bigr)
-   =\frac{4TV}{\pi^2}\sum_{\substack{m\in\mathbb Z^3\setminus\{0\}\\ m_1+m_2+m_3\ {\rm odd}}}
-   \frac{1}{(m_1^2L_1^2+m_2^2L_2^2+m_3^2L_3^2)^2}
-   \tag{0.2}
-   \]
-   at \(d\in(\tfrac12+\mathbb Z)^3\), for **all** shape ratios \(L_1:L_2:L_3\) and all \(T>0\). The proof (§1) extends the isotropic theorem report Theorem 1.1 (which was only the \(L_1=L_2=L_3\) case) and replaces the coarse-grid anisotropic maximization of report §5 by an exact theorem. At the cube \(L=(1,1,1),T=\tfrac12\), \(\Omega_{1\ell}=2.06649415094156\ldots\), reproducing earlier working reports/report.
-
-2. **`PROVED` - two exact anisotropic shape-asymptotic laws (`NUMERICAL` confirmation).**
-   - **Thin-torus limit** \(L=(1,1,r),T=\tfrac12,\ r\downarrow0\):
-     \[
-     \Omega_{1\ell}(r)=\frac{\pi^2}{24r^3}+\frac{Z_2(3/2)}{2\pi}
-     +O\!\left(r^{-1}e^{-\pi/r}\right),\qquad
-     \frac{Z_2(3/2)}{2\pi}=\frac{2\zeta(3/2)\beta_D(3/2)}{\pi}
-     =1.437745544887643\ldots
-     \tag{0.3}
-     \]
-     where \(Z_2(3/2)=\sum_{(m,n)\ne0}(m^2+n^2)^{-3/2}=9.03362168310095\ldots\) and \(\beta_D\) is the Dirichlet beta function. The leading \(\pi^2/(24r^3)\) is report's observed growth; the exact constant \(1.4377455449\), the identification with \(Z_2(3/2)/(2\pi)\), and the exponentially small remainder are new.
-   - **Prolate-torus limit** \(L=(1,1,r),T=\tfrac12,\ r\to\infty\):
-     \[
-     \Omega_{1\ell}(r)=G\,r+\frac{\pi}{3r}+O\!\left(e^{-\pi r}\right),
-     \qquad G=\beta_D(2)=0.915965594177218\ldots\ \text{(Catalan's constant)}.
-     \tag{0.4}
-     \]
-     Again only two algebraic terms occur; the remainder is exponentially small.
-
-3. **`NUMERICAL` - anisotropic shape threshold and FVC safety.** For \(L=(1,1,r)\), \(T=\tfrac12\) and free-rotor threshold \(\Omega_{\rm crit}^{\rm shape}(\beta;L,T)=\max(0,\log(\theta_{\rm free}^{\rm shape}/\delta))\) with \(\tau_j=TL_j^2/(2\beta V)\) and \(\theta_{\rm free}^{\rm shape}=\tfrac12(\prod_j\theta_3(\tau_j)-1)\), the one-loop oscillation crosses the shape-dependent all-sector threshold at
-   \[
-   r_*(1)=0.3439954903\ldots,\qquad \Omega_{\rm crit}^{\rm shape}=11.541657\ldots,
-   \tag{0.5}
-   \]
-   confirming report's \(r_*=0.3439955\). Table for other \(\beta\) in §2.3; for two equal thin directions \((1,r,r)\) the boundary is \(r_*(1)=0.3048488190\). All four FVC tori \((1,1,1),(2,1,1),(2,2,1),(2,2,2)\) at \(T=\tfrac12\) satisfy \(\Omega_{1\ell}<\Omega_{\rm crit}^{\rm shape}\) for every tested \(\beta\in[0.1,10]\) (e.g. at \(\beta=1\): \(2.0665<12.0915\), \(2.3562<12.4448\), \(2.3722<12.7961\), \(1.0332<13.1460\)), so the cubic/FVC one-loop no-lift conclusion is unaffected, while an all-shape claim must exclude thin tori (aspect \(<0.344\) at \(\beta=1\)).
-
-4. **`PROVED` - sharpened flux/vacuum sector ordering and joint trace budget.** The eight electric-flux sectors have excited free traces \(\theta_w^{\rm exc}(x)\) (Hamming weight \(w=0,1,2,3\)) with \(\theta_0^{\rm exc}=(\theta_3(4x)^3-1)/2\) and \(\theta_w^{\rm exc}=e^{xw}\theta_3(4x)^{3-w}\theta_2(4x)^w/2-1\) for \(w\ge1\). The ratio \(R(x):=e^x\theta_2(4x)/\theta_3(4x)\) satisfies \(R(x)>1\) and \((R-1)\theta_3(4x)^3>1\) for all \(x>0\); hence
-   \[
-   0<\theta_0^{\rm exc}(x)<\theta_1^{\rm exc}(x)<\theta_2^{\rm exc}(x)<\theta_3^{\rm exc}(x)
-   \quad\text{for all }x>0,
-   \tag{0.6}
-   \]
-   so zero flux is the strictly cheapest vacuum sector at every \(\beta\) (`PROVED`; dense-grid `NUMERICAL` verification). At \(\beta=1\):
-   \[
-   (\theta_0^{\rm exc},\theta_1^{\rm exc},\theta_2^{\rm exc},\theta_3^{\rm exc})
-   =(2.285028123,\,2.575307114,\,3.589835505,\,4.892246258),
-   \]
-   \[
-   (\tau_0,\tau_1,\tau_2,\tau_3)
-   =(9.837230643,\,9.956821106,\,10.288958693,\,10.598503867),
-   \qquad \tau_w:=\log(\theta_w^{\rm exc}/\delta).
-   \tag{0.7}
-   \]
-   For any sector-dependent bounded potential with sector oscillations \(\Omega_e\), flux gaps \(\Delta_e=E_{e,0}-E_0\ge0\) (vacuum \(e^*=0\)), and excited-sector traces \(\theta_e^{\rm act,exc}\ge e^{-\Omega_e}\theta_e^{\rm free,exc}\), the exact (B°) requirement \(\theta=\sum_{k\ge1}e^{-(E_k-E_0)}\le\delta\) implies the **joint sector budget**
-   \[
-   \boxed{\ \delta\ \ge\ e^{-\Omega_0}\theta_0^{\rm exc}
-   +\sum_{e\ne0}e^{-\Delta_e}\bigl(1+e^{-\Omega_e}\theta_e^{\rm exc}\bigr).\ }
-   \tag{0.8}
-   \]
-   This strictly sharpens the separate inequalities of report by coupling all sectors to one trace budget. Consequences at \(\beta=1\): (i) under \(\theta\le\delta\), ground weights satisfy \(3a+3b+c\le\delta\), giving individual lower bounds \(\Delta_{w=1,2}\ge\log(3/\delta)=10.1094646\) and \(\Delta_{w=3}\ge\log(1/\delta)=9.0108523\) (before excited-trace penalties), the joint equal-gap bound \(\Delta\ge\log(7/\delta)=10.9567625\), the minimum-sum allocation \(\Delta_1=\Delta_2=\log(9/\delta)=11.2080769,\ \Delta_3=\log(3/\delta)=10.1094646\), and \(D_{\min}^{(w=1)}(\Omega)=10.2204\) at \(\Omega=12.0915\); (ii) if all seven nonzero sectors share a gap \(\Delta\) while all sector oscillations are bounded by a common \(\Omega\), (0.8) gives
-   \[
-   \Omega\ \ge\ \log\frac{\theta_0^{\rm exc}+S e^{-\Delta}}{\delta-7e^{-\Delta}},
-   \qquad S=3\theta_1^{\rm exc}+3\theta_2^{\rm exc}+\theta_3^{\rm exc}=23.3876\ldots,
-   \tag{0.9}
-   \]
-   so \(\Omega\to\tau_0=9.8372306\) only as \(\Delta\to\infty\); e.g. \(\Omega\ge12.999989,10.271640,9.976066,9.843706\) for \(\Delta=11.0,12.0,13.0,16.0\). At the free-rotor gaps \(xw=(0.25,0.50,0.75)\) the nonvacuum ground weight is \(4.628361\gg\delta\), so no trace bound holds without a genuine \(\approx10\)-\(11\) flux-gap uplift.
-
-5. **`PROVED`/`NUMERICAL` - corrected threshold window 9.84-12.09 re-certified.** At \(\beta_{\rm eff}=1\),
-   \[
-   \Omega_{\rm crit}^0(1)=9.837230643342695\ldots\quad(\text{zero-flux single sector: weakest vacuum threshold}),
-   \]
-   \[
-   \Omega_{\rm crit}(1)=12.091537310561987\ldots\quad(\text{all eight sectors: centre-invariant scalar potential}),
-   \]
-   with certified intervals from report (`PROVED`): \([9.8372306433426947,9.8372306433426948]\) and \([12.0915373105619872,12.0915373105619873]\). The earlier "12.12" upper endpoint is a transcription slip (report F1/report R1); the exact window is **9.84-12.09**. The two endpoints are not an uncertainty interval: they correspond to different quantifiers (single zero-flux vacuum sector versus the full trace), and (0.8) interpolates between them through the flux-gap budget.
-
-6. **`PROVED`/`NUMERICAL` - periodic Weyl cell \(\sqrt3\pi=5.441398\) versus chart error \(2\sqrt3\pi=10.882796\).** The adjoint/Weyl holonomy function is \(\pi\)-periodic in each \(\alpha_j\); its fundamental Voronoi cell for the centre lattice \(\pi\mathbb Z^3\) has radius \(\sqrt3\pi/2=2.720699\), so the harmonic/local \(n=0\) oscillation \(2|\alpha|\) is \(\sqrt3\pi=5.441398\), not \(2\sqrt3\pi=10.882796\) (the latter evaluates the non-periodic chart expression at the centre copy \(\alpha=(\pi,\pi,\pi)\equiv0\), where the true potential is at a cusp minimum 0). Corrected crossings: \(\Omega_{\rm crit}(\beta)=\sqrt3\pi\) at \(\beta=0.05334529\), \(\Omega_{\rm crit}^0(\beta)=\sqrt3\pi\) at \(\beta=0.21338116=4\times0.05334529\); the old chart crossings \(0.462289/1.849156\) are chart artifacts. Both harmonic benchmarks are below \(\Omega_{\rm crit}^0(1)=9.837\) and the exact full one-loop oscillation \(2.066494\). This updates/adjudicates report as in earlier working reports/report.
-
-7. **Actual 4D SU(2) Wilson remains `OPEN`.** Everything proved here concerns (i) the exact continuum one-loop Gaussian determinant on an anisotropic spatial torus and (ii) the exact free-rotor/sector trace algebra used in the reduced principal-box model. The nonperturbative Wilson holonomy potential \(V_{\rm eff}^{(s)}\) at \(\beta_{\rm eff}=O(1)\), the principal-box `(B°)`/`(B_tun)`/`E`, and the continuum mass gap remain `OPEN`. No actual-Wilson counterexample and no breakthrough claim is made are made. report's external survey found no 4D weak-coupling holonomy/one-box input that changes this status (external context and credits in §5).
+**Slot:** report (R2 Referee/Replication, Opening 2) · **Wave:** report · **Date:** 2026-12-23
+**Work dir (all writes):** `[redacted]/yang-mills/[internal archive]` only.
+**Labels:** `PROVED`, `PROVED-CONDITIONAL`, `PROOF SKETCH WITH GAPS`, `NUMERICAL`, `COUNTEREXAMPLE`, `OPEN`; `ERRATUM`/`VERIFIED` are ancillary audit flags. Every statement below is about the reduced continuum one-loop / free-toron model unless explicitly marked; no actual 4D SU(2) Wilson theorem is claimed.
 
 ---
 
-## 1. Anisotropic exact extrema theorem (`PROVED`)
+## 0. Verdict card at a glance
 
-### 1.1 Theorem
-
-**Theorem 1.1.** Let \(L_1,L_2,L_3>0\), \(T>0\), \(V=L_1L_2L_3\), \(d\in\mathbb R^3/\mathbb Z^3\), and define \(U_T(d;L)\) by (0.1). Then
-\[
-0=U_T(0;L)\le U_T(d;L)\le U_T\bigl(\tfrac12,\tfrac12,\tfrac12;L\bigr)=\Omega_{1\ell}(L,T)
-\quad\forall d,
-\tag{1.1}
-\]
-with equality on the left iff \(d\in\mathbb Z^3\) and on the right iff \(d\in(\tfrac12+\mathbb Z)^3\) (modulo coordinate periodicity; the maximum point is unique modulo \(\mathbb Z^3\)).
-
-*Proof.* Write \(|Q(m)|^{-2}=\int_0^\infty t\,e^{-tQ(m)}\,dt\), where \(Q(m)=\sum_jL_j^2m_j^2>0\) for \(m\ne0\). Since \(\sum_m e^{-tQ(m)}\) converges for every \(t>0\) and the \(m=0\) term cancels in \(1-\cos(2\pi m\cdot d)\),
-\[
-U_T(d;L)=\frac{2TV}{\pi^2}\int_0^\infty t\,\bigl[K_t(0;L)-K_t(d;L)\bigr]\,dt,
-\qquad
-K_t(d;L):=\sum_{m\in\mathbb Z^3}e^{-tQ(m)}e^{2\pi im\cdot d}.
-\tag{1.2}
-\]
-The heat kernel factorizes exactly for every rectangular (orthorhombic) torus:
-\[
-K_t(d;L)=\prod_{j=1}^3 k_{\tau_j}(d_j),\qquad
-\tau_j=tL_j^2,\qquad
-k_\tau(x):=\sum_{n\in\mathbb Z}e^{-\tau n^2}e^{2\pi inx}.
-\tag{1.3}
-\]
-Set \(q=e^{-\tau}\in(0,1)\). The Jacobi triple product gives
-\[
-k_\tau(x)=\prod_{n=1}^\infty(1-q^{2n})
-\bigl(1+2q^{2n-1}\cos(2\pi x)+q^{4n-2}\bigr).
-\tag{1.4}
-\]
-Every factor is strictly positive (it is \(\ge(1-q^{2n-1})^2>0\)) and strictly decreasing in \(x\in(0,\tfrac12)\) since its derivative is \(-4\pi q^{2n-1}\sin(2\pi x)<0\). Hence \(k_\tau(0)>k_\tau(x)\ge k_\tau(\tfrac12)\) for \(x\notin\mathbb Z\), and \(k_\tau(\tfrac12)\le k_\tau(x)\) for all \(x\). Because all three factors in (1.3) are positive, reducing each \(d_j\) by periodicity and evenness into \([0,\tfrac12]\) yields, for every \(t>0\),
-\[
-K_t(0;L)\ge K_t(d;L)\ge K_t\bigl(\tfrac12,\tfrac12,\tfrac12;L\bigr),
-\tag{1.5}
-\]
-with strict inequalities unless the indicated coordinates sit at \(0\) or \(\tfrac12\) modulo integers. Inserting (1.5) into (1.2) proves (1.1) and the equality cases. \(\square\)
-
-**Corollary 1.2.**
-\[
-\Omega_{1\ell}(L,T)=\frac{4TV}{\pi^2}
-\sum_{\substack{m\in\mathbb Z^3\setminus\{0\}\\ m_1+m_2+m_3\ {\rm odd}}}
-\frac{1}{(m_1^2L_1^2+m_2^2L_2^2+m_3^2L_3^2)^2}.
-\tag{1.6}
-\]
-At the cubic principal spatial box \(L_j=\ell,\ T=\ell/2\), the prefactor \(\ell\) cancels and \(\Omega_{1\ell}=\pi^{-2}\sum_{m\ne0,\sum m_i\ {\rm odd}}2|m|^{-4}=2.066494150941561742\ldots\) (report certified interval \([2.0664941509415617423521,2.0664941509415617423523]\); our independent Ewald evaluation is \(2.06649415094156\)).
-
-### 1.2 Scaling and shape normal form (`PROVED`)
-
-Set \(a_2=L_2/L_1\), \(a_3=L_3/L_1\), \(t=T/L_1\). Then \(V=L_1^3a_2a_3\), \(Q=L_1^2(m_1^2+a_2^2m_2^2+a_3^2m_3^2)\), and
-\[
-U_T(d;L)=\frac{2t\,a_2a_3}{\pi^2}\sum_{m\in\mathbb Z^3\setminus\{0\}}
-\frac{1-\cos(2\pi m\cdot d)}
-{(m_1^2+a_2^2m_2^2+a_3^2m_3^2)^2},
-\tag{1.7}
-\]
-which depends only on the dimensionless triple \((a_2,a_3,t)\), not on the overall spatial scale \(L_1\). Equivalently, \(U_T\) is linear in \(T\) and homogeneous of degree \(-1\) in \(L\) at fixed shape and \(T/L\) scaling. The free-rotor threshold on the same torus depends on the same scaled variables through \(\tau_j=TL_j^2/(2\beta V)=t\,a_j^2/(2\beta a_2a_3)\) (with \(a_1=1\)):
-\[
-\theta_{\rm free}^{\rm shape}(\beta;L,T)=\frac12\Bigl(\prod_{j=1}^3\theta_3(\tau_j)-1\Bigr),
-\qquad
-\Omega_{\rm crit}^{\rm shape}=\max\Bigl(0,\log\frac{\theta_{\rm free}^{\rm shape}}{\delta}\Bigr),
-\tag{1.8}
-\]
-reproducing report (4.2)/(0.7) and at \(a_2=a_3=1,t=1/2,\beta=1\) the standard \(\theta_{\rm free}(1/4)=21.773311987\).
-
-### 1.3 Numerical verification (`NUMERICAL`)
-
-`checks.py` uses the anisotropic Ewald representation derived from (1.2)-(1.3) (real-space cutoff \(Q\le48\); dual-space argument cutoff \(\le64\); values stable to \(\sim10^{-12}\)):
-- Isotropic earlier working reports high-symmetry values match to \(<2\times10^{-7}\): \(U(0)=0\), \(U(0.25,0,0)=1.195340003\), \(U(0.5,0,0)=1.605240974\), \(U(1/3,0,0)=1.422112197\), \(U(0.25,0.25,0.25)=1.699537592\), \(U(0.5,0.5,0.25)=1.980738166\), \(U(0.5,0.5,0.5)=\Omega_{1\ell}\).
-- \(L=(1,1,r),T=\tfrac12\): \(r=1,0.5,0.4,0.344,0.33,0.3,0.25,0.15,0.1\) gives \(2.066494,4.744371,7.867567,11.541260,12.881898,16.669028,27.756751,123.2847,412.6713\), matching report §5 to all printed digits.
-- Grid checks on \([0,\tfrac12]^3\) (5 points/axis) for shapes \((1,1,0.4),(1,1,2),(1.5,1,2.5),(2,3,5)\) attain their maximum at \(d=(\tfrac12,\tfrac12,\tfrac12)\) and minimum 0 at \(d=0\), consistent with Theorem 1.1 (which already proves it for all shapes).
+| # | Item (source) | Verdict | Replication / finding |
+|---:|---|---|---|
+| 1 | Exact global extrema of the continuum one-loop SU(2) holonomy potential on the principal torus, `0=U(0) <= U(d) <= U(1/2,1/2,1/2)=Omega_1l` (report Theorem 1.1; earlier working reports values) | **`PROVED`; VERIFIED** | Independent `t^{-3/2}` Ewald implementation (different representation from earlier working reports) gives `Omega_1l = 2.0664941509415575` (certified report interval `[2.0664941509415617423521, ...523]`, agreement `< 5e-15`), `Z_3(2)=16.5323159597617`, `Z_3(2)/pi^2=1.675073821392`, all seven high-symmetry point values to `<=2e-9`, cusp ratio `0.9999054 -> 1`, split-independence at `a=0.7,1.3,2` to `2e-14`. Proof ingredients re-verified: Jacobi triple-product factors positive and strictly decreasing on `[0,1/2]`, `K_t(0)>=K_t(d)>=K_t(1/2)^3`, `U(1,1,1)=0`, `U(0.5,0,0)=1.60524` (period 1 in `d`, i.e. `pi`-periodic in `alpha`). |
+| 2 | Threshold window `9.84-12.09` at `beta_eff=1`, factor-4 identity, roots, oscillator constants (earlier working reports/report) | **`NUMERICAL`/`PROVED` algebra; VERIFIED** | `Omega_crit(1)=12.09153731`, `Omega_crit^0(1)=9.83723064`; full table `0.05..10` reproduced to `1e-5`; exact identity `Omega_crit^0(beta)=Omega_crit(beta/4)` verified; `x*=10.109545977619`, `beta_all*=0.0247291026277`, `beta_0*=0.0989164105108=4 beta_all*`; wrong `theta=c` root shifts `x` by `6.103e-5`; `omega_F=5.401331322258`, `omega_G=10.109545980929`, `k_F/beta=58.348760106`, `k_G/beta=204.405839881`; `12.12` occurs at `beta=1.018728` (the window `9.84-12.09` is specific to `beta=1`). |
+| 3 | Anisotropic one-loop holonomy extrema for every rectangular shape; scale law `Omega_1l(lambda L; lambda T)=Omega_1l(L;T)`; cube-aspect law `Omega_1l(rho)=(2/rho) Omega_1l(2)` (report draft; report homogeneity; new independent derivation here) | **`PROVED`** | For `r_j=2 pi s/L_j` (`rho_j=L_j/T`), `U_1l(d;rho) = 2 rho_1 rho_2 rho_3 / pi^2 * sum_{m!=0}(1-cos 2 pi m.d)/(sum rho_j^2 m_j^2)^2 = (2TV/pi^2) sum_{m!=0}(1-cos 2 pi m.d)/(sum L_j^2 m_j^2)^2`. Heat kernel factors `K_t(d)=prod_j k_{t r_j^2}(d_j)`, each factor positive and strictly decreasing on `[0,1/2]`, so for **all** positive shapes `0 <= U_1l(d) <= U_1l(1/2,1/2,1/2)`, with equality only at centre copies / corner. Verified: homogeneity `U(2rho)=U(rho)/2` to `1e-15`, cube-aspect `Omega_1l=(2/rho) Ucorner` for `rho=0.5,1,2,4,8`, corner max on grids for `(2,2,2),(1,2,4),(0.5,2,8),(1,1,8)`, split independence for anisotropic `(1,2,4)`. |
+| 4 | Free-trace anisotropic convexity: `x_j=T L_j^2/(2 beta V)` fixed product; `theta_free=1/2(prod theta_3(x_j)-1)`; cube minimizes `theta_free` and `Omega_crit`; flux gaps `x_j, x_j+x_k, sum x_j`, `4 min x_j`; cube maximizes lightest gap (report Lemma 2.2, §4.3) | **`PROVED` (free-trace part); VERIFIED** | Audited proof of `f''(u)>0` for `f(u)=log theta_3(e^u)` (large-`x` variance bound plus Poisson mirror) and checked convexity numerically on `[-6,6]` (`min second difference -4.4e-10`, roundoff); 4000 random fixed-product shapes all satisfy `prod theta_3 >= theta_3(xbar)^3`; AM-GM `min x_j <= xbar` verified. |
+| 5 | report §4.3 aspect-scaling table (`one-loop cross`, `envelope cross` rows scaled as `(2/rho) beta_crit(2)`) | **`ERRATUM` (substantive, non-load-bearing for the principal `rho=2` results)** | Only x-only thresholds (`beta_free`, free-rotor roots/towers) scale as `(2/rho)`. The one-loop crossing `Omega_crit(x)=Omega_1l(rho)=(2/rho) Ucorner` and the `beta`-dependent envelope crossing do **not**. Corrected one-loop crossings: `rho=0.5: 0.479757` (not `0.124322`); `1: 0.083591` (not `0.062161`); `2: 0.031081` (matches); `4: 0.013772` (not `0.015540`); `8: 0.006515` (not `0.007770`). Corrected envelope crossings (ratio `2.09` as in their table): `rho=0.5: 16.81922` (not `0.243892`); `1: 0.115030` (not `0.121946`); `2: 0.060973` matches; `4: 0.038696` (not `0.030486`); `8: 0.026433` (not `0.015243`). For `rho=0.5` the reduced-model envelope leaves essentially no failure window below `beta~16.8`; their `0.244` figure is an artifact of holding `U_1l=2.066` fixed. |
+| 6 | report §0/§4.3 claim "cube is most favourable shape for a lift; anisotropy only strengthens the total-trace obstruction" | **`COUNTEREXAMPLE` to the combined claim; `PROVED` only for `theta_free` alone** | At fixed `V,T,beta=1` and product `rho_1 rho_2 rho_3=8`: cube `(2,2,2)` has `Omega_crit=12.091537`, `Omega_1l=2.066494`, residual `10.025043`; `(1,2,4)` has `Omega_crit=12.091643`, `Omega_1l=7.885973`, residual `4.205670`; `(1,1,8)` has `Omega_1l=14.917249 > Omega_crit=12.251622` (residual `-2.6656`); `(0.5,2,8)` has `Omega_1l=107.068 > 12.251622` (residual `-94.82`). In a 120-random-shape scan, none had residual above the cube's `10.025043` and 47/120 had negative residual (one-loop alone exceeds `Omega_crit`). Anisotropy raises the one-loop Casimir oscillation faster than `Omega_crit`; the cube maximizes the required nonperturbative residual among sampled shapes, i.e. it is the *hardest* shape for a one-loop-assisted lift, not "most favourable" once `U_1l` is included. Large needle shapes (`L_1 << L_2,L_3`) have `Omega_1l ~ L_2 L_3/L_1^3` and can satisfy the necessary oscillation threshold from one-loop alone at `beta=1`. |
+| 7 | Flux/vacuum sector budgets: `theta_w^exc=(2.285028,2.575307,3.589836,4.892246)`; `tau_w=(9.83723,9.95682,10.28896,10.59850)` at `beta=1`; zero-flux vacuum cheapest; twist ratios `0.0220567/0.0219555/0.0219555` vs `r_min=0.999755874276`; Walsh identity; gaps `L+log3=10.1094646`, free gaps `0.25,0.5,0.75` (short by `40.4x`); per-sector residual targets `tau_w-Omega_1l=(7.7707,7.8903,8.2225,8.5320)` (report, report, report) | **`PROVED` in reduced scalar-sector model; `NUMERICAL` tables VERIFIED** | All values reproduced independently from exact theta formulas; sum of sectors `=1+theta_free=22.773312`; sector traces `(3.285028,2.784452,2.783876,2.783300)`; `tau_0=Omega_crit^0(1)`; zero-flux threshold `<=` every nonzero-flux threshold on `beta in [0.01,1.6]` (minimum gap `0.2876`); `r_k` match and `3(1-r_1)+3(1-r_2)+(1-r_3)=8(1-p_0)=6.846007774`; free rotor crosses `r_min` first in `r_{(111)}` at `beta=0.0247293` and `r_{(100)}` at `0.0277436`. Sector theorem (2.3) of report uses sector-specific scalar oscillations `Omega_e`; it is `PROVED` only in that sector-scalar model and `PROVED-CONDITIONAL` for actual Wilson. |
+| 8 | Weyl-cell adjudication: `sqrt(3)pi=5.441398` periodic cell vs `2 sqrt(3)pi=10.882796` chart double-count; crossings `0.053345/0.213381` vs old `0.462289/1.849156`; Gaussian upper at `beta=1` `5.45818` vs `10.88701` (report/036/321 vs earlier working reports) | **`PROVED` geometry / `NUMERICAL` crossings; ADJUDICATION UPHELD** | Voronoi radius `sqrt(3)pi/2=2.720699046`; centre copies at `alpha=pi Z^3` (so `alpha=(pi,pi,pi)` is the same torus point as `alpha=0`, where periodic `U_1l` has its minimum, not a maximum); benchmark `2|alpha|` oscillation on Weyl cell `=2*radius=sqrt(3)pi`; all four crossings reproduced. `U_1l max=2.0665` sits at `alpha=(pi/2,pi/2,pi/2)` (Voronoi corner) and is far below both harmonic benchmarks. earlier working reports factor-2 chart value is rejected. |
+| 9 | report draft asymptotic constant for `L=(1,1,r), T=1/2`, `Omega_1l(r)=pi^2/(24 r^3)+C+o(1)` | **`ERRATUM` (draft, affects only subleading constant; leading term VERIFIED)** | Leading `pi^2/(24 r^3)` verified. The quoted `C=Z_2(3/2)/(2 pi)=1.43475` ignores the corner parity constraint: for `m_3` odd the condition `m_1+m_2+m_3` odd forces `m_1+m_2` **even**. Correct `C=(1/(2 pi)) sum_{(m1,m2)!=0, m1+m2 even} (m1^2+m2^2)^{-3/2} = 0.508320...` (not `1.435`; numerical check with analytic odd-lattice sum gives `Omega(r)-pi^2/(24r^3) -> 0.5046+tail -> 0.50832`; leading-mode expansion and exact finite-`R` sum in `explore_w37021b.log`/`explore_ceven.log`). |
+| 10 | Prior errata propagation (report glueball ratio, budget sums, rigorous residual, `theta=c` root) | **`ERRATUM` already known; arithmetic VERIFIED** | `3.8/0.55=6.909091` not `2.09`; corrected `Omega_glue=(0.0541,2.3522,5.6311)` at `beta=0.4,1,2` vs old `(1.444,4.520,5.886)`; corrected budget sums `(2.127,4.419,7.698)` vs old `(3.517,6.586,7.952)`; all below `Omega_crit`; residuals `(8.5804/5.7033, 10.0250/7.7707, 11.0795/8.9424)` at `beta=0.4,1,2` (all/zero); rigorous residual using `2Z_3(2)/pi^2=3.350147643` is `8.74139`, not `10.0250`. |
+| 11 | Actual 4D SU(2) Wilson at a principal box (`(B^circ)`, `(B_tun)`, `E`, `P`, actual `V_eff`, actual twisted/flux spectra) | **`OPEN`** | No actual-Wilson theorem is proved or refuted. All replication is in the reduced continuum one-loop / free-rotor / scalar-sector model; transfer to actual Wilson remains `PROVED-CONDITIONAL` on the principal holonomy reduction (`PROOF SKETCH WITH GAPS`) and on the report model envelope. No breakthrough claim is made. |
 
 ---
 
-## 2. Anisotropic shape scaling (`PROVED` asymptotics; `NUMERICAL` thresholds)
+## 1. What was independently replicated (detail)
 
-### 2.1 Thin torus \(r\downarrow0\)
+All numbers below are printed by `python3 checks.py > checks.log` (**147 PASS / 0 FAIL**, pure stdlib, deterministic, no file reads; ~10 s).
 
-For \(L=(1,1,r),T=\tfrac12\),
+### 1.1 Independent one-loop evaluator
+
+The one-loop oscillation is evaluated from
 \[
-\Omega_{1\ell}(r)=\frac{r}{\pi^2}\sum_{(m_1,m_2)\in\mathbb Z^2}\sum_{m_3\in\mathbb Z}
-\frac{1-(-1)^{m_1+m_2+m_3}}{(m_1^2+m_2^2+r^2m_3^2)^2}.
-\tag{2.1}
+U(d)=\frac1{\sqrt\pi}\int_0^\infty t^{-3/2}\bigl[K_t(0)-K_t(d)\bigr]\,dt,\qquad
+K_t(d)=\prod_{j=1}^3\sum_{n\in\mathbb Z}e^{-t r_j^2(n+d_j)^2},\quad r_j=\frac{2\pi s}{L_j},
 \]
-The \((m_1,m_2)=(0,0)\) term contributes \(\frac{r}{\pi^2}\cdot 2\sum_{m_3\ {\rm odd}}2/(r^4m_3^4)=\pi^2/(24r^3)\) (since \(\sum_{m\ge1,\ {\rm odd}}m^{-4}=\pi^4/96\)). For a nonzero pair let \(a=m_1^2+m_2^2\ge1\), \(S_+(a;r)=\sum_{m_3}(a^2+r^2m_3^2)^{-2}\), \(S_-(a;r)=\sum_{m_3}(-1)^{m_3}(a^2+r^2m_3^2)^{-2}\). Then
+with an Ewald split at `t=split` (different from the split/representation used by earlier working reports):
 \[
-\Omega_{1\ell}(r)=\frac{\pi^2}{24r^3}
-+\frac{r}{\pi^2}\sum_{(m_1,m_2)\ne0}
-\bigl[S_+(a;r)-(-1)^{m_1+m_2}S_-(a;r)\bigr].
-\tag{2.2}
+U=\frac{\pi}{r_1r_2r_3}\sum_{m\ne0}(1-\cos 2\pi m\cdot d)\frac{e^{-A/\text{split}}(A/\text{split}+1)}{A^2}
++\frac{1}{\sqrt{\pi\,\text{split}}}\sum_n\bigl[J(\text{split}\,Q(n))-J(\text{split}\,Q(n+d))\bigr],
 \]
-Using the partial-fraction identity
-\[
-\sum_{m\in\mathbb Z}\frac{1}{(a^2+r^2m^2)^2}
-=\frac{\pi}{2a^3r}\coth\frac{\pi a}{r}
-+\frac{\pi^2}{2a^2r^2}\operatorname{csch}^2\frac{\pi a}{r}
-\tag{2.3}
-\]
-gives \(rS_+(a;r)=\pi/(2a^3)+O(e^{-2\pi a/r})\); Poisson summation of the alternating sum gives \(S_-(a;r)=O(r^{-2}e^{-\pi a/r})\). Summing over pairs with multiplicity \(O(a^{1/2})\) per unit \(a\) (or \(2\pi a\,da\)) yields
-\[
-\Omega_{1\ell}(r)=\frac{\pi^2}{24r^3}
-+\frac{1}{2\pi}\sum_{(m_1,m_2)\ne0}\frac{1}{(m_1^2+m_2^2)^{3/2}}
-+O(r^{-1}e^{-\pi/r})
-=\frac{\pi^2}{24r^3}+\frac{Z_2(3/2)}{2\pi}+O(r^{-1}e^{-\pi/r}).
-\tag{2.4}
-\]
-Numerical residuals \(\Omega_{1\ell}(r)-\pi^2/(24r^3)-C\): \(r=0.5\): \(+1.6757\times10^{-2}\); \(r=0.3\): \(+4.1103\times10^{-4}\); \(r=0.2\): \(+3.2036\times10^{-6}\); \(r=0.1\): \(-1.5\times10^{-12}\) (double-precision noise). The ratios to \(e^{-\pi/r}\) are \(9.0,14.5,21.3\), consistent with the exponential remainder.
+`A=pi^2 sum m_j^2/r_j^2`, `Q(x)=sum r_j^2 x_j^2`, `J(s)=2e^{-s}-2 sqrt(pi s) erfc(sqrt s)`. For the principal torus `r_j=pi`, `Z_3(2)` is evaluated independently as `pi^{3/2} sum_n J(pi^2|n|^2) + sum_{m!=0} e^{-|m|^2}(1/|m|^2+1/|m|^4) - 1/2 = 16.5323159597617`. Agreement with report's certified intervals and every report table entry confirms the core numerical package.
 
-### 2.2 Prolate torus \(r\to\infty\)
+### 1.2 Anisotropic decomposition and shape dependence
 
-Split (2.1) at \(m_3=0\) and \(m_3\ne0\). The \(m_3=0\) term is
-\[
-\frac{r}{\pi^2}\sum_{(m_1,m_2)\ne0}\frac{1-(-1)^{m_1+m_2}}{(m_1^2+m_2^2)^2}=G\,r,
-\tag{2.5}
-\]
-where the checkerboard sublattice \(m_1+m_2\) odd equals \(3/4\) of \(\sum' (m^2+n^2)^{-2}=4\zeta(2)G\), hence \(2\cdot(3/4)\cdot4\zeta(2)G/\pi^2=G\). For \(m_3\ne0\), with \(c=r|m_3|\) and \(F(c)=\sum_{m_1,m_2}(m_1^2+m_2^2+c^2)^{-2}\), \(F_{\rm alt}(c)=\sum(-1)^{m_1+m_2}(m_1^2+m_2^2+c^2)^{-2}\), 2D Poisson summation gives
-\[
-F(c)=\frac{\pi}{c^2}+O(e^{-2\pi c}),\qquad F_{\rm alt}(c)=O(e^{-\pi c}),
-\tag{2.6}
-\]
-so the \(m_3\ne0\) contribution is \((r/\pi^2)\sum_{m_3\ne0}[\pi/(r^2m_3^2)+O(e^{-\pi r|m_3|})]=\pi/(3r)+O(e^{-\pi r})\). Numerically \(\Omega_{1\ell}(r)-(Gr+\pi/(3r))\): \(r=4\): \(6.58\times10^{-8}\); \(r=8\): \(2.7\times10^{-15}\); \(r=16,32\): within double-precision roundoff (\(\le3\times10^{-14}\)). This confirms (0.4).
+- General rectangular shape: `U_1l(d;rho) = (2 rho_1 rho_2 rho_3/pi^2) sum_{m!=0}(1-cos 2 pi m.d)/(sum rho_j^2 m_j^2)^2`, `rho_j=L_j/T`, is homogeneous of degree `-1` in `rho`, positive, period-1 in each `d_j`, even, vanishes at `d in Z^3`, and is globally maximized at `d=(1/2,1/2,1/2)` for all positive shapes (heat-kernel product proof). This gives the `PROVED` anisotropic extrema theorem and the cube-aspect scaling `Omega_1l(rho)=(2/rho) Omega_1l(2)`. The same formula is the report draft's `K_t` representation (verified algebraically and numerically).
+- Free-rotor anisotropic trace: with `x_j=T L_j^2/(2 beta V)` and fixed product `x_1x_2x_3=T^3/(8 beta^3 V)`, `theta_free=1/2(prod_j theta_3(x_j)-1)`. Convexity of `f(u)=log theta_3(e^u)` proves cube minimization of `theta_free` and `Omega_crit`. However `Omega_1l` is **not** cube-minimized at fixed `V,T,beta`: the shape residual table in §2.2 is the decisive correction to report's shape narrative.
 
-### 2.3 Shape threshold \(r_*(\beta)\) and FVC tori (`NUMERICAL`)
+### 1.3 Aspect-crossing erratum
 
-Solving \(\Omega_{1\ell}(L=(1,1,r),T=\tfrac12)=\Omega_{\rm crit}^{\rm shape}(\beta;L,T)\) (bisection with anisotropic Ewald and (1.8)):
+report §4.3 asserts "all isotropic thresholds depend only on `beta_tilde=rho beta/2`, i.e. `beta_eff^crit(rho)=(2/rho) beta_eff^crit(rho=2)`". This holds only for thresholds that depend on `x=1/(2 rho beta)` alone (`beta_free`, free-rotor twist/trace roots). Thresholds involving `U_1l` or a `beta`-dependent envelope carry independent `rho` dependence:
+- `Omega_1l(rho)=(2/rho) Ucorner`;
+- `Omega_crit(x)` depends on `beta rho`;
+- therefore `Omega_crit(x)=Omega_1l(rho)` depends on both `x` and `rho`, and the crossing coupling is not `(2/rho)`-scaled;
+- the envelope terms (`6e^{-2 pi^2 beta}`, `6e^{-18 beta}`, `6e^{-2 e^{-beta/c_1} m_g}`) depend on `beta` directly.
 
-| \(\beta\) | \(r_*(\beta)\) | \(\Omega_{\rm crit}^{\rm shape}\) at \(r_*\) |
-|---:|---:|---:|
-| 0.1 | 0.395502783 | 8.088935 |
-| 0.2 | 0.378981657 | 8.995661 |
-| 0.4 | 0.362289211 | 10.087960 |
-| 0.5 | 0.357346776 | 10.451570 |
-| **1.0** | **0.343995490** | **11.541657** |
-| 2.0 | 0.332854507 | 12.590085 |
-| 5.0 | 0.320279129 | 13.955563 |
-| 10.0 | 0.311954905 | 14.984399 |
-
-For two equal thin directions \(L=(1,r,r)\), \(\beta=1,T=\tfrac12\), the boundary is \(r_*=0.304848819\) (\(\Omega_{\rm crit}^{\rm shape}=10.903417\)). The threshold is decreasing in \(\beta\) over this range; \(r_*(1)=0.3439954903\) reproduces report's \(0.3439955\). The four FVC tori at \(T=\tfrac12\) (in units of the base side) are checked at \(\beta\in\{0.1,0.2,0.4,0.5,1,2,5,10\}\); at \(\beta=1\):
-\[
-\begin{array}{c|cccc}
-L &(1,1,1)&(2,1,1)&(2,2,1)&(2,2,2)\\ \hline
-\Omega_{1\ell}&2.066494&2.356235&2.372185&1.033247\\
-\Omega_{\rm crit}^{\rm shape}&12.091537&12.444814&12.796101&13.145994
-\end{array}
-\]
-so all are safe. **Interpretation/caveats:** \(\Omega_{1\ell}>\Omega_{\rm crit}^{\rm shape}\) for \(r<r_*\) only means the report oscillation min-max obstruction is inconclusive there (a `COUNTEREXAMPLE` to an all-shape extrapolation of the "one-loop alone cannot lift" sentence at fixed \(\beta\)); it is not a proof of a lift, since the full \(V_{\rm eff}^{(s)}\) and the aspect-dependent RG running of \(\beta_{\rm eff}(L_1,L_2,L_3)\) are not computed. Actual 4D SU(2) Wilson `(B°)`/`(B_tun)` remains `OPEN`.
+Corrected numbers are in the verdict table and `checks.log` §S2. At `rho=2` the report numbers are unchanged; every other row of those two columns is wrong. The qualitative conclusion "principal box `rho=2` is generic after x-rescaling for x-only thresholds" survives; the scale-dependent comparisons do not.
 
 ---
 
-## 3. Flux/vacuum sector budgets and threshold window
+## 2. Flux/vacuum sector budgets and labels
 
-### 3.1 Exact sector decomposition and ordering lemma (`PROVED`)
-
-On the principal box, \(\theta_{\rm free}(x)=\tfrac12(\theta_3(x)^3-1)\) with \(x=1/(4\beta_{\rm eff})\), and in the eight centre electric-flux sectors \(a\in\{0,1\}^3\) of Hamming weight \(w=|a|\), the free excited traces relative to each sector's own free ground are (`QUOTE` report, re-verified here)
-\[
-\theta_0^{\rm exc}(x)=\frac{\theta_3(4x)^3-1}{2},\qquad
-\theta_w^{\rm exc}(x)=\frac{e^{xw}\theta_3(4x)^{3-w}\theta_2(4x)^w}{2}-1
-\quad(w=1,2,3),
-\tag{3.1}
-\]
-with the exact decomposition \(\theta_0^{\rm exc}+3e^{-x}(1+\theta_1^{\rm exc})+3e^{-2x}(1+\theta_2^{\rm exc})+e^{-3x}(1+\theta_3^{\rm exc})=\theta_{\rm free}(x)\), verified to \(<10^{-9}\) at \(\beta=1\). Sector free weights relative to the global ground are \(Z_0=1+\theta_0^{\rm exc}\), \(Z_w=e^{-xw}(1+\theta_w^{\rm exc})\); at \(\beta=1\): \(Z_0=3.285028\), \(Z_1=2.784452\), \(Z_2=2.783876\), \(Z_3=2.783300\), with \(Z_0+3Z_1+3Z_2+Z_3=22.773312=1+\theta_{\rm free}\).
-
-**Lemma 3.1 (sector ordering).** For every \(x>0\), \(R(x):=e^x\theta_2(4x)/\theta_3(4x)>1\) and \((R(x)-1)\theta_3(4x)^3>1\). Consequently \(0<\theta_0^{\rm exc}<\theta_1^{\rm exc}<\theta_2^{\rm exc}<\theta_3^{\rm exc}\), and the corresponding vacuum thresholds \(\tau_w=\log(\theta_w^{\rm exc}/\delta)\) are strictly increasing in \(w\).
-
-*Proof sketch (elementary series estimates).* With \(q=e^{-4x}\), \(e^x\theta_2(4x)=2\sum_{k\ge0}q^{k(k+1)}\) and \(\theta_3(4x)=1+2\sum_{n\ge1}q^{n^2}\); for \(x\ge1\) (\(q\le e^{-4}<0.019\)) the difference \(e^x\theta_2-\theta_3=1+2\sum_{k\ge1}(q^{k(k+1)}-q^{k^2})\) is positive, and \((R-1)\theta_3^3>1\) follows from the same alternating series (limit 1 approached strictly from above). For \(0<x<1\), use the Poisson forms \(\theta_3(4x)=A\sum_k e^{-ak^2}\), \(\theta_2(4x)=A\sum_k(-1)^k e^{-ak^2}\) with \(A=\sqrt{\pi/(4x)}\), \(a=\pi^2/(4x)\ge2.467\), \(u=e^{-a}\le0.085\); then \(R>e^x(1-4u)>1\) and \((R-1)\theta_3^3>1\) reduce to routine two-sided bounds \(4e^{-\pi^2/(4x)}<1-e^{-x}\) and \(A^3(e^x(1-4u)-1)>1\) on \(0<x<1\). A \(20000\)-point log-grid over \(x\in[10^{-4},50]\) and a \(\beta\)-grid \(\{0.05,\dots,20\}\) confirm both inequalities and the strict ordering (`NUMERICAL`, `checks.log` §1). \(\square\)
-
-### 3.2 Joint trace budget and flux-gap trade-off (`PROVED` algebra)
-
-Let \(e^*=0\) be the vacuum sector, \(\Delta_e=E_{e,0}-E_0\ge0\), and \(\theta_e^{\rm act,exc}=\sum_{k\ge1}e^{-(E_{e,k}-E_{e,0})}\). Min-max on the free Hamiltonian in sector \(e\) gives \(\theta_e^{\rm act,exc}\ge e^{-\Omega_e}\theta_e^{\rm free,exc}\) for bounded oscillation \(\Omega_e=\operatorname{osc}V_e\). Therefore
-\[
-\theta=\sum_{e}\sum_k e^{-(E_{e,k}-E_0)}
-=\theta_0^{\rm act,exc}+\sum_{e\ne0}e^{-\Delta_e}(1+\theta_e^{\rm act,exc})
-\ge e^{-\Omega_0}\theta_0^{\rm exc}+\sum_{e\ne0}e^{-\Delta_e}(1+e^{-\Omega_e}\theta_e^{\rm exc}),
-\tag{3.2}
-\]
-which under (B°) (\(\theta\le\delta\)) is (0.8). It strictly sharpens report's separate sector inequalities (which discard the common budget constraint) and recovers the free-rotor all-sector bound at \(\Omega_e=\Omega=0,\ \Delta_e=xw\).
-
-**Ground-weight flux-gap budget.** Since \(Z_0\ge1\) and \(\theta=Z_0-1+\sum_{e\ne0}Z_e\le\delta\), one has \(\sum_{e\ne0}Z_e\le\delta\). Cubic symmetry writes the three orbit weights as \(a=Z_{100},b=Z_{110},c=Z_{111}\) with \(3a+3b+c\le\delta\). Since \(Z_e\ge e^{-\Delta_e}\) (and more sharply \(Z_e\ge e^{-\Delta_e}(1+e^{-\Omega_e}\theta_e^{\rm exc})\)):
-\[
-\Delta_{w=1,2}\ge\log\frac{3}{\delta}=10.1094646,\qquad
-\Delta_{w=3}\ge\log\frac{1}{\delta}=9.0108523,\qquad
-3e^{-\Delta_1}+3e^{-\Delta_2}+e^{-\Delta_3}\le\delta.
-\tag{3.3}
-\]
-Exact Pareto consequences: equal orbit gaps require \(\Delta\ge\log(7/\delta)=10.9567625\); minimizing \(\Delta_1+\Delta_2+\Delta_3\) subject to \(3e^{-\Delta_1}+3e^{-\Delta_2}+e^{-\Delta_3}\le\delta\) gives \(\Delta_1=\Delta_2=\log(9/\delta)=11.2080769,\ \Delta_3=\log(3/\delta)=10.1094646\); the minimum possible maximum gap is \(\log(7/\delta)\). Adding the excited-trace terms in (3.2) at β_eff=1 and a common oscillation bound \(\Omega\) gives (0.9) with \(\theta_0^{\rm exc}=2.285028123\), \(S=3\theta_1^{\rm exc}+3\theta_2^{\rm exc}+\theta_3^{\rm exc}=23.3876\ldots\):
-
-| equal gap \(\Delta\) | 11.0 | 11.2 | 11.5 | 12.0 | 12.5 | 13.0 | 14.0 | 16.0 | 20.0 | 30.0 |
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| required \(\Omega\) | 12.99999 | 11.37024 | 10.70690 | 10.27164 | 10.07767 | 9.97607 | 9.88609 | 9.84371 | 9.83735 | 9.83723 |
-
-At \(\Delta=10.96\) the denominator \(\delta-7e^{-\Delta}\) is already tiny (\(\Omega=15.57\)); for \(\Delta<\log(7/\delta)=10.95676\) the budget is infeasible even at \(\Omega=\infty\). For individual orbits (allowing other sectors to be arbitrarily suppressed) the \(w=1\) gap must satisfy \(D_{\min}^{(w=1)}(\Omega)=\log[3(1+e^{-\Omega}\theta_1^{\rm exc})/(\delta-e^{-\Omega}\theta_0^{\rm exc})]\), e.g. \(12.0053,10.8340,10.4844,10.3197,10.2204\) at \(\Omega=10.0,10.5,11.0,11.5,12.0915\). At the free-rotor gaps \(\Delta_w=xw=(0.25,0.50,0.75)\), \(\sum_{e\ne0}Z_e^{\rm free}=4.628361\gg\delta\) (three orders of magnitude above \(\delta\)): the free rotor cannot pass (B°), and any Wilson holonomy potential must supply flux gaps of order \(10\)-\(11\) in addition to a vacuum-sector oscillation near or above \(9.84\)-\(12.09\).
-
-### 3.3 Corrected threshold window and cell adjudication (`PROVED`+`NUMERICAL`)
-
-- Free-rotor thresholds (using \(\theta_{\rm free}^0(x)=\theta_{\rm free}(4x)\), exact identity \(\Omega_{\rm crit}^0(\beta)=\Omega_{\rm crit}(\beta/4)\)): table at \(\beta=0.05,0.1,0.2,0.4,0.5,1,2,10\) in `checks.log` §0 matches report's certified table; \(\Omega_{\rm crit}(1)=12.09153731056\), \(\Omega_{\rm crit}^0(1)=9.83723064334\), roots \(x_*=10.1095459776\), \(\beta_{\rm all}^*=0.0247291026\), \(\beta_0^*=4\beta_{\rm all}^*=0.0989164105\). One-loop crossings: \(\beta=0.0310805617\) (all) and \(0.1243222468\) (zero-flux), certified in report. The exact threshold window at \(\beta_{\rm eff}=1\) is **9.84-12.09**, not 9.84-12.12; "12.12" is a transcription slip (`QUOTE` report F1/report R1) and the two endpoints carry different quantifiers as explained in §0.
-- Periodic Weyl cell: the adjoint holonomy potential has period \(\pi\) in each \(\alpha_j\); the Voronoi cell of \(\pi\mathbb Z^3\) has radius \(\sqrt3\pi/2\), giving the local harmonic oscillation \(2(\sqrt3\pi/2)=\sqrt3\pi=5.441398093\), not the doubled-chart \(2\sqrt3\pi=10.882796185\). Corrected crossings: \(\sqrt3\pi=\Omega_{\rm crit}(\beta)\) at \(\beta=0.053345290\), \(=\Omega_{\rm crit}^0(\beta)\) at \(0.213381159=4\times0.053345290\); chart values \(0.462289009/1.849156035\). At \(\beta=1\), \(\Omega_{1\ell}=2.066494<\sqrt3\pi<2\sqrt3\pi\) are all below \(9.837231<12.091537\); the report variational obstruction (K=2/4/7 Ritz) is independent and unaffected (earlier working reports). This resolves the cell adjudication earlier working reports/report for our opening.
+- `theta_w^exc` and `tau_w` formulas are exact free-rotor algebra (`PROVED` in the reduced model); our check reproduces all digits at `beta=1` and confirms `tau_0=Omega_crit(1/4)` and the ordering `tau_0 <= tau_w` on `beta in [0.01,1.6]`.
+- Sector-resolved failure criterion (report (2.3)) uses sector-local scalar oscillations `Omega_e=osc V_e`: `theta(s) >= e^{-Omega_{e*}} theta_{e*}^{free,exc}` if `e*` is the vacuum sector, and `theta(s) >= e^{-Delta_e}(1+e^{-Omega_e}theta_e^{free,exc})` for `e != e*`. This is `PROVED` in the scalar-sector model and only `PROVED-CONDITIONAL` for actual Wilson. For a centre-invariant global bounded scalar potential `U`, Perron-Frobenius forces the ground state into the zero-flux sector (report), so the nonzero-flux vacuum alternatives are unreachable in that class; they remain valid benchmarks for non-sector-scalar or centre-symmetry-breaking models.
+- Per-sector residual targets at `beta=1` (using exact `Omega_1l`): `(7.7707, 7.8903, 8.2225, 8.5320)`. Free twist ratios violate `r_min` by factor ~4006; free gaps are short by `40.4x` (`w=1`).
+- Exact finite-`N` dictionary and flux-gap bounds `L+log3`, `L+log6`, `L+log9` are reproduced. `log(7/t_i)` remains withdrawn as a universal `E` consequence (report C5).
 
 ---
 
-## 4. What is new, what is reused, and what remains `OPEN`
+## 3. Weyl cell / chart adjudication
 
-**New here (`PROVED`):** Theorem 1.1 (exact anisotropic extrema for all rectangular tori and all \(T\)), Corollary 1.2/1.6, the shape normal form (1.7), the exact thin/prolate asymptotic laws (2.4)/(2.5) with constants \(Z_2(3/2)/(2\pi)\) and \(G\), Lemma 3.1 (sector ordering: zero flux is the cheapest vacuum at every \(x\)), and the joint sector trace budget (3.2)/(0.8) with its trade-off consequences. **New `NUMERICAL`:** table of \(r_*(\beta)\) for \(\beta\in[0.1,10]\), two-thin boundary, FVC safety across \(\beta\), refined thin/prolate residuals, and the joint equal-gap threshold table.
-
-**Reused/independently verified (`QUOTE`/replicated):** isotropic exact extrema and certified constants report; anisotropic one-loop formula, shape scaling, and \(r_*(1)=0.3439955\) report; sector decomposition and zero-flux-cheapest grid earlier working reports; three threshold functions/constants earlier working reports/report; corrected cell crossing adjudication earlier working reports/earlier working reports; exact report Ritz numbers earlier working reports. All numerical claims in `checks.log` pass independently (103 PASS, 0 FAIL).
-
-**`OPEN`:** actual 4D SU(2) Wilson principal-box `(B°)`, `(B_tun)`, `E`, FVC, the nonperturbative \(V_{\rm eff}^{(s)}\) at \(\beta_{\rm eff}=O(1)\), the true flux gaps \(\Delta_e\) and twisted spectra, and the continuum mass gap; aspect-dependent RG matching for thin anisotropic tori and whether \(r<r_*\) can yield a real lift; multi-harmonic nonseparable potentials; all continuum-limit questions. No external work changes these open statuses.
+- `T^3` holonomy torus `alpha in [0,2pi)^3` has centre fixed points `alpha in pi Z^3`; the Voronoi cell around `0` has radius `sqrt(3)pi/2 = 2.720699046`. The periodic function `U_1l` has period `pi` in `alpha`, so its oscillation is `U(max)-U(min)=2.066494151`; the harmonic `2|alpha|` benchmark has oscillation `2*(sqrt(3)pi/2)=sqrt(3)pi=5.441398093`, not `2 sqrt(3)pi=10.882796185`.
+- Chart-error crossing values `0.462289` / `1.849156` are correctly rejected; corrected `0.053345290` (all) / `0.213381159` (zero) hold. `alpha=(pi,pi,pi)` is a centre copy with `U_1l=0`, not a maximum. earlier working reports/report upheld.
 
 ---
 
-## 5. External context and credits (from verified survey report)
+## 4. External integration (report)
 
-report's survey (2026-12-23 04:20Z) found **no external 4D weak-coupling holonomy/one-box estimate** that supplies the missing nonperturbative \(V_{\rm eff}\) or flux gaps. Adjacent external work is lower-dimensional, strong-coupling, conditional, or unrefereed and is not used as a theorem here: Goldstein-Guevara 3D abelian Higgs/scalar QED3 (`marikgoldstein/qed3-mass-gap`, Apache-2.0; Hexagon 2611.00321v2/2611.00369v2, CC-BY-4.0); Francescato 3D SU(2) Wilson (Hexagon 2612.00919v3/2612.03348v2, CC-BY-4.0); Piazza-Shen 2D SU(N) LSI (arXiv:2610.35286); Nissim U(N) arXiv:2510.22788; Shen arXiv:2611.39042; Misumi arXiv:2612.00849; OpenAI October package `yang-mills-group/YM` commit `319ecd5274241200b27bb5b143a59133fd670ea6` (Apache-2.0; existence only, no unique limit/mass gap); Shoal `shoal/yang-mills-mass-gap` issues #8/#11 (<https://shoal.club/shoal/yang-mills-mass-gap>); Alpöge-Sussman `ethanwsussman/Yang--Mills-LLM-experiment` (cite only, no licence, do not copy); rStation papers #2/#4/#10/#11/#20 (AI-generated, no explicit licence, cite only); arhancanli/yang-mills-mass-gap (no licence, conditional only). Any external constants quoted in the corpus remain `CLAIMED`/`UNVERIFIED`; none is imported into a proof here.
+- report's survey (snapshot through 2026-12-23 04:25Z) finds **no external theorem or estimate usable for Opening 2**: no external 4D pure-YM weak-coupling result; Clay remains unsolved; the KITP 4th statement says the formal theorem was initially too weak and is not an endorsement; OpenAI October/Alpöge-Sussman are existence-only (no uniqueness, no gap).
+- Available external items are adjacent or claimed-only and do **not** change any Opening-2 number: rStation #2/#4/#10/#11 strong-coupling LSI/purity/Dobrushin windows (`CLAIMED`, unrefereed, fixed spacing); OpenAI Haldane + Grover arXiv:2611.07400 purity bootstrap; Francescato 3D SU(2) Hexagon `2612.00919v3`/`2612.03348v2` (`CLAIMED`, 3D); Misumi arXiv:2612.00849 (`R^2 x T^2` with 't Hooft flux, not `R^4`); Shen arXiv:2611.39042 (anisotropic semi-strong couplings, 3D+); Piazza-Shen arXiv:2610.35286 (2D LSI all couplings); Goldstein-Guevara 3D abelian Higgs/scalar QED3 (`marikgoldstein/qed3-mass-gap`, Apache-2.0, 396 Lean files, Hexagon `2611.00321v2`, `2611.00369v2`, CC-BY-4.0; not pure 4D YM); Yi Yu Zenodo 25530047 (SU(3) fixed-spacing plaquette certificate; no continuum/gap; no licence).
+- External credit lines (as required by report README): Shoal `shoal/yang-mills-mass-gap` issues #8/#11; OpenAI `yang-mills-group/YM` commit `319ecd5274241200b27bb5b143a59133fd670ea6` (Apache-2.0); Alpöge-Sussman `ethanwsussman/Yang--Mills-LLM-experiment` (cite only, no licence, do not copy); KITP statements 3/4; rStation (cite only, no explicit licence, AI-generated); arhancanli/yang-mills-mass-gap (no licence, cite only); all other credits in `[internal archive]` §7 and `PUBLIC_SURVEY.md`.
+- Label discipline from report adopted: `CLAIMED`/`UNREFEREED` for external items, no unverified external result treated as a 4D Wilson input.
 
 ---
 
-## 6. Reproducibility
+## 5. OPEN items / blockers
 
-```sh
+1. **Actual 4D SU(2) Wilson**: the nonperturbative holonomy potential `V_eff^(s)` at `beta_eff=O(1)`, its oscillation/curvature along the principal tuning, actual flux/twist spectra and flux gaps, `(B^circ)`, `(B_tun)`, `E`, `P`, and the Clay mass gap all remain `OPEN`. This report proves/replicates only reduced-model algebra and numerical tables.
+2. **Anisotropic actual Wilson**: the shape scaling of the exact one-loop continuum determinant is `PROVED`; shape dependence of the nonperturbative remainders (`V_inst`, `V_vort`, `V_glue`, higher loops) and of the principal tuning is not controlled. For needle-like shapes one-loop already exceeds the reduced-model threshold at `beta=1`; whether this survives finite-`N`/nonperturbative corrections is `OPEN`.
+3. **report §4.3 erratum** must be propagated before public export of anisotropic tables; its principal `rho=2` numbers are unaffected. **report draft** should replace `C=Z_2(3/2)/(2 pi)` by the parity-restricted constant `0.50832...` and cite the parity condition. **earlier working reports** glueball-ratio correction (`2.09 -> 6.9091`, `Omega_glue(1) 4.520 -> 2.352`) should continue to be propagated.
+4. **Sector-scalar model**: report's sector theorem (2.3) is not a theorem for arbitrary non-scalar sector blocks; any actual-Wilson use needs the sector-block reduction hypothesis stated explicitly (`PROVED-CONDITIONAL`).
+5. **report sibling reports** report/014/015/016/017/018/019 were still at skeleton/draft snapshot when this report was finalized; report/017 check logs pass their own local checks (103/51 PASS) and report draft has the asymptotic-constant erratum above. No sibling claim was used as an input; the R2 replication here is independent.
+
+---
+
+## 6. Files and reproducibility
+
+```
 cd [redacted]/yang-mills/[internal archive]
-python3 checks.py > checks.log        # pure stdlib, deterministic, ~26 s, 103 PASS / 0 FAIL
+python3 checks.py > checks.log       # 147 PASS / 0 FAIL, exit 0, pure stdlib, ~10 s
+python3 explore_shape.py > explore_shape.log
+python3 explore_w37021b.py > explore_w37021b.log
+python3 explore_ceven.py > explore_ceven.log
+python3 trace_env.py > trace_env.log
 ```
 
-`checks.py` is self-contained (reads no files): §0 thresholds/crossings; §1 sector traces, ordering \(R>1\), decomposition identity; §2 flux/vacuum budgets and trade-off tables; §3 anisotropic Ewald evaluator, extrema grids, thin/prolate asymptotic constants and residuals, \(r_*(\beta)\), FVC tori; §4 Weyl-cell vs chart crossings. `geom.py` and the other scripts are exploration artifacts only; no result in this note depends on them beyond `checks.py`.
+`checks.py` sections: S0 constants/thresholds/window/roots/oscillators; S1 one-loop Ewald (principal values, `Z_3(2)`, cusp, triple-product/monotonicity identities, grid max, residuals, crossings); S2 anisotropic convexity/gap/one-loop homogeneity/corner max/fixed-product residual table/corrected crossings/envelope crossings; S3 sector budgets (traces, `theta_w^exc`, `tau_w`, ordering, twists, Walsh, gaps, crossings); S4 Weyl-cell adjudication; S5 prior-errata arithmetic.
 
-**One-line public status.** Exact anisotropic one-loop holonomy extrema are proved for all rectangular tori; thin/prolate shape asymptotics are exact up to constants \(Z_2(3/2)/(2\pi)=1.4377455449\) and Catalan \(G=0.9159655942\); sector ordering and a joint flux/vacuum budget sharpen the 9.84-12.09 window; the periodic Weyl-cell value \(\sqrt3\pi=5.441398\) is upheld; actual 4D SU(2) Wilson remains `OPEN`.
+---
+
+## 7. Bottom line
+
+- **Strongest verified result for Opening 2:** the exact continuum one-loop holonomy extrema theorem (`PROVED`, including the all-shape anisotropic version) and the exact certified `Omega_1l=2.06649415094156...`, threshold window `9.83723-12.09154` at `beta_eff=1`, sector budgets, and Weyl-cell repair are independently replicated with 147 stdlib checks.
+- **New referee corrections:** report §4.3 aspect-crossing scaling is wrong for scale-dependent thresholds (corrected table supplied); the associated shape narrative flips once `Omega_1l` is included (anisotropy can make one-loop alone exceed `Omega_crit`; cube maximizes residual among sampled shapes); report draft asymptotic constant `C` misses the `m_1+m_2` parity restriction (`0.50832...`, not `1.43475`).
+- **Status:** actual 4D SU(2) Wilson remains `OPEN`; no breakthrough claim is made.
 
 ---
 
