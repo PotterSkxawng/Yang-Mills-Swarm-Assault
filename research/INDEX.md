@@ -197,6 +197,7 @@ the historical working archive and are listed here for provenance only.
 | [EXACT_SERIES_REFEREE.md](EXACT_SERIES_REFEREE.md) | R2 replication closing the OPEN full beta^16 coarse-activity coefficient, verifying 433-orbit all-half area-16 amplitudes and 80+24 mixed-spin amplitudes, reconciling /307/339 errata and sharpening Borel/majorant tolerance audits |
 | [NON_KP_POLYMER.md](NON_KP_POLYMER.md) | Exact 78-neighbour cube independence/bivariate polynomials, Sturm-certified local-zero ceiling 1.96162<2.2, area 6-16 support audit, and exact hybrid (G2-rest) certificate to 0.5402 with certified profile ceiling <=0.5404 |
 | [R12_NONKP_CEILINGS.md](R12_NONKP_CEILINGS.md) | Independent exact 78-neighbour cube compatibility polynomial, Shearer/clique-tree/tree ceilings all below 2.2, corrected KP root, canonical support counts and six-cube filling audit through area 16, and amended (FC<=16) non-modular gap. |
+| [R12_NON_KP.md](R12_NON_KP.md) | Exact 78-neighbour cube compatibility polynomial; rigorous Fernandez-Procacci neighbourhood zero-free ceiling beta_W=1.454086144; corrected n=11 closed-support census and missing (G2-rest) terms; corrected conditional 0.540 certificate; local ceiling analysis |
 
 ## Existence, renormalization group, and series
 
