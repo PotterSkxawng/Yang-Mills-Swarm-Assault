@@ -79,7 +79,7 @@ theorem rat_div_le_div_left {a b c : Rat} (ha : 0 ≤ a) (hc : 0 < c) (h : c ≤
   have hb0 : 0 ≤ b := Rat.le_trans (Rat.le_of_lt hc) h
   have hbne : 0 ≠ b := by
     intro h0b
-    rw [h0b] at h
+    rw [← h0b] at h
     have hc0 : c = 0 := Rat.le_antisymm h (Rat.le_of_lt hc)
     rw [hc0] at hc
     exact Rat.lt_irrefl hc

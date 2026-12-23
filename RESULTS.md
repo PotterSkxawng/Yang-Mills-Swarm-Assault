@@ -179,6 +179,7 @@ of the Yang-Mills mass gap.
 - **Borel t=2 red-team: exact normalized spin-combination no-go, constrained-toy audit, and quantifier repairs** Certified finite-support Borel algebra, proved every nonzero finite constant-coefficient combination of nonconstant normalized ratios R_j retains the t=2 branch, gave exact limits -192/pi and 61440/pi, and repaired Q2/quantifier and stale-constant errata; actual legal-torus a=2 membership remains OPEN.
 - **Wall bridges SC-W/FT-W: cubic total-trace budget, sharp level-uniform constants, and finite-group pure-link separators** PROVED algebra/separators only: actual 4D SU(2) Wilson E/H1/H2/P stay OPEN; cubic trace threshold delta_*=2.715e-3 (5.578x four-torus eta_*), K=Kb+Kd/m and Gamma<=exp(K/n0), every nontrivial finite group reverse separator D>=15ln(5/2).
 - **Exact trace-multiplicity budget for the repaired FT-W bridge** Exact gap+total-trace threshold Theta_E*=max(x_*^alpha,e^{m tau}x_m), x_*=0.000486854994185; up to 305x sharper than the FVC uniform trace budget; exact finite-group and forward-separator checks (34 PASS).
+- **Existence-side Lean formalization and rational tower-product audit** Added a rational dyadic tower-product Lean core, audited the 98-file public Lean tree, and identified a one-token compile fix in BlockAlgebra.lean.
 
 ## See also
 
