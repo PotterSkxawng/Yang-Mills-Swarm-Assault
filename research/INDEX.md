@@ -499,6 +499,7 @@ the historical working archive and are listed here for provenance only.
 | [Certified_adaptive_truncation_exact_volume_laws_positivity_only_no_go_.md](Certified_adaptive_truncation_exact_volume_laws_positivity_only_no_go_.md) | Exact additive truncation norm and volume TV law; product/positivity counterexamples; analytic tail criterion; certified new N_pos certificates |
 | [CERTIFIED_ADAPTIVE_TRUNCATION_ENGINE.md](CERTIFIED_ADAPTIVE_TRUNCATION_ENGINE.md) | Directed-rounding interval engine, exact multi-plaquette additive norms, direct positivity proofs N_pos(5,20,30), tuned-box stress tests and audits |
 | [ADAPTIVE_TRUNCATION_ENGINE.md](ADAPTIVE_TRUNCATION_ENGINE.md) | Exact additive truncation lemma with 4M^2 sigma_N Dirichlet constant, exact ratio-certified tail majorants, 400-bit certified thresholds and schedules, K-fold star challenge, and an adversarial positive-law counterexample. |
+| [W38_CERTIFIED_ADAPTIVE_TRUNCATION.md](W38_CERTIFIED_ADAPTIVE_TRUNCATION.md) | Exact interval Bernstein certificates for all 19 strict N_pos values, sharpened tail majorants/schedules, finite-volume additive truncation comparison theorem, and exact multi-plaquette character-algebra tests. |
 
 ## Existence, renormalization group, and series
 
