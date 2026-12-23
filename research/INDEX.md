@@ -165,6 +165,7 @@ the historical working archive and are listed here for provenance only.
 | [STRIP_BTUN_CERT.md](STRIP_BTUN_CERT.md) | Harnack strip inequality makes delta*=11/(6pi) sharp for B-degree along Wilson tuning; certified rational intervals for 2D SU(2) Wilson threshold, multiplicity gap, and sharp toy counterexamples. |
 | [CERTIFIED_TUNED_BOX.md](CERTIFIED_TUNED_BOX.md) | Exact dyadic interval certificates (P=320): sharp d-state/geometric/tensor multiplicity gaps, 15/15 corruption rejection, and a 2e-45 certified 2D SU(2) Wilson B-degree threshold x_B with certified positive bare-criterion failure margin; actual 4D Wilson remains OPEN. |
 | [TUNED_BOX_EFFECTIVE_MULTIPLICITY_CERTIFIED_TRUNCATION.md](TUNED_BOX_EFFECTIVE_MULTIPLICITY_CERTIFIED_TRUNCATION.md) | Effective-multiplicity edge law with sharp Renyi-2 bracket, Bessel trace-tail certificates, and exact 0+1D/2D Wilson tuned-box evaluations |
+| [W38_TUNED_BOX_MULTIPLICITY_CERT.md](W38_TUNED_BOX_MULTIPLICITY_CERT.md) | Exact B-degree/multiplicity-gap factorization, certified truncation sandwich, sharp rank-d obstructions, and interval-certified 2D SU(2) tuned-box ratios; 4D Wilson OPEN |
 
 ## Block averaging, operator inequalities, and obstructions
 
