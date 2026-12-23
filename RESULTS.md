@@ -452,6 +452,7 @@ of the Yang-Mills mass gap.
 - **Rank-one nonlinear Gaussian barrier, SPIN truncation and flat-connection Bakry-Emery obstruction on the UV wing** New PROVED rank-one nonlinear Gaussian barrier E_n(g(a.X))/Var >= m/M (extending ), exact flat-connection BE failure for beta_W>1/3 (all UV-wing beta_k>=14), quantitative single-plaquette SPIN truncation table, and audit of rStation/Yi Yu/arhancanli claims; actual-Wilson CD-poly-W and GC* remain OPEN.
 - **UV-wing operator barrier and Gaussian checks** Actual-Wilson GC-star and CD-poly remain OPEN.
 - **UV-wing Opening 35: exact 2D Z2 BP-failure witness, L=8 Wick-square barrier, threshold audit** Exact integer certificate (2D Z2 toy) shows cube-Dirichlet BP can fail in a gauge theory at weak coupling; L=8 free-Maxwell Wick-square first-chaos barrier ratio 0.7339; rStation thresholds and W36 constants arithmetically audited; no unconditional 4D Wilson claim.
+- **UV-wing (GC*)/(CD-poly-W): independent referee replication and comparator audit** Independent referee replication: 99/99 pure-stdlib checks pass; averaged winding-loop witness impossible conditional on Cor. 166; new beta=0 product-Haar local-observable Dirichlet lower bound E_n/Var >= ((n-S+1)/n)^4 -> 1; rStation #2/#11 and Yi Yu 25530047 are fixed-spacing strong-coupling/finite-volume comparators with no bearing on actual-Wilson (GC*)/(CD-poly-W), which remain OPEN.
 
 ## See also
 
