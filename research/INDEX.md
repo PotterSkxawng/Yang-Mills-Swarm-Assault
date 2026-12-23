@@ -541,6 +541,7 @@ the historical working archive and are listed here for provenance only.
 | [CONSTRUCTIVE_RG_SCOUT.md](CONSTRUCTIVE_RG_SCOUT.md) | C08 scout: exact meeting-seam amplitudes, orientation audit, state map, and top attacks |
 | [W38_C09_EXACT_SERIES_BOREL.md](W38_C09_EXACT_SERIES_BOREL.md) | Exact beta-series ledger through cost 16, Borel t=2 log coefficients (-8372560/pi), corrected area-16 amplitudes, legal-torus real exclusions, and C_m atypicality |
 | [AREA18_SERIES_BOREL.md](AREA18_SERIES_BOREL.md) | Exact area-18 SU(2) support/amplitude census, complete beta^18 coarse-activity coefficient, Borel t=2 cumulative and first negative Möbius amplitudes; legal-torus status open |
+| [NEGATIVE_AREA18_AND_BETA18.md](NEGATIVE_AREA18_AND_BETA18.md) | Independent check finds 128 negative area-18 all-half amplitudes (-1/262144) confirmed by a second evaluator; exact beta^18 (known mixed) and cumulative t=2 log numerator -32035216 |
 
 ## Existence, renormalization group, and series
 
