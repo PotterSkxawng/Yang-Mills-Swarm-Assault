@@ -115,6 +115,7 @@ the historical working archive and are listed here for provenance only.
 | [Certified_K_112_full_SO_3_toron_Ritz_and_no_canonical_V_nz_extension.md](Certified_K_112_full_SO_3_toron_Ritz_and_no_canonical_V_nz_extension.md) | Exact rational K=112 full invariant-ring Ritz (even+detV odd) gives B/delta>586 at beta=1 and >15 for all beta>=0.21; no canonical SO(3) extension of V_nz (arbitrary-oscillation family). |
 | [P4_SYNTHESIS.md](P4_SYNTHESIS.md) | Certified K=65 block Ritz (B/delta>465.3 at beta=1; >11.76 at beta=0.21), compact-quotient cutoff-transfer theorem, and fiber/counterterm obstruction for noncommuting one-loop extensions |
 | [TORON_RITZ_VNZ.md](TORON_RITZ_VNZ.md) | Parity-odd det(V) sector, exact rational inertia K=112, all-beta obstruction, V_nz audit |
+| [CERTIFIED_RITZ_K91_K112.md](CERTIFIED_RITZ_K91_K112.md) | Exact rational inertia interval certificates for full even+odd invariant tower; K=112 allowance log(B/delta)>=6.3814; certified failure for all beta>=1/11 in reduced model |
 
 ## Block averaging, operator inequalities, and obstructions
 
