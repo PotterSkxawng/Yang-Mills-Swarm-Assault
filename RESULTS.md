@@ -225,6 +225,7 @@ of the Yang-Mills mass gap.
 - **Opening 7: higher-order Caratheodory transport bound, Herglotz/MGF constants, N_closure effectivity** Sharpened Smith transport bound to 8s|P_{2S}|omega^m/(1-omega^m) (dominates rho-optimal by factor ~e m), higher-order Caratheodory lemma, centered-source bound, exact single-plaquette strip j11=3.831706, real-MGF C*=2.682088 lower bound with adversarial complex-zero check, and N_closure audit (shifts <1; leading formula dominates).
 - **R3 all-N exponential closure impossibility, exact m4/t^16, bent-pair beta^10 and all-b trade-off** All-N single-plaquette exponential closure impossible (exact mismatch -L_{N+1}); m4/t^16=1/41472000; bent-pair beta^10=3/524288; b>=3 block factors strictly worse than b=2.
 - **R12 non-KP cube polymer frontier: exact independence polynomial, local ceilings, G2-rest audit** Exact cube-neighbour independence polynomial (all 8 roots real negative, Sturm), local ceiling ladder 1.4026-2.1449<2.2, G2-rest 0.539 audit and multi-sheet counterexamples, corrected n<=11 support search.
+- **R7 toron near-threshold decision (K up to 23 Ritz, scaling, V_nz extension)** R7 reduced-model decision: constant-mode Hamiltonian fails for all beta>=0.21 (beta_c=0.1730 with K=23); V_nz oscillation 3.374904 is below every K=4..23 allowance (K=23 allows any Omega<4.2719); actual 4D Wilson remains OPEN.
 
 ## See also
 
