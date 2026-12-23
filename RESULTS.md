@@ -548,6 +548,7 @@ of the Yang-Mills mass gap.
 - **Flux-vacuum dominance, sharp partial-twist covering bounds, and exact 2D finite-group benchmarks** Proved p_0-p_e=(1/4) sum_{k.e=1} r_k (strict zero-flux dominance if r_k>0), sharp twist-subset thresholds via exact covering numbers tau_S, exact 2D finite-group thresholds, and corrected Misumi/rStation twist conventions.
 - **Opening 7: sharpened vanishing-order Herglotz transport lemma, MGF cumulant extremals, and N_closure effectivity audit** : PROVED |D(beta1)|<=8s|P2S| omega^m/(1-omega) (dominates the optimized E_ANALYTIC bound), exact SU(2) beta=0 variance strip 1/(2sqrt3 n^2) on 2S ( 1/n^2 was 3.464x too wide), sharp kappa2/3/4 bounds and real-log-MGF C*=2.682088 saturation by Rademacher sums, and N_closure/printed-Smith-error audit; Clay OPEN.
 - **R2 referee replication: zero-free strip, Herglotz constants, MGF extremals, transport effectivity** replicates zero-free strip pi/(2P), sharp Herglotz 2M/4M constants, beta-dependent and wide-strip toy counterexamples, exact rho-optimisation, N_closure~7.13e8-2.55e9, and finite rStation corner-inequality tests; issues errata on mixed 2M status, MGF table grid artifacts, and logB_opt -1.0 underflow; no 4D Wilson input, Clay OPEN.
+- **R3 all-N closure impossibility and block-factor trade-off** All-N fixed-N closure obstruction PROVED via 0F3(;2,2,2;s); exact m4/t^16=1/41472000 and N=3 kill pred/exact=43375/36; bent-pair beta^10 coefficient 3/524288 resolves flag; b=2 uniquely optimal.
 
 ## See also
 
