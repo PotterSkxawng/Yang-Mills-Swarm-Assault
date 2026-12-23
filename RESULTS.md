@@ -561,6 +561,7 @@ of the Yang-Mills mass gap.
 - **Principal-box limit C03: all-ray obstruction, tightness propagation, exact finite-group finite-atom limit, certified 2D/4D bounds** C03 chief: all-ray common-limit obstruction, real-variable (U)+(I) propagation, exact Z_q finite-atom principal-box limit, 2D SU(2) O(N^-4) and exact block/Schatten/4D Z2 bounds; actual 4D Wilson CTL/P/FV-LIM/RG-LIM OPEN.
 - **Red-team audit of the principal-box tightness-limit dictionary** Repaired (CTL)_s<=>(U)+(V)<=>(U)+(I); exact counterexamples for vague-only, boundary-time, (P)-without-CTL and FV-LIM readings; floor-compatibility obstruction; 3015 exact checks pass.
 - **Principal-box tightness red-team: minimal finite-sampling collisions, propagation boundary, floor compatibility, and sector-label assumption breaks** Exact minimal finite-sampling collision pairs (M=1..5), abstract (P)+(B_tun) non-implication and endpoint oscillation counterexamples, principal-floor compatibility density formula, and sector-label assumption-break for non-straight block maps; checks 81 PASS / 0 FAIL; actual 4D SU(2) Wilson (CTL)_s/(P)/(FV-LIM) remain OPEN.
+- **Machine-checked rational core for principal-box CTL/escape/all-L block-spin** Kernel-checked Rat core for C03 all-L block-spin/tightness/escape plus 465-pass certified checks; actual 4D SU(2) principal-box CTL remains OPEN.
 
 ## See also
 
