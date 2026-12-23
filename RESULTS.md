@@ -162,6 +162,7 @@ of the Yang-Mills mass gap.
 - **Low-dimensional gauge testbeds: reconciled ledger and errata** Reconciled low-dimensional gauge testbed constants and errata, including corrected SU(2) coarse-loop trial weights and convention locks for base-link versus site-cube geometries.
 - **Global external progress survey: Yang-Mills existence and mass gap** Curated global survey of external Yang-Mills progress as of 2026-12-23; no external result closes the 4D mass gap or supplies the open estimates.
 - **Red-team audit of principal-box (CTL)_s: cofinal convergence, sector equivariance, and escape barriers** Audited principal-box (CTL)_s: cofinal block-sequence convergence does not imply full-sequence convergence (explicit positive-transfer counterexamples); sector equivariance holds for all L >= 2; floor/quantifier repairs and exact 2D SU(2) checks given.
+- **Principal-box asymptotic and CTL_s: 2D exact O(N^-4) expansion, dense-time criterion, and cofinal/action-limit corrections** 2D SU(2) Wilson principal-box levels have exact O(N^-4) convergence with coefficient -(8/81)j(j+1)(4j(j+1)-3) after universal O(N^-2) cancellation; dense-time convergence suffices for (CTL)_s; cofinal geometric trace convergence does not imply full (CTL)_s.
 
 ## See also
 

@@ -43,6 +43,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_TOWER_SCALING.md](TORON_TOWER_SCALING.md) | Full constant-mode Ritz tower to K=210, beta_c(K) scaling, exact anisotropic shape scaling law, and one-loop aspect threshold for the toron obstruction. |
 | [PRINCIPAL_FLUX_LEAN.md](PRINCIPAL_FLUX_LEAN.md) | Core Lean 4 formalization of principal-box flux splitting, twist identities, and pinned-core statements with standard axioms only. |
 | [CTL_PRINCIPAL_REDTEAM.md](CTL_PRINCIPAL_REDTEAM.md) | Red-team audit of principal-box (CTL)_s: cofinal convergence counterexamples, all-L sector equivariance, floor/quantifier repairs, exact checks; actual Wilson OPEN |
+| [W37_031_PRINCIPAL_CTL_ASYMPTOTIC.md](W37_031_PRINCIPAL_CTL_ASYMPTOTIC.md) | Opening 4 exact analysis: universal O(N^-2) cancellation and O(N^-4) principal-box asymptotic in 2D SU(2) Wilson; dense-time criterion for (CTL)_s; cofinal-subsequence and additive-constant action-limit corrections; external statement/licence audits. |
 
 ## Block averaging, operator inequalities, and obstructions
 
