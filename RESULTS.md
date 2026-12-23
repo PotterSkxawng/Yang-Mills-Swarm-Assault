@@ -289,6 +289,7 @@ of the Yang-Mills mass gap.
 - **R12 non-KP polymer frontier: exact cube compatibility polynomial, support-search audit, and G2-rest ceiling** Verified exact cube compatibility/Sturm roots, corrected support counts (N_p(12)=80, N_p(16)=2728), and proved the hybrid 5-choice (G2-rest) profile cannot close at 0.600203; 0.539 remains gapped on the multi-sheet count.
 - **: exact cube compatibility graph, missed n=11 sheet term, and 0.5398 local ceiling** Corrected support classification adds a 3.1e-8 F=12 term; 0.5398 conditional certificate; exact local ceiling at 0.5404.
 - **Red-team: cube compatibility polynomial, 36 new F=12 cap supports, and conditional (G2-rest) 0.556 certificate** Independent audit: 78-cube polynomial and roots verified; 36 new n=11 F=12 cap supports refute S16 as stated (repaired, margins survive); exact conditional (G2-rest) certificate at beta_W=0.556 with even-F tail and repaired caps; all 0.539/0.55/0.556/0.600203 remain conditional on an unproved all-order multi-sheet tail count.
+- **Non-KP cube-polymer frontier: exact compatibility polynomial and G2-rest local ceiling** Exact Sturm root brackets for the 78-neighbour cube independence polynomial; support data through area 16 audited; optimistic (G2-rest) hybrid profile boosted to 0.5402 and proved infeasible at beta_W=0.54036 (conditional on open multi-sheet tail repair).
 
 ## See also
 
