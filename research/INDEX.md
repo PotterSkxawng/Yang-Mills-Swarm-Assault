@@ -420,6 +420,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_149_HIDDEN_HOLONOMY_PINNING.md](W37_149_HIDDEN_HOLONOMY_PINNING.md) | Opening 17 B2 independent analysis: exact separation-class asymptotic slope a_k(Jc) for cyclic-Ising ladders, rigorous lower bound and M<=30 full-sector data, Dobrushin pinning for q_h<3 with zero-field failure, and audit of rStation #10 / Cohen thresholds (actual 4D Wilson OPEN). |
 | [OPENING17_PINNING_SCOUT.md](OPENING17_PINNING_SCOUT.md) | Scout state map + exact sector identity + conditional-independence/Dobrushin audit for Opening 17 (toy ladder only; actual Wilson OPEN). |
 | [Sharp_cross_leakage_bound_alpha_beta_kappa_repaired_4x4_certificate_an.md](Sharp_cross_leakage_bound_alpha_beta_kappa_repaired_4x4_certificate_an.md) | Exact operator bound delta^2 <= alpha*beta*kappa sharpening /138; repaired exact 4x4 interval certificate (old 2.0677 rejected); sharp fixed-margin K2 and quantifier audit; SU(2) numeric check of rStation corner inequality |
+| [TORON_COMPACT_CERT_AUDIT.md](TORON_COMPACT_CERT_AUDIT.md) | Certified compact-chart K=7 cutoff Ritz bound B/delta>=1.89057 at beta=0.21 and all-beta>=0.21 dilation transfer for flat constant-mode torus; independent K=7/K=84 audit and V_nz extension errata |
 
 ## Existence, renormalization group, and series
 
