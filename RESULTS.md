@@ -535,6 +535,7 @@ of the Yang-Mills mass gap.
 - **Opening 29 harmonic-transform calculus and tail-cascade classification** Exact finite-dimensional tail-cascade classification and corrections to Opening 29 weighted-calculus lemmas; actual 4D Wilson c2=B_L remains OPEN.
 - **Weighted I1-prime and OPE reserve: Lp weight classification, maximal history weight, B4/DF verification, log trichotomy, and Ward/reconstruction audit** New exact Lp weighted operator-norm classification (no p>1 density-floor shortcut), maximal coarse-history weight vs Smith varpi, exact B4/DF character computation, log-power trichotomy P/P+1/0, and Ward/F3/reconstruction open-leaf audit; all actual 4D Wilson targets remain OPEN.
 - **Balaban CRE page-image verification and UV-OS print locks** CRE pp.246/255/256/262/263 page-image verified; beta_B feasibility iff beta_B>0; kappa_*>=7; full 14-site Lean 0<=betaB patch proposed
+- **Borel t=2 critical-manifold exponents for constrained SU(2) worldsheets** Exact Hessian proof of simple-pole nearest singularities for C_m (m>=5), C_4 triple-intersection log-squared correction, and overflow/errata fixes; actual 4D legal-torus a=2 cancellation remains open.
 
 ## See also
 
