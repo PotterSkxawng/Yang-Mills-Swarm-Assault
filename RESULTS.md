@@ -524,6 +524,7 @@ of the Yang-Mills mass gap.
 - **Purity bootstrap recursion exact checks** Total-purity recursion scalar core and thresholds verified; 4D SU(2) Wilson crossover seed OPEN.
 - **Exact beta16/Borel checks, CF tail majorants, and delta_14(5) erratum** Exact beta16 = -3427667/11415217766400; cost<=16 Borel E_lim/pi=8372560; fixed delta_14(5) certificate (missing e^5 factor; conclusion <1e-2 survives).
 - **W37 Final Dossier: inventory, verdicts, constants, obstructions, errata, next-wave openings** 0 top-tier / 0 secondary-tier actual-Wilson closures; exact algebra/model-class theorems, errata ledger and W38 openings; checks.py 55 PASS/0 FAIL.
+- **W37 final synthesis and W38 opening ledger (revised)** W37 exact model-class synthesis, errata adjudications, external watch, and W38 opening ledger; no actual-Wilson closure.
 
 ## See also
 
