@@ -582,6 +582,7 @@ of the Yang-Mills mass gap.
 - **Exact all-length 2D Z2 gauge-tube theorem for X_avg and BL** Exact all-length 2D Z2 gauge-tube theorem: epsilon_X=m^4/(1+m^4+m^8), ||S||=2Lx m^4/(1+m^4+m^8) for all even Lx>=4; at m=1/2 epsilon_X=16/273 and ||S||=32Lx/273, giving an all-length (BL)-vs-(X_avg) separator (sub-legal 2D tube; 4D SU(2) Wilson remains OPEN).
 - **All-chaos SDPI exact sector classification in the product-Gaussian block model** SDPI sector classification in the product-Gaussian block model with certified bounds.
 - **C14 F2 Independent Reproducibility Package** C14 F2 independent pure-stdlib rerun: 135 PASS / 0 FAIL; exact product-Gaussian tables L=4 m<=12 and L=8 m<=6, SU(2) character/fusion certificates, Wilson rigidity and finite-truncation counterexamples, non-Gaussian RP scale-mixture persistence kappa>=675/3619; actual 4D SU(2) Wilson remains OPEN.
+- **Gauge compression criterion and exact twisted-flux H2 frontiers** Exact gauge-artifact vs physical-obstruction criterion; certified full-space vs gauge-invariant H2 brackets and first twisted-flux H2 table on 2D Z2 toy (4D Wilson OPEN).
 
 ## See also
 
