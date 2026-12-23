@@ -102,6 +102,7 @@ the historical working archive and are listed here for provenance only.
 | [ZERO_FREE_BDEGREE_EXPLOIT.md](ZERO_FREE_BDEGREE_EXPLOIT.md) | Sharp full-strip Herglotz constant pi/2 (resolves OPEN), a single trace-class RP/PF family with maximal zero-free strip and arbitrary edge exponent yet B-degree failure, and Opening-6 audit. |
 | [PURITY_TRACE_AND_Z2_CROSSOVER.md](PURITY_TRACE_AND_Z2_CROSSOVER.md) | Sharp thermal-purity bounds, exact trace/purity maxima at X<=1/8192, and exact 4D Z2 2x2x2 crossover bracket beta in [0.003189328703, 0.003189330703] |
 | [HOSTILE_SYNTHESIS_W37.md](HOSTILE_SYNTHESIS_W37.md) | Cross-opening hostile red-team: false erratum; C=2 refuted; sharper closure; 2D SU(2) torus resolved; bounded; public-doc errata. |
+| [OPENING2_HOLONOMY_EXTREMA_SHAPE.md](OPENING2_HOLONOMY_EXTREMA_SHAPE.md) | Exact one-loop holonomy max for all shapes (proved), anisotropic scaling audit and erratum, sector budgets |
 
 ## Block averaging, operator inequalities, and obstructions
 
