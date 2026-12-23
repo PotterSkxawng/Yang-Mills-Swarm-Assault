@@ -54,6 +54,7 @@ the historical working archive and are listed here for provenance only.
 | [R7_TORON_CERTIFIED_RITZ.md](R7_TORON_CERTIFIED_RITZ.md) | R7 toron near-threshold: exact rational inertia certificates for K=10-20/28, exact beta scaling, V_nz chart resolution |
 | [HOLONOMY_ANISOTROPIC.md](HOLONOMY_ANISOTROPIC.md) | Exact anisotropic one-loop extrema theorem; correction of Ritz-threshold shape scaling; sector-resolved flux/vacuum budget; corrected window 9.84-12.09 |
 | [FIXEDBOX_CERTIFIED_W37.md](FIXEDBOX_CERTIFIED_W37.md) | Exact truncation ceiling on the 4D 1^3 slice, corrected conditional 4D brackets, and certified 2+1D/3+1D Z2 transfer traces |
+| [FIXEDBOX_TRACE_SCOUT.md](FIXEDBOX_TRACE_SCOUT.md) | Opening 3 scout audit, all-T trace corollary, 1^3 certificate ceiling |
 
 ## Block averaging, operator inequalities, and obstructions
 
