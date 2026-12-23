@@ -396,6 +396,7 @@ of the Yang-Mills mass gap.
 - **Opening 27 red-team: Wilson rigidity, UV positivity and tail separation** Repaired Wilson-rigidity theorem for W_n=0 (centre-mixture counterexamples require decay/L1), exact rung-1 and corrected 4D beta_eff series, high-precision N_pos corrections (44,112), and explicit finite-truncation non-Wilson densities.
 - **R2 referee: Wilson Bessel recurrence rigidity, tail counterexamples, and exact replication** R2 referee replication of opening-27 Wilson Bessel rigidity: 41/41 exact/numeric checks pass; W_n=0 alone is non-rigid (positive atom-mixture counterexamples), tail+nonvanishing gives Wilson (PROVED-CONDITIONAL); strict N_pos(20,50) are 44,112 not 36,56.
 - **Wilson-curve rigidity and the Bessel-recurrence defect** PROVED single-plaquette rigidity: W_n=0 all n plus |r_n|<=1 forces a Wilson law; finite truncations admit positive non-Wilson solutions; 2D rung-1 and 4D one-step blocked laws share leading defect 19/884736 beta^8 / (38/27)r_1^2.
+- **O4c/LOC2 audit: sharp Cauchy-min, 463 monomials, complex-B, K2 constants** Opening 28 audit sharpens Cauchy-min constant by factor 2 with exact extremal, reproduces 463 monomials, clarifies RG2 complex-B reading, and sharpens N_b^3 Wick constants; O4c/LOC2 remain PROVED-CONDITIONAL/OPEN.
 
 ## See also
 

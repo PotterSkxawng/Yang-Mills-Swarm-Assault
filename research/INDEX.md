@@ -363,6 +363,7 @@ the historical working archive and are listed here for provenance only.
 | [CERTIFIED_SU2_TRUNCATION.md](CERTIFIED_SU2_TRUNCATION.md) | Certified SU(2) character truncation thresholds, positivity checks, and adaptive tail bounds. |
 | [ADAPTIVE_TRUNCATION_SHARP_RADIUS.md](ADAPTIVE_TRUNCATION_SHARP_RADIUS.md) | Sharp positivity-radius asymptotics and adaptive additive truncation Lemma T with certified finite cases. |
 | [ADAPTIVE_CHAR_TRUNCATION_CERTIFICATES.md](ADAPTIVE_CHAR_TRUNCATION_CERTIFICATES.md) | Exact N_pos certificates, refined positivity asymptotics, and additive truncation lemmas for SU(2) character truncation. |
+| [O4C_LOC2_AUDIT.md](O4C_LOC2_AUDIT.md) | Opening 28 audit: sharpened Cauchy-min extremal, exact 23-pairing/463-monomial enumeration, complex-B RG2 reading, N_b^3 moment bounds, torus split constants |
 
 ## See also
 
