@@ -204,6 +204,7 @@ the historical working archive and are listed here for provenance only.
 | [Red_team_cube_compatibility_polynomial_36_new_F_12_cap_supports_and_co.md](Red_team_cube_compatibility_polynomial_36_new_F_12_cap_supports_and_co.md) | Audit of R12 non-KP polymer frontier: exact cube polynomial, S16 counterexample repair, hybrid (G2-rest) certificates and multi-sheet tail gap |
 | [R2_referee_replication_Opening_11_G2_rest_audit.md](R2_referee_replication_Opening_11_G2_rest_audit.md) | Exact replication of cube polynomial and arithmetic; parity lemma and profile ceilings; Lemma-3 gap. |
 | [NON_KP_CUBE_POLYMER_W37.md](NON_KP_CUBE_POLYMER_W37.md) | Exact 78-neighbour cube compatibility polynomial and Sturm roots, Shearer/clique thresholds, support-table audit, multi-sheet count counterexample, and exact optimistic (G2-rest) profile ceiling beta_W<0.54036 |
+| [CONSTRUCTIVE_RG_B2.md](CONSTRUCTIVE_RG_B2.md) | Non-circular (CF)_SN/(UCA*) common specification, exact 6j recoupling sign obstruction, exact 4D one-step/CB0-CB1 arithmetic, and O4 chain link/consumer-constant audit |
 
 ## Existence, renormalization group, and series
 
