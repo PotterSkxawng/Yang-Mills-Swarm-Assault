@@ -637,6 +637,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_C14_ZERO_BRANCH_RIGIDITY_REDTEAM.md](W38_C14_ZERO_BRANCH_RIGIDITY_REDTEAM.md) | Explicit positive zero-branch measures with W_n=0, character-chaos monotonicity counterexample, and exact product-Gaussian higher-chaos erratum |
 | [FIBER_IDENTITY.md](FIBER_IDENTITY.md) | All-chaos product-Gaussian identity kappa=1-1/(beta_sdpi(1-eps_D)), exact adjacent-pair family, cancellation counterexample, and block-averaging route consumer consequences |
 | [W38_C14_BRIDGE_CONSUMER.md](W38_C14_BRIDGE_CONSUMER.md) | Refutes the earlier flat-circle density realization; certifies density rigidity, 4D blocked W1=19/884736 beta^8, exact product-Gaussian chaos blocks; consumer rules, constants, acyclic DAG. |
+| [LEAN_CORE_C14.md](LEAN_CORE_C14.md) | Kernel-checked rational core (46 Lean theorems, standard axioms only) plus 322 exact checks for C14: W_n rigidity/defect corner/finite truncation, SU(2) fusion/moment excess and positivity-failure certificates, Bessel rational bounds, and exact product-Gaussian chaos fiber certificate. |
 
 ## Existence, renormalization group, and series
 
