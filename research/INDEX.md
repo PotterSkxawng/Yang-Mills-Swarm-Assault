@@ -586,6 +586,7 @@ the historical working archive and are listed here for provenance only.
 | [LOCAL_HIDDEN_PHASE_FIBRE_MARGIN.md](LOCAL_HIDDEN_PHASE_FIBRE_MARGIN.md) | 1D local full-support Gibbs family with bounded aspect has lambda_min(D_block)->0 and alpha_D->infinity; exact fibre/SDPI boundary cases and audit |
 | [FIBRE_MARGIN_GRAM_CLOSURE.md](FIBRE_MARGIN_GRAM_CLOSURE.md) | Sharp fibre-margin-only SDPI closure, weighted-coherence n^-2 transfer, exact consumer tables, and earlier report beta erratum |
 | [FIBRE_MARGIN_COUNTEREXAMPLE.md](FIBRE_MARGIN_COUNTEREXAMPLE.md) | Local Ising counterexample, exact 4x4 certificate, (W)-M2 and two-alpha consumer bridge; actual Wilson OPEN |
+| [LOCAL_GAUSSIAN_FIBRE_MARGIN_COUNTEREXAMPLE.md](LOCAL_GAUSSIAN_FIBRE_MARGIN_COUNTEREXAMPLE.md) | Exact local nearest-neighbour reflection-positive Gaussian family with lambda_min(D_block)→0 in every dimension (4D exact lambda_*=2/1001 certificate), sharp scalar fibre/M2 dictionary in Lean 4, exact RP Gaussian constants. |
 
 ## Existence, renormalization group, and series
 
