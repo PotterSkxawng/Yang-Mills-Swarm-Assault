@@ -789,6 +789,7 @@ the historical working archive and are listed here for provenance only.
 | [C16_certified_wick_coupled.md](C16_certified_wick_coupled.md) | 44/44 certified checks; proved D_N=theta*g/(2A^2)(log N)^2+O(log N loglog N) for coupled neutral-forcing shooting model; exact 463 monomial count and Steiner repair |
 | [PERIODIC_CFN.md](PERIODIC_CFN.md) | Exact period-orbit coboundary theorem and counterexamples showing the earlier periodic mean must be replaced by the periodic-orbit average when the tail orbit is non-centered; independent rational audits of inherited constants and O4c combinatorics. |
 | [WEIGHTED_AVERAGE_CRITERION.md](WEIGHTED_AVERAGE_CRITERION.md) | Proof of the exact 1/log N boundedness criterion for monotone excess, sharp Abel partial-sum constant, certified O4c combinatorics, and torus-rate erratum |
+| [W38_C16_REDTEAM_MULTIPLICITY_AUDIT.md](W38_C16_REDTEAM_MULTIPLICITY_AUDIT.md) | New multiplicity>=2 repeated-angle counterexample/correction for B_eff history independence, earlier-wave bulk counterexample corroboration, exponent audit; actual Wilson OPEN |
 
 ## See also
 
