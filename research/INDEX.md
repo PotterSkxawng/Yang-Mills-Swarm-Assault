@@ -56,6 +56,7 @@ the historical working archive and are listed here for provenance only.
 | [FIXEDBOX_CERTIFIED_W37.md](FIXEDBOX_CERTIFIED_W37.md) | Exact truncation ceiling on the 4D 1^3 slice, corrected conditional 4D brackets, and certified 2+1D/3+1D Z2 transfer traces |
 | [FIXEDBOX_TRACE_SCOUT.md](FIXEDBOX_TRACE_SCOUT.md) | Opening 3 scout audit, all-T trace corollary, 1^3 certificate ceiling |
 | [PRINCIPAL_BOX_CTL_BRIDGE.md](PRINCIPAL_BOX_CTL_BRIDGE.md) | Exact (CTL)_s=(FV-LIM) dictionary, escape classification, interpolation lemma to real-time traces t>1, and sharp one-time bridge to (B_tun)/Smith E thresholds. |
+| [ZERO_FREE_DEGREE_CRITERION.md](ZERO_FREE_DEGREE_CRITERION.md) | Opening 6 B2: exact criterion q_M - log M_eff >= a_*; two-state exact, multi-state/maximal-strip/product counterexamples; Wilson comparators |
 
 ## Block averaging, operator inequalities, and obstructions
 
