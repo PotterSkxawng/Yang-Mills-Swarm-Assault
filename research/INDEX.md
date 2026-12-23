@@ -479,6 +479,7 @@ the historical working archive and are listed here for provenance only.
 | [STATEMENT_FIDELITY_WP0_EXTERNAL.md](STATEMENT_FIDELITY_WP0_EXTERNAL.md) | Clause-by-clause statement-fidelity audit of our WP0/consumer statements against OpenAI Oct/Nov, Alpoge-Sussman, Shoal, rStation and Cohen; exact mismatches and public-doc errata. |
 | [LEAN_CREDIT_LICENSE_AUDIT.md](LEAN_CREDIT_LICENSE_AUDIT.md) | Audit of Lean source credits, licenses, unlicensed-copy exclusions, and sanitizer-driven attribution loss |
 | [EXTERNAL_WATCH.md](EXTERNAL_WATCH.md) | Late-window watch: Shoal ops/pr #948/#949, arhancanli Lean + coarse-flux obstruction notes, 4Y-M v5 commits, humanise Dec updates, new repo leads; no new 4D proof |
+| [EXTERNAL_WATCH_REPOS_LEAN.md](EXTERNAL_WATCH_REPOS_LEAN.md) | Snapshot 07:15Z: Shoal main unchanged (38/45 map); PR #945/#948 activity; static audits of qed3-mass-gap, bharathsrivats, ColinBundschu; 4Y-M StarDecimation deltas; no 4D gap input |
 
 ## See also
 
