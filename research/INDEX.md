@@ -535,6 +535,7 @@ the historical working archive and are listed here for provenance only.
 | [CUBE_SEAM_CERTIFIED.md](CUBE_SEAM_CERTIFIED.md) | Exact all-spin cube-seam factorization including a 4-cube cyclic lattice support (Amp=2^-16), plus certified CB1 rank-2 and KP/wrapping/UCA rational checks. |
 | [C08_X1_red_team_sharp_B_M_spectral_trade_off_and_fundamental_cube_seam.md](C08_X1_red_team_sharp_B_M_spectral_trade_off_and_fundamental_cube_seam.md) | Sharp spectral trade-off (M°)⇒(B°) with rank-2 counterexample; proved fundamental cube-seam constancy and tree-of-cubes amplitude 16^{-m}; exact cycle/mixed-spin tests; C08 sign and terminal-landing audit |
 | [X2_C08_REFEREE_VERDICT.md](X2_C08_REFEREE_VERDICT.md) | Independent exact replication (quaternion S^3 moment evaluator, no 6j/sl2 code) of C08's strongest finite results, plus the degree-2 closed-surface formula and a verdict/errata card; actual Wilson targets remain OPEN. |
+| [CONSTRUCTIVE_RG_X3_REDTEAM.md](CONSTRUCTIVE_RG_X3_REDTEAM.md) | Sharp rank-dependent X_T/psi_T theorem, (CF)_SN basis counterexample, KP budget and cubical spin-network checks |
 
 ## Existence, renormalization group, and series
 
