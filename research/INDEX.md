@@ -606,6 +606,7 @@ the historical working archive and are listed here for provenance only.
 | [SDPI_GRAM_LEAN_CERT.md](SDPI_GRAM_LEAN_CERT.md) | Lean 4 kernel-checked sharp Gram closure, /4 optimizer algebra, dyadic product bound, and 70-pass exact rational certificate; actual Wilson inputs stay OPEN. |
 | [W38_C12_REPRO_AUDIT.md](W38_C12_REPRO_AUDIT.md) | Pure-stdlib certified rerun (71 PASS/0 FAIL) and artifact audit: exact blocks, sharp closure, exact-product optimizer, thresholds, SU(2) design integral 1/4, errata. |
 | [SDPI_SHARP_CLOSURE_COR102.md](SDPI_SHARP_CLOSURE_COR102.md) | Reconciles /16 vs /4 closure thresholds; proves exact finite-n sharp optimizer and attainment family; certified rational varpi/gap bounds; full conditional Cor. 102 propagation with open Wilson inputs |
+| [C13_XAVG_PINNING.md](C13_XAVG_PINNING.md) | All-dimensional product-measure (SC) theorem with sharp C_sec^(1), hidden-island saturation C_sec=n', and row-holonomy ladder pinning/Dobrushin separation with exact linear-hidden certificate. |
 
 ## Existence, renormalization group, and series
 
