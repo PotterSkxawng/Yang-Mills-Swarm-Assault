@@ -462,6 +462,7 @@ of the Yang-Mills mass gap.
 - **R11 Bessel-recurrence Wilson rigidity: counterexample, decay theorem, finite truncations, blocking action** Exact: W_n=0 all n fails Wilson rigidity without decay (two-point centre mixtures); with r_n->0 it forces Wilson beta in R; explicit AC finite-truncation non-Wilson solutions exist for every N; p-power blocking gives positive defect with exact leading coefficient.
 - **Wilson-curve rigidity W_n=0: classification, singular counterexamples, finite truncations, and blocking action** W_n rigidity PROVED in no-zero branch and COUNTEREXAMPLE on positive singular measures; exact non-Wilson finite truncations for every N; 4D one-step coefficient; 145/145 checks pass.
 - **R11 Bessel recurrence rigidity, singular counterexample, finite truncations, blocking action** : proved Wilson-curve rigidity in the density/decaying class, constructed singular non-Wilson positive measures and smooth finite-truncation non-Wilson solutions to W_1=...=W_N=0, and computed the exact blocking leading term W_n(T_p r^W) plus 4D one-step coarse W_1 through beta^12.
+- **R11 Bessel-recurrence Wilson-curve rigidity: refutation, conditional theorem, truncations, blocking** R11: Wilson curve rigidity W_n=0 refuted unconditionally (mu_c and k=3 families), proved conditionally for nonvanishing moments; finite-N smooth non-Wilson solutions and exact blocking action on W_n.
 
 ## See also
 
