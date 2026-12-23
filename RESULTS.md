@@ -349,6 +349,7 @@ of the Yang-Mills mass gap.
 - **R9 optimized Gram margin, polynomial tower summability, and Cor. 102 margins** Exact R9 Gram-margin formulas independently verified (155 checks) with two errata, polynomial tower pq>1 summability, new general-tower/n^-2 optimizers, and Cor. 102 target-margin table; actual Wilson inputs remain OPEN.
 - **Higher-chaos SDPI exact blocks: product-Hermite fibers, compressed kappa, non-Gaussian RP leakage** Exact product-Hermite SDPI blocks show chaos truncations fail and compressed kappa on the adjacent-pair mode is 1/[2(n'+2)^2-1] (n'^2 kappa -> 1/2), with non-Gaussian RP scale mixtures retaining kappa=675/3619.
 - **Higher-chaos SDPI exact blocks: product-Hermite fibers, chaos 2+ defect, non-Gaussian RP leakage** Exact finite product-Gaussian block computations plus non-Gaussian RP counterexample; actual 4D SU(2) Wilson remains OPEN.
+- **Higher-chaos SDPI exact blocks: compressed kappa and non-Gaussian RP leakage** PROVED kappa=1-1/(E[t0]E[1/t0])=1-1/(beta(1-epsD)); sharp m=2 kappa=1/(8n^2+16n+7); first-chaos kappa=0; non-Gaussian RP NUMERICAL obstruction.
 
 ## See also
 
