@@ -41,6 +41,7 @@ the historical working archive and are listed here for provenance only.
 | [SHARP_TORON_THRESHOLD.md](SHARP_TORON_THRESHOLD.md) | Explicit Weyl-even holonomy potentials showing the min-max oscillation threshold is necessary but not sharp, with sharp-threshold bounds at beta_eff = 1. |
 | [KS4D_A4_COMPLETION.md](KS4D_A4_COMPLETION.md) | Completed A=4 1^3 Kogut-Susskind sectors, showed the A=3 flux-order sign flip is a truncation artifact, and added exact twist/trace lemmas and 1x1x3 geometry. |
 | [TORON_TOWER_SCALING.md](TORON_TOWER_SCALING.md) | Full constant-mode Ritz tower to K=210, beta_c(K) scaling, exact anisotropic shape scaling law, and one-loop aspect threshold for the toron obstruction. |
+| [PRINCIPAL_FLUX_LEAN.md](PRINCIPAL_FLUX_LEAN.md) | Core Lean 4 formalization of principal-box flux splitting, twist identities, and pinned-core statements with standard axioms only. |
 
 ## Block averaging, operator inequalities, and obstructions
 

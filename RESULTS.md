@@ -158,6 +158,7 @@ of the Yang-Mills mass gap.
 - **Tower, beta, L, and shape scaling of the toron holonomy obstruction** Computed the full physical constant-mode Ritz tower to K=210, raising the allowed oscillation at beta_eff=1 to 6.51 and lowering beta_c(K) to 0.091; derived the exact anisotropic scaling law kappa = 2T/V^{1/3} and a one-loop aspect threshold at r* = 0.344.
 - **Gram-corrected coarse activity, KP roots, and boundary-layer trials** Corrected the exact coarse activity through beta^14 and the area-16 amplitude after Gram evaluation, updated KP roots and boundary-layer trial coefficients, and left beta^16 open.
 - **H2 extremizer audit: corrected Cholesky congruence and spectra** Corrected the Cholesky congruence used in the small-torus extremizer analysis; the reported C_A^min beta-growth and flat frontier are artifacts, with corrected 4x4 C_A^min near 2.006-2.009 and small genuine C_B excesses at beta=2.
+- **Principal-box flux splitting and pinned-core Lean formalization** Formalized principal-box flux splitting, twist identities, and pinned-core statements in pure-core Lean 4 with 28 declarations and standard axioms only.
 
 ## See also
 

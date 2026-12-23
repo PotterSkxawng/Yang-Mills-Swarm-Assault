@@ -1,0 +1,104 @@
+== 1. Static hygiene of new core-Lean modules ==
+[PASS] no \bsorry\b in code of FluxSplit.lean :: hits=0
+[PASS] no \badmit\b in code of FluxSplit.lean :: hits=0
+[PASS] no \baxiom\b in code of FluxSplit.lean :: hits=0
+[PASS] no \bnative_decide\b in code of FluxSplit.lean :: hits=0
+[PASS] no \bimplemented_by\b in code of FluxSplit.lean :: hits=0
+[PASS] no \bextern\b in code of FluxSplit.lean :: hits=0
+[PASS] no \bunsafe\b in code of FluxSplit.lean :: hits=0
+[PASS] imports only Init: FluxSplit.lean
+[PASS] no \bsorry\b in code of PinnedCore.lean :: hits=0
+[PASS] no \badmit\b in code of PinnedCore.lean :: hits=0
+[PASS] no \baxiom\b in code of PinnedCore.lean :: hits=0
+[PASS] no \bnative_decide\b in code of PinnedCore.lean :: hits=0
+[PASS] no \bimplemented_by\b in code of PinnedCore.lean :: hits=0
+[PASS] no \bextern\b in code of PinnedCore.lean :: hits=0
+[PASS] no \bunsafe\b in code of PinnedCore.lean :: hits=0
+[PASS] imports only Init: PinnedCore.lean
+[PASS] declaration present: sum_moments
+[PASS] declaration present: twist_zero
+[PASS] declaration present: sum_twists
+[PASS] declaration present: avg_twist_eq_neutral_prob
+[PASS] declaration present: flux_split_total
+[PASS] declaration present: flux_split_defect
+[PASS] declaration present: box_le_iff_defect
+[PASS] declaration present: qratio_eq_eight_div_sum_twists
+[PASS] declaration present: total_eq_eight_neutral_div_sum_twists
+[PASS] declaration present: box_of_q_budget
+[PASS] declaration present: all_seven_twist_budget
+[PASS] declaration present: axial_deficit
+[PASS] declaration present: three_axial_twist_budget
+[PASS] declaration present: one_sub_twist_le_two_flux_div
+[PASS] declaration present: flux_div_total_le
+[PASS] declaration present: necessary_single_twist_bound
+[PASS] declaration present: necessary_single_twist_bound_delta
+[PASS] declaration present: two_twists_fail
+[PASS] declaration present: u_pow_eight_div_lt
+[PASS] declaration present: le_sideIndex
+[PASS] declaration present: sideIndex_lt_add_one
+[PASS] declaration present: exists_nat_mul_gt
+[PASS] declaration present: pinnedBound_of_bTun
+[PASS] declaration present: bPrimeAlong_of_pinned
+[PASS] declaration present: bTun_iff_pinned
+[PASS] declaration present: pinnedB_smithDefect
+[PASS] declaration present: bTun_smithDefect
+
+== 2. Exact rational constants ==
+[PASS] u^8/64 < 1/8192 (exact) :: u^8/64 = 17179869184/248155780267521 = 6.9230179388e-05 < 1/8192 = 1.2207031250e-04
+[PASS] margin numerator/denominator match Lean-evaluated rational
+[PASS] u^3/64 < 0.002712 (ratio-6 strict margin below x_crit* bound) :: u^3/64 = 2.0476150484e-03
+
+== 3. Character table and algebraic identities (exact Fraction) ==
+[PASS] 8x8 Walsh-Hadamard orthogonality H H^T = 8 I
+[PASS] chi(e,0)=1 and chi(0,k)=1 for all e,k
+[PASS] sum_twists: sum_k r_k = 8 Z0 / T
+[PASS] twist_zero: r_0 = 1
+[PASS] avg_twist: (1/8) sum r = Z0/T
+[PASS] q = 8 / (sum r) - 1
+[PASS] flux split: T = (1+z)(1+q)
+[PASS] defect split: T = 1 + z + q + z q
+[PASS] axial deficit identity
+
+== 4. Theorem 2.1 thresholds (high-precision Decimal) ==
+delta = exp(1/8192)-1 = 0.0001220777633836878095507927355356514453887939453125
+  A=0        q_allow=1.2207776338e-4 r7=0.9998604996 r3=0.9999186248
+  A=delta/4  q_allow=9.1555528314e-5 r7=0.9998953747 r3=0.9999389686
+  A=delta/2  q_allow=6.1035156174e-5 r7=0.9999302498 r3=0.9999593124
+  A=3delta/4 q_allow=3.0516646793e-5 r7=0.9999651249 r3=0.9999796562
+  A=delta    q_allow=0.0000000000e+7 r7=1.0000000000 r3=1.0000000000
+[PASS] delta = 1.220777633836878e-4 (10 digits match PRINCIPAL_FLUX)
+[PASS] r7(0) = 0.9998604996 and r3(0)=0.9999186248
+[PASS] identity (1+7 r7)(1+d)=8(1+A) at A=0,d=1/10000
+[PASS] identity (3 r3 -1)(1+d)=2(1+A) at A=0,d=1/10000
+[PASS] identity (1+7 r7)(1+d)=8(1+A) at A=1/50000,d=3/10000
+[PASS] identity (3 r3 -1)(1+d)=2(1+A) at A=1/50000,d=3/10000
+[PASS] identity (1+7 r7)(1+d)=8(1+A) at A=7/100000,d=1/1000
+[PASS] identity (3 r3 -1)(1+d)=2(1+A) at A=7/100000,d=1/1000
+[PASS] sharp all-seven equality at A=0,d=1/10000: all r_k(k!=0)=r7
+[PASS] sharp all-seven equality at A=3/100000,d=1/25000: all r_k(k!=0)=r7
+[PASS] sharp axial equality at A=0,d=1/10000: r_k1=r_k2=r_k4=r3
+[PASS] sharp axial equality at A=3/100000,d=1/25000: r_k1=r_k2=r_k4=r3
+
+== 5. Two-twist obstruction family ==
+[PASS] counterexample: Z0=1, r_k1=r_k2=1
+[PASS] counterexample: total=1+2d > 1+d
+
+== 6. Static audit of report Mathlib modules (cache unavailable) ==
+[PASS] report FiniteSpectrum.lean no forbidden code tokens :: {}
+    declarations: 24
+[PASS] report PinnedBox.lean no forbidden code tokens :: {}
+    declarations: 7
+[PASS] report PrincipalLimit.lean no forbidden code tokens :: {}
+    declarations: 18
+
+== 7. Axiom audit file coverage ==
+[PASS] axiom audit covers all_seven_twist_budget
+[PASS] axiom audit covers three_axial_twist_budget
+[PASS] axiom audit covers two_twists_fail
+[PASS] axiom audit covers bTun_iff_pinned
+[PASS] axiom audit covers pinnedB_smithDefect
+[PASS] axiom audit covers bTun_smithDefect
+[PASS] axiom audit covers u_pow_eight_div_lt
+
+== Summary ==
+ALL CHECKS PASSED
