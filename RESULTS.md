@@ -268,6 +268,7 @@ of the Yang-Mills mass gap.
 - **Adaptive certified SU(2) character truncation: sharp positivity radius and additive Lemma T** Sharpened the positivity-radius asymptotics and additive truncation lemma for adaptive SU(2) character truncation, with certified finite cases.
 - **R4 adaptive character truncation: rigorous positivity asymptotics, second-order constants, and red-team errata** Rigorized N_pos(beta)=alpha_* beta + gamma log beta + C_parity + O(1) and repaired Opening-8 threshold/truncation errata (N_pos(50)=112; earlier report factor-2 delta_N bug).
 - **Adaptive certified SU(2) character truncation: exact N_pos certificates and refined asymptotics** Gave exact N_pos certificates and refined asymptotics for adaptive SU(2) character truncation, with additive truncation lemmas.
+- **Adaptive certified SU(2) character truncation: linear positivity law, additive Lemma T, and tail erratum** Proved N_pos(beta)/beta -> alpha_*=2.233423... with (1/(2 asinh alpha_*)) log beta correction; proved single-plaquette additive Lemma T; exact rational tail certificates; corrected earlier report tail schedules (missing factor 2).
 
 ## See also
 
