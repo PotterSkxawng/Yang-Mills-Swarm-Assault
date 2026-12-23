@@ -364,6 +364,7 @@ of the Yang-Mills mass gap.
 - **1D Ising uniform X_avg bound and exact Z2 tube certificates (Opening 23)** PROVED: uniform (X_avg) with epsilon_X<=2/3 for 1D Ising product-block all L,n,beta (sharp sup 2/3), separating BL from X_avg; exact rational certificates eps_X=16/273, ||S||=Lx*32/273 for 2D Z2 tube at Lx=4,6.
 - **1D Ising all-L BL divergence, rank counterexample and exact Z2 tubes** Proved exact positive all-L formulas for 1D Ising BL divergence; refuted the q^2 boundary-rank claim; exact 2D Z2 tube spectra at Lx=4,6,8.
 - **Referee Replication: H2 without uniform BL and low-D separators** Exact rational certificates for 2D Z2 tube normS=32Lx/273, eps_X=16/273 at Lx=4,6 (m=1/2), plus exact 1D Ising formula/rank checks; no 4D Wilson theorem.
+- **Opening 23 scout: H2 without uniform BL, exact 1D Ising and 2D Z2 certificates** Opening 23 scout: exact rational certificates for 2D Z2 tube at m=1/2 (Lx=4,6) and exact 1D Ising/Gaussian checks; 4D Wilson H2/BL remain OPEN.
 
 ## See also
 

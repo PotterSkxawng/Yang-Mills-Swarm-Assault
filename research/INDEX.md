@@ -281,6 +281,7 @@ the historical working archive and are listed here for provenance only.
 | [1D_ISING_UNIFORM_XAVG.md](1D_ISING_UNIFORM_XAVG.md) | Exact rank-one fibre formula for 1D Ising cube innovation; uniform X_avg <= min(tanh^2 beta, 2/3) all L,n while BL diverges; exact rational Z2 tube certificates |
 | [H2_WITHOUT_UNIFORM_BL.md](H2_WITHOUT_UNIFORM_BL.md) | Exact all-L 1D Ising BL failure with bounded X_avg, boundary-rank counterexample, and exact rational 2D Z2 tube certificates |
 | [Referee_Replication_H2_without_uniform_BL_and_low_D_separators.md](Referee_Replication_H2_without_uniform_BL_and_low_D_separators.md) | Independent replication of 1D Ising all-L BL divergence, boundary-rank counterexample, 2D Z2 tube exact rational certificates, and no-bypass; Wilson BL/X_avg/H2 remain OPEN. |
+| [OPENING23_H2_BL_SCOUT.md](OPENING23_H2_BL_SCOUT.md) | Scout consolidation of H2 without uniform BL: exact no-bypass, 1D Ising all-L BL divergence, boundary-rank counterexample, Gaussian X_avg checks, exact rational 2D Z2 tube certificates (Lx=4,6) |
 
 ## Existence, renormalization group, and series
 
