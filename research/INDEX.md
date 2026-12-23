@@ -130,6 +130,7 @@ the historical working archive and are listed here for provenance only.
 | [FIXEDBOX_CEILING_AND_3D_SU2_THRESHOLD.md](FIXEDBOX_CEILING_AND_3D_SU2_THRESHOLD.md) | Exact monotone norm-tail ceiling (rho_N=2sqrt(I_{N+2}/I_1)+I_{N+2}/I_1), exact rational-certified 3D SU(2) single-plaquette threshold bracket (41/168000,11/44800), finite-truncation false-pass counterexample, and synthesis showing fixed-box route cannot certify X_cont<=1/8192 |
 | [FIXEDBOX_SHARP_PSD_TRACE_BRACKETS.md](FIXEDBOX_SHARP_PSD_TRACE_BRACKETS.md) | Sharp PSD compression eigenvalue lemma raises the beta=2 flux-gap lower bracket from 0.1345 to 0.3757 and lowers T_cert(2) from 78 to 30; fixes N5/N6 quadrature-grid mismatch; exact truncation-ceiling table and purity-trace consolidation |
 | [CERTIFIED_2P1D_SU2_TRACE.md](CERTIFIED_2P1D_SU2_TRACE.md) | Exact quaternion-S3 reduction certifies actual 2+1D SU(2) transfer trace >1/8192 at beta=0.1,0.2; corrects raw-norm truncation ceiling limit from 4 to 3 |
+| [EXACT_N1_SLICE_ENGINE.md](EXACT_N1_SLICE_ENGINE.md) | Exact quaternion-moment engine, corrected commutator polynomial, exact rational pair matrices, and obstruction to finite character closure at nmax=1 |
 
 ## Block averaging, operator inequalities, and obstructions
 
