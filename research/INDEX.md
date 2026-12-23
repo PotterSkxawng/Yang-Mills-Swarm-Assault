@@ -522,6 +522,7 @@ the historical working archive and are listed here for provenance only.
 | [MULTISHEET_TAIL_REDTEAM.md](MULTISHEET_TAIL_REDTEAM.md) | Red-team exact audit of non-KP multi-sheet tails: 36 cap classes refute earlier report T11; no multiplicative Catalan majorant closes under 5-choice growth; support-growth threshold and exact growth requirements |
 | [C07_BRIDGE_CONSUMER.md](C07_BRIDGE_CONSUMER.md) | Exact consumer bridge for C07 non-KP polymer positivity: KP-to-E portal with n_crit=783, certified 10^7-10^8 coupling separation, and block-averaging route quantifier obstruction |
 | [NON_KP_PROFILE_CEILING_BRIDGE.md](NON_KP_PROFILE_CEILING_BRIDGE.md) | Exact hybrid-profile ceiling bracket [0.55615,0.557], critical multi-sheet tail-rate brackets at beta_0, unweighted count no-go, and consumer-ready conditional (M°) certificate |
+| [MACHINE_CHECKABLE_CORE_CERTIFICATE.md](MACHINE_CHECKABLE_CORE_CERTIFICATE.md) | Exact finite/rational certificate for the cube graph, Sturm thresholds, link matching, multi-sheet family and profile arithmetic |
 
 ## Existence, renormalization group, and series
 
