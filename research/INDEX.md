@@ -136,6 +136,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_273_L10_ASYMPTOTIC_HOMOGENEITY.md](W37_273_L10_ASYMPTOTIC_HOMOGENEITY.md) | L10 (E1)/(L10-NF) scout synthesis: asymptotic (SI+)_asym refinement, CFN/transient/L_min map, external one-loop-only audit. |
 | [DILATION_DEFECT_WEIGHT_LOG_LOSS.md](DILATION_DEFECT_WEIGHT_LOG_LOSS.md) | Weighted K(w)<inf inverse-T theorem, exact p=4 Hardy log loss, coexistence-tower endpoint saturation, (UPT) bridge audit, exact-orbit cancellation |
 | [R10_WEIGHTED_I1_VARPI_OBSTRUCTION.md](R10_WEIGHTED_I1_VARPI_OBSTRUCTION.md) | Exact weight/martingale classification, Smith varpi large-field density-floor obstruction, and exact d_C<=5 subtraction / parity-m=1 / sigma / eta window checks |
+| [I1_I2_OPE_MARGIN.md](I1_I2_OPE_MARGIN.md) | Exact sigma=max(7-w,7-d) channel law, subtraction frontier, first-order weight-6 term, weight losses, Ward/F3 scalar chain |
 
 ## See also
 
