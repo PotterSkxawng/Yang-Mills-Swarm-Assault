@@ -446,6 +446,7 @@ the historical working archive and are listed here for provenance only.
 | [UVWING_REFEREE_W37.md](UVWING_REFEREE_W37.md) | Independent replication of the UV-wing averaged winding-loop obstruction, RP/product-Haar/linear-Gaussian/random-walk barriers, one new product-Haar local-observable lemma, and external comparator fidelity (rStation, Yi Yu); actual-Wilson targets remain OPEN. |
 | [BOREL_T2_SADDLE_AND_CONSTRAINED_SUMS.md](BOREL_T2_SADDLE_AND_CONSTRAINED_SUMS.md) | Exact nondegenerate action-2 4D SU(2) saddle on (2,2,1,1) with physical t=2 Borel branch; all-N constrained spin-sum cancellation and nearest-singularity law; exact hypergeometric log coefficients, U(1) critical-equation erratum, and repaired Borel consumer quantifiers. |
 | [RATIONAL_SDPI_TRANSFER_CORE.md](RATIONAL_SDPI_TRANSFER_CORE.md) | Opening 39: new kernel-checked rational margin-scale optimizer + dyadic geometric-sum core, replay of public SDPI upgrades, WP0 fidelity matrix, DAG and Shoal-style audit protocol |
+| [EXISTENCE_SIDE_RATIONAL_SDPI_LEAN.md](EXISTENCE_SIDE_RATIONAL_SDPI_LEAN.md) | Rational dyadic/margin/two-state SDPI Lean core, boundary erratum, static Lean audit, WP0 fidelity table, consumer DAG, credit ledger and Shoal-style verification protocol |
 
 ## See also
 

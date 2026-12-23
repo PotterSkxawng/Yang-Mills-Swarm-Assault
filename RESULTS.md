@@ -475,6 +475,7 @@ of the Yang-Mills mass gap.
 - **Wall-bridge red-team: sharpness and target repairs, finite-group threshold, and cubic Walsh verification** Corrected sharpness quantifier and H1 target; every nontrivial finite group satisfies the reverse-separator E-failure threshold; independently verified the cubic Walsh/LP input; actual-Wilson SC-W and FT-W remain OPEN.
 - **Opening 38 referee replication: SC-W/FT-W repairs, exact traces, finite-group separators** R2 replication (108 PASS/0 FAIL): no actual-Wilson bridge closed; literal FT-W countered and repaired; exact trace/twist budgets and finite-group separators verified.
 - **Rational SDPI/transfer core in Lean: margin-scale optimizer and dyadic summability** Kernel-checked W37D rational margin-scale optimizer (K1*=n0(1-a)^2/(16(1+a))), dyadic geometric-sum core, and replay of public SDPI upgrades; conditional chain only, actual Wilson inputs OPEN.
+- **Existence-side theorem package: rational SDPI/transfer Lean core, axiom audit, fidelity and replay protocol** New Init-only Lean core (14 capstones, standard axioms), 291/291 exact checks, boundary erratum formalized, campaign static audit finds 3 code-level sorry placeholders; actual Wilson gap remains OPEN.
 
 ## See also
 
