@@ -152,6 +152,7 @@ the historical working archive and are listed here for provenance only.
 | [R7_TORON_DECISION.md](R7_TORON_DECISION.md) | Exact LOE Ritz engine; K=11/16/20/23 certificates; exact beta-scaling excludes constant-mode model for all beta>=0.21; SO(3)-invariant V_nz extension (osc 3.3749) cannot lift at beta=1. |
 | [R7_VNZ_RITZ.md](R7_VNZ_RITZ.md) | Resolves V_nz chart oscillation vs K=4/K=7 allowances; exact Wishart-MGF Ritz K=11/16/20; constant-mode failure for all beta>=0.21 |
 | [R7_SCOUT_SYNTHESIS.md](R7_SCOUT_SYNTHESIS.md) | Scout synthesis and independent verification of the R7 toron near-threshold decision, reconciling ..011 and W36 adjudications. |
+| [HOLONOMY_EXTREMA_ANISOTROPIC.md](HOLONOMY_EXTREMA_ANISOTROPIC.md) | B2 independent checks: one-loop holonomy extrema/asymptotics, anisotropic shape roots incl. thick tori, constant-mode shape law, sector thresholds/ordering, joint flux-vacuum budgets, Weyl-cell adjudication. |
 
 ## Existence, renormalization group, and series
 
