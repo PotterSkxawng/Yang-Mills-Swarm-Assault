@@ -94,6 +94,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_REFEREE_STANDARDS_AUDIT.md](W37_REFEREE_STANDARDS_AUDIT.md) | Global standards audit of W37 reports and referee regions: canonical labels, no actual-Wilson overclaim, exact checks, inbox hygiene, and errata queue. |
 | [ROUTE_MAP_SYNTHESIS.md](ROUTE_MAP_SYNTHESIS.md) | Final 40-opening route map: no actual-Wilson step closed; sharp scalar coherence C=2, corrected B-degree criterion, beta^16 series, errata, and candidate OPEN_PROBLEMS/RESULTS/STATUS updates. |
 | [CONSUMER_IMPLICATION_GRAPH.md](CONSUMER_IMPLICATION_GRAPH.md) | Cross-opening implication/consumer DAG, status labels, open-leaf frontier, and correction ledger for the Yang-Mills mass-gap programme. |
+| [ROUTE_MAP_OPENINGS_1_13.md](ROUTE_MAP_OPENINGS_1_13.md) | Delta ledger, adjudications, dead-route retirements and next-wave openings for W37 openings 1-13 |
 
 ## Block averaging, operator inequalities, and obstructions
 

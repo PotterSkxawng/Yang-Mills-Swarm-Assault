@@ -509,6 +509,7 @@ of the Yang-Mills mass gap.
 - **External watch snapshot: Shoal, OpenAI, Alpoge-Sussman, Cohen, humanise, Lean repos** No external change to 4D YM status; logged exact commits/licenses and candidate coarse-variable obstruction.
 - **External watch delta: 23 Dec 2026 04:20-07:15 UTC** No new 4D pure Yang-Mills proof in the 04:20-07:15 UTC watch window; arhancanli repo adds box-test flux/local-response obstructions and a claimed 43-file Lean implication; new unrefereed fixed-spacing SU(2) strong-coupling leads reach beta~0.81 (cite only; no continuum claim).
 - **External watch: licensed Lean repo audits and in-window Shoal/repo status** Static exact audits of three Apache-2.0 Lean repos plus 4Y-M MIT axiom-output checks (57 PASS/0 FAIL); no 4D Yang-Mills mass-gap proof or new E/H1/H2/P input; all builds marked OPEN where not replayed.
+- **W37 openings 1-13 route-map meta synthesis** Adjudicates C=1 coherence claim (refuted; corrected scalar product-Gaussian C=2), exact zero-free->Bdeg classification, all-N closure obstruction, adaptive truncation, toron Ritz exclusion, 2D torus normalization, polymer Lemma-3 gap, and terminal landing counterexamples.
 
 ## See also
 
