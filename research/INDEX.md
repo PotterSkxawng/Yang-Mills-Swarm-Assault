@@ -502,6 +502,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_ROUTE_MAP_META3.md](W37_ROUTE_MAP_META3.md) | Synthesis of W37 openings 28-40: exact/algebraic deltas, errata, dead routes, next-wave recommendations; actual 4D SU(2) Wilson targets remain OPEN. |
 | [EXISTENCE_L10_CONSUMER_CHAIN.md](EXISTENCE_L10_CONSUMER_CHAIN.md) | Audits O4c/c2/T/(SI+)/CFN/p-dilation/I1/OPE/UV-OS/Ward: 72-node acyclic DAG, 445 exact checks, missing implications and circularity blockers |
 | [O4C_RESERVE6.md](O4C_RESERVE6.md) | Resolves W37 N_b pointwise conflict (polydisc vs Euclidean ball), corrects K_exp slack, proves 15 sharp, quotients 463 labeled Wick terms to 49 decorated orbits; O4c remains conditional/OPEN. |
+| [L10_SI_CFN_EXACT.md](L10_SI_CFN_EXACT.md) | Repairs CFN with (SI+) and fixed contraction; exact counterexamples for step-dependent c2, alternating F_k, generation exponent alpha<1, and fixed-theta Gaussian T3 failure; minimal local lemma and strict T0-T3 hierarchy. |
 
 ## See also
 
