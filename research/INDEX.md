@@ -615,6 +615,7 @@ the historical working archive and are listed here for provenance only.
 | [Exact_H2_fibre_constant_C_A_1_on_the_2D_Z2_gauge_tube.md](Exact_H2_fibre_constant_C_A_1_on_the_2D_Z2_gauge_tube.md) | Certified testbed theorem: conditional-independence double-cover gives uniform C_A^min<=1 (equality at m=0) with exact rational checks and sparse C_B^sep probe |
 | [C13_TESTBED_SUITE.md](C13_TESTBED_SUITE.md) | Exact stdlib reproduction suite (57 PASS/0 FAIL), six new exact rational 2D Z2 gauge-tube certificates, structural reduction, and seam eigenvalue discrepancy audit |
 | [2D_Z2_TUBE_THEOREM.md](2D_Z2_TUBE_THEOREM.md) | PROVED: epsilon_X=m^4/(1+m^4+m^8) and //S//=2 Lx m^4/(1+m^4+m^8) for all even Lx>=4 in the 2D Z2 gauge tube; exact all-length (BL)-vs-(X_avg) separator. |
+| [XAVG_HIDDEN_PAIR_REDTEAM.md](XAVG_HIDDEN_PAIR_REDTEAM.md) | Corrects product singleton-max status (earlier report Lemma D false, matching earlier report), keeps exact correlated-pair theorem/full-support failure, Dobrushin threshold erratum, and low-D audit. |
 
 ## Existence, renormalization group, and series
 
