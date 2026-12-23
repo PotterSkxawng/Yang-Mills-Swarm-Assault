@@ -391,6 +391,7 @@ the historical working archive and are listed here for provenance only.
 | [DILATION_DEFECT_WEIGHTS.md](DILATION_DEFECT_WEIGHTS.md) | Weighted-space inverse T criterion K(w)<infinity, exact domination and p=4 log-loss saturation, canonical constants, and a single-orbit coexistence tower defeating every sub-quartic weight |
 | [DILATION_WEIGHT_ENDPOINT.md](DILATION_WEIGHT_ENDPOINT.md) | Exact K_q(w)<inf iff invertibility, index-4 weight boundary, kernel erratum on general side classes, sharp one-log-loss norm 1/(16(alpha-1)), positive extremizer, and endpoint-vs-inversion separation |
 | [W37_277_DILATION_DEFECT_WEIGHTS.md](W37_277_DILATION_DEFECT_WEIGHTS.md) | Exact weighted T inverse criterion K(w)<inf, slowly-varying and p=4 log-loss endpoint saturation, canonical range, and arbitrary-growth positive tent towers |
+| [DILATION_DEFECT_REDTEAM.md](DILATION_DEFECT_REDTEAM.md) | Opening 31 red-team: complete K(w) classification, p above 4 surjectivity correction, repaired D_N in [0,1] tower, exact two-state coexistence tower. |
 
 ## See also
 
