@@ -270,6 +270,7 @@ of the Yang-Mills mass gap.
 - **Adaptive certified SU(2) character truncation: exact N_pos certificates and refined asymptotics** Gave exact N_pos certificates and refined asymptotics for adaptive SU(2) character truncation, with additive truncation lemmas.
 - **Adaptive certified SU(2) character truncation: linear positivity law, additive Lemma T, and tail erratum** Proved N_pos(beta)/beta -> alpha_*=2.233423... with (1/(2 asinh alpha_*)) log beta correction; proved single-plaquette additive Lemma T; exact rational tail certificates; corrected earlier report tail schedules (missing factor 2).
 - **All-N exponential closure obstruction and all-b block-factor trade-off** Proved an all-N exponential closure obstruction and the corresponding block-factor trade-off for single-plaquette character closures.
+- **R3 all-N single-plaquette closure impossibility and all-b block-factor trade-off** Exact finite kills N=1..15 for fixed-N character exponential closure, new N=3 m4/t^16 ratio 36/43375, beta^10 pair coefficient 3/524288 (flag resolved), and b=2 optimality of the block-factor trade-off.
 
 ## See also
 
