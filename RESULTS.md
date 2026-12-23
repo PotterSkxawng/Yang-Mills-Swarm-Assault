@@ -380,6 +380,7 @@ of the Yang-Mills mass gap.
 - **Opening 25 bridge: orientation-audited spin-network sign census through weight 14 and canonical gas budget** 22/22 exact bridge checks pass; 575/575 fundamental and 243 mixed (193 pos,50 zero,0 neg) weight<=14 orbits nonnegative; weight-10 class (4,6) all-spin positivity PROVED; beta_KP=0.006749667119.
 - **Opening 25: orientation audit, 6j signs, seam spin-channel and weight-8/10 checks** Spin-network sign audit: corrected sn_v3 gives S8(1,1/2)=1/648 and abstract F=2 amplitude -1/2; first on-lattice legacy/corrected difference at weight 12; 6j -1/2 entries require spin-0 labels; global lattice I(A)>=0 remains open.
 - **R1 Red-Team Opening 25: spin-network/loop-gas conventions, sign census and errata** Exact local seam algebra confirmed; P14=S1+S2-S3-S4 and weight-9 activity series repaired; 20,610 weight-12-16 cycles positive; global I(A)>=0 and all Wilson targets OPEN.
+- **Opening 25 referee: orientation-aware spin-network checks, S8=1/648, abstract negatives, global sign OPEN** Independent exact checks: T histogram and three-pairing decomposition; 6j -1/3 and 363/180 scan; S_8(1,1/2)=1/648; abstract amplitudes -1/2 and -1/8; full 2^4 weight<=10 census 4888 supports 0 negatives; 98/6561 refutation and parity positivity theorem rejected as legacy-evaluator errors.
 
 ## See also
 
