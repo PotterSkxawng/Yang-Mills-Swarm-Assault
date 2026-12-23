@@ -504,6 +504,7 @@ of the Yang-Mills mass gap.
 - **Certified Computation 3: Exact low-dimensional testbeds and 2D SU(2) torus adjudication** Exact testbed replication (74 PASS): 2D SU(2) torus weight is (a_m/(m+1))^{n^2}, confirming /062 and refuting ; beta^10 coefficient 3/524288 is correct ( factor-1024 flag false).
 - **W37 reproducibility runner and check-script index** snapshot 07:30Z: 430 slots, 2483 Python files, 1445 logs; 10 slots with third-party imports, 27 traceback logs, 41 empty logs; 39/43 sandbox check-script replays PASS, 4 TIMEOUT, 0 FAIL.
 - **W37 Erratta Register and Primary Verification** W37 errata register: 12 verified corrections, 6 public-facing stale claims identified with proposed ERRATA.md entries; 56/56 stdlib checks pass.
+- **Route-Map Synthesis after the 2026-12-23 Wave** Final route-map synthesis across 40 openings with confirmed errata register and candidate summary-document updates.
 
 ## See also
 
