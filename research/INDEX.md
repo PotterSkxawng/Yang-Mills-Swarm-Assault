@@ -609,6 +609,7 @@ the historical working archive and are listed here for provenance only.
 | [C13_XAVG_PINNING.md](C13_XAVG_PINNING.md) | All-dimensional product-measure (SC) theorem with sharp C_sec^(1), hidden-island saturation C_sec=n', and row-holonomy ladder pinning/Dobrushin separation with exact linear-hidden certificate. |
 | [AR1_LOCAL_LD_OBSTRUCTION.md](AR1_LOCAL_LD_OBSTRUCTION.md) | Local finite-range Gaussian with exact product coarse law satisfies (SC) sharply yet forces rho>=a^2 in (LD), so B_dir>=c/(1-a^2)^2 diverges; exact rational certificate |
 | [1D_ISING_XAVG_H2_PINNING.md](1D_ISING_XAVG_H2_PINNING.md) | Exponential p=1 X_avg theorem for 1D Ising; exact H2 magnetization ratio; conditional L-uniform H2 separation |
+| [1D_ISING_H2_SCHUR_FRONTIER.md](1D_ISING_H2_SCHUR_FRONTIER.md) | Uniform-in-L fibre Poincare theorem for 1D Ising product-block; exact Schur frontier for H2 at L=2,3,4 with explicit (C_A,C_B)=(2,1.06); red-team H-contamination filter; Wilson remains OPEN. |
 
 ## Existence, renormalization group, and series
 
