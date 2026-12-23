@@ -216,6 +216,7 @@ of the Yang-Mills mass gap.
 - **Hidden-holonomy pinning red-team: two-wall sector errata, rate repair, and Dobrushin audit** Red-team audit: corrected two-wall sector partition sum (factor 2^{m-4}), showed M^2 e^{-4Jh}->0 is insufficient for the Fourier embedding (repair e^{-4Jh}M^5->0), verified conditional-independence bound, sector Fourier lower bound, and small-beta Dobrushin scope; actual 4D Wilson pinning remains OPEN.
 - **Opening 21: higher-chaos SDPI exact blocks, compressed Hermite leakage and non-Gaussian RP counterexample** Exact rational product-Hermite compressed leakage kappa at chaos 2 and exact non-Gaussian RP lower bounds.
 - **Higher-chaos SDPI exact blocks** Exact product-Gaussian mode-resolved SDPI blocks give sharp chaos-2 compressed leakage kappa=1/[8(n+1)^2-1] (m=2 PROVED; all-m CONJECTURE) and a counterexample to delta^2<=alpha*beta*kappa; nonzero RP Ising leakage has an exact rational witness.
+- **Higher-chaos SDPI exact blocks: scout, chaos-2 mode blocks, and a non-Gaussian RP leakage counterexample** Scout report with reproducible checks: exact chaos-2 mode-resolved product-Gaussian blocks and exact rational non-Gaussian RP leakage witness (M=4,n=1: alpha=2, beta=7/3, delta^2=1/18, eps_D=9/16, ell=1/128); Wilson targets remain OPEN.
 
 ## See also
 
