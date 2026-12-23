@@ -163,6 +163,7 @@ the historical working archive and are listed here for provenance only.
 | [TUNED_BOX_BDEGREE_TRUNCATION_CALIBRATIONS.md](TUNED_BOX_BDEGREE_TRUNCATION_CALIBRATIONS.md) | Exact tuned-box B-degree identity, sharp truncation-stability/tail bounds, multiplicity obstruction, and certified 2D SU(2)/free-gas calibrations |
 | [STRIP_ENTROPY_2D_WILSON.md](STRIP_ENTROPY_2D_WILSON.md) | Analytic-PF counterexample: zero-free strip width does not bound effective multiplicity even with simple spectrum; exact interval-certified 2D SU(2) Wilson tuned-box phase transition at beta_n/n^2 and report 2D erratum. |
 | [STRIP_BTUN_CERT.md](STRIP_BTUN_CERT.md) | Harnack strip inequality makes delta*=11/(6pi) sharp for B-degree along Wilson tuning; certified rational intervals for 2D SU(2) Wilson threshold, multiplicity gap, and sharp toy counterexamples. |
+| [CERTIFIED_TUNED_BOX.md](CERTIFIED_TUNED_BOX.md) | Exact dyadic interval certificates (P=320): sharp d-state/geometric/tensor multiplicity gaps, 15/15 corruption rejection, and a 2e-45 certified 2D SU(2) Wilson B-degree threshold x_B with certified positive bare-criterion failure margin; actual 4D Wilson remains OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
