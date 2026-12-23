@@ -457,6 +457,7 @@ of the Yang-Mills mass gap.
 - **Borel t=2: exact action-2 Morse saddle, all-N constrained spin sums, and quantifier repair** Exact action-2 Hessian/Morse result on non-legal 4D (2,2,1,1) torus yields a physical t=2 branch; all-N constrained spin sums cancel t=2 with t_min formula; corrected -13968/pi confirmed; U(1) 4D variation corrected to divergence form.
 - **Opening 36 B2: Borel t=2 cancellation, connectivity and consumer repair** B2: independent 1D connectivity theorem; U(1) cube partition erratum; corrected -13968/pi; Q1-Q4 consumer repairs; 67/67 checks PASS.
 - **Opening 36 Borel t=2: exact spin-log coefficients, rational complex-saddle counterexample, and consumer repairs** : exact Borel t=2 log coefficients (q_N tables) show 5R1/2-6R3/2+R5/2 leaves A2=-15/pi, A3=-25545/(8pi); exact rational complex-saddle-at-2 disconnected toy; stale -5008/pi superseded by -13968/pi; legal-torus a=2 OPEN.
+- **Borel t=2 audit: constrained spin sums, stale constants, legal-torus checks** E3 exact audit: -5008/pi superseded by -13968/pi; SU(2)-Haar constrained spin sum uses I_1 (not I_0); 55/55 exact checks pass; legal-torus a=2 still OPEN.
 
 ## See also
 
