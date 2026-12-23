@@ -117,6 +117,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_RITZ_VNZ.md](TORON_RITZ_VNZ.md) | Parity-odd det(V) sector, exact rational inertia K=112, all-beta obstruction, V_nz audit |
 | [CERTIFIED_RITZ_K91_K112.md](CERTIFIED_RITZ_K91_K112.md) | Exact rational inertia interval certificates for full even+odd invariant tower; K=112 allowance log(B/delta)>=6.3814; certified failure for all beta>=1/11 in reduced model |
 | [TORON_K84_CERTIFIED.md](TORON_K84_CERTIFIED.md) | Certified exact-congruence Gershgorin inertia brackets for K=84 constant-mode Ritz spectrum; B_84/delta>=572.175 at beta=1, Omega_allow>=6.349445; failure for all beta>=47/500; minimal V_nz extension oscillation 3.374904 fails at beta=1; actual Wilson OPEN. |
+| [CERTIFIED_RITZ_K84_K112_TORON.md](CERTIFIED_RITZ_K84_K112_TORON.md) | Exact fraction-free inertia certificates for K=84/K=112, B/delta>574.88/586.97, Omega>6.35/6.37, and all-beta failure for beta>=0.092 in the reduced constant-mode model |
 
 ## Block averaging, operator inequalities, and obstructions
 
