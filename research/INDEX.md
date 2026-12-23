@@ -235,6 +235,7 @@ the historical working archive and are listed here for provenance only.
 | [XAVG_LD_SC_AUDIT.md](XAVG_LD_SC_AUDIT.md) | Opening 16 E3 exact audit: v7 covering constants and exhaustive finite checks; anisotropic aspect optimization; exact hidden-block/hidden-fibre counterexamples; correction of long-correlation SC claim (finite limit 22.5487); exact rStation #2/#11 finite-matrix testbeds. |
 | [XAVG_REFEREE.md](XAVG_REFEREE.md) | Independent replication of v7 (LD)+(SC) constants and aspect factor alpha^d; exact massive-Gaussian (SC) saturation erratum; hidden-map aspect extension; rStation #2/#11 finite spot checks |
 | [HIDDEN_HOLONOMY_CYCLIC_ISING.md](HIDDEN_HOLONOMY_CYCLIC_ISING.md) | Exact hidden-only cyclic-Ising spectral gap and two-wall growth, pinning/Dobrushin audit, explicit scale-uniform coupling failure |
+| [PINNING_CYCLIC_ISING_LADDERS_W37.md](PINNING_CYCLIC_ISING_LADDERS_W37.md) | Exact finite-volume cyclic-Ising ladder wall statistics, rare two-wall sector lower bound, Dobrushin/conditional-Poincare pinning window, and explicit scale-uniform coupling failure |
 
 ## Existence, renormalization group, and series
 
