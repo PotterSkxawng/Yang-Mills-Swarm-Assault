@@ -82,6 +82,7 @@ the historical working archive and are listed here for provenance only.
 | [ZERO_FREE_BDEGREE_REFEREE.md](ZERO_FREE_BDEGREE_REFEREE.md) | Independent referee review of the zero-free to B-degree criterion, multi-state threshold, and Wilson tuning evaluation. |
 | [ZERO_FREE_HERGLOTZ_BOUNDS.md](ZERO_FREE_HERGLOTZ_BOUNDS.md) | Sharp Herglotz source bounds, real log-MGF extremal exclusion, and improved conformal-transport thresholds. |
 | [EDGE_MGF_HERGLOTZ_TRANSPORT.md](EDGE_MGF_HERGLOTZ_TRANSPORT.md) | Sharp edge-exponent B-degree criterion, real-MGF convexity constant, and transport effectivity for analytic Perron-Frobenius families. |
+| [ZERO_FREE_OPTIMIZED_TRANSPORT.md](ZERO_FREE_OPTIMIZED_TRANSPORT.md) | Optimized zero-free strips, Herglotz bounds, and transport-effectivity estimates for the analytic route. |
 
 ## Block averaging, operator inequalities, and obstructions
 
