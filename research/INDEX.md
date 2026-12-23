@@ -150,6 +150,7 @@ the historical working archive and are listed here for provenance only.
 | [CERTIFIED_2D_SU2_PRINCIPAL_BOX_AND_C03_REPRO.md](CERTIFIED_2D_SU2_PRINCIPAL_BOX_AND_C03_REPRO.md) | Interval-certified 2D SU(2) Wilson benchmark/thresholds; 66-check exact rerun (PTE/Thue-Morse, Newton, all-L block-spin twist lift, Z2/Z3/Q8); manifest; 4D Wilson OPEN. |
 | [PRINCIPAL_BOX_CTL_INTEGER_TIME_TIGHTNESS_AND_2D_SU2_RATE.md](PRINCIPAL_BOX_CTL_INTEGER_TIME_TIGHTNESS_AND_2D_SU2_RATE.md) | Exact (CTL)_s equivalence to uniform exponential tightness plus integer-time trace convergence, with sharpness counterexamples and a certified O(N^-4) 2D SU(2) rate. |
 | [W38_ANISOTROPIC_SECTOR_SWITCHING.md](W38_ANISOTROPIC_SECTOR_SWITCHING.md) | Exact anisotropic sector traces, exact GL(3,2) twist-budget constants for all twist subsets, and explicit T1/T2 anisotropy switching counterexamples in the reduced sector-scalar model |
+| [SHAPE_FLUX_TWIST_LP.md](SHAPE_FLUX_TWIST_LP.md) | Exact cubic/prism Walsh dictionaries, complete 127-subset LP classification, and reduced-rotor flux-vacuum switching roots |
 
 ## Block averaging, operator inequalities, and obstructions
 
