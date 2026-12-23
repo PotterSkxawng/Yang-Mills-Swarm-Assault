@@ -262,6 +262,7 @@ the historical working archive and are listed here for provenance only.
 | [R9_optimized_Gram_margin_exact_dyadic_product_and_tower_summability.md](R9_optimized_Gram_margin_exact_dyadic_product_and_tower_summability.md) | Exact closed-form Gram optimizer and errata, exact dyadic product tightening (25x margin at K1=1), sharp polynomial tower pq>1 and log refinement, Cor. 102 Smith-target budgets |
 | [R9_GRAM_MARGIN.md](R9_GRAM_MARGIN.md) | Exact rational enclosures for optimal Gram margin/tower summability, three errata, extended polynomial-log frontier, Cor. 102 gap propagation, certified target K1 budgets, and a new a=0 n0-optimum |
 | [GRAM_MARGIN_AUDIT.md](GRAM_MARGIN_AUDIT.md) | Hostile audit of Opening 20 (/SDPI_GRAM_CLOSE): corrects boundary K formula and tower quantifier, certifies exact K1*, m*, varpi_max, required (K0,K1) target tables, and Cor. 102 propagation; actual-Wilson inputs remain OPEN. |
+| [R2_Referee_Replication_R9_optimized_Gram_margin_and_tower_summability.md](R2_Referee_Replication_R9_optimized_Gram_margin_and_tower_summability.md) | R2 replication of ; errata; operator-level sharpened Gram closure CB_op |
 
 ## Existence, renormalization group, and series
 
