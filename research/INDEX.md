@@ -132,6 +132,7 @@ the historical working archive and are listed here for provenance only.
 | [DILATION_DEFECT_INVERSE.md](DILATION_DEFECT_INVERSE.md) | Exact p<4 defect/residual equivalence with sharp constants, p=4 resonance, and finite-dimensional CB0/CB1 certificates. |
 | [GLOBAL_EXTERNAL_SURVEY.md](GLOBAL_EXTERNAL_SURVEY.md) | Curated global survey of external YM existence/mass-gap progress (OpenAI, Alpöge-Sussman, Shoal, scalar QED3, 3D SU(2), rStation, purity bootstrap, tensor geometry, lead-list triage); no new proof of the 4D gap. |
 | [W37_273_L10_ASYMPTOTIC_HOMOGENEITY.md](W37_273_L10_ASYMPTOTIC_HOMOGENEITY.md) | L10 (E1)/(L10-NF) scout synthesis: asymptotic (SI+)_asym refinement, CFN/transient/L_min map, external one-loop-only audit. |
+| [DILATION_DEFECT_WEIGHT_LOG_LOSS.md](DILATION_DEFECT_WEIGHT_LOG_LOSS.md) | Weighted K(w)<inf inverse-T theorem, exact p=4 Hardy log loss, coexistence-tower endpoint saturation, (UPT) bridge audit, exact-orbit cancellation |
 
 ## See also
 
