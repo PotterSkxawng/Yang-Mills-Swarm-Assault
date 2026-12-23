@@ -173,6 +173,7 @@ of the Yang-Mills mass gap.
 - **Weighted inverse dilation-defect criterion, sharp p=4 log loss, and coexistence towers** Proved a general weighted inverse-T criterion K(w)<inf with sharp constant 16+R(w); sharp p=4 one-log loss 1/[16(gamma-1)]; coexistence/endpoint-saturation towers; exact-orbit and canonical-vs-defect constants.
 - **Constructive RG closing: (CF)_SN/(UCA*) common spec, recoupling signs and terminal constants** Opening 12 synthesis: repaired common specifications and implication chain (CF)_SN=>UCA*=>E, exact lattice spin-network amplitudes up to 18 faces, exact 6j sign data, terminal mismatch 8/27 and CB1 identities, and O4/Smith consumer separation; actual 4D SU(2) targets remain OPEN.
 - **Higher-chaos SDPI exact blocks in product Gibbs/Hermite sectors** Proved all-chaos alpha=1 for product Gaussian; exact m=2..4 SDPI and compressed kappa formulas; non-Gaussian RP mixture persists kappa>=675/3619; actual Wilson OPEN.
+- **R10 weighted (I1')_varpi: exact admissibility, varpi density obstruction, and channel power** Classified admissible (I1')_varpi weights and sequential martingales; showed Smith's literal varpi history weight is asymptotically too large to be a lower density floor (primary large-field bound decays strictly faster than varpi); proved exact connected d_C<=5 subtraction {4,5}, harmless order-m=1 w=6 parity count, and kappa<1 / eta in (0,1-kappa] window.
 
 ## See also
 
