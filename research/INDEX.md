@@ -91,6 +91,7 @@ the historical working archive and are listed here for provenance only.
 | [BRIDGE_SEPARATORS.md](BRIDGE_SEPARATORS.md) | B3 audit of literal vs repaired FT-W/SC-W, universal finite-group flat-separator bound D>=15log2, exact multiplicity-gap and FVC trace budgets (78/78 checks) |
 | [W37_CROSS_OPENING_AUDIT.md](W37_CROSS_OPENING_AUDIT.md) | Cross-opening red-team synthesis: product-Gaussian coherence C=1 adjudication (retracts C=2/10-9), seam row-sum 1535 vs 2145, route-map retirements, and next-wave minimal missing lemmas. |
 | [REGION1-4_REFEREE.md](REGION1-4_REFEREE.md) | Region 1-4 referee verdict: R7/constant-mode resolved in reduced model, anisotropic extrema and thin-torus constant verified, Opening 3 truncated-trace ceiling, Opening 4 all-L equivariance; corrects false erratum and counterexample claim; actual 4D SU(2) Wilson OPEN. |
+| [W37_REFEREE_STANDARDS_AUDIT.md](W37_REFEREE_STANDARDS_AUDIT.md) | Global standards audit of W37 reports and referee regions: canonical labels, no actual-Wilson overclaim, exact checks, inbox hygiene, and errata queue. |
 
 ## Block averaging, operator inequalities, and obstructions
 

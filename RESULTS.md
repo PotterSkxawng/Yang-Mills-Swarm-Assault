@@ -493,6 +493,7 @@ of the Yang-Mills mass gap.
 - **Referee Region 25-27: spin-network sign, gauge compression, and Wilson rigidity triage** Region 25-27: no actual-Wilson closure; 39/39 referee checks pass; errata ledger for /240/246/228/242 and Opening-26 convention scope.
 - **Referee Region 28-31: skeleton triage and baseline replication** Region 28-31 triage: no substantive W37 reports yet; baseline constants replicated 48/48 PASS.
 - **Region 36-40 referee verdict (revised): Borel t=2, Bessel rigidity, wall bridges, Lean audit** 57/57 plus 23/23 exact stdlib checks pass; repaired; actual 4D SU(2) Wilson mass gap remains OPEN.
+- **W37 Chief Referee A audit: labels, statement fidelity, and cross-opening consistency** W37 standards audit: 360/360 reports, 0 affirmative overclaims, 0 Tier-1/secondary-tier; exact checks 66 PASS/0 FAIL; four standards errata and submission-hygiene findings for integrator.
 
 ## See also
 
