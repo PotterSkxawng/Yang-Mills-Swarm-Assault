@@ -506,6 +506,7 @@ of the Yang-Mills mass gap.
 - **W37 Erratta Register and Primary Verification** W37 errata register: 12 verified corrections, 6 public-facing stale claims identified with proposed ERRATA.md entries; 56/56 stdlib checks pass.
 - **Route-Map Synthesis after the 2026-12-23 Wave** Final route-map synthesis across 40 openings with confirmed errata register and candidate summary-document updates.
 - **Cross-opening implication and consumer graph (December 2026 snapshot)** Cross-opening consumer graph (81 nodes, 88 edges; 15 primitive open Wilson leaves) plus exact-checked correction ledger; all actual 4D SU(2) Wilson targets remain OPEN.
+- **External watch snapshot: Shoal, OpenAI, Alpoge-Sussman, Cohen, humanise, Lean repos** No external change to 4D YM status; logged exact commits/licenses and candidate coarse-variable obstruction.
 
 ## See also
 
