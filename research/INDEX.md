@@ -475,6 +475,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_ANISOTROPIC_TWIST_LP_SU2_SHAPES.md](W38_ANISOTROPIC_TWIST_LP_SU2_SHAPES.md) | Complete exact LP classification of all 127 Z2^3 twist subsets, S2/tetragonal thresholds, sharp rational kernels, and certified 2D SU(2) lattice spectral tables across shapes |
 | [ANISO_FLUX_Z2_TABLES.md](ANISO_FLUX_Z2_TABLES.md) | Exact rational anisotropic Z2 transfer blocks, PROVED short-direction factorization, certified gap/twist tables across shapes, and C02/C03/C04 consumer bridge. |
 | [ANISOTROPIC_FLUX_TWIST_SWITCHING.md](ANISOTROPIC_FLUX_TWIST_SWITCHING.md) | Exact anisotropic free-rotor sector traces, switching theorem and certified phase tables; finite-N Walsh/twist consumer statements mapped acyclically to the existence/UV/OPE/Lean DAG. |
+| [TUNED_BOX_MULTIPLICITY_GAP.md](TUNED_BOX_MULTIPLICITY_GAP.md) | Exact tuned-box criterion q_T >= a_*+log M_eff; certified 2D SU(2) threshold shift 3.0041895e-7; fixed/slow-box obstruction q_T<=186/2821, X>=log(60/31); adaptive truncation budget eps<=e^c(1-e^-Delta)/M; 4D free-gas tau*m_phys calibration; actual 4D Wilson B_tun remains OPEN. |
 
 ## Existence, renormalization group, and series
 
