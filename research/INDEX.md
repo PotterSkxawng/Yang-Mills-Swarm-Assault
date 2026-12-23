@@ -206,6 +206,7 @@ the historical working archive and are listed here for provenance only.
 | [NON_KP_CUBE_POLYMER_W37.md](NON_KP_CUBE_POLYMER_W37.md) | Exact 78-neighbour cube compatibility polynomial and Sturm roots, Shearer/clique thresholds, support-table audit, multi-sheet count counterexample, and exact optimistic (G2-rest) profile ceiling beta_W<0.54036 |
 | [CONSTRUCTIVE_RG_B2.md](CONSTRUCTIVE_RG_B2.md) | Non-circular (CF)_SN/(UCA*) common specification, exact 6j recoupling sign obstruction, exact 4D one-step/CB0-CB1 arithmetic, and O4 chain link/consumer-constant audit |
 | [Opening_12_beta_10_connected_terminal_landing_term.md](Opening_12_beta_10_connected_terminal_landing_term.md) | Exact beta^10 connected two-coarse-plaquette residual 3/524288; precise UCA/CF specification; recoupling signs; O4 chain constants and 437-to-463 erratum. |
+| [Opening_12_CF_SN_UCA_common_specification_recoupling_sign_audit_and_te.md](Opening_12_CF_SN_UCA_common_specification_recoupling_sign_audit_and_te.md) | Common spec for CF_SN/UCA, exact recoupling sign obstruction, coarse-action and bent-loop series, errata resolution |
 
 ## Existence, renormalization group, and series
 
