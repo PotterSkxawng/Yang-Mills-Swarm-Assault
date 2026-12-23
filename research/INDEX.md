@@ -193,6 +193,7 @@ the historical working archive and are listed here for provenance only.
 | [GAUGE_COMPRESSION_C15.md](GAUGE_COMPRESSION_C15.md) | Exact full-space and gauge-invariant H2 frontiers, twisted-sector table, physicality criterion |
 | [GAUGE_COMPRESSION_FRONTIER.md](GAUGE_COMPRESSION_FRONTIER.md) | Corrected full-vs-gauge-invariant H2 frontier, variational gauge-artifact criterion, toron/flux sector theorem, exact 1D frontier, and exact 2D/3D/4D low-K Maxwell covariance constants |
 | [GAUGE_COMPRESSION_CERT.md](GAUGE_COMPRESSION_CERT.md) | Exact splitting theorem, beta=0 cycle-space frontiers (4x2/4x4), full-space gauge-artifact counterexample, and rational m=1/2 S(1,1) witnesses |
+| [GAUGE_COMPRESSION_TORON.md](GAUGE_COMPRESSION_TORON.md) | Exact gauge-compression theorem, 1D rational artifact counterexample, sharp 2D compression and exact toron-sector tables |
 
 ## Block averaging, operator inequalities, and obstructions
 
