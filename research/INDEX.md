@@ -211,6 +211,7 @@ the historical working archive and are listed here for provenance only.
 | [CONSTRUCTIVE_RG_CLOSURE.md](CONSTRUCTIVE_RG_CLOSURE.md) | Exact (CF)_SN/(UCA*) common specification, Racah 6j/spin-network recoupling signs, 2^4 amplitude census (0 negative), (CB0)/(CB1) audit, and O4/consumer constants. |
 | [SHARP_COHERENCE.md](SHARP_COHERENCE.md) | Exact all-g/all-chaos product-Gaussian sharp constant 10/9, seam-orthogonality mechanism, common-mode Theta(n'^4) obstruction, Wilson V2 check |
 | [COHERENCE_SEAM.md](COHERENCE_SEAM.md) | R_coh <= n'^3 proved for all g in the full 4D product-Gaussian space with sharp C=1; reflection-positive all-to-all common-mode Gaussian gives exact R_coh = M*3(N-V)/(3N-V) = Theta(n'^4); Wilson V2 satisfies R_coh^(2)<n'^3 with ratio ->1 from below; actual Wilson all-g/all-order OPEN. |
+| [R1_COHERENCE.md](R1_COHERENCE.md) | Product-Gaussian full-space proof of R_coh bound for all chaos; sharp exponent; Wilson V2; seam isolation. |
 
 ## Existence, renormalization group, and series
 
