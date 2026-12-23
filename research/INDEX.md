@@ -240,6 +240,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_152_HIDDEN_HOLONOMY_PINNING.md](W37_152_HIDDEN_HOLONOMY_PINNING.md) | Exact ladder transfer matrix/wall-sector formulas, single-site Dobrushin phase diagram, two-wall Fourier scaling correction, conditional-independence bound, staggered Neel counterexample and external Dobrushin scope for Opening 17. |
 | [HIDDEN_HOLONOMY_REFEREE.md](HIDDEN_HOLONOMY_REFEREE.md) | Independent replication and verdict card for Opening 17 |
 | [Higher_chaos_exact_truncation_and_rational_PSD_certificates.md](Higher_chaos_exact_truncation_and_rational_PSD_certificates.md) | Massive m=2 exact rational PSD intervals, finite m=9 alpha counterexample, product chaos to m=12 exact table, SU(2) character positivity certificate |
+| [HIGHER_CHAOS_EXACT.md](HIGHER_CHAOS_EXACT.md) | B2 independent exact rational chaos-5+ computation, PSD certificates, and first-chaos upper-bound verdict |
 
 ## Existence, renormalization group, and series
 
