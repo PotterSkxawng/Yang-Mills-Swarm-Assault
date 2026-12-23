@@ -319,6 +319,7 @@ of the Yang-Mills mass gap.
 - **Product sector-covering theorem, v7 hidden-island ceiling, and rStation finite checks for (LD)+(SC)** PROVED all-d product-measure singleton-max theorem (exact C_sec^(1)); exact v7 2-link hidden island attains trivial ceiling C_sec=n'; single-link to all-layer (LD) loses |S_r| in squared constant; rStation #2/#11 finite matrices reproduced.
 - **Opening 16 (LD)+(SC): legal-torus hidden-island counterexample, long-correlation correction, and sector-visibility lemma** Actual Wilson (LD)/(SC)/X_avg remain OPEN; 64/64 exact checks pass.
 - **Opening 16 exact audits: covering geometry, aspect constants, hidden-fibre LD failure, massive-Gaussian SC correction, rStation finite testbeds** : exact Opening 16 audits correct inherited long-correlation (SC) claim to a finite limit 22.5487 at rho=1/2, prove hidden-fibre LD failure all even V (ldr2_max=3/[4(V+1)]), and reproduce rStation #2/#11 finite matrices exactly.
+- **Opening 16 referee replication: sector/layer constants, aspect bound, and massive-Gaussian erratum** Opening 16 referee card: v7 single-link C_sec limit 2(d+1-rho)/(1-rho), aspect factor (bL/n')^d, massive-Gaussian (SC) saturates at ~22.55 not infinity; Wilson (LD)/(SC) remain OPEN.
 
 ## See also
 
