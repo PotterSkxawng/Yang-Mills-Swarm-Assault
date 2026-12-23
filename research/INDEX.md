@@ -560,6 +560,7 @@ the historical working archive and are listed here for provenance only.
 | [COHERENCE.md](COHERENCE.md) | Exact cross-seam Gram, fibre-support decomposition, certified checks, and sharp transport to M2 |
 | [W38_WEIGHTED_COHERENCE_SHARP_1.md](W38_WEIGHTED_COHERENCE_SHARP_1.md) | Exact 4-star monomial proves K_W>=1 and refutes K_W=1/4 as global sharp constant |
 | [COHERENCE_GRAM_AUDIT.md](COHERENCE_GRAM_AUDIT.md) | Refutes A-seam orthogonality, gives exact cross-A Gram formula, and certifies low-support coherence values |
+| [W38_PRODUCT_GAUSSIAN_FULL_GRAM_COHERENCE.md](W38_PRODUCT_GAUSSIAN_FULL_GRAM_COHERENCE.md) | Cross-A Gram gap confirmed; C=2 counterexample refuted; exact multi-edge tables; seam/V2/weighted transport audit |
 
 ## Existence, renormalization group, and series
 
