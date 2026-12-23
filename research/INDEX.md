@@ -200,6 +200,7 @@ the historical working archive and are listed here for provenance only.
 | [R12_NON_KP.md](R12_NON_KP.md) | Exact 78-neighbour cube compatibility polynomial; rigorous Fernandez-Procacci neighbourhood zero-free ceiling beta_W=1.454086144; corrected n=11 closed-support census and missing (G2-rest) terms; corrected conditional 0.540 certificate; local ceiling analysis |
 | [R12_NON_KP_POLYMER_AUDIT.md](R12_NON_KP_POLYMER_AUDIT.md) | Exact Sturm-certified 78-neighbour cube independence polynomial; corrected n=11/n=12 support audit; translation-duplicate fix restoring N_p(12)=80, N_p(16)=2728; exact 0.600203 profile ceiling and multi-sheet count obstruction at 0.539 |
 | [NON_KP_POLYMER_FRONTIER.md](NON_KP_POLYMER_FRONTIER.md) | Exact 78-neighbour cube independence polynomial; corrected support search (26 missed 11-plaquette non-mod-2 classes); corrected G2-rest hybrid certificates to 0.5398 and exact profile ceiling at 0.5404. |
+| [Red_team_cube_compatibility_polynomial_36_new_F_12_cap_supports_and_co.md](Red_team_cube_compatibility_polynomial_36_new_F_12_cap_supports_and_co.md) | Audit of R12 non-KP polymer frontier: exact cube polynomial, S16 counterexample repair, hybrid (G2-rest) certificates and multi-sheet tail gap |
 
 ## Existence, renormalization group, and series
 
