@@ -354,6 +354,7 @@ of the Yang-Mills mass gap.
 - **R2 Referee Card: Higher-Chaos SDPI Exact Blocks** 62/62 exact checks pass; product all-chaos sector theorem, Block2/RP-Gaussian kappa=675/3619, flat-face kappa=1/(2n'+1)^2 replicated; new non-Gaussian RP Ising toy has kappa<=0.05 while C_F grows; no actual-Wilson SDPI/H2 claim.
 - **Seam/offset weighted Gram: exact counts, boundary-only O(n'^4) family and L-aspect phase** Exact 16-offset seam/overlap count audit; boundary-only (Loc) product-Gaussian seam family with sharp L-aspect phase Theta(Λ^4 n'^3) and growing-aspect Theta(n'^4); actual Wilson OPEN.
 - **Seam/offset weighted Gram: unified n'^4 phase diagram, boundary-support theorem, L-aspect ledger** Unified K(alpha,beta)=960(alpha-beta)^2/... n'^4 coefficient; exact 16-offset table; polynomial erratum; boundary-support L-uniform 2n'^3 theorem.
+- **Seam/offset weighted Gram: exact 16-offset overlap matrix, boundary-support condition-number dichotomy, strict Theta(n'^4) family, and L-aspect quantifiers** Exact 16-offset seam overlap matrix and corrected row sum W_actual=64n'^3-216n'^2+248n'-97; strict boundary-support bound kappa M with sharp kappa=Theta(n') Theta(n'^4) Gaussian family lambda_max=kappa n^3/[1+(kappa-1)n^3/L^4]; L-aspect quantifier verdict matrix; 240736 exact checks pass.
 
 ## See also
 
