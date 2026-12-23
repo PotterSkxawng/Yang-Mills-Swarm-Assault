@@ -112,6 +112,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_CERTIFIED_K84_TORON_RITZ_AND_EXTENSIONS.md](W38_CERTIFIED_K84_TORON_RITZ_AND_EXTENSIONS.md) | Exact rational K=84 constant-mode Ritz certificate, (B°) obstruction for all beta>=0.092 on the local chart, canonical row-norm V_nz extension and noncommuting-lift obstruction |
 | [TORON_K47_SHAPE_VNZ.md](TORON_K47_SHAPE_VNZ.md) | Certified K=47 constant-mode Ritz (B/delta>81.28, allowance 4.398, all beta>=0.171/0.21), exact anisotropic shape equivalence beta_eff=beta V/(8T^3), and sharp minimal-oscillation/C1 obstruction for V_nz extensions |
 | [TORON_K52_VNZ_EXTENSION.md](TORON_K52_VNZ_EXTENSION.md) | Exact rational K=52 Ritz certificate for all beta>=0.21; canonical minimal-oscillation SO(3) extension of V_nz; refutation of report parity-restricted thin-torus constant |
+| [Certified_K_112_full_SO_3_toron_Ritz_and_no_canonical_V_nz_extension.md](Certified_K_112_full_SO_3_toron_Ritz_and_no_canonical_V_nz_extension.md) | Exact rational K=112 full invariant-ring Ritz (even+detV odd) gives B/delta>586 at beta=1 and >15 for all beta>=0.21; no canonical SO(3) extension of V_nz (arbitrary-oscillation family). |
 
 ## Block averaging, operator inequalities, and obstructions
 
