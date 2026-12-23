@@ -628,6 +628,7 @@ the historical working archive and are listed here for provenance only.
 | [WILSON_FOURTH_ROOT.md](WILSON_FOURTH_ROOT.md) | Exact rational certificate: a positive non-Wilson central law at beta=1/10 whose 4-fold convolution is the Wilson single-plaquette law; blocks backward Wilson rigidity |
 | [ALLCHAOS_STABILIZATION.md](ALLCHAOS_STABILIZATION.md) | Proves all-m D=2 cumulative maxima (beta=15/14, delta^2=1/100, eps_D=1/16, ell=1/48, kappa<=1/71) for the earlier L=4,n=2 product-Gaussian chaos sectors with an exact Fraction Bernstein certificate; adds L=16 m=4 sector and legal-torus search. |
 | [W38_C14_ALL_CHAOS_KAPPA_SU2_RIGIDITY.md](W38_C14_ALL_CHAOS_KAPPA_SU2_RIGIDITY.md) | All-chaos d=1 product-Gaussian kappa <= 1/(2 n'^2), sharp 1/2 leading constant, SU(2) character rational certificates, Wilson-rigidity zero-pattern audit |
+| [PRODUCT_GAUSSIAN_ALL_CHAOS_D2_STABILIZATION.md](PRODUCT_GAUSSIAN_ALL_CHAOS_D2_STABILIZATION.md) | Exact rational proof of cumulative maxima (1,15/14,1/100,1/16,1/48,1/71) for every chaos degree, with certified support-type formulas |
 
 ## Existence, renormalization group, and series
 
