@@ -395,6 +395,7 @@ of the Yang-Mills mass gap.
 - **Intermediate-law classification and Wilson rigidity: Bessel-recurrence theorems, finite-truncation counterexamples, and UV positivity boundaries** Bessel-recurrence W_n=0 rigidity proved for positive SU(2)/U(1) single-plaquette densities; every finite order admits positive non-Wilson solutions; exact UV thresholds beta_1, beta_2 and alpha_* certified; W_1 factor-2 convention erratum.
 - **Opening 27 red-team: Wilson rigidity, UV positivity and tail separation** Repaired Wilson-rigidity theorem for W_n=0 (centre-mixture counterexamples require decay/L1), exact rung-1 and corrected 4D beta_eff series, high-precision N_pos corrections (44,112), and explicit finite-truncation non-Wilson densities.
 - **R2 referee: Wilson Bessel recurrence rigidity, tail counterexamples, and exact replication** R2 referee replication of opening-27 Wilson Bessel rigidity: 41/41 exact/numeric checks pass; W_n=0 alone is non-rigid (positive atom-mixture counterexamples), tail+nonvanishing gives Wilson (PROVED-CONDITIONAL); strict N_pos(20,50) are 44,112 not 36,56.
+- **Wilson-curve rigidity and the Bessel-recurrence defect** PROVED single-plaquette rigidity: W_n=0 all n plus |r_n|<=1 forces a Wilson law; finite truncations admit positive non-Wilson solutions; 2D rung-1 and 4D one-step blocked laws share leading defect 19/884736 beta^8 / (38/27)r_1^2.
 
 ## See also
 
