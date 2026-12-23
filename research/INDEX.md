@@ -466,6 +466,7 @@ the historical working archive and are listed here for provenance only.
 | [FLUX_TWIST_ANISOTROPY.md](FLUX_TWIST_ANISOTROPY.md) | Exact anisotropic free-rotor flux/twist sectors, certified threshold switching, and sharp partial-twist LP bounds |
 | [Complete_twist_subset_LP_and_anisotropic_flux_vacuum_switching.md](Complete_twist_subset_LP_and_anisotropic_flux_vacuum_switching.md) | Exact all-subset twist LP, anisotropic twist selection, and two-gap flux-vacuum switching with certified 3+1D Z2 tables |
 | [W38_ANISOTROPIC_TWIST_LP_SU2_SHAPES.md](W38_ANISOTROPIC_TWIST_LP_SU2_SHAPES.md) | Complete exact LP classification of all 127 Z2^3 twist subsets, S2/tetragonal thresholds, sharp rational kernels, and certified 2D SU(2) lattice spectral tables across shapes |
+| [ANISO_FLUX_Z2_TABLES.md](ANISO_FLUX_Z2_TABLES.md) | Exact rational anisotropic Z2 transfer blocks, PROVED short-direction factorization, certified gap/twist tables across shapes, and C02/C03/C04 consumer bridge. |
 
 ## Existence, renormalization group, and series
 
