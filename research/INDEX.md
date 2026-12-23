@@ -532,6 +532,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_CUBICAL_SEAM_TREE_SPIN_NETWORKS.md](W38_CUBICAL_SEAM_TREE_SPIN_NETWORKS.md) | Exact seam-tree cube amplitude factorization, cycle/loop amplitudes, and audited (CF)_SN/(UCA*)/(CB0)/(CB1) chain |
 | [SPIN_NETWORK_SEAM_SIGN_AUDIT_W16.md](SPIN_NETWORK_SEAM_SIGN_AUDIT_W16.md) | Corrected orientation-aware evaluation of all 3216 Z4 seam supports; weight-16 meeting-seam erratum; positivity through weight 16 |
 | [WEIGHT12_SPINNET_POSITIVITY_AND_LANDING_CONSTANTS.md](WEIGHT12_SPINNET_POSITIVITY_AND_LANDING_CONSTANTS.md) | Exact all-spin amplitude formula and positivity for a weight-12 deg-6 seam support on the 2^4 torus; triangle 5/4608; wrapping-32 and CB1 rank-2 constant certificates; 6j scan |
+| [CUBE_SEAM_CERTIFIED.md](CUBE_SEAM_CERTIFIED.md) | Exact all-spin cube-seam factorization including a 4-cube cyclic lattice support (Amp=2^-16), plus certified CB1 rank-2 and KP/wrapping/UCA rational checks. |
 
 ## Existence, renormalization group, and series
 
