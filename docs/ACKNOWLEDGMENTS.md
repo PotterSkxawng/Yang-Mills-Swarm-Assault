@@ -8,8 +8,8 @@ not imply endorsement of the statements made here.
   Public issue threads #8 ("V-2 rerun") and #11 ("V-5 Alpöge-Sussman rebuild") informed the
   external-claim audit and reconstruction notes.
 - **October 2026 4D Yang-Mills Lean package.** Archived in the `yang-mills-group/YM`
-  repository at commit `319ecd5274241200b27bb5b143a59133fd670ea6`. Cited as an external
-  formalization artifact; no files from it are included in this archive.
+  repository at commit `319ecd5274241200b27bb5b143a59133fd670ea6` (Apache-2.0). Cited as an
+  external formalization artifact; no files from it are included in this archive.
 - **Alpöge-Sussman SU(2) development.** <https://github.com/ethanwsussman/Yang--Mills-LLM-experiment>.
   Cited for reference only. The repository has no license, so no files from it are copied
   or redistributed here.
@@ -19,9 +19,9 @@ not imply endorsement of the statements made here.
 - **Goldstein-Guevara 3D abelian Higgs/scalar QED3** (`marikgoldstein/qed3-mass-gap`,
   Apache-2.0) and **scottnarmstrong/balaban-lean** (Apache-2.0): adjacent-dimension and
   formalization context; no files copied.
-- **scottnarmstrong/yang-mills-informalization** (Apache-2.0) and
-  **scottnarmstrong/humanise-yang-mills** (Apache-2.0 / CC-BY-4.0): informalization and
-  statement-fidelity maps, cited for context.
+- **hairer/humanise-yang-mills** (CC-BY-4.0) and **scottnarmstrong/yang-mills-informalization**
+  (Apache-2.0): free-field statement-fidelity control and informalization maps, cited for
+  context only.
 - **bharathsrivats/fisher-lorentz-formalization** (Apache-2.0) and
   **ColinBundschu/mass-gap** (Apache-2.0): related formalization projects, cited only.
 - **rStation Yang-Mills papers** (<https://rstation.ai/problems/yang_mills/papers>):
@@ -31,7 +31,6 @@ not imply endorsement of the statements made here.
   arXiv:2510.22788. These are cited for context and provenance only.
 - Unlicensed repositories, including Alpoge-Sussman and arhancanli/yang-mills-mass-gap,
   are cited only; no files from them are copied or redistributed here.
-
 
 ## Scope
 
