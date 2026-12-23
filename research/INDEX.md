@@ -216,6 +216,7 @@ the historical working archive and are listed here for provenance only.
 | [RCOH_REDTEAM.md](RCOH_REDTEAM.md) | Red-team of Opening 13 R_coh<=C n'^3: exact single-path all-chaos c_m=(2^m-2)/(2^m-1)->1, full-space multi-Hermite diagonalization, adjacent-pair saturation R_coh=n'^3, Wilson V2 audit, (U) gap, seam erratum. |
 | [OPENING13_COHERENCE_SCOUT.md](OPENING13_COHERENCE_SCOUT.md) | Scout map for Opening 13: raw n'^2 dead, sharp n'^3 target; exact all-m single-pair product-Gaussian R_coh; corrected Wilson V2 constants; seam orthogonality and counterexamples; top three attacks. |
 | [FIBRE_MARGIN.md](FIBRE_MARGIN.md) | Exact compression fibre margin lambda_min(D_block) and Schur constant C_A^(A) on Gaussian chaos m<=4, exact 2D Z2 tori and Wilson strong-coupling/vMF tests; counterexample catalogue; weak-coupling Wilson uniform bound open. |
+| [R2_FIBRE_MARGIN_ALPHA_D.md](R2_FIBRE_MARGIN_ALPHA_D.md) | Exact lambda_min(D_block) spectra in Gaussian/Z2/Ising/Wilson beta=0 testbeds; product Gaussian =1 theorem; RP Gaussian alpha_D divergence; vMF n'^d loss; actual Wilson OPEN. |
 
 ## Existence, renormalization group, and series
 
