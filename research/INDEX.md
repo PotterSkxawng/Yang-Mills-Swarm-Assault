@@ -92,6 +92,7 @@ the historical working archive and are listed here for provenance only.
 | [PINNING_CONDITIONAL_INDEPENDENCE.md](PINNING_CONDITIONAL_INDEPENDENCE.md) | Conditional-independence pinning bound, exact hidden-only n'=2 formula with tower threshold, and path-coupled numerical thresholds. |
 | [BL_SERIES_GRAM_CORRECTED.md](BL_SERIES_GRAM_CORRECTED.md) | Gram-projector audit correcting the BL series through beta^14, area-16 amplitudes, KP roots, and base-in-cube boundary-layer trial coefficients. |
 | [H2_EXTREMIZER_AUDIT.md](H2_EXTREMIZER_AUDIT.md) | Audit correcting the Cholesky congruence in the small-torus extremizer computation: reported beta-growth and flat frontier are artifacts, with corrected beta-flat values and genuine small excesses. |
+| [LOWDIM_RECONCILIATION.md](LOWDIM_RECONCILIATION.md) | Reconciled low-dimensional gauge testbed constants, convention locks, and errata for earlier reports. |
 
 ## Existence, renormalization group, and series
 

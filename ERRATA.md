@@ -111,6 +111,13 @@ an entry here, this file and the later audit take precedence.
   Wilson the `(BL)` failure is conditional on strong-coupling single-link leakage positivity;
   `(BC_K)` with a side-independent `K` is false for every `0 <= beta_W <= 1/300`
   (`BL_BCK.md`).
+- **Low-dimensional SU(2) trial weights and tube scope.** The SU(2) coarse-loop trial
+  tables in `LOWDIM_SCALING.md` used a stale corner factor; corrected weights are
+  `G_new = 5/16` (`d=2`), `(5n+2)/8` (`d=3`), and `n(5n+4)/4` (`d=4`), with
+  `G/n'^(d-2) -> 5/16`. The `8x2` (`n'=4`) tube wraps and is not genuine `p=1` evidence;
+  fixed-`n'=2` tubes show `||S||` linear in `Lx` with `eps_X` constant, and the `<2e-4`
+  agreement holds only for `m <= 0.1`. Base-link and site-cube conventions differ
+  (`7/5` vs `2`, `6` vs `16`, `3/7` vs `1`) (`LOWDIM_RECONCILIATION.md`).
 - **H2 extremizer Cholesky congruence corrected.** `H2_EXTREMIZER.md` used the
   congruence `L^{-T} A L^{-1}` where `L^{-1} A L^{-T}` was required (with `B = L L^T`).
   Its reported `C_A^min` beta-growth from `2.005` to `13.889`, the flat `beta=2`
