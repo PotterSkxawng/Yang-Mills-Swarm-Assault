@@ -221,6 +221,7 @@ of the Yang-Mills mass gap.
 - **Corrected holonomy extrema, anisotropic shape scaling, and sector budgets** Anisotropic one-loop maximum at (1/2,1/2,1/2) proved for all shapes; corrected Ritz shape threshold log(sum exp(-kappa lambda_j)/delta); zero-flux vacuum needs oscillation >=9.837 plus flux gaps >=9.01-11 per nonzero sector.
 - **Certified fixed-box traces and truncation ceilings for fixed-box testbeds** Certified truncation-ceiling table rho_N=2 sqrt(r_N)+r_N, corrected conditional 4D 1^3 brackets, and exact-rational 2+1D Z2 boxes up to 4x4 and 4D Z2 spatial 2x2x2 (163 checks PASS; actual 4D SU(2) crossover target OPEN).
 - **Principal-box CTL_s bridge** : (CTL)_s equals (FV-LIM) on same box; integer-time coarse trace convergence plus t0-bound yields real t>t0 (t0=1 automatic), trace-norm-free bridge to (B_tun) at s>1; 152 stdlib checks.
+- **Exact cubic-orbit flux/twist bounds and finite-group 2D benchmarks at principal boxes** Exact cubic-orbit twist/flux calculus replaces uniform single-twist bounds by 8(1+z)<=e^c(1+3r1+3r2+r3); certified 2D finite-group benchmarks and Misumi/rStation convention audit; actual 4D Wilson remains OPEN.
 
 ## See also
 

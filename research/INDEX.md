@@ -143,6 +143,7 @@ the historical working archive and are listed here for provenance only.
 | [PINNING_AUDIT.md](PINNING_AUDIT.md) | Red-team audit of cyclic-Ising hidden-holonomy pinning: exact sector partition-sum correction, finite-Jh projection-leakage rate repair, Fourier linear lower bound, and rStation/Cohen Dobrushin hypothesis audit. |
 | [HIGHER_CHAOS_SDPI_BLOCKS.md](HIGHER_CHAOS_SDPI_BLOCKS.md) | Exact product-Hermite chaos blocks for compressed leakage kappa/L*, chaos-2 theorem kappa_2=1/(8(n+1)^2-1), block-momentum orbit dims, and exact non-Gaussian RP finite-state leakage |
 | [OPENING21_HIGHER_CHAOS_SDPI_SCOUT.md](OPENING21_HIGHER_CHAOS_SDPI_SCOUT.md) | S scout for Opening 21: state map, exact chaos-2 product-Gaussian mode blocks (kappa=1/71 saturated odd sectors), exact non-Gaussian product-Bernoulli RP leakage (alpha=2,beta=7/3), and top three attacks. |
+| [FLUX_TWIST_CALCULUS.md](FLUX_TWIST_CALCULUS.md) | Cubic-symmetry twist/flux identities, sharp weighted twist criterion and compensated counterexample to necessity of uniform thresholds; certified finite-group/2D thresholds, flux-vacuum splittings; Misumi/rStation convention audit |
 
 ## Existence, renormalization group, and series
 
