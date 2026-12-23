@@ -412,6 +412,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_OS_BALABAN_PRINT_LOCKS.md](UV_OS_BALABAN_PRINT_LOCKS.md) | Independent primary-text audit of Balaban 1982/1984-88, exact beta_B/B4/Remark 4.7 print locks, clause-level E1/E4/Wightman dependency graph, and B4-invariant E4-not-E1 counterexample. |
 | [BALABAN_PRINT_LOCKS.md](BALABAN_PRINT_LOCKS.md) | OCR-level re-audit of Balaban locators; exact patch drafts for beta_B>0, B4 and kappa_*>=7 locks; Lean quantifier counterexample; E_+/E_- history caveat; E1/E4 edges and independence |
 | [W37_304_BALABAN_PRINT_LOCKS.md](W37_304_BALABAN_PRINT_LOCKS.md) | Primary-text locator audit of Balaban CMP 119/122 print locks, beta_B>0 and (B4) fixes, E_+/- independence scope, and E1/E4 dependency edges. |
+| [W37_305_BALABAN_PRINT_LOCKS.md](W37_305_BALABAN_PRINT_LOCKS.md) | OCR-level Balaban print-lock ledger; B4+ interface for beta_B>0/Remark 4.7; E_pm independence and constant budget; E1/E4 dependency cost |
 
 ## See also
 
