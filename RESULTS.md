@@ -405,6 +405,7 @@ of the Yang-Mills mass gap.
 - **O4c/LOC2 R2 audit: 463 monomials, Cauchy-min, torus split, constants** R2 audit: conditional (LOC2*)=>(O4c) chain survives 84/84 independent checks; errata: 437->463, O4AB pointwise N_b^{1+n/2}, missing BP_RG2 citation, chi norm 27.494; unconditional O4c/mass gap OPEN.
 - **Opening 28 scout: O4c/LOC2 chain, complex-B holomorphy, and exact 23/463 checks** 43/43 exact stdlib checks PASS; no unconditional O4c/LOC2 or mass-gap claim.
 - **Opening 29: exact cascade, neutral tails, weighted-average calculus, and all-order flat finite-jet obstruction** Exact cascade/neutral-mode classification, forcing frontier, and flat finite-jet counterexample for Opening 29; 41/41 stdlib checks pass; actual-Wilson B_eff=B_L remains OPEN.
+- **Spectral neutral-mode classification, Dini forcing frontier, and finite-jet obstruction for c2^inf=B_L** (Opening 29 B2): exact spectral classification weakens contraction to absence of visible eigenvalue 1/semisimple unit-circle modes; scalar Dini frontier gives log-log divergence at 1/(u log u); 46/46 exact checks; actual 4D Wilson OPEN.
 
 ## See also
 
