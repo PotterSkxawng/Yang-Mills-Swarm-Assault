@@ -388,6 +388,7 @@ the historical working archive and are listed here for provenance only.
 | [L10_REDTEAM.md](L10_REDTEAM.md) | Opening 30 red-team: counterexample to R=0-only SI+ fallback, repaired SI++ hypotheses, nonlinear-F CFN check, Lmin ledger gap, saturated counterexample, exact Fatou checks. |
 | [L10_REFEREE.md](L10_REFEREE.md) | R2 independent replication of Theorem T/(SI+) repair, CFN normal form, minimal local lemma, scale thresholds, errata and external comparator audit (113 checks, 0 fail). |
 | [DILATION_DEFECT_WEIGHTS.md](DILATION_DEFECT_WEIGHTS.md) | Weighted-space inverse T criterion K(w)<infinity, exact domination and p=4 log-loss saturation, canonical constants, and a single-orbit coexistence tower defeating every sub-quartic weight |
+| [DILATION_WEIGHT_ENDPOINT.md](DILATION_WEIGHT_ENDPOINT.md) | Exact K_q(w)<inf iff invertibility, index-4 weight boundary, kernel erratum on general side classes, sharp one-log-loss norm 1/(16(alpha-1)), positive extremizer, and endpoint-vs-inversion separation |
 
 ## See also
 

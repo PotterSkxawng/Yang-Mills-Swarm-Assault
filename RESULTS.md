@@ -421,6 +421,7 @@ of the Yang-Mills mass gap.
 - **Literal L10 red-team: SII step-homogeneity, CFN normal form, and Lmin audit** : unconditional literal L10/E1/L10-NF remains OPEN; Theorem T conditional on repaired SI++ with 43/43 exact checks.
 - **referee verdict: L10 E1 and L10-NF with (SI+) and CFN normal form** Opening 30 referee card: Theorem T requires (SI+) step-homogeneity; CFN, L_min, transient and scale checks replicate 113/113; literal L10, E1 and L10-NF remain OPEN.
 - **Weight-criterion inverse dilation-defect theorem, p=4 endpoint saturation, and coexistence-tower obstruction** Proved an exact weight criterion K(w)<infinity for invertibility of the dilation defect T on weighted dyadic-orbit sup spaces, showed all K(w)<infinity spaces collapse to sub-quartic geometric weights and fail at p=4 for every slowly varying correction, and built a single-orbit coexistence tower violating every p<4 and every K(w)<infinity weighted residual/defect bound.
+- **Weighted dilation-defect inversion and sharp p=4 log loss** sharpened p<4 dilation-defect inversion to an iff weighted criterion K_q(w)<inf, proved the sharp one-log-loss norm 1/(16(alpha-1)) at p=4 with a positive partition-pair extremizer, corrected the kernel classification on general side classes, and separated endpoint closure from global inversion; actual 4D SU(2) Wilson remains OPEN.
 
 ## See also
 
