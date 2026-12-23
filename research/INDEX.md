@@ -179,6 +179,7 @@ the historical working archive and are listed here for provenance only.
 | [C06_BRIDGE_ADDITIVE_TAIL_TRANSFERS.md](C06_BRIDGE_ADDITIVE_TAIL_TRANSFERS.md) | Sharp additive truncation transfer, certified consumer schedules/constants, R9/ULBL/trace-purity bridges, and exact Poisson-kernel counterexample to tail-free volume uniformity |
 | [W38_099_CERTIFIED_ADAPTIVE_TRUNCATION.md](W38_099_CERTIFIED_ADAPTIVE_TRUNCATION.md) | Exact additive tail constants, conditional volume-uniform truncation theorem, closed-surface SU(2) formulas, Bernstein positivity certificates, and critical-window counterexample |
 | [Non_KP_multi_sheet_count_obstruction_and_parity_repaired_tail_criterio.md](Non_KP_multi_sheet_count_obstruction_and_parity_repaired_tail_criterio.md) | Arbitrary-ratio multi-sheet counterexample to 3*5^(F-1); parity-improved repaired 0.539/0.5395 certificates with explicit multi-sheet residual budget |
+| [SPIN_NETWORK_BLOCK_POSITIVITY.md](SPIN_NETWORK_BLOCK_POSITIVITY.md) | Exact all-spin formulas proving nonnegativity for all 1824 trivalent connected supports of weight 9-10 on the 2^4 torus, plus exact block-collapsed evaluator and 17/17 checks |
 
 ## Block averaging, operator inequalities, and obstructions
 
