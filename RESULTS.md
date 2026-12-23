@@ -350,6 +350,7 @@ of the Yang-Mills mass gap.
 - **Higher-chaos SDPI exact blocks: product-Hermite fibers, compressed kappa, non-Gaussian RP leakage** Exact product-Hermite SDPI blocks show chaos truncations fail and compressed kappa on the adjacent-pair mode is 1/[2(n'+2)^2-1] (n'^2 kappa -> 1/2), with non-Gaussian RP scale mixtures retaining kappa=675/3619.
 - **Higher-chaos SDPI exact blocks: product-Hermite fibers, chaos 2+ defect, non-Gaussian RP leakage** Exact finite product-Gaussian block computations plus non-Gaussian RP counterexample; actual 4D SU(2) Wilson remains OPEN.
 - **Higher-chaos SDPI exact blocks: compressed kappa and non-Gaussian RP leakage** PROVED kappa=1-1/(E[t0]E[1/t0])=1-1/(beta(1-epsD)); sharp m=2 kappa=1/(8n^2+16n+7); first-chaos kappa=0; non-Gaussian RP NUMERICAL obstruction.
+- **R1 Red-Team: higher-chaos SDPI exact blocks and RP leakage** : verified exact finite blocks for Opening 21; corrected product-Gaussian quadratic A(g)=2+1/n' (kappa n'^2->1/4); actual-Wilson SDPI and non-Gaussian RP leakage remain open.
 
 ## See also
 

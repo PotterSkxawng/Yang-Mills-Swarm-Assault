@@ -267,6 +267,7 @@ the historical working archive and are listed here for provenance only.
 | [HIGHER_CHAOS_SDPI_EXACT_BLOCKS.md](HIGHER_CHAOS_SDPI_EXACT_BLOCKS.md) | Exact 1D product-Gaussian Hermite-fiber SDPI blocks, chaos-2+ defect/truncation counterexamples, exact compressed kappa 1/[2(n'+2)^2-1] at adjacent-pair mode, and non-Gaussian RP leakage kappa=675/3619 |
 | [W37_186_HIGHER_CHAOS_SDPI_BLOCKS.md](W37_186_HIGHER_CHAOS_SDPI_BLOCKS.md) | Exact mode-resolved product-Hermite SDPI fiber formulas and scalar frontier; chaos-2 compressed kappa asymptotics (d+1)/(16n^2); d=1 chaos-4 ring defect K->1/8; non-Gaussian RP scale-mixture persistent kappa=675/3619. |
 | [W37_188_HIGHER_CHAOS_SDPI_BLOCKS.md](W37_188_HIGHER_CHAOS_SDPI_BLOCKS.md) | Exact product-Hermite sector Gram/kappa formulas, sharp chaos-2 product-Gaussian compressed M2 constant K=1/8, non-Gaussian RP leakage obstruction |
+| [HIGHER_CHAOS_SDPI_REDTEAM.md](HIGHER_CHAOS_SDPI_REDTEAM.md) | Independent exact checks of mode-resolved Gram, product-Hermite seam blocks, product-Gaussian chaos, RP Gaussian kappa=675/3619; /090 errata; actual-Wilson SDPI and non-Gaussian RP leakage OPEN. |
 
 ## Existence, renormalization group, and series
 
