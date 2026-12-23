@@ -449,6 +449,7 @@ of the Yang-Mills mass gap.
 - **UV-wing (GC*)/(CD-poly-W): coarse-oscillation barrier and fibre-necessity** PROVED (given Cor.166): Var_{mu^c}(f) <= (2 n0^4)^{-1} sum_x osc_x(f)^2; all subtorus averages of bounded local coarse observables have Var <= 2 M^2 (n0/L0)^{d'} -> 0; affine coset combos and bounded Lipschitz functions of averages decay; genuine fine/fibre witness remains OPEN.
 - **UV-wing B2: resampling-Poincare formulation, linear-Gaussian barrier, and exact certificates** Resampling-Poincare reformulation of (GC*), sharp product-measure BP(n,1), linear-Gaussian barrier, and rational Bessel certificate; targets remain OPEN for actual Wilson.
 - **UV-wing barriers: non-stationary Gaussian linear modes, bounded fibre toy witness, rStation and Yi Yu audit** Verified non-stationary Gaussian linear-mode barrier m/M, bounded tanh repair of the alternating-fibre toy, and finite audits of rStation #2/#11 corner/Hessian thresholds and Yi Yu/ product-Haar; actual-Wilson (GC*)/(CD-poly-W) remain OPEN.
+- **Rank-one nonlinear Gaussian barrier, SPIN truncation and flat-connection Bakry-Emery obstruction on the UV wing** New PROVED rank-one nonlinear Gaussian barrier E_n(g(a.X))/Var >= m/M (extending ), exact flat-connection BE failure for beta_W>1/3 (all UV-wing beta_k>=14), quantitative single-plaquette SPIN truncation table, and audit of rStation/Yi Yu/arhancanli claims; actual-Wilson CD-poly-W and GC* remain OPEN.
 
 ## See also
 
