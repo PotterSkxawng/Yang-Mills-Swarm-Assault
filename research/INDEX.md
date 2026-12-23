@@ -132,6 +132,7 @@ the historical working archive and are listed here for provenance only.
 | [CERTIFIED_2P1D_SU2_TRACE.md](CERTIFIED_2P1D_SU2_TRACE.md) | Exact quaternion-S3 reduction certifies actual 2+1D SU(2) transfer trace >1/8192 at beta=0.1,0.2; corrects raw-norm truncation ceiling limit from 4 to 3 |
 | [EXACT_N1_SLICE_ENGINE.md](EXACT_N1_SLICE_ENGINE.md) | Exact quaternion-moment engine, corrected commutator polynomial, exact rational pair matrices, and obstruction to finite character closure at nmax=1 |
 | [C02_CONSUMER_BRIDGE.md](C02_CONSUMER_BRIDGE.md) | Consumer statements, constants, counterexamples |
+| [RATIONAL_CORE_Z2_BRACKET.md](RATIONAL_CORE_Z2_BRACKET.md) | Lean 4 exact rational transfer-spectrum core, exact trace-bound certificate bracketing the 4D Z2 2x2x2 fixed-box X(1)=1/8192 threshold in t in (1/1000,1/625), and axiom/sorry/reproducibility audit. |
 
 ## Block averaging, operator inequalities, and obstructions
 
