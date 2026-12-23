@@ -473,6 +473,7 @@ of the Yang-Mills mass gap.
 - **Wall bridges SC-W/FT-W: repaired trace budgets, level-uniform constants, and finite-group pure-link separators** Exact constrained-class separators and repaired total-trace/FVC multiplicity budget (181 stdlib checks); both actual-Wilson wall bridges remain OPEN.
 - **: Exact trace budgets, finite-group separators, and level-uniform constants for SC-W/FT-W** : exact rational counterexamples to literal FT-W; sharp sufficient/necessary trace thresholds with a nonempty undecided band; exact multiplicity budgets; universal N_G/|G|>=8 finite-group separator theorem and restricted-holonomy formula D_Omega=15 ln(N_Omega/|G|); 25.1x conditional gain in the level-uniform Gram constant via exact-product optimisation; actual finite-beta 4D SU(2) Wilson bridges remain OPEN.
 - **Wall-bridge red-team: sharpness and target repairs, finite-group threshold, and cubic Walsh verification** Corrected sharpness quantifier and H1 target; every nontrivial finite group satisfies the reverse-separator E-failure threshold; independently verified the cubic Walsh/LP input; actual-Wilson SC-W and FT-W remain OPEN.
+- **Opening 38 referee replication: SC-W/FT-W repairs, exact traces, finite-group separators** R2 replication (108 PASS/0 FAIL): no actual-Wilson bridge closed; literal FT-W countered and repaired; exact trace/twist budgets and finite-group separators verified.
 
 ## See also
 

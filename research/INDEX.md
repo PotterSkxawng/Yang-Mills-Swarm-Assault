@@ -340,6 +340,7 @@ the historical working archive and are listed here for provenance only.
 | [WALL_BRIDGES_BUDGETS_SEPARATORS.md](WALL_BRIDGES_BUDGETS_SEPARATORS.md) | Repaired margin-scale optimizer (erratum), full-support finite-group forward separators, flat-family (H1) classification, and multiplicity-sharpened total-trace/FVC budget; actual Wilson bridges OPEN. |
 | [WALL_BRIDGES_EXACT.md](WALL_BRIDGES_EXACT.md) | Exact rational counterexamples to literal FT-W, sharp trace/multiplicity budgets, universal finite-group flat-refinement separators, and exact-product level-uniform growth optimisation (actual Wilson bridges OPEN). |
 | [WALL_BRIDGES_REDTEAM.md](WALL_BRIDGES_REDTEAM.md) | Red-team of SC-W/FT-W wall bridges, separators, exact trace budgets, level-uniform constants, and independent Walsh/LP verification. |
+| [OPENING38_WALL_BRIDGE_REFEREE.md](OPENING38_WALL_BRIDGE_REFEREE.md) | R2 verdict card and 108-check replication for Opening 38: literal FT-W false, FT-W* proved abstract, SC-W non-equivalence/level-uniformity witness, constrained-class separators and finite-group D=15log(N_G//G/), exact FVC/twist budgets, external integration. |
 
 ## Existence, renormalization group, and series
 
