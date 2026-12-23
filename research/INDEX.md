@@ -299,6 +299,7 @@ the historical working archive and are listed here for provenance only.
 | [R1_Red_Team_Opening_25_spin_network_loop_gas_conventions_sign_census_a.md](R1_Red_Team_Opening_25_spin_network_loop_gas_conventions_sign_census_a.md) | Adversarial audit of nonlocal spin-network/loop gas and global sign: resolves Tdag/Tconj conventions, corrects three claims, reproduces abstract negatives and extends positive lattice census to weight 12-16 cycles |
 | [SPIN_NETWORK_REFEREE.md](SPIN_NETWORK_REFEREE.md) | R2 referee replication for Opening 25: corrected orientation evaluator, exact S_8=1/648, abstract -1/2/-1/8 counterexamples, full 4888-support 2^4 census (0 negatives), errata, global I(A)>=0 OPEN. |
 | [GAUGE_COMPRESSION_TORONS.md](GAUGE_COMPRESSION_TORONS.md) | Opening 26: sharp beta_W=0 full-space H2 frontier (1,1) vs invariant (n'/(n'+2),1); factor-2 errata for /; exact S3 1D class-weight testbed; toron rotor flux-sector low-K covariance. |
+| [GAUGE_COMPRESSION_TESTBEDS.md](GAUGE_COMPRESSION_TESTBEDS.md) | Independent B2 checks: exact 1D/2D/3D/4D product-Haar H2 frontiers, normalization errata, low-K covariance and toron counts |
 
 ## Existence, renormalization group, and series
 
