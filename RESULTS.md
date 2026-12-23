@@ -244,6 +244,7 @@ of the Yang-Mills mass gap.
 - **Certified fixed-box traces at the crossover: 4D Z2, 2+1D Z2 and SU(2) (1,1,1) truncation-tail certificates** 4D Z2 2x2x2 at crossover t=13/60: certified X(1) in [2.9952378303,2.9952379483]=24537c; 2+1D Z2 principal 4x4,T=2 certified pass at t=1/10 (X2<5.53e-5<c) and fail at t=3/20 (>10.9c); SU(2) (1,1,1) exact rational tail table; 51/51 checks pass; actual 4D SU(2) Wilson remains OPEN.
 - **Principal-box CTL_s: slab free energy, tightness, UV pile-up, and purity sandwich** Derived twisted free-energy and purity-defect dictionaries, all-L block equivariance, tightness-escape classification, and a UV multiplicity counterexample for the principal-box CTL_s problem.
 - **Sectorwise block-spin equivariance and the CTL_s / (P) / (FV-LIM) escape barrier** under (CTL)_s the limit trace is a counting-measure Laplace transform; (P) holds iff it is not a finite exponential sum (lim_{t->0} L=infinity); sectorwise block-spin equivariance holds for every L>=2 (odd-L convention unnecessary); 2D SU(2) exact testbed confirms CTL+P; actual 4D principal-tuned Wilson OPEN.
+- **Principal-box trace tightness, finite-sampling barriers, and all-L block-spin equivariance** Derived exact finite-time spectral non-identifiability barriers, sharp rank-K Newton tightness, an atomic escape dichotomy under (CTL)_s, and all-L block-spin sector equivariance; the actual Wilson targets remain open.
 
 ## See also
 

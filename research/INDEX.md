@@ -68,6 +68,7 @@ the historical working archive and are listed here for provenance only.
 | [FIXEDBOX_TRACE_INDEPENDENT.md](FIXEDBOX_TRACE_INDEPENDENT.md) | Independent exact Z2 purity audit, certified 2+1D Z2 spectra, and repaired 4D (1,1,1) tail intervals; the 4D crossover trace remains open. |
 | [PRINCIPAL_BOX_TIGHTNESS_PURITY.md](PRINCIPAL_BOX_TIGHTNESS_PURITY.md) | Independent B2 results on principal-box (CTL)_s: twisted free-energy dictionary, anisotropic block equivariance, tightness escape classification, UV multiplicity counterexample, and purity-defect sandwich. |
 | [PRINCIPAL_BOX_CTLS_BARRIER.md](PRINCIPAL_BOX_CTLS_BARRIER.md) | Exact all-L sectorwise block-spin equivariance, counting-measure classification of (CTL)_s vs (P)/(FV-LIM), finite-sum escape test and independence counterexample; actual 4D principal-tuned Wilson remains OPEN |
+| [PRINCIPAL_TIGHTNESS_BARRIERS.md](PRINCIPAL_TIGHTNESS_BARRIERS.md) | Exact finite-sampling PTE barriers, rank-K Newton tightness, (CTL)_s escape dichotomy, and all-L block-spin sector equivariance for principal-box traces. |
 
 ## Block averaging, operator inequalities, and obstructions
 
