@@ -649,6 +649,7 @@ the historical working archive and are listed here for provenance only.
 | [GAUGE_COMPRESSION_FLUX.md](GAUGE_COMPRESSION_FLUX.md) | Synthesis theorem separating pure-gauge artifacts from physical H2 obstructions plus exact rational full-space/twisted-sector frontiers on 2D Z2 |
 | [GAUGE_COMPRESSION_EXACT_TESTBEDS.md](GAUGE_COMPRESSION_EXACT_TESTBEDS.md) | Exact rational 1D finite-beta compression theorem, 2D/3D Z2 flux-sector H2 tables, covariance kernels, and inherited-constant audit |
 | [GAUGE_COMPRESSION_EXACT.md](GAUGE_COMPRESSION_EXACT.md) | Exact rational brackets for lambda_min_perp, full-space C_A frontier, and periodic vs frustrated twisted-sector H2 on 2D Z2 2x2->1x1 |
+| [REDTEAM_FULL_SPACE_H2_FOUR_BLOCK.md](REDTEAM_FULL_SPACE_H2_FOUR_BLOCK.md) | Counterexample to Q=0 on the gauge-variant complement; corrected four-block theorem; W-block floors; coefficient erratum for a prior report |
 
 ## Existence, renormalization group, and series
 
