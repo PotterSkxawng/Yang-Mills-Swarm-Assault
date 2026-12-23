@@ -488,6 +488,7 @@ of the Yang-Mills mass gap.
 - **W37 Region 5-8 referee report: flux/twist, zero-free B-degree, Herglotz transport, character truncation triage and errata** Region 5-8 referee: 46 independent stdlib checks pass; 2D SU(2) zero-wall normalization error (/041) and c_log error flagged; all actual 4D Wilson targets remain OPEN.
 - **Referee region 9-12 verdict: closure obstructions, exact series, R12 ceilings, constructive RG** Region 9-12 referee verdict: full beta^16 and all-N closure cumulants exact; factor-1024 flag and 437 errata; extended R12 hybrid windows downgraded to PROOF SKETCH WITH GAPS; all actual-Wilson targets OPEN.
 - **W37 Region 13-16 referee verdict: C=1 product-Gaussian theorem, fibre-factor algebra, X_avg erratum** Region 13-16 referee: product-Gaussian full-space C=1 and all-d product singleton-max PROVED; long-correlation (SC) divergence corrected to finite limit 22.5487; errata flagged for /115/119/136/147.
+- **Referee Region 17-20: verdict, errata, and replication** All four openings remain OPEN for actual Wilson; exact operator/chaos/tower results and errata recorded.
 
 ## See also
 
