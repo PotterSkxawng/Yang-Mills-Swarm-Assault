@@ -567,6 +567,7 @@ the historical working archive and are listed here for provenance only.
 | [PRODUCT_GAUSSIAN_COHERENCE_PROOF_GAP_AUDIT.md](PRODUCT_GAUSSIAN_COHERENCE_PROOF_GAP_AUDIT.md) | Exact cross-A Gram formula refutes A-seam orthogonality; corrected pair values; C*=1 proof gap |
 | [W38_COHERENCE_GRAM_REDTEAM.md](W38_COHERENCE_GRAM_REDTEAM.md) | Cross-A Gram counterexample; exact aligned/collinear coherence; C=2 refuted; weighted/seam constants |
 | [W38_PRODUCT_GAUSSIAN_COHERENCE_REDTEAM.md](W38_PRODUCT_GAUSSIAN_COHERENCE_REDTEAM.md) | Cross-A Gram erratum, corrected transverse-pair table, exact pair/star theorems, and weighted/M2 transport red-team |
+| [W38_COHERENCE_M2_BRIDGE.md](W38_COHERENCE_M2_BRIDGE.md) | Exact cross-A Gram correction, sharp coherence-to-M2 transport, and block-averaging route consumer chain |
 
 ## Existence, renormalization group, and series
 
