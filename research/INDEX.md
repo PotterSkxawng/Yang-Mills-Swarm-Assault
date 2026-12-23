@@ -527,6 +527,7 @@ the historical working archive and are listed here for provenance only.
 | [NON_KP_REPRO_AND_BOUNDARY_AUDIT.md](NON_KP_REPRO_AND_BOUNDARY_AUDIT.md) | Independent certified rerun: corrected Np=(4,60,80,1092,2728), exact F=12/F=16 cap weights, endpoint margin, and profile ceilings |
 | [NON_KP_MULTISHEET_W38.md](NON_KP_MULTISHEET_W38.md) | Superexponential multi-sheet component family defeats unweighted tails; exact parity-profile ceilings 0.5541 and 0.5568 with feasible certificates |
 | [CONSTRUCTIVE_RG_TERMINAL_LANDING.md](CONSTRUCTIVE_RG_TERMINAL_LANDING.md) | Proved sharp spectral rank/multiplicity envelope for (B°)/(M°) terminal landing; constructive RG (CF)_SN/(UCA*) spec chain, wrapping 32/17 theorem, and spin-network sign frontier |
+| [SHARP_ONEBOX_THRESHOLD_AND_BRIDGE_SEAM_POSITIVITY.md](SHARP_ONEBOX_THRESHOLD_AND_BRIDGE_SEAM_POSITIVITY.md) | Exact X_T/psi_T threshold/multiplicity theorem plus bridge-seam spin-network factorization and positivity |
 
 ## Existence, renormalization group, and series
 
