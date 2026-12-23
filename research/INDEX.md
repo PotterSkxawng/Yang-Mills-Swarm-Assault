@@ -363,6 +363,7 @@ the historical working archive and are listed here for provenance only.
 | [CERTIFIED_COMPUTATION_2.md](CERTIFIED_COMPUTATION_2.md) | Exact rational certificates: higher-chaos massive/reduced Gaussian brackets and exact constants, Gram-margin optimizer intervals, repaired 4x4 fibre/Gram certificate and erratum, toron algebraic constants and free-rotor x* |
 | [TESTBEDS.md](TESTBEDS.md) | Exact replication of 1D Ising, 2D Z2 gauge, Gaussian, finite-group, and 2D SU(2) torus testbeds; resolves W36 2D torus normalization conflict and factor-1024 flag |
 | [W37_REPRODUCIBILITY_INDEX.md](W37_REPRODUCIBILITY_INDEX.md) | Pure-stdlib audit of W37 reports, 2483 Python files, 1445 logs: non-stdlib dependencies, missing artifacts, tracebacks, and 43 sandbox check-script replays |
+| [ERRATA_REGISTER.md](ERRATA_REGISTER.md) | Coordinated W37 errata register (E37-01..E37-12) with exact primary checks; six public-facing stale claims in toron scaling, CTL odd-L, SDPI Gram validity, Wilson V2 quotient, corner covariance, positivity thresholds |
 
 ## Existence, renormalization group, and series
 
