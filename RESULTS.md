@@ -211,6 +211,7 @@ of the Yang-Mills mass gap.
 - **Flux/twist sector splitting: exact thresholds and 2D benchmarks** Exact finite-N flux-vacuum-twist inequalities and 2D finite-group benchmarks (Z2,Z3,Z4,Z2xZ2,S3,D4); actual Wilson OPEN.
 - **Flux/twist sector splitting scout: finite-group 2D benchmarks and convention audit** 85 PASS/0 FAIL exact checks; finite-group Z_q principal-box thresholds and twist-ratio sharpness; convention audit; actual 4D Wilson OPEN.
 - **Zero-free to B-degree criterion: analytic PF classification and exact thresholds** Exact PF two/multi-state threshold a_*+log M_N, rank-d zero-free strip W_d=atan(pi/log(d-1)) and d_max=117 vs delta*, Herglotz strip bound, complex-zero cyclic counterexamples; actual Wilson tuning remains OPEN.
+- **Opening 12 scout: constructive RG closure, recoupling signs, terminal landing, and O4 chain** Opening 12 common specification: repaired (UCA*) with explicit activity/n0^crit and literal-(UCA) counterexample; (CF)_SN explicit/non-circular but OPEN; recoupling 6j scan 363/180 negative and channel-projector basis qualifier; new exact threshold separation X<=1/8192 gives psi<1/4096 (rank-2 counterexample to psi<=1/4097), psi<=1/4097 implies X<=1/8192; O4 chain statuses/constants mapped, existence-side only.
 
 ## See also
 

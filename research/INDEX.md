@@ -133,6 +133,7 @@ the historical working archive and are listed here for provenance only.
 | [R8_FIXED_MARGIN_CROSS.md](R8_FIXED_MARGIN_CROSS.md) | Opening 19 (R8): new exact bound delta^2 <= alpha*beta*kappa, sandwich alpha(1-kappa)<=alpha_D<=alpha, dominance of leakage-only Gram branches, sharpened fixed-margin closure, repaired exact 4x4 certificate, scalar extremal classification, quantifier audit; actual Wilson inputs OPEN. |
 | [FLUX_TWIST_SCOUT_W37_048.md](FLUX_TWIST_SCOUT_W37_048.md) | Opening 5 scout: exact finite-N cubic flux/twist dictionary, new Z_q 2D principal-box benchmarks, and flux/twist convention audit vs Misumi and rStation |
 | [ZERO_FREE_B_DEGREE_W37_052.md](ZERO_FREE_B_DEGREE_W37_052.md) | Exact two/multi-state PF classification for -N log(lambda1/lambda0) >= a_* vs B-degree, Herglotz strip bound, rank-d and complex-zero toys; actual Wilson evaluation OPEN |
+| [OPENING12_RG_CLOSURE_SCOUT.md](OPENING12_RG_CLOSURE_SCOUT.md) | Opening 12 scout: common (UCA*)/(CF)_SN specification, recoupling positivity ledger, (CB0)/(CB1) and exact X/psi threshold correction, O4 existence chain map and consumer constants; all actual-Wilson targets OPEN. |
 
 ## Existence, renormalization group, and series
 
