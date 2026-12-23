@@ -85,6 +85,7 @@ the historical working archive and are listed here for provenance only.
 | [ZERO_FREE_OPTIMIZED_TRANSPORT.md](ZERO_FREE_OPTIMIZED_TRANSPORT.md) | Optimized zero-free strips, Herglotz bounds, and transport-effectivity estimates for the analytic route. |
 | [R3_ALL_N_CLOSURE_W37.md](R3_ALL_N_CLOSURE_W37.md) | Opening 9 exploit-bridge: exact m4/t^16 and beta^10 bent-pair coefficient, leading log-character kills N=1..15 (N=3 ratio 36/43375), general-N entire-order obstruction, b=2 optimal block factor, vs /W36 series reconciliation |
 | [CONSTRUCTIVE_RG_COMMON_SPEC.md](CONSTRUCTIVE_RG_COMMON_SPEC.md) | Opening 12: fixed-reference (CF)_SN/(UCA*) specification and equivalence, reference-smallness obstruction, exact S8 seam amplitude, (CB0)/(CB1)/(UPT) separations, O4 DAG audit |
+| [OPENING12_R2_REFEREE_VERDICT.md](OPENING12_R2_REFEREE_VERDICT.md) | Independent R2 replication/verdict for Opening 12: 2D torus adjudication, spin-network amplitudes, recoupling signs, precise UCA*/CF_SN spec, threshold separation, O4 chain; all actual-4D targets OPEN |
 
 ## Block averaging, operator inequalities, and obstructions
 
