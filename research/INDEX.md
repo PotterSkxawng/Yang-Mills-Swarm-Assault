@@ -561,6 +561,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_WEIGHTED_COHERENCE_SHARP_1.md](W38_WEIGHTED_COHERENCE_SHARP_1.md) | Exact 4-star monomial proves K_W>=1 and refutes K_W=1/4 as global sharp constant |
 | [COHERENCE_GRAM_AUDIT.md](COHERENCE_GRAM_AUDIT.md) | Refutes A-seam orthogonality, gives exact cross-A Gram formula, and certifies low-support coherence values |
 | [W38_PRODUCT_GAUSSIAN_FULL_GRAM_COHERENCE.md](W38_PRODUCT_GAUSSIAN_FULL_GRAM_COHERENCE.md) | Cross-A Gram gap confirmed; C=2 counterexample refuted; exact multi-edge tables; seam/V2/weighted transport audit |
+| [PRODUCT_GAUSSIAN_COHERENCE_GRAM_AND_WEIGHTED_TRANSPORT.md](PRODUCT_GAUSSIAN_COHERENCE_GRAM_AND_WEIGHTED_TRANSPORT.md) | Refutes A-seam orthogonality in product-Gaussian C=1 proof; exact full Gram; certified cube-cut enumeration; sharp W-M2 transport |
 
 ## Existence, renormalization group, and series
 
