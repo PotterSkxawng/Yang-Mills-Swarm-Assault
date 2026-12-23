@@ -264,6 +264,7 @@ the historical working archive and are listed here for provenance only.
 | [GRAM_MARGIN_AUDIT.md](GRAM_MARGIN_AUDIT.md) | Hostile audit of Opening 20 (/SDPI_GRAM_CLOSE): corrects boundary K formula and tower quantifier, certifies exact K1*, m*, varpi_max, required (K0,K1) target tables, and Cor. 102 propagation; actual-Wilson inputs remain OPEN. |
 | [R2_Referee_Replication_R9_optimized_Gram_margin_and_tower_summability.md](R2_Referee_Replication_R9_optimized_Gram_margin_and_tower_summability.md) | R2 replication of ; errata; operator-level sharpened Gram closure CB_op |
 | [R9_optimized_Gram_margin_polynomial_tower_summability_and_Cor_102_marg.md](R9_optimized_Gram_margin_polynomial_tower_summability_and_Cor_102_marg.md) | Scout audit of R9: exact K1*, m*, varpi_max, errata, polynomial pq>1 summability, general-tower and n^-2 optimizers, Cor. 102 propagation and target margins |
+| [HIGHER_CHAOS_SDPI_EXACT_BLOCKS.md](HIGHER_CHAOS_SDPI_EXACT_BLOCKS.md) | Exact 1D product-Gaussian Hermite-fiber SDPI blocks, chaos-2+ defect/truncation counterexamples, exact compressed kappa 1/[2(n'+2)^2-1] at adjacent-pair mode, and non-Gaussian RP leakage kappa=675/3619 |
 
 ## Existence, renormalization group, and series
 
