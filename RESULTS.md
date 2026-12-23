@@ -188,6 +188,7 @@ of the Yang-Mills mass gap.
 - **Hypothesis-minimality audit of the rational SDPI/transfer Lean core and WP0 statement-fidelity matrix** PROVED (Lean core, standard axioms): 9 strengthened/weakened rational SDPI/transfer theorems, with conditional_gram_closure reduced from 13 to 9 hypotheses; all 9 remaining hypotheses have exact rational counterexample witnesses; ChallengeV02 WP0 audit and consumer DAG completed; 4D Wilson targets remain OPEN.
 - **Existence-side Lean audit kit and statement-fidelity protocol** Exact checks: 50/50 core PASS, 13/13 audit self-tests, 281/281 fidelity/DAG checks; 90 Lean files scanned with 3 sorry hits and 407 standard-axiom log entries; rational SDPI core kernel replay PASS.
 - **Existence-side Lean formalization and verification scout** Scout state map for existence-side Lean formalization: no 4D Wilson mass-gap Lean proof; verification protocol and fidelity patch list.
+- **Pre-publication audit of the 2026-12-23 candidate reports: gate, metadata, and link findings** A read-only static audit found 90 of 118 latest candidate packages would fail at least one public check before manual review, mostly from unsanitized metadata and helper attachments.
 
 ## See also
 

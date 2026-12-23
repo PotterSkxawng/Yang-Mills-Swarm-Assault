@@ -111,6 +111,7 @@ the historical working archive and are listed here for provenance only.
 | [LOWD_BL_H2_SEPARATORS.md](LOWD_BL_H2_SEPARATORS.md) | Exact all-Lx 2D Z2 gauge tube theorem delta=m^4/(1+m^4+m^8), rational certificates, and consolidated BL vs X_avg/H2 low-D separators |
 | [SPIN_NETWORK_ORIENTATION_SIGN.md](SPIN_NETWORK_ORIENTATION_SIGN.md) | Corrected orientation evaluator: negative abstract F=2 amplitudes, 6j clarification, weight-8/10 seam amplitudes, and open global sign test |
 | [W37_232_GAUGE_SECTORS.md](W37_232_GAUGE_SECTORS.md) | Exact 1-form charge sector decomposition; holonomy-support vs charge-sector Fourier duality; new 4x4->2x2 Z2 exact-orbit testbed and exterior-loop ranks |
+| [W37_PUBLIC_AUDIT.md](W37_PUBLIC_AUDIT.md) | Static audit of 118 latest candidate packages: public-gate breakdown, sanitizer gaps, metadata checks, and one Markdown math-link trap. |
 
 ## Existence, renormalization group, and series
 
