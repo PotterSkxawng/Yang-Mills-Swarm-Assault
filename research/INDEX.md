@@ -61,6 +61,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_NEAR_THRESHOLD.md](TORON_NEAR_THRESHOLD.md) | Exact rational Ritz K=16 failure for all beta>=0.18 by scaling; K=10-23 optimized allowances; V_nz chart oscillation resolved |
 | [TORON_R7_REDTEAM.md](TORON_R7_REDTEAM.md) | Independent exact-moment Ritz K=11-23, V_nz periodic oscillation vs allowances, scaling proof of constant-mode failure for all beta >= 0.21, and reconciliation/audit |
 | [R7_TORON_VERDICT.md](R7_TORON_VERDICT.md) | R7 toron verdict: period-pi V_nz 3.374904 below K4/K7/K11/K16 allowances; exact K11/K16 Ritz certificates; constant-mode failure for all beta>=0.21 |
+| [ANISOTROPIC_HOLONOMY.md](ANISOTROPIC_HOLONOMY.md) | Exact anisotropic one-loop holonomy extrema and shape scaling; flux/vacuum sector budgets; corrected 9.84-12.09 window and Weyl-cell check |
 
 ## Block averaging, operator inequalities, and obstructions
 

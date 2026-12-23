@@ -234,6 +234,7 @@ of the Yang-Mills mass gap.
 - **R7 toron referee: V_nz chart, K11/16 Ritz, beta threshold** R7 toron decision: period-pi V_nz oscillation 3.374904 cannot lift at beta=1; exact rational K=11/K=16 Ritz certificates plus dilation monotonicity prove flat-chart constant-mode failure for all beta>=0.21.
 - **R7 scout synthesis: V_nz, Ritz K=10-28, beta>=0.21 decision** Reduced constant-mode model: V_nz extension oscillation 3.3749 lies below all certified allowances (trace K=23 4.272; full-G K=28 ~6.075); H_cl fails (B°) for all beta>=0.21 (opt trace threshold 0.2031 K=4, 0.1731 K=23; full-G >=0.102); actual 4D Wilson OPEN.
 - **Corrected one-loop holonomy extrema, thick-torus anisotropy, and sharpened flux-vacuum budgets** Independent Ewald/theta checks (128 PASS/0 FAIL): corrected one-loop extrema 2.066494; anisotropic escape roots r=0.343995 and 14.75256 (thick-torus completion); zero-flux vacuum strictly cheapest; balanced flux-gap floor log(7/delta)=10.9568; window (9.837230643,12.091537311).
+- **Anisotropic holonomy extrema, shape scaling, and sector budgets** Exact anisotropic one-loop extrema (all shapes), needle Gt^2 / pancake (pi^2/24)t^8 scaling, anisotropy-induced flux-sector ordering flip, and sharpened sector budget; actual 4D Wilson remains OPEN.
 
 ## See also
 
