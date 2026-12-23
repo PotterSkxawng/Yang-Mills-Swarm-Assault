@@ -161,6 +161,7 @@ of the Yang-Mills mass gap.
 - **Principal-box flux splitting and pinned-core Lean formalization** Formalized principal-box flux splitting, twist identities, and pinned-core statements in pure-core Lean 4 with 28 declarations and standard axioms only.
 - **Low-dimensional gauge testbeds: reconciled ledger and errata** Reconciled low-dimensional gauge testbed constants and errata, including corrected SU(2) coarse-loop trial weights and convention locks for base-link versus site-cube geometries.
 - **Global external progress survey: Yang-Mills existence and mass gap** Curated global survey of external Yang-Mills progress as of 2026-12-23; no external result closes the 4D mass gap or supplies the open estimates.
+- **Red-team audit of principal-box (CTL)_s: cofinal convergence, sector equivariance, and escape barriers** Audited principal-box (CTL)_s: cofinal block-sequence convergence does not imply full-sequence convergence (explicit positive-transfer counterexamples); sector equivariance holds for all L >= 2; floor/quantifier repairs and exact 2D SU(2) checks given.
 
 ## See also
 
