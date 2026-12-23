@@ -537,6 +537,7 @@ of the Yang-Mills mass gap.
 - **Balaban CRE page-image verification and UV-OS print locks** CRE pp.246/255/256/262/263 page-image verified; beta_B feasibility iff beta_B>0; kappa_*>=7; full 14-site Lean 0<=betaB patch proposed
 - **Borel t=2 critical-manifold exponents for constrained SU(2) worldsheets** Exact Hessian proof of simple-pole nearest singularities for C_m (m>=5), C_4 triple-intersection log-squared correction, and overflow/errata fixes; actual 4D legal-torus a=2 cancellation remains open.
 - **Aggregate-trace allocation, multiplicity-aware split/twist FVC budgets, and finite-group flat defects** : sharp aggregate-trace allocation theorem T*=e^{1/1096}-1, multiplicity-aware split/twist FVC envelopes, and exact finite-group c4 defect formula/table (209 PASS checks).
+- **Lean rational cores: 4x4 strict-gap certificate and erratum** Two self-contained Lean 4 rational cores compile with standard axioms only: boundary-regime erratum core and 4x4 strict-gap certificate (valid lower bound > 2, old claimed lower bound lies above true upper bound); independent replay confirms 256 standard-axiom and 23 axiom-free declarations in the new pure-core corpus.
 
 ## See also
 

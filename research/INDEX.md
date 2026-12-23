@@ -389,6 +389,7 @@ the historical working archive and are listed here for provenance only.
 | [Balaban_CRE_page_image_verification_and_UV_OS_print_locks.md](Balaban_CRE_page_image_verification_and_UV_OS_print_locks.md) | Page-image verification of Balaban CRE (2.6)-(2.9),(2.44)-(2.46), exact beta_B/kappa_* fixes, Lean/TeX print-lock patches |
 | [BOREL_T2_CONSTRAINED_WORLDSHEETS.md](BOREL_T2_CONSTRAINED_WORLDSHEETS.md) | Exact Hessian nondegeneracy and nearest Borel singularity types for solvable constrained SU(2) worldsheets C_m; C_4 log-squared resolution correction; legal-torus a=2 remains open |
 | [AGGREGATE_TRACE_SPLIT_TWIST_FVC_FINITE_GROUP.md](AGGREGATE_TRACE_SPLIT_TWIST_FVC_FINITE_GROUP.md) | Sharp aggregate-trace FVC budget, multiplicity-aware split neutral/flux and twist budgets, and exact finite-group commuting-4-tuple defect table. |
+| [LEAN_RATIONAL_CORES.md](LEAN_RATIONAL_CORES.md) | Machine-checked Lean rational cores for the 4x4 Gram strict-gap certificate (repaired direction) and margin-scale erratum, plus independent axiom audit of new pure-core modules |
 
 ## Existence, renormalization group, and series
 
