@@ -795,6 +795,7 @@ the historical working archive and are listed here for provenance only.
 | [C16_BRIDGE_M20_BEFF.md](C16_BRIDGE_M20_BEFF.md) | O4c/N_b row-sum exponent transfer M=20, five-way B_eff residual theorem, certified T1/T2/T5 shifts, sharp counterexamples, C16 consumer map |
 | [C16_BRIDGE_MASTER_TAIL_OBSTRUCTION.md](C16_BRIDGE_MASTER_TAIL_OBSTRUCTION.md) | Consumer-ready O4c/LOC2 plus tail-attractor closure theorem with exact R1/R2/R3 residual split, certified constants, and explicit l2 tail counterexamples to finite-dimensional spectral weakening |
 | [C16_RATIONAL_LEAN_CORE.md](C16_RATIONAL_LEAN_CORE.md) | Lean 4 rational core (38 theorems, standard axioms) plus 44-check exact certificate and read-only Lean audit |
+| [O4C_SHARP_RATE_AND_F2_VERIFY.md](O4C_SHARP_RATE_AND_F2_VERIFY.md) | F2 rerun 82/0 plus sharp delta0 rate and torus rate improvement |
 
 ## See also
 
