@@ -497,6 +497,7 @@ of the Yang-Mills mass gap.
 - **W37 cross-wave triage and global errata ledger (revised)** No top-tier/secondary-tier result; product-Gaussian coherence constant C=1 proved and C=10/9 and C=2 counterexamples refuted; revised 28-entry errata summary
 - **Statement fidelity: WP0 and consumer statements vs external Yang-Mills formalizations** No external statement is equivalent to the Jaffe-Witten/Clay target; exact mismatch matrix and four public-doc discrepancies recorded.
 - **W37 Cavalry Lean: 93 exact rational certificates (PTE, cubic twist LP, scalar blocks/RP, C_sec)** : 93 Lean 4 core declarations (57 axiom-free decide certificates + 36 universal Rat identities, standard axioms only); 6707/6707 exact stdlib checks; actual 4D Wilson OPEN.
+- **Lean Human Map: formalization inventory, dependency DAG, and claim-to-open-input ledger** W37 Lean human map: 99-module public / 90-module working Lean DAG, 37 claim cards, 35/35 static+audit checks, and independent compile/axiom audits of W32D (63/63), W36B (28/28), W36D (55/55), W36Cavalry (92/92), W36C (22/22 zero-axiom), W37B2 TransferTower (26/26), W32B BlockAlgebra (11/11).
 
 ## See also
 
