@@ -622,6 +622,7 @@ the historical working archive and are listed here for provenance only.
 | [PRODUCT_COVERING_ERRATUM_AND_TWO_LINK_TAIL.md](PRODUCT_COVERING_ERRATUM_AND_TWO_LINK_TAIL.md) | Counterexample to earlier report Lemma D; exact all-d two-link tail dominance; block-averaging route consumer bridge |
 | [C13_LEAN_CORE.md](C13_LEAN_CORE.md) | 62 new Lean 4 theorems + exact Fraction rank/constant certificates and source/axiom audit for C13 low-D testbeds |
 | [INDEPENDENT_RERUN_C13.md](INDEPENDENT_RERUN_C13.md) | Pure-stdlib rerun: exact rational checks and earlier report n-prime-eps column erratum (factor 2) |
+| [C13_XAVG_H2_BL_LOWD_TESTBEDS.md](C13_XAVG_H2_BL_LOWD_TESTBEDS.md) | Exact 1D Ising p=1 X_avg theorem, BL separator table, 2D Z2 tube constants, pinned ladder D_k formulas, and top C13 attacks |
 
 ## Existence, renormalization group, and series
 
