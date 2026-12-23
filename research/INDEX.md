@@ -359,6 +359,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_CROSS_WAVE_TRIAGE_ERRATA.md](W37_CROSS_WAVE_TRIAGE_ERRATA.md) | Cross-wave triage of W37: 0 top-tier/0 secondary-tier; exact adjudication of product-Gaussian coherence constant C=1; 28 errata entries and public-doc flags (revised snapshot 07:30Z) |
 | [LEAN_CERTIFICATES.md](LEAN_CERTIFICATES.md) | Lean 4 core certificates and consumer map for W37 exact rational results (/040/044/045/133/134/147). |
 | [LEAN_HUMAN_MAP.md](LEAN_HUMAN_MAP.md) | Human-readable map of the public (99 modules) and working (90 modules) Lean trees: import DAG, 37 claim cards mapped to files, assumptions and open inputs, fidelity ledger, and independent Init-only compile/axiom audits (W32D plus 9 public-only modules). |
+| [CERTIFIED_EXACT_SERIES_BETA16.md](CERTIFIED_EXACT_SERIES_BETA16.md) | Independent re-enumeration of 20,413 supports (16,568 at area 16), exact all-half and cost-16 mixed amplitudes, beta^16 series, 2D torus normalization adjudication, and W36 errata checks |
 
 ## Existence, renormalization group, and series
 
