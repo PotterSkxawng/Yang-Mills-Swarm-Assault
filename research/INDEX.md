@@ -270,6 +270,7 @@ the historical working archive and are listed here for provenance only.
 | [HIGHER_CHAOS_SDPI_REDTEAM.md](HIGHER_CHAOS_SDPI_REDTEAM.md) | Independent exact checks of mode-resolved Gram, product-Hermite seam blocks, product-Gaussian chaos, RP Gaussian kappa=675/3619; /090 errata; actual-Wilson SDPI and non-Gaussian RP leakage OPEN. |
 | [HIGHER_CHAOS_SDPI_REFEREE.md](HIGHER_CHAOS_SDPI_REFEREE.md) | Independent replication of product-Gaussian all-chaos SDPI blocks, mode-resolved Gram, RP-Gaussian compressed kappa, and an exact non-Gaussian RP Ising testbed; actual Wilson targets remain OPEN. |
 | [SEAM_BOUNDARY_ASPECT.md](SEAM_BOUNDARY_ASPECT.md) | Independent exact 16-offset seam enumeration (one polynomial erratum), unified Gaussian projection replication, critical s-window limit, and general-noise product-Gaussian boundary-only Theta(n'^4) family at L~n'^{5/4}; Wilson target OPEN. |
+| [SEAM_GRAM.md](SEAM_GRAM.md) | Opening 22: exact 16-offset seam counts, boundary-only O(n'^3) theorem, unified two-parameter Gaussian n'^4 counterexample family, errata and L-aspect quantifiers |
 
 ## Existence, renormalization group, and series
 

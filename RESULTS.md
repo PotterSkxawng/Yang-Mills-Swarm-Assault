@@ -353,6 +353,7 @@ of the Yang-Mills mass gap.
 - **R1 Red-Team: higher-chaos SDPI exact blocks and RP leakage** : verified exact finite blocks for Opening 21; corrected product-Gaussian quadratic A(g)=2+1/n' (kappa n'^2->1/4); actual-Wilson SDPI and non-Gaussian RP leakage remain open.
 - **R2 Referee Card: Higher-Chaos SDPI Exact Blocks** 62/62 exact checks pass; product all-chaos sector theorem, Block2/RP-Gaussian kappa=675/3619, flat-face kappa=1/(2n'+1)^2 replicated; new non-Gaussian RP Ising toy has kappa<=0.05 while C_F grows; no actual-Wilson SDPI/H2 claim.
 - **Seam/offset weighted Gram: exact counts, boundary-only O(n'^4) family and L-aspect phase** Exact 16-offset seam/overlap count audit; boundary-only (Loc) product-Gaussian seam family with sharp L-aspect phase Theta(Λ^4 n'^3) and growing-aspect Theta(n'^4); actual Wilson OPEN.
+- **Seam/offset weighted Gram: unified n'^4 phase diagram, boundary-support theorem, L-aspect ledger** Unified K(alpha,beta)=960(alpha-beta)^2/... n'^4 coefficient; exact 16-offset table; polynomial erratum; boundary-support L-uniform 2n'^3 theorem.
 
 ## See also
 
