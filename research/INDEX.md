@@ -548,6 +548,7 @@ the historical working archive and are listed here for provenance only.
 | [AREA18_SERIES_BOREL_143.md](AREA18_SERIES_BOREL_143.md) | Exact corrected b=2 coarse activity through beta^18 with area-18 amplitudes, oriented-epsilon audit, and cost-<=18 Borel log cumulative |
 | [EXACT_SERIES_BETA18.md](EXACT_SERIES_BETA18.md) | Certified area-18 enumeration 101616 supports, exact all-half beta18 coefficient and Borel t=2 leading-log coefficient; legal-torus t=2 remains open |
 | [BOREL_T2_JET_AND_LEGAL_TORUS_U1.md](BOREL_T2_JET_AND_LEGAL_TORUS_U1.md) | Exact rational t=2 Borel singular expansion of the cost-16 coarse activity with no cancellation through order 16, plus theorem excluding real U(1) critical values in (0,2] on legal tori |
+| [BOREL_REDTEAM_FLUX_T2.md](BOREL_REDTEAM_FLUX_T2.md) | All-flux algebraic-integer obstruction at A=2, legal anisotropic flux counterexample A=1.99889<2, lateral-exponent erratum, and area-18 code audit |
 
 ## Existence, renormalization group, and series
 
