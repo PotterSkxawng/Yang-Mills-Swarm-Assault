@@ -184,6 +184,7 @@ the historical working archive and are listed here for provenance only.
 | [R4_CHARACTER_TRUNCATION_REDTEAM.md](R4_CHARACTER_TRUNCATION_REDTEAM.md) | R1 red-team audit of Opening 8: leading N_pos asymptotic proved, exact log+constant threshold law, N_pos(50)=112 correction, delta_N factor-2 bug and corrected Lemma T scope. |
 | [R4_ADAPTIVE_CERTIFIED_TRUNCATION.md](R4_ADAPTIVE_CERTIFIED_TRUNCATION.md) | Rigorous N_pos(beta) = alpha_* beta + c_log log beta + O(1), single-plaquette additive Lemma T, exact rational tail certificates, and  factor-2 erratum |
 | [BLOCKED_CLOSURE_OBSTRUCTION.md](BLOCKED_CLOSURE_OBSTRUCTION.md) | Obstruction to all-N exponential character closure and an all-b block-factor trade-off for the 4D coarse action. |
+| [ALL_N_CLOSURE.md](ALL_N_CLOSURE.md) | Exact all-N closure theorem via leading planar moments and _0F_3 order; m4/t^16=1/41472000; beta^10 bent-pair 3/524288; b=2 optimal; /W36 series reconciliation |
 
 ## Existence, renormalization group, and series
 
