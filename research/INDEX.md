@@ -49,6 +49,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_CONSUMER_BRIDGE.md](TORON_CONSUMER_BRIDGE.md) | Exact oscillation-to-B0 transfer theorem, certified Omega_crit(0.21)=9.509613594, abstract countermodels separating reduced-model failure from B_tun/E, and acyclic consumer DAG. |
 | [PRINCIPAL_BOX_CONSUMER_DAG.md](PRINCIPAL_BOX_CONSUMER_DAG.md) | Exact finite-N consumer interface for (CTL)_s, (P), (FV-LIM), (RG-LIM); sharp Montel-Blaschke discrete-time theorem; certified acyclic consumer DAG; 205 exact checks. |
 | [REPORT.md](REPORT.md) | Exact sharp norm-tail theorem for block compressions; sharp Wilson (1,1,1) tail delta_W36/(4-r); certified rational N_min tables and recertified conditional X(1) intervals (width /~4); 6/6 checks |
+| [TUNED_BOX_ENTROPY_AND_ZERO_FREE_GAP.md](TUNED_BOX_ENTROPY_AND_ZERO_FREE_GAP.md) | Exact B-degree entropy identity; zero-free half-plane threshold gap; certified 2D SU(2) Wilson tower thresholds and 4D free-gluon benchmark; actual 4D Wilson OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
