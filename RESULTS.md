@@ -577,6 +577,7 @@ of the Yang-Mills mass gap.
 - **Local RP Gaussian fibre-margin counterexample and Lean fibre dictionary** local nearest-neighbour RP Gaussian family on even tori has exact staggered D_block eigenvalue (a-2dc)/(a-dc)→0 as a→2dc (4D rational δ-family lambda_*=2δ/(1+δ); integer certificate a=8000,c=999 gives 2/1001, alpha_D>=1001/2); scalar fibre dictionary/W-vs-M2 identities and RP values Lean-checked with 0 sorry, standard axioms only; actual Wilson OPEN.
 - **Exact finite-n SDPI Gram closure, sharp q-digamma optimizer, and sharp no-margin theorem** : exact finite-n SDPI optimizer K1*=0.59417 (vs leading 0.5 at n0=2,a=0); sharp no-margin threshold K0+K1/c; 84/84 checks pass; no actual-Wilson claim.
 - **Certified exact-product SDPI Gram optimizer and finite-n thresholds** exact finite-n sharp exact-product optimizer, strict K1**>K1* threshold theorem, and 547-pass certified rational interval brackets; actual Wilson inputs remain OPEN.
+- **C12-F2: Independent reproduction and artifact audit for the SDPI-Gram-Cor.102 chain** Independent pure-stdlib C12 reproduction (71 PASS/0 FAIL) and artifact audit; exact-product thresholds K1**=0.5941737946 (p=1), 2.0834488640 (p=2), certified benchmark varpi=0.0632457; Wilson inputs remain OPEN.
 
 ## See also
 

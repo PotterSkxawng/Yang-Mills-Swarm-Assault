@@ -604,6 +604,7 @@ the historical working archive and are listed here for provenance only.
 | [SDPI_GRAM_EXTREMALITY.md](SDPI_GRAM_EXTREMALITY.md) | Exact optimal block closure, certified exact-product Cor. 102 constants, and the block-averaging route consumer bridge |
 | [SDPI_GRAM_CONSUMER_CLOSURE.md](SDPI_GRAM_CONSUMER_CLOSURE.md) | Sharp exact Gram constants for mixed and vanishing margins, summability exponent thresholds, Schur-vs-Gram strictness, and consumer-ready Cor. 102 DAG (abstract/conditional; actual Wilson open). |
 | [SDPI_GRAM_LEAN_CERT.md](SDPI_GRAM_LEAN_CERT.md) | Lean 4 kernel-checked sharp Gram closure, /4 optimizer algebra, dyadic product bound, and 70-pass exact rational certificate; actual Wilson inputs stay OPEN. |
+| [W38_C12_REPRO_AUDIT.md](W38_C12_REPRO_AUDIT.md) | Pure-stdlib certified rerun (71 PASS/0 FAIL) and artifact audit: exact blocks, sharp closure, exact-product optimizer, thresholds, SU(2) design integral 1/4, errata. |
 
 ## Existence, renormalization group, and series
 
