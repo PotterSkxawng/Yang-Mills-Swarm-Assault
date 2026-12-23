@@ -558,6 +558,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_C09_F2_RERUN_SERIES_BOREL.md](W38_C09_F2_RERUN_SERIES_BOREL.md) | Pure-stdlib rerun package: 50/0 driver plus 7 prior-slot reruns; exact beta16, partial beta18, 20,413-support/amplitude audit, Borel cumulative -8372560/pi, action-2 lifts; dependency and missing-artifact flags. |
 | [COST18_COMPLETENESS_BETA18_BOREL_JET.md](COST18_COMPLETENESS_BETA18_BOREL_JET.md) | Exact proof of no cost-17/18 mixed-spin terms, full beta18 closure, area-18 negative-amplitude counterexample, extended cost-18 Borel jet; 56 PASS independent exact audit |
 | [COHERENCE.md](COHERENCE.md) | Exact cross-seam Gram, fibre-support decomposition, certified checks, and sharp transport to M2 |
+| [W38_WEIGHTED_COHERENCE_SHARP_1.md](W38_WEIGHTED_COHERENCE_SHARP_1.md) | Exact 4-star monomial proves K_W>=1 and refutes K_W=1/4 as global sharp constant |
 
 ## Existence, renormalization group, and series
 
