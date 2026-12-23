@@ -492,6 +492,7 @@ the historical working archive and are listed here for provenance only.
 | [TUNED_BOX_MULTIPLICITY_GAP.md](TUNED_BOX_MULTIPLICITY_GAP.md) | Exact tuned-box criterion q_T >= a_*+log M_eff; certified 2D SU(2) threshold shift 3.0041895e-7; fixed/slow-box obstruction q_T<=186/2821, X>=log(60/31); adaptive truncation budget eps<=e^c(1-e^-Delta)/M; 4D free-gas tau*m_phys calibration; actual 4D Wilson B_tun remains OPEN. |
 | [W38_073_TUNED_BOX_MULTIPLICITY_GAP.md](W38_073_TUNED_BOX_MULTIPLICITY_GAP.md) | Exact B-degree and multiplicity criterion, certified 2D SU(2) rotor threshold with 3.0041895e-7 multiplicity shift, Bessel-to-rotor scaling theorem, and adaptive truncation tail bridge |
 | [W38_080_TUNED_BOX_MULTIPLICITY_GAP.md](W38_080_TUNED_BOX_MULTIPLICITY_GAP.md) | Exact 2D SU(2) Wilson tuned-box B° threshold q_c=a_*+3.0041895e-7; corrected 2D normalization and plaquette-count errata; sharp zero-free strip boundary and truncation/multiplicity stress tests |
+| [CERTIFIED_ADAPTIVE_TRUNCATION.md](CERTIFIED_ADAPTIVE_TRUNCATION.md) | Sharp additive Lemma A, volume-uniform additive-to-relative C_betaN theorem, finite-volume/local Gibbs propagation, certified N_pos(20)=44, exact 2D 1xL testbed, and zero-density/slow-decay/P-replica counterexamples |
 
 ## Existence, renormalization group, and series
 
