@@ -376,6 +376,7 @@ of the Yang-Mills mass gap.
 - **Opening 25: orientation-corrected spin-network amplitudes, 6j/link-tensor conventions, and seam positivity** corrects the weight-8 S8 amplitude to 1/648 ('s 98/6561 was a legacy orientation-bug artifact), resolves exact 6j -1/3 and -1/2 conventions and Ubar link-tensor conventions, proves all-spin positivity for weight-8/10 single-seam families; global I(A)>=0 remains OPEN.
 - **: independent spin-channel and S3-moment audit for Opening 25** All 16 sign patterns T_s=identity in orthonormal spin-channel basis; independent S3-moment + variable-elimination evaluator matches sn_v3 on all 29 weight<=10 orbits and 238 F=2 supports; 0 negatives; global I(A)>=0 OPEN.
 - **: spin-channel selection, deterministic degree-2 loop formula, and global-sign searches** Exact spin-channel selection rule (14,784 mixed-spin zeros), deterministic loop formula on 1432 degree-2 supports, exact amplitude spectrum through weight 10, and no negative lattice activity found in exhaustive/random searches; abstract F=2 counterexample has 12 negatives (-1/2,-1/3).
+- **Spin-channel positivity, seam gluing, and weight-8/10/16 sign tests** Proved all-spin Amp=min(d,e)/(d^L2 e^L2) for plane seam towers and product formulas for single-link seams; re-verified all 4888 2^4 supports <=10 have no negative fundamental amplitude; exact positive weight-16 (1,5,5,5) mixed amplitudes; global I(A)>=0 remains open.
 
 ## See also
 

@@ -293,6 +293,7 @@ the historical working archive and are listed here for provenance only.
 | [Opening_25_orientation_corrected_spin_network_amplitudes_6j_link_tenso.md](Opening_25_orientation_corrected_spin_network_amplitudes_6j_link_tenso.md) | : retracts S_8 erratum (legacy orientation bug), confirms 1/648 and all-spin seam positivity, resolves 6j -1/3 vs -1/2 and Ubar link-tensor conventions, audits global sign status |
 | [OPENING25_SPIN_CHANNEL_INDEPENDENT.md](OPENING25_SPIN_CHANNEL_INDEPENDENT.md) | Opening 25 B2: all-sign spin-channel seam identity, exact 6j convention split, independent S3-moment + variable-elimination evaluator, weight<=10 census and abstract F=2 negatives |
 | [NONLOCAL_LOOP_SIGN.md](NONLOCAL_LOOP_SIGN.md) | Opening 25 B3: orientation conventions resolved; exact degree-2 loop formula and spin-channel selection rule; weight<=10 amplitude spectrum; abstract F=2 negatives -1/2,-1/3; >11k larger-torus supports no negative |
+| [SPIN_NETWORK_SEAM_SIGN.md](SPIN_NETWORK_SEAM_SIGN.md) | Opening 25: exact spin-channel decomposition, cut-surface seam gluing theorems, all-spin weight-8/10 positivity, global sign census and first weight-16 multi-seam amplitudes |
 
 ## Existence, renormalization group, and series
 
