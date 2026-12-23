@@ -140,6 +140,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_TAIL_SCHATTEN.md](UV_TAIL_SCHATTEN.md) | Schatten-tail propagation proof, sharp tightness exponent, 2D U(1)/SU(2) gauge counterexamples, and exact 2D U(1) Wilson theta benchmark |
 | [COARSE_ACTION_MOMENT_UV_TAIL.md](COARSE_ACTION_MOMENT_UV_TAIL.md) | Rigorous coarse-action limit theorem with sharp UV-tail moment bounds, all-L equivariance synthesis, exact 2D SU(2)/finite-group checks |
 | [NAIVE_COARSE_TRANSFER_COUNTEREXAMPLE.md](NAIVE_COARSE_TRANSFER_COUNTEREXAMPLE.md) | Exact finite-group counterexample (4D Z2 rank 131072 vs 8; 2+1D exact rational transfer/Hankel certificate) to the spatial-link spectral form of all-L block-spin equivariance, plus the proved partition/twist and fibre-operator repair |
+| [PRINCIPAL_LIMIT_CERTIFICATES.md](PRINCIPAL_LIMIT_CERTIFICATES.md) | Certified interval/rational certificates for C03: Laplace atom/UET theorem, all-L block-spin equivariance with even-L sector caveat, strict 2D SU(2) vs Z2 threshold separation, and escape/exponent-drift boundary witnesses |
 
 ## Block averaging, operator inequalities, and obstructions
 
