@@ -558,6 +558,7 @@ of the Yang-Mills mass gap.
 - **Opening 17 scout: hidden-holonomy pinning, two-wall sectors, and Dobrushin audit** Scout note: exact sector identity K_eff=Jh+half log cosh(2Jc) and Z_w/Z_0=C(m,w)e^{-2K_eff w}; two-wall sector dominates tested wall hierarchy; external Dobrushin thresholds audited as fixed-spacing calibration only.
 - **Sharp cross-leakage bound alpha beta kappa, repaired 4x4 certificate, and fixed-margin scalar extremals** New sharp cross/leakage bound delta^2 <= beta*||R-D^-1|| <= alpha*beta*kappa (equality scalar/RP Gaussian), exact repaired 4x4 certificate, sharp fixed-margin scalar K2; actual Wilson OPEN.
 - **Certified K=84 toron Ritz spectrum, all-beta obstruction, and canonical SO(3) extensions** Certified K=84 toron Ritz spectrum: collapse of (B°) for all beta>=0.092 in the local-chart constant-mode model; canonical SO(3) extension and lift obstruction.
+- **Principal-box limit C03: all-ray obstruction, tightness propagation, exact finite-group finite-atom limit, certified 2D/4D bounds** C03 chief: all-ray common-limit obstruction, real-variable (U)+(I) propagation, exact Z_q finite-atom principal-box limit, 2D SU(2) O(N^-4) and exact block/Schatten/4D Z2 bounds; actual 4D Wilson CTL/P/FV-LIM/RG-LIM OPEN.
 
 ## See also
 
