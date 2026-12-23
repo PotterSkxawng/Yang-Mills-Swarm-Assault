@@ -413,6 +413,7 @@ of the Yang-Mills mass gap.
 - **Opening 29 red-team: c2^inf=B_L, history, tail attractor, neutral modes** R1 red-team certifies the finite-dimensional cascade/finite-jet/shooting algebra (99 PASS), corrects peer rate/test defects, and leaves actual 4D Wilson c2^inf=B_L and tail attractor OPEN.
 - **R2 referee replication: exact cascade, finite-jet and tuning-sign audit for c2^inf=B_L** 54/54 referee checks pass; independent exact plaquette replica and errata ledger; actual 4D Wilson c2^inf=B_L remains OPEN.
 - **L10 Theorem T (SI+), CFN constants, minimal lemma** L10 conditional core tightened: explicit CFN constants C=2^{M+2}C_e, p=1 critical generation rate, exact (SI+) clause-minimal models, and saturated B_eff=B_L/volume/L thresholds; actual Wilson still OPEN.
+- **L10 step heterogeneity: sharp summability threshold and sharpened CFN constants** Proves in model classes and conditionally sharpens CFN constants and isolates threshold alpha>=1 vs alpha<1 for step heterogeneity; actual 4D Wilson L10/(SI+)/B_eff remain OPEN.
 
 ## See also
 
