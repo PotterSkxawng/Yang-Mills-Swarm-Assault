@@ -160,6 +160,7 @@ the historical working archive and are listed here for provenance only.
 | [FLUX_TWIST_LEAN_CORE.md](FLUX_TWIST_LEAN_CORE.md) | Kernel-checked Lean 4 formalization of the report cubic LP, splitting and covering-number core (124 new theorems, standard axioms, 58 exact checks). |
 | [FLUX_TWIST_REPRODUCIBILITY.md](FLUX_TWIST_REPRODUCIBILITY.md) | Independent stdlib rerun: 115/115 checks PASS; exact LP/kernel/series core; TWIST_SERIES p1 sign erratum corrected; missing report cluster artifacts restored. |
 | [W38_ANISOTROPIC_FLUX_TWIST.md](W38_ANISOTROPIC_FLUX_TWIST.md) | Exact S2 orbit LP on mixed-aspect FVC tori, anisotropic free-rotor sector selection, flux-vacuum switching no-go, and certified shape tables (actual 4D Wilson OPEN) |
+| [TUNED_BOX_BDEGREE_TRUNCATION_CALIBRATIONS.md](TUNED_BOX_BDEGREE_TRUNCATION_CALIBRATIONS.md) | Exact tuned-box B-degree identity, sharp truncation-stability/tail bounds, multiplicity obstruction, and certified 2D SU(2)/free-gas calibrations |
 
 ## Block averaging, operator inequalities, and obstructions
 
