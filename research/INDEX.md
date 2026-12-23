@@ -568,6 +568,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_COHERENCE_GRAM_REDTEAM.md](W38_COHERENCE_GRAM_REDTEAM.md) | Cross-A Gram counterexample; exact aligned/collinear coherence; C=2 refuted; weighted/seam constants |
 | [W38_PRODUCT_GAUSSIAN_COHERENCE_REDTEAM.md](W38_PRODUCT_GAUSSIAN_COHERENCE_REDTEAM.md) | Cross-A Gram erratum, corrected transverse-pair table, exact pair/star theorems, and weighted/M2 transport red-team |
 | [W38_COHERENCE_M2_BRIDGE.md](W38_COHERENCE_M2_BRIDGE.md) | Exact cross-A Gram correction, sharp coherence-to-M2 transport, and block-averaging route consumer chain |
+| [W38_CROSS_A_SIGN_GRAM_AND_TRANSPORT.md](W38_CROSS_A_SIGN_GRAM_AND_TRANSPORT.md) | Exact cross-A Gram formula, refutation of A-seam orthogonality, certified product-Gaussian cluster ratios, and sharp weighted-coherence to M2 transport |
 
 ## Existence, renormalization group, and series
 
