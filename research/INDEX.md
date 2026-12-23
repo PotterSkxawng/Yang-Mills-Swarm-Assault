@@ -610,6 +610,7 @@ the historical working archive and are listed here for provenance only.
 | [AR1_LOCAL_LD_OBSTRUCTION.md](AR1_LOCAL_LD_OBSTRUCTION.md) | Local finite-range Gaussian with exact product coarse law satisfies (SC) sharply yet forces rho>=a^2 in (LD), so B_dir>=c/(1-a^2)^2 diverges; exact rational certificate |
 | [1D_ISING_XAVG_H2_PINNING.md](1D_ISING_XAVG_H2_PINNING.md) | Exponential p=1 X_avg theorem for 1D Ising; exact H2 magnetization ratio; conditional L-uniform H2 separation |
 | [1D_ISING_H2_SCHUR_FRONTIER.md](1D_ISING_H2_SCHUR_FRONTIER.md) | Uniform-in-L fibre Poincare theorem for 1D Ising product-block; exact Schur frontier for H2 at L=2,3,4 with explicit (C_A,C_B)=(2,1.06); red-team H-contamination filter; Wilson remains OPEN. |
+| [H2_ONLY_FAILURE_AND_TESTBED_SEPARATORS.md](H2_ONLY_FAILURE_AND_TESTBED_SEPARATORS.md) | Exact 1D/2D separators: hidden-only ladder has D_x=0 and BL=X_avg=0 while C_A^min diverges; exact D_k(λ) table; 133/133 Fraction checks. |
 
 ## Existence, renormalization group, and series
 
