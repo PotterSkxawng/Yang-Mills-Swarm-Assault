@@ -1,136 +1,121 @@
-# R12 non-KP cube polymer frontier: exact independence polynomial, local ceilings, G2-rest audit
+# R7 toron near-threshold decision: V_nz invariant extension and K=34 Ritz
 
-**Slot:** report (E2 Exploit-Bridge, Opening 11 - R12 non-KP polymer frontier) · **Date:** 2026-12-23
-**Labels:** `PROVED`, `PROVED-CONDITIONAL`, `PROOF SKETCH WITH GAPS`, `NUMERICAL`, `COUNTEREXAMPLE`, `OPEN`.
-**Scope discipline:** this is fixed-coupling strong-coupling polymer/combinatorial work. It makes **no** actual 4D SU(2) Wilson mass-gap or continuum claim; no breakthrough claim is made.
+**Slot:** report (B2 Breach-Independent) · **Wave:** report · **Date:** 2026-12-23
+**Work dir (all writes):** `[redacted]/yang-mills/[internal archive]`
+**Labels:** `PROVED` (exact algebra/finite model theorem), `PROVED-CONDITIONAL` (transfer under stated model/reduction), `PROOF SKETCH WITH GAPS`, `NUMERICAL`, `COUNTEREXAMPLE` (reduced model only), `ERRATUM`, `OPEN`. Actual 4D SU(2) Wilson remains `OPEN`.
 
 ---
 
 ## 0. Verdict at a glance
 
-1. **Exact 78-neighbour cube compatibility polynomial reproduced independently** (`PROVED`; `src/cube_graph.py`): 78 link-sharing cube neighbours, 1062 edges, degree distribution `{22:12, 24:48, 34:6, 42:12}`, 12 link-cliques of size 11 (link-clique 12 with `C`), clique number 11 among neighbours (12 with `C`), independence number 8, exact independence polynomial
+1. **V_nz vs K=4/K=7 allowance: resolved, obstruction survives (`PROVED` extension theorem + `NUMERICAL` range).** On the holonomy chart |α_i|≤π (d=α/2π∈[−1/2,1/2]^3),
    \[
-   1+78w+1941w^2+19624w^3+88479w^4+183258w^5+170107w^6+62136w^7+7332w^8
+   V_{nz}(d)=U_{1\ell}(d)-2\pi|d|,\qquad \operatorname{osc}_{[0,1/2]^3}V_{nz}=0-(-3.374903942)=3.374903942.
    \]
-   (total 532,956 independent sets; `i_2=binom(78,2)-1062=1941`).
-2. **Exact Sturm proof that all 8 roots are simple and real negative** (`PROVED`; `src/exact_thresholds.py`): report reported this numerically; we certify 8 sign changes in `(0,∞)` of `P(-w)` by an exact Sturm chain (square-free), isolate rational brackets for every root, and bracket the smallest modulus
-   `r_min ∈ [27889462301638531069/1152921504606846976000, 2788946230163853107/115292150460684697600] ≈ 0.02419025249`.
-3. **Exact local-refinement ladder (new, `PROVED` interval arithmetic)**:
-
-   | local criterion | activity `w` | β_W ceiling |
-   |---|---:|---:|
-   | Kotecký-Preiss, degree 78 (`78 e w=1`) | `≈0.004715` | **1.40259554** |
-   | Shearer `w_S=77^77/78^78` | 0.00474686 | **1.40434815** |
-   | Dobrushin uniqueness `w_D=1/77` (`78w/(1+w)<1`) | 0.01298701 | **1.71788965** |
-   | exact local independence zero `4u^6=r_min` | 0.02419025 | **1.96162046** |
-   | hard-core tree uniqueness `w_U=77^77/76^78` | 0.03600192 | **2.14494025** |
-   | physical crossover `β_W=2.2` | 0.04016582 | 2.2 |
-
-   All β brackets are exact rational enclosures in `tables/thresholds.json`. **Local ceiling:** any argument requiring the local independence polynomial of the exact 78-neighbour graph to be zero-free in a disc containing the physical activity stops at **β_W=1.96162 < 2.2**; even the regular-tree hard-core uniqueness threshold stops at 2.14494 < 2.2. Shearer/clique degree refinements move the KP ceiling only by `+0.00175`.
-4. **Hybrid `(G2-rest)` β_W=0.539 certificate independently re-certified** (`PROVED` arithmetic, `PROVED-CONDITIONAL` overall): exact `Fraction` Bessel enclosures reproduce report's `total=0.0148206456... < F_s=61/4000=0.01525`, margin `4.29354e-4`, exact first `T0=11613` (and the β=0.534 row: total `0.014776257 < 0.01525`, first `T0=911`). **But** report's two multi-sheet counterexamples to the `3·5^{F-1}` map-count tail are independently reproduced:
-   - doubled cube (`F=6` face count / 12 sheets): `49,152` components through a link vs `3·5^5=9,375` (ratio `5.24288`);
-   - tripled cube (`F=18`): `12·(6·3·2^5)·6^{12}=15,045,919,506,432` vs `3·5^{17}=2,288,818,359,375` (ratio `6.5737`).
-   Their v4 positive weights with markers at β=0.539 are `≤1.54e-6` (A family) and `≤1.58e-8` (B family), far below the `4.29e-4` margin. Hence the literal `0.539` statement remains **`PROOF SKETCH WITH GAPS`** on an all-order multi-sheet tail bound, not numerically in doubt.
-5. **Corrected-prune support search n≤11 reproduced** (`PROVED` finite enumeration): removing report's extra `+1` in `n+1+⌈e/4⌉>N` reproduces the **17 prime n=11 classes**, all link-degree profile `(16×deg2, 4×deg3)` and minimum admissible sheet weight `F=12` (witness `(1,1,2)`). report's full total 26 adds 9 non-prime classes containing a 10-plaquette box (box + internal face); those are outside the minimal-support BFS.
-6. **Transferable multi-sheet lemma (`PROVED` algebra)** for downstream `(G2-rest)` repair:
+   This is below report's K=4 allowance 3.7281 and K=7 allowance 3.9682 at β=1 (and below all optimized higher-K allowances: K=4 opt 3.8356, K=7 opt 3.9782, K=15 4.2806, K=34 4.3815). The chart function has an explicit **minimal SO(3)-invariant extension**
    \[
-   \sum_{\mu} w_0(K)=2^{V-E}\prod_p\frac{(k_p+1)a_{k_p/2}}{k_p!}\prod_\ell c(m_\ell),\qquad
-   \sum_{\pi,\mu} w_0(K)\le 4\prod_p \rho(k_p)\prod_\ell C_{m_\ell},
+   \widetilde V_{nz}(V):=V_{nz}\bigl(\tfrac{1}{2\pi}\mathrm{clip}(|v_1|),\tfrac{1}{2\pi}\mathrm{clip}(|v_2|),\tfrac{1}{2\pi}\mathrm{clip}(|v_3|)\bigr),\qquad \mathrm{clip}(r)=\min(r,\pi),
    \]
-   with `ρ(k)=(k+1)a_{k/2}(2k-1)!!/(k!2^k)`, `C_m=(2m-1)!! c(m)=binom(2m,m)/(m+1)`, `m_ℓ=½Σ_{p∋ℓ}k_p`. At β=0.539 the embedded all-`k` per-plaquette ratios `(ρ(k)/u)C_k^2` are `0.4018, 0.1873, 0.0864, 0.0376, 0.0153, ...` for `k=2..7` (`tables/multisheet_data.json`), so pure multi-sheet embedded sectors are strictly suppressed; a uniform link-degree≤4 allocation can close the all-order multi-sheet tail, while degree-5/6 seam links remain **`OPEN`**.
-7. **External bridge (report, verified survey):** no external 4D weak-coupling input exists; external strong-coupling frontiers are far below: machine-checked strong-coupling Wilson area law/exponential clustering `4n|β_W|<1` (bharathsrivats, Apache-2.0; Lean 4 664 theorems, zero sorry), rStation LSI windows `β_W<9/56≈0.1607` (rStation #2/#11, unrefereed, no explicit licence), Osterwalder-Seiler/Shlosman-Zhu-Zhu `β_W<1/12`; random-cluster/Higman literature has **no** Yang-Mills mass-gap input (report §5.4). Our local cube-gas ceiling 1.9616/2.1449 and the fixed-window certificate 0.539 are method/strong-coupling numbers, not continuum results.
-8. **OPEN:** all-order multi-sheet tail repair (degree-5/6 link allocation); support search correction/audit through n=14-16 not re-enumerated here (we rely on earlier working reports `(FC≤16)` for the 0.539 certificate); no push beyond 0.539 toward 0.600203; profile ceiling remains `≈0.5403` (report) and crossover `≈2.2` untouched.
+   which is SO(3)-invariant, globally bounded on R⁹, agrees with V_nz on commuting triples (V_nz is even in each coordinate and permutation-symmetric), has oscillation exactly 3.374903942, and any extension agreeing on the commuting torus has oscillation ≥3.374903942. This closes the `PROOF SKETCH WITH GAPS` of report F5 in the no-lift direction.
+
+2. **Constant-mode + V_nz at β=1 (`PROVED` finite rational certificate, model).** With the exact rational Ritz matrix at a=1, β=1, K=34 (23 even + 11 pseudoscalar odd states), exact inertia bracketing gives
+   \[
+   B_{34}=\sum_{j=1}^{33}e^{-\lambda_j}>79.6329\,\delta,\qquad \log(B_{34}/\delta)>4.37743.
+   \]
+   Hence with any added bounded SO(3)-invariant potential of oscillation Ω, θ(H_cl+U) ≥ e^{−Ω}B_{34}; for U=\widetilde V_{nz} (Ω=3.374903942) this is **2.725 δ > δ**. So the constant-mode model plus the invariant V_nz extension fails `(B°)` at β=1 by a factor 2.7 in trace (and even the unoptimized a=1 K=34 bound gives 79.96 δ, allowance 4.3815).
+
+3. **Ritz K=10-20 pushed to K=34; optimized a (`NUMERICAL`, exact rational matrices; key cases `PROVED` by inertia).** Independent moment engine reproduces report K=4 and K=7 eigenvalues to all printed digits. New bases: even polynomials in E1=TrG, E2=W, E3=detG up to weighted degree 6 (K=11,16,23) **plus** the SO(3) pseudoscalar sector d·P(E), d=detV (4, 7, 11 states), giving total K=15, 23, 34. At β=1: K=15 → B/δ=72.283 (allow 4.2806; certified lower >70.359), K=23 → 75.565 (4.3250), K=34 → 79.958 (4.3815; certified 79.633, 4.3774). K=11 even → 64.504 (4.1670), K=16 even → 67.408 (4.2108), K=23 even → 71.656 (4.2719). Shape parameter optimized: a_opt≈0.95-1.025 at β=1; scaling a_opt≈β^{2/3} confirmed. New `ERRATUM`: SO(3) invariants of three vectors are generated by G **and d=detV**; report's "equivalently functions of G" identifies only the O(3)/parity-even subspace. Even-only bounds remain valid; adding the odd block raises B by 8.30 δ (11.6%) at K=34 and strengthens the obstruction.
+
+4. **Constant-mode failure for all β≥0.21 (`PROVED` local-chart model + exact homogeneity).** H_cl(β) satisfies the exact unitary scaling H_cl(β)≅β^{−1/3}H_cl(1) (V=β^{−1/3}V′), so Ritz eigenvalues obey λ_j(β;a)=β^{−1/3}λ_j(1;aβ^{−2/3}) (verified numerically to 1.2×10⁻⁹); the optimal B_K(β) is strictly increasing in β. report K=4 at β=0.21 (B_4/δ=1.106) is independently reproduced; our K=34 at β=21/100, a=2/5 has **certified** B/δ>1.85087 and λ_1<8.54285<L=9.01085. Therefore in the local flat-chart constant-mode model, H_cl alone fails `(B°)` for every β≥0.21 (threshold ≈0.1714 by numerical scaling; K=15 threshold ≈0.177). Compact-domain/cutoff for β∈[0.21,0.25) remains `PROOF SKETCH WITH GAPS` (margin at 0.21 is now 86%, vs report's 10%; at 0.25 margin is 210%); report's compact-domain β≥0.25 certificate is unaffected.
+
+5. **With V_nz added (`NUMERICAL`):** using optimized a at each β, log(B_34/δ) crosses log e^{3.374904}=3.374904 at β≈0.6138; the extended model fails for β above that in the scanned range [0.6138,10] (no monotonicity proof with V_nz fixed; rigorous at β=1 and at β=0.21 for H_cl alone).
+
+6. **Double-counting audit (`PROVED` bookkeeping).** U_1ℓ = 2π|d| + V_nz, where 2π|d|=2|α| is exactly the n=0 transverse zero-point energy of the 4D off-Cartan oscillator already contained in H_cl (report eqs. 0.5/0.8; verified 3√6π/8 old wrong, √3π local harmonic, Ω_1ℓ=2.066494151 all-momentum). One must **not** add U_1ℓ or 2π|d| to H_cl; only V_nz (nonzero spatial momentum) is an honest added potential. No report reviewed actually makes this addition error; report F3/F5 and report R3 warnings are correct. Using full U_1ℓ (osc 2.0665) would be smaller-oscillation but double-counting, hence illegitimate; our V_nz bound is the conservative valid statement.
+
+7. **Adjudications report/036/321 integrated; actual Wilson `OPEN`.** (i) report factor-2 holonomy-cell error (2√3π→√3π=5.441398; crossings 0.053345/0.213381) is upheld; our Ritz results are independent of that global harmonic cell (they use the local flat chart near V=0 and exact homogeneity). (ii) report glueball ratio 2.09→3.8/0.55=6.9091 propagated; budget survives; thresholds Ω_crit(1)=12.091537, Ω_crit^0(1)=9.837231 reproduced. (iii) report F1 FVC-vs-X, F3 stale factor-7/δ10/ROUTE_MAP errata and (iv) earlier working reports cubic twist/flux dictionary remain as adjudicated; none is used as an actual-Wilson estimate here. (v) New `ERRATUM` to report described in item 3. (vi) report hot leads L3 (K=11) resolved and exceeded; L2 extremal-potential problem remains `OPEN`.
+
+8. **External context (report survey).** Survey confirms Clay unsolved and no external 4D SU(2) Wilson mass-gap proof or estimate for `E`/`(H1)`/`(H2)`/`P`; adjacent 3D abelian Higgs (`marikgoldstein/qed3-mass-gap`, Apache-2.0), 3D SU(2) certified seeds (Francescato, Hexagon CC-BY-4.0), Haldane/Grover purity bootstrap and rStation strong-coupling LSI β_W<9/56 are `CLAIMED`/adjacent analogies only, not 4D Wilson input; Shoal issues #8/#11 verify existence-only package and no gap. No finite-box constant-mode/toron statement here is a 4D SU(2) Wilson theorem; no breakthrough claim is made.
 
 ---
 
-## 1. Exact local cube graph and independence polynomial (`PROVED`)
+## 1. Model, trial space, and variational theorem
 
-`src/cube_graph.py` represents a unit 3-cube by `(axis, base)` in `Z^4`; links are `(v,e)`. Starting from `C=(0,(0,0,0,0))` and enumerating all 12 cubes through each of its 12 links yields exactly 78 distinct neighbours (60 sharing 1 link, 18 face-sharing 4 links). Building the induced link-sharing graph:
+Let V=(v1,v2,v3)∈R^{3×3}, G=VVᵀ, E1=Tr G, E2=½[(TrG)²−TrG²]=Σ_{i<j}|v_i×v_j|²=W(V), E3=detG, d=detV (d²=E3). report eq. (0.2): `\widehat H_cl(β)=−(4β)⁻¹Δ_V+β E2`. Fixed β trial functions F=P(E1,E2,E3)e^{−aE1} (even) and F=dP(E1,E2,E3)e^{−aE1} (odd).
 
-- edges 1062; degree distribution `{22:12, 24:48, 34:6, 42:12}`;
-- 12 link-cliques of 11 neighbours each; clique number 11 among neighbours (12 with `C`);
-- exact independence polynomial by memoised vertex-deletion recursion (checked total 532,956, independence number 8).
+- **`PROVED` (SO(3) invariant ring):** for SO(3) acting on three vectors, the invariant ring is generated by the six Gram entries and det V; functions of G are exactly the O(3)/parity-even invariants. Even and odd blocks decouple (H_cl and E2 are even under V→−V). The global ground is even (positive ground state); combined spectrum = union of even and odd Ritz spectra.
+- **`PROVED` (min-max):** for a K-dimensional SO(3)-invariant trial space with compressed eigenvalues λ₀≤…≤λ_{K−1}, Courant-Fischer gives E_j≤λ_j (j<K), H_cl≥0 gives E₀≥0, hence θ_cl=Σ_{j≥1}e^{−E_j}≥B_K:=Σ_{j=1}^{K−1}e^{−λ_j}. With any bounded SO(3)-invariant U of oscillation Ω, θ(H_cl+U)≥e^{−Ω}B_K. Thus B_K>δ proves failure of `(B°)`; B_K>e^{Ω}δ proves failure even after adding U.
+- **`PROVED` (exact moments):** with σ²=1/(4a), V entries are iid N(0,σ²); E[E1^aE2^bE3^c]=M[a,b,c]σ^{2(a+2b+3c)} with M[a,b,c] positive integers computed exactly by Wishart/Stein recursion (`ritz_lib.py`), and kinetic matrix elements are exact from A=S−aPI=c₀I+c₁G+c₂G² (S=∂P/∂G) via Tr(A_i G A_j)=Σ c_{r,i}c_{s,j}Tr(G^{r+s+1}). Odd kinetic integrand is E2·PiPj+2E3(Pi TrA_j+Pj TrA_i)+4E3 Tr(A_i G A_j). Moment engine reproduces report K=4 and K=7 eigenvalues to all printed digits (`checks.log`).
 
-This independently reproduces report §1.1; all integer assertions are in `checks.py` (38 PASS / 0 FAIL).
+## 2. V_nz chart, explicit invariant extension, and minimal oscillation
 
-## 2. Exact roots and local ceilings (`PROVED` / `NUMERICAL` table)
+Independent variable-split Ewald (`vnz_dense.py`, m-shell ≤3, image-shell ≤4; reference points match earlier working reports to ≤10⁻⁹):
 
-`src/exact_thresholds.py` forms `Q(w)=P(-w)` with exact `Fraction` coefficients and computes its square-free Sturm chain. `Q` has **8 positive roots** in `(0,∞)`, hence all 8 roots of `P` are simple negative real; rational brackets for all 8 are stored in `tables/thresholds.json` (smallest modulus bracket `[0.02419025249..., 0.02419025250...]`). This upgrades report's numerical Durand-Kerner root statement to `PROVED`.
-
-Using exact rational Bessel series enclosures `I_n(β)` (positive terms + geometric tail, `Fraction`), we solve `4u^6(β)=w` for each local threshold `w` and store certified brackets:
-
-| threshold | exact `w` definition | β_W bracket centre |
+| d point | U_1ℓ | V_nz=U_1ℓ−2π|d| |
 |---|---:|---:|
-| `β_KP` | `1/(78e)` | 1.40259554 |
-| `β_S` | `77^77/78^78` | 1.40434815 |
-| `β_D` | `1/77` (Dobrushin: `78w/(1+w)<1`) | 1.71788965 |
-| `β_loc` | `r_min` (smallest zero modulus of `P`) | 1.96162046 |
-| `β_U` | `77^77/76^78` (tree uniqueness) | 2.14494025 |
+| (0,0,0) | 0 | 0 |
+| (0.25,0,0) | 1.195340003 | −0.375456324 |
+| (0.5,0,0) | 1.605240975 | −1.536351679 |
+| (0.25,0.25,0.25) | 1.699537592 | −1.021161454 |
+| (0.5,0.25,0) | 1.753379453 | −1.759027913 |
+| (0.5,0.5,0.25) | 1.980738167 | −2.731650813 |
+| (0.5,0.5,0.5) | 2.066494152 | **−3.374903941** |
 
-`w_cube(2.2)=0.040165819655...` (`4u(2.2)^6`) exceeds both `r_min` (factor `1.660`) and `w_U` (factor `1.116`); local polynomial `Z_{78}(w_cube(2.2))=8.786124232...`, `log Z=2.17317...` (matches report). **Interpretation:** the exact local compatibility polynomial, its exact zero radius, and even the optimistic regular-tree uniqueness threshold all fail before 2.2; degree-only/Shearer/clique-tree refinements cannot reach crossover by local criteria alone. This is a method ceiling, not a no-go for nonlocal exact Gibbs blocks.
+`NUMERICAL`: N=8 (729 pts) and N=16 (4913 pts) grids on [0,1/2]³ give max V_nz=0 exactly at (0,0,0), min=−3.374903941 at the corner; 500 random interior points all ≤−0.0337. Symmetry (even in each coordinate, permutation invariant) verified to 10⁻¹⁵. Thus osc V_nz=3.374903941≈√3π−Ω_1ℓ (√3π=5.441398093). `PROVED` given this range: radial clipping extension above is SO(3)-invariant, bounded on R⁹, agrees with V_nz on commuting triples because |α_i|=2π|d_i|, and attains both extrema at commuting triples, so its oscillation equals 3.374903942 and is minimal among extensions agreeing on the commuting chart.
 
-## 3. Hybrid `(G2-rest)` β_W=0.539 audit and the refuted multi-sheet tail
+## 3. Ritz tables
 
-`src/audit_g2rest.py` implements exact `Fraction` enclosures (`M=16`, `u_hi=0.1331479008...` at β=539/1000) for the report hybrid formula
-`S_emb^hyb + R_non^hyb ≤ F_s`, `x = u q_eff Ψ²`, `q_eff=q_s/(1-F_s)^2`, `Ψ=(1-(2/3)F_s)^{-1}`, with even-`n≥18` Lemma-117 tail and the exact low terms (`F=12` doubled cube, `F=12,16` seams, `F≥18` tail `(12/5)(5x)^18/(1-5x)`).
+β=1, exact moments, `NUMERICAL` unless marked certified. K counts states; "e"=even only, otherwise even+odd total.
 
-- **β=539/1000, `F_s=61/4000`, `q_s=1001/1000`**: total `0.014820645613 < 0.01525`, margin `4.2935438e-4`; exact first `T0=11613` (wrapping `128·4097·F_s·T^4 ≤ q_s^{4T}` holds at 11613, fails at 11612); `S_emb=0.00125498`, `R_low=2.15115e-7`, `R_tail=0.01356545`. Reproduces report to displayed precision.
-- **β=267/500=0.534, `F_s=61/4000`, `q_s=101/100`**: total `0.014776257128 < 0.01525`, margin `4.7374287e-4`; `T0=911`.
+| basis | K | a_opt / a | λ₀ | λ₁ | B_K/δ | log(B_K/δ)=allowance |
+|---|---:|---:|---:|---:|---:|---:|
+| report K=4 e | 4 | 1.2 | 3.2809 | 5.4550 | 41.602 | 3.7281 |
+| report K=4 e opt | 4 | 0.95 | - | - | 46.321 | 3.8356 |
+| report K=7 e | 7 | 1.2 | 3.2741 | 5.2525 | 52.890 | 3.9682 |
+| report K=7 e opt | 7 | 1.1 | - | - | 53.420 | 3.9782 |
+| d=4 even | 11 | 1.0/0.975 | 3.2687 | 5.1170 | 64.504 | 4.1670 |
+| d=4 total | 15 | 1.0 | 3.2687 | 5.1170 | 72.283 | 4.2806 |
+| d=5 even | 16 | 1.0 | 3.2679 | 5.1041 | 67.408 | 4.2108 |
+| d=5 total | 23 | 1.0 | 3.2679 | 5.1041 | 75.565 | 4.3250 |
+| d=6 even | 23 | 1.0 | 3.2676 | 5.0777 | 71.656 | 4.2719 |
+| **d=6 total** | **34** | **1.0** | **3.2676** | **5.0777** | **79.958** | **4.3815** |
+| **d=6 total certified** | **34** | **1** | - | **<5.077658** | **>79.6329** | **>4.37743** |
+| d=4 total certified | 15 | 1 | - | - | >70.359 | >4.2533 |
 
-**Multi-sheet counterexamples (`COUNTEREXAMPLE` to `3·5^{F-1}`)** - exact integer counts independently recomputed:
-- A: doubled unit cube, `k_p=2` on all 6 faces, `2!` pairings per link: `12·2^{12}=49,152` components through a fixed link with face count `F=6` vs `3·5^5=9,375` (`ratio 5.24288`).
-- B: tripled unit cube, `k_p=3` on all 6 faces, one transposition `μ` + five 3-cycles, `3!` pairings per link: `12·(6·3·2^5)·6^{12}=15,045,919,506,432` components through a link at `F=18` vs `3·5^{17}=2,288,818,359,375` (`ratio 6.5737`).
-- With markers at β=0.539, the v4 bound `4∏ρ(k_p)∏C_{m_l}` gives `≤1.54e-6` for the doubled-cube family and `≤1.58e-8` for the tripled-cube family, both far below the `4.29e-4` margin. Thus the literal `3·5^{F-1}` step is false but the certificate is numerically safe; the remaining repair is a rigorous all-order multi-sheet tail bound.
+`PROVED` (exact rational matrices + inertia bisection, `certify_run.log`): d=6 total at a=1,β=1 brackets λ₁..λ₈ each in width 6.1×10⁻⁶; d=4 total brackets λ₁..λ₄; β=0.21 a=2/5 d=6 brackets λ₁..λ₄ (`λ₁∈[8.5428363,8.5428424]`). Certified d=6 K=34 allowance >4.37743 > Ω_Vnz=3.374904 by margin >1.0025 (factor >2.72); `V_nz`-added bound >2.725δ>δ. Certified β=0.21 bound B/δ>1.85087.
 
-## 4. Transferable multi-sheet lemma and repair route (`PROVED` algebra; tail `OPEN`)
+Optimized-a β scan (d=6 K=34 total, grid a∈[0.15,6.5], all a stored in `scan_d6.json`; `NUMERICAL`):
 
-From v4 Prop. A26/Lemma A34-A37 bookkeeping (positive sheet variables `k_p=n_p=2j_p`, `a_j=I_{2j+1}/I_1`):
-\[
-w_0(K)=\prod_p\frac{t_{j_p}}{k_p!2^{\mathrm{cyc}(\mu_p)}}\prod_\ell c(m_\ell)\,2^{\chi(K)},\qquad
-\sum_{\mu}w_0(K)=2^{V-E}\prod_p\frac{(k_p+1)a_{k_p/2}}{k_p!}\prod_\ell c(m_\ell),
-\]
-because `2^{\sum_p\mathrm{cyc}(\mu_p)} 2^{-\sum_p\mathrm{cyc}(\mu_p)}=1`; summing pairings and using `2^\chi≤4` and `(2m-1)!!c(m)=C_m` gives
-\[
-\sum_{\pi,\mu}w_0(K)\le 4\prod_p\rho(k_p)\prod_\ell C_{m_\ell},\quad
-\rho(k)=\frac{(k+1)a_{k/2}(2k-1)!!}{k!2^k},\quad C_m=\frac{\binom{2m}{m}}{m+1}.
-\]
-At β=0.539 (`tables/multisheet_data.json`, exact `Fraction` endpoints): `u=0.1331479`, and `(ρ(k)/u)C_k^2` for embedded all-`k` supports is `0.4018, 0.1873, 0.0864, 0.0376, 0.0153, 0.00577, 0.00202` for `k=2..8`; `(ρ(k)/u)` alone is `0.1005, 0.00749, 4.41e-4, 2.13e-5, 8.78e-7, ...`. Paired with the support exploration count `≤6·5^{n-1}` through a link (each added plaquette image one of ≤5 through the chosen odd link), this gives a convergent weighted multi-sheet tail for link-degree≤4 patches: choose per-plaquette `B(k)` satisfying local link inequalities `C_{m_ℓ}≤∏_{p∋ℓ}B(k_p)` and verify `5x·sup_k(ρ(k)/u)B(k)^4<1` (for `k=2`, `B(2)∈[√2,1.78]` suffices at d=2; degree≤4 requires `B(2)≥14^{1/4}=1.934`, giving factor `0.1005·1.934^4≈1.40<1/(5x)=1.425`). **OPEN:** degree-5/6 seam links (e.g. `(1,1,2)`-type links in n=11 supports and higher) need a degree-aware support count or a separate allocation; we did not close that case, and we did not prove any push past β_W=0.539.
+| β | 0.17 | 0.21 | 0.30 | 0.50 | 0.60 | 0.70 | 1.0 | 2.0 | 10.0 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| a_opt | 0.30 | 0.40 | 0.50 | 0.65 | 0.65 | 0.80 | 1.00 | 1.60 | 5.00 |
+| B_total/δ | 0.973 | 1.858 | 5.102 | 18.37 | 27.73 | 38.82 | 79.96 | 272.6 | 2391.8 |
+| log allowance | −0.027 | 0.620 | 1.630 | 2.911 | 3.323 | 3.659 | 4.382 | 5.608 | 7.780 |
 
-## 5. Corrected support search n≤11 (`PROVED` finite enumeration)
+Exact scaling H_cl(β)≅β^{−1/3}H_cl(1) gives λ_j(β;a)=β^{−1/3}λ_j(1;aβ^{−2/3}) (verified max error 1.16×10⁻⁹): H_cl failure threshold β_c≈0.1714 (K=34; K=23 ≈0.1749; K=15 ≈0.1772; report K=4 ≈0.203); with V_nz fixed, threshold β_v≈0.6138 (`checks.log`).
 
-`src/support_search.py` fixes report's unsound prune (the correct lower bound on remaining plaquettes is `⌈exposed/4⌉`, not `1+⌈exposed/4⌉`; report Finding 1). Minimal-support BFS rooted at the `(0,1)` plaquette gives:
-- n=6: 2 translation classes, all degree-2 links (cube);
-- n=10: 26 translation classes, all degree-2 links (boxes/10-spheres);
-- n=11: **17 prime classes**, all profile `(16 links deg2, 4 links deg3)`, minimum admissible sheet weight `F=12` (witness `(k_A,k_B,k_C)=(1,1,2)`).
-report's total 26 n=11 classes includes 9 non-prime classes containing a 10-plaquette box (box + internal face), which minimal-support BFS deliberately does not extend; we did not re-enumerate those separately. All 26 (per report) have min `F=12`, so Lemma 2's `F≥12` survives; this does not touch the separate multi-sheet Lemma-3 gap.
+## 4. Reconciliation / errata
 
-## 6. Bridge to adjacent openings / downstream consumers / external credits
+- `ERRATUM` (new, non-load-bearing, strengthens): report §1.2/§3.2 "SO(3)-invariant functions of V; equivalently functions of G=VVᵀ" is false for three vectors; d=detV is SO(3)-invariant, d²=detG. report's K=4/K=7 bounds used only the even subspace and remain valid; including the odd block raises B_34/δ from 71.656 to 79.958.
+- `PROVED`/`NUMERICAL` reconciliation: earlier working reports same U_1ℓ up to Z_3(2)/π²; report Ω_1ℓ=2.066494151, Ω_crit=12.091537, Ω_crit^0=9.837231, √3π=5.441398, crossings 0.053345/0.213381, glueball ratio 6.9091 - all reproduced or consistent; no threshold used here depends on the corrected harmonic cell or glueball envelope.
+- `PROOF SKETCH WITH GAPS` retained: compact-domain cutoff for β∈[0.21,0.25) (improved margin 86%-210%); actual Wilson identification of `\widetilde V_nz` with the full nonperturbative one-loop determinant on noncommuting constant links (our extension is a choice agreeing on commuting triples; any extension with Ω<4.377 still cannot lift at β=1); singular added potential; transfer to principal RG coupling β_eff.
 
-- **Downstream consumer:** the `(G2-rest)` fixed-window certificate and the multi-sheet repair target (Opening 6/11 consumers; supporting earlier working reports/report/050/053/054). The exact local ceiling ladder (to 2.14494) and the local Lee-Yang zero at 1.96162 feed any non-KP local-polymer attempt and the debate on whether local methods can reach crossover 2.2.
-- **Exact local data consumer:** report/053 finite-count audits; `checks.py` gives an independent 38-assertion regression suite.
-- **External context (from report, 2026-12-23 survey):**
-  - **Shoal** (`shoal/yang-mills-mass-gap`, issues #8/#11, https://shoal.club/shoal/yang-mills-mass-gap); **OpenAI** October package, `yang-mills-group/YM` commit `319ecd5274241200b27bb5b143a59133fd670ea6` (Apache-2.0; existence only, no mass gap); **Alpöge-Sussman** `ethanwsussman/Yang--Mills-LLM-experiment` (no licence; cite only, no files copied).
-  - Strong-coupling Lean: `bharathsrivats/fisher-lorentz-formalization` (Apache-2.0; Wilson area law & exponential clustering, `4n|β_W|<1`, `d≥2`, 664 theorems, zero `sorry`; explicitly not Clay); not weak-coupling.
-  - LSI/strong-coupling: **rStation** #2/#11 (AI-generated, no explicit licence; 4D SU(2) LSI/uniqueness up to `β_W<9/56≈0.1607`), Shen-Zhu-Zhu (CMP 2023) `β_W<1/12`; 2D all-coupling LSI Piazza-Shen arXiv:2610.35286; 3D scalar QED3 Goldstein-Guevara `marikgoldstein/qed3-mass-gap` (Apache-2.0) - 3D abelian Higgs, not 4D pure YM.
-  - **Random-cluster/Higman:** report §5.4 finds no Yang-Mills paper by/using Higman and no 4D weak-coupling theorem in loop-gas/random-cluster/Potts gauge literature (e.g. arXiv:2607.02434, arXiv:2507.13503 are statistical-mechanics analogies only).
-  - External conditional reductions (Smith Zenodo 24094979; One Cube Hexagon 2610.00341v7; v4 Preprints 202611.1282.v4; da Silva Jr Zenodo 25508176; arhancanli - no licence, cite only) all leave their seed/one-box input OPEN and provide no estimate for `(G2-rest)`.
+## 5. OPEN / blockers
 
-## 7. Files, reproduction, and submission status
+- **OPEN (actual 4D SU(2) Wilson):** `(B°)`, `(B_tun)`, `E`, `S1_5`, FVC, `(H1)`, `(H2)`, `P`; nonperturbative `V_eff^(s)` and its oscillation; actual Wilson twisted/flux spectra and flux gaps at β_eff=O(1).
+- **OPEN (model):** rigorous compact-quotient cutoff bound at β∈[0.21,0.25); monotonicity/rigorous threshold for V_nz-added model for all β (numerical β_v≈0.614); extremal-potential threshold inf_{osc V≤Ω}θ(H_free+V) (report L2); full noncommuting-link one-loop determinant.
 
-| file | content |
-|---|---|
-| `src/cube_graph.py` | exact 78-neighbour cube graph, clique/independence data (→ `tables/cube_graph.json`) |
-| `src/exact_thresholds.py` | Sturm root proof, exact Bessel enclosures, β thresholds (→ `tables/thresholds.json`, `logs_thresholds.txt`) |
-| `src/audit_g2rest.py` | exact β=0.539/0.534 hybrid audit + counterexample A/B counts/weights (→ `tables/g2rest_audit.json`, `logs_g2rest.txt`) |
-| `src/support_search.py` | corrected n≤11 support search, min admissible F (→ `tables/support_search_11.json`, `logs_support_search_11.txt`) |
-| `src/multisheet_data.py` | exact `ρ(k)`/`C_m` suppression table and `w_cube(2.2)`/local-Z brackets (→ `tables/multisheet_data.json`, `logs_multisheet_data.txt`) |
-| `checks.py` / `checks.log` | 38 PASS / 0 FAIL aggregate exact checks |
+## 6. Reproducibility
 
-Reproduce from `[redacted]/yang-mills/[internal archive]`:
-`python3 src/cube_graph.py; python3 src/exact_thresholds.py; python3 src/audit_g2rest.py; python3 src/support_search.py 11; python3 src/multisheet_data.py; python3 checks.py`.
-All decisions use Python `fractions.Fraction`/integers; no floating-point decisions in inequalities; no third-party packages.
+```sh
+cd [redacted]/yang-mills/[internal archive]
+python3 checks.py > checks.log            # 42 PASS / 0 FAIL, ~50 s
+python3 certify_run.py > certify_run.log  # exact rational inertias, ~72 s
+python3 vnz_dense.py > vnz_dense.log      # N=8,16 grid, ~23 s
+python3 opt_scan.py 6 4 > scan_d6.log     # a/β table (also d4/d5: 4 2, 5 3)
+python3 summary_tables.py > summary_tables.log
+```
 
-**Public submission:** via `the release process/submit_public.py --wave report --slot report` to the private integrator inbox only; `the public repository` was never edited.
+**One-line verdict.** R7 decided in the reduced constant-mode model: V_nz's chart oscillation 3.374904 admits a minimal SO(3)-invariant extension and lies below every K=4..K=34 allowance; K=34 (including the previously omitted pseudoscalar det V sector) gives certified B/δ>79.63 at β=1 and >1.8509 at β=0.21, so H_cl (+V_nz at β=1) fails `(B°)` for all β≥0.21 in the local chart (threshold ≈0.1714 without V_nz, ≈0.614 with V_nz numerically); actual 4D SU(2) Wilson remains OPEN. Public submission: pending via `the release process/submit_public.py --wave report --slot report --theme principal`.
 
 ---
 
