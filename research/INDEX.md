@@ -159,6 +159,7 @@ the historical working archive and are listed here for provenance only.
 | [R7_SCOUT_SYNTHESIS.md](R7_SCOUT_SYNTHESIS.md) | Scout synthesis and independent verification of the R7 toron near-threshold decision, reconciling ..011 and W36 adjudications. |
 | [HOLONOMY_EXTREMA_ANISOTROPIC.md](HOLONOMY_EXTREMA_ANISOTROPIC.md) | B2 independent checks: one-loop holonomy extrema/asymptotics, anisotropic shape roots incl. thick tori, constant-mode shape law, sector thresholds/ordering, joint flux-vacuum budgets, Weyl-cell adjudication. |
 | [FIXEDBOX_TRACE_PURITY_BRIDGE.md](FIXEDBOX_TRACE_PURITY_BRIDGE.md) | Fixed-box trace at crossover: exact trace-purity-defect bridge, consumer threshold budgets, tail decision lemma, and exact rational 2+1D/4D Z2 certificates |
+| [CERTIFIED_FIXEDBOX_TRACES_W37.md](CERTIFIED_FIXEDBOX_TRACES_W37.md) | Exact rational/interval certification of 4D Z2 2x2x2 and 2+1D Z2 up to 4x4 fixed-box traces (X1, X2, gaps, twists), 4D SU(2) (1,1,1) truncation-tail table to beta=2/N=20, and certified free-gluon/toron obstructions |
 
 ## Existence, renormalization group, and series
 
