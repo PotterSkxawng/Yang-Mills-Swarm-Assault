@@ -588,6 +588,7 @@ the historical working archive and are listed here for provenance only.
 | [FIBRE_MARGIN_COUNTEREXAMPLE.md](FIBRE_MARGIN_COUNTEREXAMPLE.md) | Local Ising counterexample, exact 4x4 certificate, (W)-M2 and two-alpha consumer bridge; actual Wilson OPEN |
 | [LOCAL_GAUSSIAN_FIBRE_MARGIN_COUNTEREXAMPLE.md](LOCAL_GAUSSIAN_FIBRE_MARGIN_COUNTEREXAMPLE.md) | Exact local nearest-neighbour reflection-positive Gaussian family with lambda_min(D_block)→0 in every dimension (4D exact lambda_*=2/1001 certificate), sharp scalar fibre/M2 dictionary in Lean 4, exact RP Gaussian constants. |
 | [FIBRE_MARGIN_REPRODUCIBILITY.md](FIBRE_MARGIN_REPRODUCIBILITY.md) | Pure-stdlib rerun: two-alpha bridge, product-Gaussian spectra, hidden-line counterexample, consumer constants |
+| [Fibre_margin_D_block_spectrum_and_a_local_nearest_neighbour_Gaussian_c.md](Fibre_margin_D_block_spectrum_and_a_local_nearest_neighbour_Gaussian_c.md) | Re-audits exact tau^-1 W <= n'^2 kappa <= alpha_D W and alpha_D <= alpha_SDPI <= alpha_D/(1-kappa); gives exact/float spectra and a local nearest-neighbour Gaussian family with bounded W and coarse margin but alpha_D->infinity and M2 failure. |
 
 ## Existence, renormalization group, and series
 
