@@ -332,6 +332,7 @@ the historical working archive and are listed here for provenance only.
 | [BESSEL_WILSON_RIGIDITY.md](BESSEL_WILSON_RIGIDITY.md) | W_n=0 for all n does not force Wilson (atomic and odd-zero counterexamples); conditional rigidity for nonvanishing moments; explicit smooth finite-N non-Wilson solutions and exact blocking transform |
 | [Opening_37_Bessel_recurrence_invariants_refuted_as_Wilson_rigidity_pos.md](Opening_37_Bessel_recurrence_invariants_refuted_as_Wilson_rigidity_pos.md) | Refutes Wilson-curve rigidity W_n=0 all n with exact positive non-Wilson laws (central mixtures, Z_3/Z_5/Z_7), gives bounded algebraic classification, finite-truncation examples, and exact blocking series (77 PASS checks) |
 | [BESSEL_RIGIDITY_REDTEAM.md](BESSEL_RIGIDITY_REDTEAM.md) | Hostile audit of Opening 37/R11: W_n=0 algebraic 2-parameter set; singular positive mixtures refute unconditional rigidity; zero-free bounded rigidity proved; finite truncations non-rigid; errata. |
+| [R11_WILSON_CURVE_RIGIDITY.md](R11_WILSON_CURVE_RIGIDITY.md) | Single-plaquette W_n=0 rigidity proved for positive densities with nonvanishing ratios; refuted for singular two-atom measures; exact finite-truncation non-Wilson polynomials; blocking yields universal W_n>0. |
 
 ## Existence, renormalization group, and series
 
