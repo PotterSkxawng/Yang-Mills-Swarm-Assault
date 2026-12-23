@@ -360,6 +360,7 @@ of the Yang-Mills mass gap.
 - **Red-Team: seam/offset geometry, row sums, linear constants, and boundary-vs-bulk O(n'^4)** Exact corrections: 16-offset seam counts differ between closed-link and v7 base-in-cube; W(n') is not the fixed-cube row sum (47/1535 vs 81/2145); expansion erratum; bounded-aspect n'^4 in the asymmetric-fibre model is bulk-exterior-driven.
 - **Referee/Replication: Seam/offset weighted Gram, exact overlap row sums, and L-aspect quantifiers** Corrected row-sum constant to T_full=64n'^3-216n'^2+248n'-97; verified per-offset R_w=(n'-1)^4-(n'-2)^4 and all /157/158/162 numeric checks; actual Wilson weighted O(n'^3) remains OPEN.
 - **Seam/offset weighted Gram: exact 16-offset overlap and boundary-only bounds** Exact finite geometry and boundary-only structural bounds; actual Wilson (BL) remains OPEN.
+- **H2 without uniform BL and low-D separators** Exact rational certificates: 1D Ising BL divergence and 2D Z2 tube epsilon_X=m^4/(1+m^4+m^8), ||S||=2Lx epsilon_X; 4D Wilson OPEN.
 
 ## See also
 
