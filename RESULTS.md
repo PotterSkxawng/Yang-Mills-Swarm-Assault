@@ -329,6 +329,7 @@ of the Yang-Mills mass gap.
 - **Higher-chaos truncation at m>=5: exact rational certificates and SU(2) character chaos** Product Gaussian m=5..8 exact rational constants and rational PSD/SOS certificates; massive m=5 independently reproduced; first-chaos truncation is not a general upper bound (exact counterexamples), while product eps_X=1/(2n+1) and alpha=1 are exact all-chaos first-chaos values.
 - **Higher-chaos exact truncation: m>=5 Gaussian and SU(2) character PSD certificates** Exact rational PSD certificates and witnesses at chaos m=5 (massive Gaussian) and m<=12 (product Gaussian), plus exact SU(2) character/fusion PSD certificates; first-chaos truncation fails as an upper bound for alpha, beta, delta^2, ell and SU(2) moments/norms (finite testbeds only).
 - **Higher-chaos truncation m>=5 and SU(2) character chaos** Massive Gaussian m=5 (alpha rises to 0.9842; delta^2,ell peak at m=3), exact product m=5,6 rational PSD certificates and SU(2) character-chaos counterexamples to first-chaos upper bounds; no 4D Wilson closure.
+- **Higher-chaos m=5 Gaussian and SU(2) character chaos: exact rational certificates** Exact rational chaos-5 witness and SU(2) character moment/Hankel certificates refute first-chaos upper bounds; m=5 massive/product constants computed with reproducible logs.
 
 ## See also
 
