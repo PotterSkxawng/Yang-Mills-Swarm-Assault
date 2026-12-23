@@ -142,6 +142,7 @@ the historical working archive and are listed here for provenance only.
 | [NAIVE_COARSE_TRANSFER_COUNTEREXAMPLE.md](NAIVE_COARSE_TRANSFER_COUNTEREXAMPLE.md) | Exact finite-group counterexample (4D Z2 rank 131072 vs 8; 2+1D exact rational transfer/Hankel certificate) to the spatial-link spectral form of all-L block-spin equivariance, plus the proved partition/twist and fibre-operator repair |
 | [PRINCIPAL_LIMIT_CERTIFICATES.md](PRINCIPAL_LIMIT_CERTIFICATES.md) | Certified interval/rational certificates for C03: Laplace atom/UET theorem, all-L block-spin equivariance with even-L sector caveat, strict 2D SU(2) vs Z2 threshold separation, and escape/exponent-drift boundary witnesses |
 | [2D_SU2_PRINCIPAL_BOX_CERTIFIED_ASYMPTOTICS.md](2D_SU2_PRINCIPAL_BOX_CERTIFIED_ASYMPTOTICS.md) | 2D SU(2) O(N^-4) trace expansion with exact cancellation, explicit uniform exponential tightness, exact finite-group principal-box spectra/rates, and s* erratum |
+| [CTL_TIGHTNESS_REDTEAM_W38.md](CTL_TIGHTNESS_REDTEAM_W38.md) | Corrected (CTL)_s tightness criteria, boundary-time and floor-compatibility counterexamples, and FV-LIM definition adjudication |
 
 ## Block averaging, operator inequalities, and obstructions
 
