@@ -528,6 +528,7 @@ the historical working archive and are listed here for provenance only.
 | [NON_KP_MULTISHEET_W38.md](NON_KP_MULTISHEET_W38.md) | Superexponential multi-sheet component family defeats unweighted tails; exact parity-profile ceilings 0.5541 and 0.5568 with feasible certificates |
 | [CONSTRUCTIVE_RG_TERMINAL_LANDING.md](CONSTRUCTIVE_RG_TERMINAL_LANDING.md) | Proved sharp spectral rank/multiplicity envelope for (B°)/(M°) terminal landing; constructive RG (CF)_SN/(UCA*) spec chain, wrapping 32/17 theorem, and spin-network sign frontier |
 | [SHARP_ONEBOX_THRESHOLD_AND_BRIDGE_SEAM_POSITIVITY.md](SHARP_ONEBOX_THRESHOLD_AND_BRIDGE_SEAM_POSITIVITY.md) | Exact X_T/psi_T threshold/multiplicity theorem plus bridge-seam spin-network factorization and positivity |
+| [W38_CUBICAL_SEAM_TREE_SPIN_NETWORKS.md](W38_CUBICAL_SEAM_TREE_SPIN_NETWORKS.md) | Exact seam-tree cube amplitude factorization, cycle/loop amplitudes, and audited (CF)_SN/(UCA*)/(CB0)/(CB1) chain |
 
 ## Existence, renormalization group, and series
 
