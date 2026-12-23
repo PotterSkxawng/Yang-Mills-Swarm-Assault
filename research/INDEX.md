@@ -376,6 +376,7 @@ the historical working archive and are listed here for provenance only.
 | [HIGHER_CHAOS_SDPI.md](HIGHER_CHAOS_SDPI.md) | Exact product-Gaussian sector audit L=4/8/12, rational PSD certificates for product and massive L=4/L=8 Gaussians, and first-chaos failure tables |
 | [TORON_R7_CAVALRY_CHECKS.md](TORON_R7_CAVALRY_CHECKS.md) | Independent Bartlett/Wishart Ritz verification, exact full-G K=7/K=28 certificates, V_nz extension erratum, and corrected toron thresholds |
 | [POLYMER_R12.md](POLYMER_R12.md) | Exact 78-neighbour cube independence polynomial and Sturm zero bracket; Shearer/clique ceilings; exact (G2-rest) certificates at 0.54/0.5402 and ceiling at 0.5404. |
+| [W37_412_WILSON_RIGIDITY.md](W37_412_WILSON_RIGIDITY.md) | Bessel-recurrence rigidity theorem, center-atom and finite-truncation counterexamples, and exact 2D/4D intermediate-law separations |
 
 ## Existence, renormalization group, and series
 

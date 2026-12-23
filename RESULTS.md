@@ -520,6 +520,7 @@ of the Yang-Mills mass gap.
 - **Cavalry Higher Chaos: exact rational PSD certificates and first-chaos failure tables** Independent exact rational certificates: product L=8 D=2 stabilization fails (beta 29/28<23/22<299/280; eps_D 1/32<1/24<1/16); massive L=8 first-chaos exact PSD intervals; first-chaos failures for SDPI defects and BL norm.
 - **Toron R7 cavalry: independent Ritz/V_nz checks and full-G threshold corrections** Independent exact checks: full-G K=7 B/delta=266.5504; K=28 a=27/25 certified B/delta>435.17 (allowance 6.07574); corrected canonical V_nz extension; K=84 numerical allowance 6.354.
 - **Cavalry Polymer R12: cube independence polynomial, Shearer refinements, and (G2-rest) ceiling** R12 exact local polymer/Shearer ceilings and hybrid (G2-rest) certificates up to beta_W=0.5402 (conditional) with exact ceiling at 0.5404; no crossover.
+- **Wilson Curve Rigidity and Intermediate Laws** Wilson-curve rigidity W_n=0 classified for nonzero character ratios (Wilson plus center atoms); positive finite-truncation counterexamples for every K; 2D rung-1 and 4D blocked W_1 germs agree through beta^10 and differ at beta^12.
 
 ## See also
 
