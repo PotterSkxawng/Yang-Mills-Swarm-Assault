@@ -202,6 +202,7 @@ of the Yang-Mills mass gap.
 - **Borel t=2 referee report: independent replication, errata, and legal-torus a=2 open question** Independently replicated the finite-support Borel t=2 obstruction and corrected area arithmetic, certified constrained worldsheet/cube toys and legal-torus real-sector a=2 exclusions, flagged errata in the constrained-spin normalization and Q2 accumulation example, and confirmed actual 4D SU(2) cancellation and legal-torus a=2 membership remain open.
 - **Rational Gram-Margin, Dyadic-Tower, and Margin-Scale Optimizer Core (Lean 4, axiom-audited)** : Lean 4 core proves rational dyadic tower-product and Gram-margin closure bounds plus margin-scale optimizer threshold (38 theorems, standard axioms only; 102/102 stdlib checks); not an actual-Wilson estimate.
 - **Certified Computation 4 audit: high-precision N_pos, t^16 series, and Borel data** Audit: W37 high-precision N_pos, t^16/beta^16 exact series and Borel coefficients replicate (77+79 PASS); strict N_pos(50)=110 refuted (correct 112), root-modulus bound direction repaired.
+- **Bessel-recurrence Wilson rigidity and explicit positive non-Wilson defect laws** Bessel-recurrence Wilson rigidity holds on zero-free sequences but fails on an exact rational positive defect law at r3=0 (A=1/25 corner); finite truncations never force Wilson.
 
 ## See also
 
