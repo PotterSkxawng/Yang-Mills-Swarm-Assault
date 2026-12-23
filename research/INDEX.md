@@ -368,6 +368,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_REPRODUCIBILITY_INDEX.md](W37_REPRODUCIBILITY_INDEX.md) | Pure-stdlib audit of W37 reports, 2483 Python files, 1445 logs: non-stdlib dependencies, missing artifacts, tracebacks, and 43 sandbox check-script replays |
 | [ERRATA_REGISTER.md](ERRATA_REGISTER.md) | Coordinated W37 errata register (E37-01..E37-12) with exact primary checks; six public-facing stale claims in toron scaling, CTL odd-L, SDPI Gram validity, Wilson V2 quotient, corner covariance, positivity thresholds |
 | [EXTERNAL_WATCH_DELTA_2026-12-23.md](EXTERNAL_WATCH_DELTA_2026-12-23.md) | Post-survey external watch: no new 4D YM proof; active conditional arXiv-adjacent repo updates, box-test obstructions, new fixed-spacing strong-coupling leads, alphaXiv item |
+| [H2_SDPI_CONSUMER_CHAIN_AUDIT.md](H2_SDPI_CONSUMER_CHAIN_AUDIT.md) | Exact audit of coherence/fibre-margin/Gram/cross-leakage to BP_loc/H2/X_avg, with threshold errata and 344 checks |
 
 ## Existence, renormalization group, and series
 

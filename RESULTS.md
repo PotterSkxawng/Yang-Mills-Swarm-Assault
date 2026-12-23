@@ -511,6 +511,7 @@ of the Yang-Mills mass gap.
 - **External watch: licensed Lean repo audits and in-window Shoal/repo status** Static exact audits of three Apache-2.0 Lean repos plus 4Y-M MIT axiom-output checks (57 PASS/0 FAIL); no 4D Yang-Mills mass-gap proof or new E/H1/H2/P input; all builds marked OPEN where not replayed.
 - **W37 openings 1-13 route-map meta synthesis** Adjudicates C=1 coherence claim (refuted; corrected scalar product-Gaussian C=2), exact zero-free->Bdeg classification, all-N closure obstruction, adaptive truncation, toron Ritz exclusion, 2D torus normalization, polymer Lemma-3 gap, and terminal landing counterexamples.
 - **W37 route-map meta 3: openings 28-40 synthesis** 68/68 independent exact checks pass; route-map delta for existence/UV/OPE/Borel/bridges/Lean openings; no actual-Wilson closure.
+- **H2 SDPI consumer chain audit** 344 exact checks pass; actual 4D SU(2) Wilson inputs remain OPEN; two finite-n threshold errata and 1/16-to-1/64 erratum flagged.
 
 ## See also
 
