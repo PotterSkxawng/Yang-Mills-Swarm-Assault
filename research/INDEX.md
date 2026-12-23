@@ -48,6 +48,7 @@ the historical working archive and are listed here for provenance only.
 | [TRUNCATION_R4_CERTIFIED.md](TRUNCATION_R4_CERTIFIED.md) | Single-plaquette SU(2) Wilson character truncation: sharp additive L2 Lemma T, geometric tail majorants, certified N_pos(10)=22, N_pos(50)=112, N_pos(100)=224, parity-resolved beta_fail asymptotics. |
 | [TORON_CONSUMER_BRIDGE.md](TORON_CONSUMER_BRIDGE.md) | Exact oscillation-to-B0 transfer theorem, certified Omega_crit(0.21)=9.509613594, abstract countermodels separating reduced-model failure from B_tun/E, and acyclic consumer DAG. |
 | [PRINCIPAL_BOX_CONSUMER_DAG.md](PRINCIPAL_BOX_CONSUMER_DAG.md) | Exact finite-N consumer interface for (CTL)_s, (P), (FV-LIM), (RG-LIM); sharp Montel-Blaschke discrete-time theorem; certified acyclic consumer DAG; 205 exact checks. |
+| [REPORT.md](REPORT.md) | Exact sharp norm-tail theorem for block compressions; sharp Wilson (1,1,1) tail delta_W36/(4-r); certified rational N_min tables and recertified conditional X(1) intervals (width /~4); 6/6 checks |
 
 ## Block averaging, operator inequalities, and obstructions
 
