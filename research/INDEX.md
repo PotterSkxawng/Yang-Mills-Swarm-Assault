@@ -583,6 +583,7 @@ the historical working archive and are listed here for provenance only.
 | [FIBRE_MARGIN_CERTIFIED.md](FIBRE_MARGIN_CERTIFIED.md) | Exact fibre-factor theorem and consumer constants, Gaussian/Z2 spectra, erratum audit, and a local finite-range staggered-Gaussian counterexample to uniform fibre margin |
 | [FIBRE_MARGIN_REDTEAM_180.md](FIBRE_MARGIN_REDTEAM_180.md) | Refutes active-subspace factor, proves sharp beta_R replacement, gives exact local AR(1) Gaussian fibre-gap collapse |
 | [FIBRE_MARGIN_REDTEAM_181.md](FIBRE_MARGIN_REDTEAM_181.md) | Red-team 2 replication of C11: exact Gaussian spectra, corrected PSD checker, T=c0(I-G) bridge, and local RP hard-constraint fibre zero mode |
+| [LOCAL_HIDDEN_PHASE_FIBRE_MARGIN.md](LOCAL_HIDDEN_PHASE_FIBRE_MARGIN.md) | 1D local full-support Gibbs family with bounded aspect has lambda_min(D_block)->0 and alpha_D->infinity; exact fibre/SDPI boundary cases and audit |
 
 ## Existence, renormalization group, and series
 
