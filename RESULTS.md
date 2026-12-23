@@ -379,6 +379,7 @@ of the Yang-Mills mass gap.
 - **Spin-channel positivity, seam gluing, and weight-8/10/16 sign tests** Proved all-spin Amp=min(d,e)/(d^L2 e^L2) for plane seam towers and product formulas for single-link seams; re-verified all 4888 2^4 supports <=10 have no negative fundamental amplitude; exact positive weight-16 (1,5,5,5) mixed amplitudes; global I(A)>=0 remains open.
 - **Opening 25 bridge: orientation-audited spin-network sign census through weight 14 and canonical gas budget** 22/22 exact bridge checks pass; 575/575 fundamental and 243 mixed (193 pos,50 zero,0 neg) weight<=14 orbits nonnegative; weight-10 class (4,6) all-spin positivity PROVED; beta_KP=0.006749667119.
 - **Opening 25: orientation audit, 6j signs, seam spin-channel and weight-8/10 checks** Spin-network sign audit: corrected sn_v3 gives S8(1,1/2)=1/648 and abstract F=2 amplitude -1/2; first on-lattice legacy/corrected difference at weight 12; 6j -1/2 entries require spin-0 labels; global lattice I(A)>=0 remains open.
+- **R1 Red-Team Opening 25: spin-network/loop-gas conventions, sign census and errata** Exact local seam algebra confirmed; P14=S1+S2-S3-S4 and weight-9 activity series repaired; 20,610 weight-12-16 cycles positive; global I(A)>=0 and all Wilson targets OPEN.
 
 ## See also
 
