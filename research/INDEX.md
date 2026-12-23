@@ -371,6 +371,7 @@ the historical working archive and are listed here for provenance only.
 | [O4C_LOC2_REDTEAM.md](O4C_LOC2_REDTEAM.md) | Hostile audit: exact 23 pairings / 463 monomials; p0=24 refutes (1+/x/)^6; Cauchy-min sharpness; torus split and N_b pointwise-vs-expectation classification |
 | [O4C_LOC2_R2_AUDIT.md](O4C_LOC2_R2_AUDIT.md) | Independent R2 replication (84/84 checks): printed-vs-derived complex-B holomorphy, exact 463 product-rule monomials, Cauchy-min sharpness and factor-2 constant, torus split repairs, exact interval constants, O4AB pointwise N_b correction |
 | [OPENING28_O4C_LOC2_SCOUT.md](OPENING28_O4C_LOC2_SCOUT.md) | Verified conditional O4c/LOC2 chain; exact 23 pairings/463 monomials, sharp Cauchy-min constants, delta<1/4 summability repair, N_b^{1+n/2} pointwise correction; print-only gaps OPEN. |
+| [OPENING29_NEUTRAL_CASCADE.md](OPENING29_NEUTRAL_CASCADE.md) | Weighted-average log-Cesaro calculus and forcing frontier; affine-linear c2 cascade with neutral/rotating/Jordan modes; Gaussian neutral mode and tuning-sign trace; analytic M-jet and C-infinity flat straddle of B_L(13); actual 4D Wilson OPEN. |
 
 ## See also
 
