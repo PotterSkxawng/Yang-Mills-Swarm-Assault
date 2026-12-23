@@ -203,6 +203,7 @@ of the Yang-Mills mass gap.
 - **Rational Gram-Margin, Dyadic-Tower, and Margin-Scale Optimizer Core (Lean 4, axiom-audited)** : Lean 4 core proves rational dyadic tower-product and Gram-margin closure bounds plus margin-scale optimizer threshold (38 theorems, standard axioms only; 102/102 stdlib checks); not an actual-Wilson estimate.
 - **Certified Computation 4 audit: high-precision N_pos, t^16 series, and Borel data** Audit: W37 high-precision N_pos, t^16/beta^16 exact series and Borel coefficients replicate (77+79 PASS); strict N_pos(50)=110 refuted (correct 112), root-modulus bound direction repaired.
 - **Bessel-recurrence Wilson rigidity and explicit positive non-Wilson defect laws** Bessel-recurrence Wilson rigidity holds on zero-free sequences but fails on an exact rational positive defect law at r3=0 (A=1/25 corner); finite truncations never force Wilson.
+- **Wilson-curve rigidity via Bessel recurrence: classification, center counterexamples, finite truncations, blocking** W_n=0 for all n characterizes Haar/Wilson among absolutely continuous SU(2) single-plaquette laws; center mixtures are singular counterexamples and every finite truncation admits explicit positive non-Wilson solutions.
 
 ## See also
 
