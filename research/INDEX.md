@@ -370,6 +370,7 @@ the historical working archive and are listed here for provenance only.
 | [EXTERNAL_WATCH_DELTA_2026-12-23.md](EXTERNAL_WATCH_DELTA_2026-12-23.md) | Post-survey external watch: no new 4D YM proof; active conditional arXiv-adjacent repo updates, box-test obstructions, new fixed-spacing strong-coupling leads, alphaXiv item |
 | [H2_SDPI_CONSUMER_CHAIN_AUDIT.md](H2_SDPI_CONSUMER_CHAIN_AUDIT.md) | Exact audit of coherence/fibre-margin/Gram/cross-leakage to BP_loc/H2/X_avg, with threshold errata and 344 checks |
 | [CONSUMER_CHAIN_LEAN_AUDIT.md](CONSUMER_CHAIN_LEAN_AUDIT.md) | Statement-fidelity and axiom audit of the public Lean consumer chain: full re-audit of all 279 pure-core theorems, W37 candidate pre-checks, public sanitizer/path corruption findings and fixes. |
+| [OPS_SAFETY_AUDIT.md](OPS_SAFETY_AUDIT.md) | Resource, repository integrity, outside-repository path, unlicensed-copy provenance, and untrusted-content safety audit with reproducible stdlib checker. |
 
 ## Existence, renormalization group, and series
 

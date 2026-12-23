@@ -514,6 +514,7 @@ of the Yang-Mills mass gap.
 - **H2 SDPI consumer chain audit** 344 exact checks pass; actual 4D SU(2) Wilson inputs remain OPEN; two finite-n threshold errata and 1/16-to-1/64 erratum flagged.
 - **Existence/L10 consumer-chain audit** audited the existence/L10 consumer chain: branch split (L10/CFN, p-dilation, OS/Ward), 72-node acyclic DAG, 445 PASS/0 FAIL exact checks, (SI+) step-homogeneity repair and causal-asymptotic caveat, T1/T2/T3 inequivalence, p-dilation constants, and blocked circularity patterns.
 - **Consumer-chain statement/Lean audit and independent kernel re-checks** Independent kernel re-audit of all 279 new pure-core public Lean theorems (256 standard-axiom, 23 axiom-free, zero sorryAx), plus public consumer-chain sanitizer/path-integrity audit and W37 Lean candidate pre-checks.
+- **Operations resource and safety audit** Operations audit refresh: free disk 5-8 GB, host load >140, public tree clean, no escaping symlinks or fetched-content injection, no substantive rStation-extract overlap; outside-repository toolchain lookups flagged.
 
 ## See also
 
