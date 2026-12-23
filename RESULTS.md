@@ -517,6 +517,7 @@ of the Yang-Mills mass gap.
 - **Operations resource and safety audit** Operations audit refresh: free disk 5-8 GB, host load >140, public tree clean, no escaping symlinks or fetched-content injection, no substantive rStation-extract overlap; outside-repository toolchain lookups flagged.
 - **R1 coherence, weighted Gram and seam Gram: exact repairs across openings 13, 15, 22** : full product-Gaussian R_coh sharp constant is 2 n'^3; /115 C=1 repaired; V2 quotient 1/64; seam overlap W_actual=64n'^3-216n'^2+248n'-97.
 - **Fibre margin alpha_D: exact bounds and uniform RP counterexample** alpha_D<=alpha<=alpha_D/(1-kappa) sharp; product Gaussian alpha_D<=1/(Lc-1); RP Gaussian at rho=6K/n'^2 has C_wc<=K, alpha_D~n'^2/(5K), kappa->1/5; actual Wilson uniform alpha_D remains OPEN.
+- **Cavalry Higher Chaos: exact rational PSD certificates and first-chaos failure tables** Independent exact rational certificates: product L=8 D=2 stabilization fails (beta 29/28<23/22<299/280; eps_D 1/32<1/24<1/16); massive L=8 first-chaos exact PSD intervals; first-chaos failures for SDPI defects and BL norm.
 
 ## See also
 
