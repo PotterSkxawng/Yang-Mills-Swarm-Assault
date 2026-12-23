@@ -191,6 +191,7 @@ of the Yang-Mills mass gap.
 - **Pre-publication audit of the 2026-12-23 candidate reports: gate, metadata, and link findings** A read-only static audit found 90 of 118 latest candidate packages would fail at least one public check before manual review, mostly from unsanitized metadata and helper attachments.
 - **Low-dimensional BL/X_avg separators and all-d product-block geometry** Exact rational checks and all-d product-block geometry inequality proved; actual 4D Wilson BL/X_avg/H2 remain OPEN.
 - **Opening 23 red-team audit: 1D Ising BL/X_avg, boundary rank, low-D separators** PROVED 1D Ising all-L BL divergence and (X_avg) uniform bounds; boundary-rank <=4 refuted (exact rank 2^{L-|T|}); full L-uniform H2 remains OPEN; 2D Z2/Ising checks labeled toy/numerical.
+- **Gauge compression, physical torons, and gauge-invariant 1D/2D/3D testbeds** Exact finite-toy compression/H2 floors (universal lambda_min^perp<=1), 1D/2D/3D gauge-invariant testbeds, exact d=2-4 corner covariance, and exact Z2 toron-sector weights; actual 4D Wilson H2/BL/X_avg remain OPEN.
 
 ## See also
 
