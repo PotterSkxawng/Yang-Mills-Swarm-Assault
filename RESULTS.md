@@ -306,6 +306,7 @@ of the Yang-Mills mass gap.
 - **R2 fibre margin alpha_D and lambda_min(D_block): exact checks and counterexamples** Verified fibre-margin bounds in Gaussian and 2D Z2 testbeds and gave an RP counterexample; actual Wilson fibre margin remains open.
 - **Fibre margin alpha_D and lambda_min(D_block): exact Gaussian, Z2 and block counterexamples** PROVED product-Gaussian lambda_min(D_block)=1 (all chaos m>=1, v7 base-in-cube); corrected closed-link block to kappa=1/(2n'+1)^2; exact 2D Z2 4x2 table lambda_min=1.0000/1.0586/1.2597; hidden-global-mode law gives D_block null mode; vMF absolute variance -> 1/B -> 0.
 - **Fibre margin lambda_min(D_block): exact Gaussian, 2D Z2, RP and Wilson-trial computations** Exact lambda_min(D_block)=1 for local product-Gaussian all chaos; 4D alias Gaussian alpha_D=1.570875/1.341671/1.239060 reproduced; RP Gaussian D(rho)=rho(5-3rho)/(6-4rho) gives an L-uniformity counterexample; 2D Z2 and Wilson-trial tables.
+- **red-team: fibre margin alpha_D and lambda_min(D_block)** 80/80 exact/numeric checks pass; alpha is alpha_S=1/lambda_min(S_V), not alpha_D=1/lambda_min(D_block).
 
 ## See also
 
