@@ -578,6 +578,7 @@ of the Yang-Mills mass gap.
 - **Exact finite-n SDPI Gram closure, sharp q-digamma optimizer, and sharp no-margin theorem** : exact finite-n SDPI optimizer K1*=0.59417 (vs leading 0.5 at n0=2,a=0); sharp no-margin threshold K0+K1/c; 84/84 checks pass; no actual-Wilson claim.
 - **Certified exact-product SDPI Gram optimizer and finite-n thresholds** exact finite-n sharp exact-product optimizer, strict K1**>K1* threshold theorem, and 547-pass certified rational interval brackets; actual Wilson inputs remain OPEN.
 - **C12-F2: Independent reproduction and artifact audit for the SDPI-Gram-Cor.102 chain** Independent pure-stdlib C12 reproduction (71 PASS/0 FAIL) and artifact audit; exact-product thresholds K1**=0.5941737946 (p=1), 2.0834488640 (p=2), certified benchmark varpi=0.0632457; Wilson inputs remain OPEN.
+- **Sharp SDPI Gram closure, exact finite-n optimizer, and certified Cor. 102 bounds** Sharp SDPI Gram closure C_B^*=(1+K0/n)/(1-K1/n)(1+u0K1/(mn)) with exact finite-n optimizer and rational certified Cor.102 bounds (conditional; actual Wilson open).
 
 ## See also
 
