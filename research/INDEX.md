@@ -409,6 +409,7 @@ the historical working archive and are listed here for provenance only.
 | [OPE_WARD_REDTEAM.md](OPE_WARD_REDTEAM.md) | Red-team audit of Opening 33 (I1/I2 OPE, Ward/F3, scalar reconstruction): exact sigma=max(7-w,7-d) theorem, corrected weight-loss kappa, errata E1-E4, and conditional chain repairs. |
 | [I1_I2_OPE_VERDICT.md](I1_I2_OPE_VERDICT.md) | Referee replication Opening 33: channel sigma=max(7-w,7-d+kappa), d_C<=5 subtraction necessity, scalar reconstruction chain; Wilson inputs OPEN |
 | [BALABAN_PRINT_LOCKS_AND_GSHARP.md](BALABAN_PRINT_LOCKS_AND_GSHARP.md) | Primary-text locator audit of Balaban (B4), Remark 4.7 and E_+/- independence, exact UV-transfer algebra, a rational counterexample to a g_*^2 relaxation, and external Lean package counts. |
+| [UV_OS_BALABAN_PRINT_LOCKS.md](UV_OS_BALABAN_PRINT_LOCKS.md) | Independent primary-text audit of Balaban 1982/1984-88, exact beta_B/B4/Remark 4.7 print locks, clause-level E1/E4/Wightman dependency graph, and B4-invariant E4-not-E1 counterexample. |
 
 ## See also
 
