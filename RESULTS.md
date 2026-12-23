@@ -251,6 +251,7 @@ of the Yang-Mills mass gap.
 - **Flux/twist sector splitting: sharp cubic LP bound, exact finite-group benchmarks, convention audit** Derived sharp cubic linear-programming bounds and exact finite-group benchmarks for principal-box flux and twist sector splitting, with a convention audit; actual Wilson targets remain open.
 - **Red-team audit: flux and twist sector splitting at principal boxes** Audited flux and twist sector splitting at principal boxes; constructed a positive-sector counterexample and independently replicated the 2+1D Z2 benchmarks.
 - **Sector-resolved flux/twist thresholds at a principal box: R2 replication and convention audit** Independent replication confirms sector-resolved flux and twist thresholds at a principal box and records a convention audit; actual Wilson targets remain open.
+- **Zero-free to B-degree criterion: analytic Perron-Frobenius classification and Wilson tuning** Classified analytic Perron-Frobenius families for the zero-free to B-degree criterion, determined the sharp threshold, and evaluated the Wilson tuning case.
 
 ## See also
 

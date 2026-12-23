@@ -74,6 +74,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_040_FLUX_TWIST_SPLITTING.md](W37_040_FLUX_TWIST_SPLITTING.md) | Exact general-M all-twist thresholds, strict zero-flux sector dominance, cubic linear twist facet and orbit LP table, 2D Z_q/SU(2)/SU(3) benchmarks, and Misumi/rStation convention audit |
 | [FLUX_TWIST_SECTORS.md](FLUX_TWIST_SECTORS.md) | Exact cubic-orbit flux/twist thresholds, sharp linear-programming bounds, finite-group benchmarks, and convention audit for principal boxes. |
 | [FLUX_TWIST_REFEREE.md](FLUX_TWIST_REFEREE.md) | Independent referee replication of principal-box flux/twist thresholds, sector-resolved bounds, and convention audit. |
+| [ZERO_FREE_BDEGREE.md](ZERO_FREE_BDEGREE.md) | Analytic Perron-Frobenius classification for the zero-free to B-degree criterion, sharp threshold, and Wilson tuning evaluation. |
 
 ## Block averaging, operator inequalities, and obstructions
 
