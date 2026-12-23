@@ -405,6 +405,7 @@ the historical working archive and are listed here for provenance only.
 | [I1_I2_REMAINDER_CRITIQUE.md](I1_I2_REMAINDER_CRITIQUE.md) | Opening 33 B3 constructive/adversarial audit: exact sigma=max(7-w,7-d) and weighted margin checks; literal H-OPE-ext remainder r^-11 is power-insufficient (allowed R=r^-10 gives sigma=6, need r^-5); resonant d_C=5 contact-extension convention and channel-multiplicity uniformity missing; Ward/F3 scalar chain audit and external comparators (no discharge). |
 | [I1_I2_OPE_WARD_F3.md](I1_I2_OPE_WARD_F3.md) | Exact sigma=max(7-w,7-d) channel margin, dimension-mismatch diagnostic, imperfect-subtraction taxonomy, varpi weight-loss hierarchy, and Smith sec3/sec8 F3 disambiguation for Opening 33. |
 | [OPE_COINCIDENT_SUBTRACTION_BRIDGE.md](OPE_COINCIDENT_SUBTRACTION_BRIDGE.md) | Exact channel power-margin sigma=max(7-w,7-d), minimal d_C<=5 subtraction cutoff, weight-loss classification, and conditional scalar reconstruction chain; actual Wilson (I1),(I2),E,mass gap remain OPEN. |
+| [OPE_MARGIN_WARD_F3.md](OPE_MARGIN_WARD_F3.md) | Exact worst-channel power margin, weight-loss kappa correction, B4 character certificates (V5=120, DF=84, Hom=3), signed normal-product toy, and Ward/F3-scalar reconstruction DAG; actual Wilson OPEN. |
 
 ## See also
 
