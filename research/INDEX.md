@@ -315,6 +315,7 @@ the historical working archive and are listed here for provenance only.
 | [Wilson_curve_rigidity_and_the_Bessel_recurrence_defect.md](Wilson_curve_rigidity_and_the_Bessel_recurrence_defect.md) | Exact all-n rigidity theorem for Wilson laws, finite-truncation non-Wilson solutions, blocking defect leading terms, and independent UV positivity boundary checks; no 4D Wilson claim. |
 | [DILATION_WEIGHT_LOG_LOSS.md](DILATION_WEIGHT_LOG_LOSS.md) | Exact weight criterion K(w)<inf for dilation-defect inversion, p=4 log-loss constants, coexistence tower, and (UPT) bridge audit |
 | [DILATION_DEFECT_REFEREE.md](DILATION_DEFECT_REFEREE.md) | R2 replication of p<4 dilation inversion, K(w), p=4 log loss, endpoint saturation, UPT bridge; errata and OPEN ledger |
+| [coarse_fibre_barrier.md](coarse_fibre_barrier.md) | Coarse-BP master cube-oscillation bound rules out all coarse-visible averaged local observables and affine/Lipschitz coset combinations; fibre-necessity dichotomy; linear-Gaussian/second-chaos, RP, SPIN, random-walk barriers; external audit; actual-Wilson (GC*)/(CD-poly) remains OPEN. |
 
 ## Existence, renormalization group, and series
 
