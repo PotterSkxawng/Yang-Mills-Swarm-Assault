@@ -361,6 +361,7 @@ of the Yang-Mills mass gap.
 - **Referee/Replication: Seam/offset weighted Gram, exact overlap row sums, and L-aspect quantifiers** Corrected row-sum constant to T_full=64n'^3-216n'^2+248n'-97; verified per-offset R_w=(n'-1)^4-(n'-2)^4 and all /157/158/162 numeric checks; actual Wilson weighted O(n'^3) remains OPEN.
 - **Seam/offset weighted Gram: exact 16-offset overlap and boundary-only bounds** Exact finite geometry and boundary-only structural bounds; actual Wilson (BL) remains OPEN.
 - **H2 without uniform BL and low-D separators** Exact rational certificates: 1D Ising BL divergence and 2D Z2 tube epsilon_X=m^4/(1+m^4+m^8), ||S||=2Lx epsilon_X; 4D Wilson OPEN.
+- **1D Ising uniform X_avg bound and exact Z2 tube certificates (Opening 23)** PROVED: uniform (X_avg) with epsilon_X<=2/3 for 1D Ising product-block all L,n,beta (sharp sup 2/3), separating BL from X_avg; exact rational certificates eps_X=16/273, ||S||=Lx*32/273 for 2D Z2 tube at Lx=4,6.
 
 ## See also
 
