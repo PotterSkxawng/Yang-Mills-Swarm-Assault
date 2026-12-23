@@ -576,6 +576,7 @@ of the Yang-Mills mass gap.
 - **Fibre-margin Gram closure and weighted M2 consumer constants** New sharp fibre-margin Gram closure C_B^fib=(1+K0/n)/(1-rK1/n); fibre-only α_D vs two-α cost only O(K1^2/n0^2); weighted (W) branch exact n^-2 closure; 718 exact/decimal checks pass; actual Wilson OPEN.
 - **Local RP Gaussian fibre-margin counterexample and Lean fibre dictionary** local nearest-neighbour RP Gaussian family on even tori has exact staggered D_block eigenvalue (a-2dc)/(a-dc)→0 as a→2dc (4D rational δ-family lambda_*=2δ/(1+δ); integer certificate a=8000,c=999 gives 2/1001, alpha_D>=1001/2); scalar fibre dictionary/W-vs-M2 identities and RP values Lean-checked with 0 sorry, standard axioms only; actual Wilson OPEN.
 - **Exact finite-n SDPI Gram closure, sharp q-digamma optimizer, and sharp no-margin theorem** : exact finite-n SDPI optimizer K1*=0.59417 (vs leading 0.5 at n0=2,a=0); sharp no-margin threshold K0+K1/c; 84/84 checks pass; no actual-Wilson claim.
+- **Certified exact-product SDPI Gram optimizer and finite-n thresholds** exact finite-n sharp exact-product optimizer, strict K1**>K1* threshold theorem, and 547-pass certified rational interval brackets; actual Wilson inputs remain OPEN.
 
 ## See also
 
