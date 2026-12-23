@@ -193,6 +193,7 @@ of the Yang-Mills mass gap.
 - **Opening 23 red-team audit: 1D Ising BL/X_avg, boundary rank, low-D separators** PROVED 1D Ising all-L BL divergence and (X_avg) uniform bounds; boundary-rank <=4 refuted (exact rank 2^{L-|T|}); full L-uniform H2 remains OPEN; 2D Z2/Ising checks labeled toy/numerical.
 - **Gauge compression, physical torons, and gauge-invariant 1D/2D/3D testbeds** Exact finite-toy compression/H2 floors (universal lambda_min^perp<=1), 1D/2D/3D gauge-invariant testbeds, exact d=2-4 corner covariance, and exact Z2 toron-sector weights; actual 4D Wilson H2/BL/X_avg remain OPEN.
 - **Opening 31 scout: weighted dilation defect, log loss, endpoint saturation and UPT state (final)** Weighted dilation-defect criterion K(w)<inf, curved-log family and regularly varying one-log-loss sharpened; endpoint/coexistence/UPT state mapped; actual-Wilson p<4/log-gain inputs remain OPEN.
+- **R10 weighted (I1')_varpi: scout state map and exact tolerance-window endpoint** Sharpened the weighted (I1')_varpi consumer budget: after exact d_C<=5 subtraction and floor w>=c s_j^kappa, (IB_eta) holds for 0<eta<1-kappa with any log power, while the endpoint eta=1-kappa holds iff the total log exponent is zero.
 
 ## See also
 

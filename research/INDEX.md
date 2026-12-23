@@ -157,6 +157,7 @@ the historical working archive and are listed here for provenance only.
 | [EXISTENCE_LEAN_AUDIT_KIT.md](EXISTENCE_LEAN_AUDIT_KIT.md) | Exact rational SDPI/transfer core checks, Lean sorry/axiom audit protocol, WP0 statement-fidelity ledger, consumer DAG, and external Lean replay plan; no new 4D proof. |
 | [EXISTENCE_LEAN_VERIFICATION_SCOUT.md](EXISTENCE_LEAN_VERIFICATION_SCOUT.md) | Opening 39 scout: existence-side Lean inventory, statement-fidelity gaps, Shoal-style verification protocol, top three attacks |
 | [OPENING31_SCOUT.md](OPENING31_SCOUT.md) | Final Opening 31 scout: exact weighted criterion K(w)<inf and q-general/tail-domination classification, curved-log just-over-one boundary, regularly varying one-log-loss accounting, repaired positive critical tower, coexistence saturation, UPT bridge audit and OPEN actual-Wilson inputs |
+| [I1_VARPI_SCOUT.md](I1_VARPI_SCOUT.md) | Scout synthesis for Opening 32: weight admissibility and atom-mass density floor, sequential martingales, exact d_C<=5 subtraction, channel power sigma, and exact (IB_eta) endpoint window; actual Wilson inputs remain OPEN. |
 
 ## See also
 
