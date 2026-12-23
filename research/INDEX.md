@@ -785,6 +785,7 @@ the historical working archive and are listed here for provenance only.
 | [MONOTONE_FORCING_COBOUNDARY_BEFF.md](MONOTONE_FORCING_COBOUNDARY_BEFF.md) | Exact monotone iff for bounded residual, sharp coboundary norm, autonomous B_eff counterexample, sharp Cauchy-min, certified 23/463 constants |
 | [OLD_TAIL_GRAM_AND_SECTION_COCYCLE.md](OLD_TAIL_GRAM_AND_SECTION_COCYCLE.md) | Exact Wick factorization of quadratic old-tail feedback, sharpness in the local SU(2) plaquette model, and a scale-section cocycle obstructing naive B_eff additivity (4D Wilson remains OPEN) |
 | [HARMONIC_TAUBERIAN_C16_CHAIN.md](HARMONIC_TAUBERIAN_C16_CHAIN.md) | New harmonic-weighted Tauberian theorem and Cesaro-insufficient block counterexample; compressed O4c/c2/tail chain with exact constants, 463/271 monomials, and three named residuals; 34/34 checks |
+| [O4C_TREE_EXPONENT_AND_C2_CERTIFIED_CHECKS.md](O4C_TREE_EXPONENT_AND_C2_CERTIFIED_CHECKS.md) | Exact proof of p0=24 fixed-rate tree-localization exponent, weighted-harmonic counterexample/repair, forcing-dependence erratum, 23-pairing/463 Wick oracle, certified constants, scheme/cohomology, and exact single-plaquette tail replication. |
 
 ## See also
 
