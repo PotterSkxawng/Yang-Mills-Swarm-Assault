@@ -46,6 +46,7 @@ the historical working archive and are listed here for provenance only.
 | [W37_031_PRINCIPAL_CTL_ASYMPTOTIC.md](W37_031_PRINCIPAL_CTL_ASYMPTOTIC.md) | Opening 4 exact analysis: universal O(N^-2) cancellation and O(N^-4) principal-box asymptotic in 2D SU(2) Wilson; dense-time criterion for (CTL)_s; cofinal-subsequence and additive-constant action-limit corrections; external statement/licence audits. |
 | [W37_041_FLUX_TWIST_INDEPENDENT.md](W37_041_FLUX_TWIST_INDEPENDENT.md) | B2 independent flux/twist splitting: 2D SU(2) torus weight conflict resolved, convention audit, sector LP/splitting bounds, and 2D/3+1D Z2 benchmarks. |
 | [TRUNCATION_R4_CERTIFIED.md](TRUNCATION_R4_CERTIFIED.md) | Single-plaquette SU(2) Wilson character truncation: sharp additive L2 Lemma T, geometric tail majorants, certified N_pos(10)=22, N_pos(50)=112, N_pos(100)=224, parity-resolved beta_fail asymptotics. |
+| [TORON_CONSUMER_BRIDGE.md](TORON_CONSUMER_BRIDGE.md) | Exact oscillation-to-B0 transfer theorem, certified Omega_crit(0.21)=9.509613594, abstract countermodels separating reduced-model failure from B_tun/E, and acyclic consumer DAG. |
 
 ## Block averaging, operator inequalities, and obstructions
 

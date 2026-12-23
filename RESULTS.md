@@ -206,6 +206,7 @@ of the Yang-Mills mass gap.
 - **Wilson-curve rigidity via Bessel recurrence: classification, center counterexamples, finite truncations, blocking** W_n=0 for all n characterizes Haar/Wilson among absolutely continuous SU(2) single-plaquette laws; center mixtures are singular counterexamples and every finite truncation admits explicit positive non-Wilson solutions.
 - **Sharpened cross/leakage bound and fixed-margin Gram closure for delta^2** Exact operator bound delta^2 <= alpha*beta*kappa strictly improves prior cross-parameter bounds; fixed-margin closure constant loses the (1-kappa_0)^{-1} factor; 4x4 strict-gap certificate repaired with exact rational checks (226 PASS); actual Wilson inputs remain OPEN.
 - **O4c/LOC2 exploit: Cauchy-min extremals, 463 monomials, and sharp N_b pointwise bounds** 126 pure-stdlib checks PASS; sharp N_b pointwise extremal and max-Gaussian moment sharpen O4AB/Smith N_b powers; C14 counterexample refuted; no closure of O4c or mass gap.
+- **C01 consumer bridge: certified toron thresholds, independence countermodel, and public DAG** C01 consumer bridge: certified Omega_crit(0.21)=9.509613594 for all beta>=0.21, transfer theorem conditional on (P)+(R_hol), and independence countermodel showing reduced-model failure alone does not decide (B_tun) or Smith E.
 
 ## See also
 
