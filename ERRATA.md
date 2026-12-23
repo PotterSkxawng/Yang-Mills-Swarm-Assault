@@ -70,8 +70,10 @@ an entry here, this file and the later audit take precedence.
   `E[chi_1] = 1/8 t^4 + 1/8 t^8 + 21/32 t^10 + 77/512 t^12 + O(t^14)`, giving the `beta^12`
   coefficient `-165277/849346560` in `beta`; the corrected `beta^14` coefficient is
   `1515833/11890851840` (`t^14` amplitude `89/64`). Correct support counts are
-  `{4:1, 8:16, 10:96, 12:308}`. The `beta^16` coefficient and area-16 amplitudes in
-  `BL_SERIES.md` rely on the same evaluator and are not validated;
+  `{4:1, 8:16, 10:96, 12:308}`; the Gram-corrected area-16 amplitude is `15007/4096`
+  and `E[chi_1]` is corrected through `beta^14` (`BL_SERIES_GRAM_CORRECTED.md`). The
+  `beta^16` coefficient and area-16 distribution in `BL_SERIES.md` remain open pending
+  Gram evaluation (`BL_SERIES_GRAM_CORRECTED.md`);
   `COARSE_ACTION_BOUNDARIES.md` also quoted the stale `3/16 t^10` coefficient, so its
   two-coupling arithmetic changes accordingly. Corrected SU(2)-fusion two-coupling
   coefficients are `lambda_1 = 1/8 t^4 + 1/8 t^8 + 21/32 t^10 + 2093/13824 t^12` and

@@ -89,6 +89,7 @@ the historical working archive and are listed here for provenance only.
 | [BEE1_UNIFORMITY_THRESHOLDS.md](BEE1_UNIFORMITY_THRESHOLDS.md) | Exact BEE-1 to M1 scale dictionary, beta_max windows for BL and BP, and L-nonmonotonicity thresholds. |
 | [GAUGE_COMPRESSION_TORON_SCALE.md](GAUGE_COMPRESSION_TORON_SCALE.md) | All-parameter gauge compression, exact kernel dimensions across L and tower levels, low-K physical covariance scaling, and twisted toron covariance. |
 | [PINNING_CONDITIONAL_INDEPENDENCE.md](PINNING_CONDITIONAL_INDEPENDENCE.md) | Conditional-independence pinning bound, exact hidden-only n'=2 formula with tower threshold, and path-coupled numerical thresholds. |
+| [BL_SERIES_GRAM_CORRECTED.md](BL_SERIES_GRAM_CORRECTED.md) | Gram-projector audit correcting the BL series through beta^14, area-16 amplitudes, KP roots, and base-in-cube boundary-layer trial coefficients. |
 
 ## Existence, renormalization group, and series
 
