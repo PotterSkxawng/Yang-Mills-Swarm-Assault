@@ -583,6 +583,7 @@ of the Yang-Mills mass gap.
 - **All-chaos SDPI exact sector classification in the product-Gaussian block model** SDPI sector classification in the product-Gaussian block model with certified bounds.
 - **C14 F2 Independent Reproducibility Package** C14 F2 independent pure-stdlib rerun: 135 PASS / 0 FAIL; exact product-Gaussian tables L=4 m<=12 and L=8 m<=6, SU(2) character/fusion certificates, Wilson rigidity and finite-truncation counterexamples, non-Gaussian RP scale-mixture persistence kappa>=675/3619; actual 4D SU(2) Wilson remains OPEN.
 - **Gauge compression criterion and exact twisted-flux H2 frontiers** Exact gauge-artifact vs physical-obstruction criterion; certified full-space vs gauge-invariant H2 brackets and first twisted-flux H2 table on 2D Z2 toy (4D Wilson OPEN).
+- **Positive-beta 4D Wilson H2 separation and twisted-sector frontiers** X3: positive-beta full-space/invariant H2 separation on finite 4D SU(2) Wilson tori; exact twisted-flux H2 frontiers; toron-support block erratum.
 
 ## See also
 
