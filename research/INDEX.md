@@ -550,6 +550,7 @@ the historical working archive and are listed here for provenance only.
 | [BOREL_T2_JET_AND_LEGAL_TORUS_U1.md](BOREL_T2_JET_AND_LEGAL_TORUS_U1.md) | Exact rational t=2 Borel singular expansion of the cost-16 coarse activity with no cancellation through order 16, plus theorem excluding real U(1) critical values in (0,2] on legal tori |
 | [BOREL_REDTEAM_FLUX_T2.md](BOREL_REDTEAM_FLUX_T2.md) | All-flux algebraic-integer obstruction at A=2, legal anisotropic flux counterexample A=1.99889<2, lateral-exponent erratum, and area-18 code audit |
 | [C09_REDTEAM_BETA18_LEGAL_TORUS_AUDIT.md](C09_REDTEAM_BETA18_LEGAL_TORUS_AUDIT.md) | Independent exact certification of full beta^18, area-18 amplitudes, Borel t=2 cost<=18, legal-torus audit |
+| [BOREL_CLOSURE_LEGAL_TORUS_AUDIT.md](BOREL_CLOSURE_LEGAL_TORUS_AUDIT.md) | Exact beta16/Borel recomputation, counterexample to zero-free denominator rationale plus proved convolution closure, and legal-torus U(1) t=2 audits |
 
 ## Existence, renormalization group, and series
 
