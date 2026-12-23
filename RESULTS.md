@@ -186,6 +186,7 @@ of the Yang-Mills mass gap.
 - **Opening 29 scout: c2 infinity, history, and the Gaussian-determinant tail attractor** Exact local matrix-cascade Q cross-terms (rank-one block), c2(0) scheme non-invariance, and slow-drift log-divergence frontier; actual 4D c2^inf=B_L remains OPEN.
 - **Weighted dilation-defect inverse and p4 logarithmic endpoint** Weighted inverse T theorem: bounded inversion iff K(w) finite; at p4 logarithmic weights have K infinite, exact one-log loss norm zeta(b)/16 for b above 1, and a positive resonance tower showing the b=1 threshold.
 - **Hypothesis-minimality audit of the rational SDPI/transfer Lean core and WP0 statement-fidelity matrix** PROVED (Lean core, standard axioms): 9 strengthened/weakened rational SDPI/transfer theorems, with conditional_gram_closure reduced from 13 to 9 hypotheses; all 9 remaining hypotheses have exact rational counterexample witnesses; ChallengeV02 WP0 audit and consumer DAG completed; 4D Wilson targets remain OPEN.
+- **Existence-side Lean audit kit and statement-fidelity protocol** Exact checks: 50/50 core PASS, 13/13 audit self-tests, 281/281 fidelity/DAG checks; 90 Lean files scanned with 3 sorry hits and 407 standard-axiom log entries; rational SDPI core kernel replay PASS.
 
 ## See also
 

@@ -149,6 +149,7 @@ the historical working archive and are listed here for provenance only.
 | [OPENING29_C2_CASCADE_FRONTIER.md](OPENING29_C2_CASCADE_FRONTIER.md) | Opening 29 state map, exact local cascade cross-Q and matrix testbed, scheme non-invariance of c2(0), and nonautonomous slow-drift frontier |
 | [OPENING31_WEIGHTED_DILATION_BRIDGE.md](OPENING31_WEIGHTED_DILATION_BRIDGE.md) | Exact weight criterion K(w) finite, sharp canonical constants, p4 log-loss theorem, positive log towers, and UPT bridge |
 | [EXISTENCE_LEAN_HYPOTHESIS_MINIMALITY.md](EXISTENCE_LEAN_HYPOTHESIS_MINIMALITY.md) | Machine-checked weakening of W32D/SDPIGram.lean (13 to 9 essential hypotheses), exact rational minimality witnesses, ChallengeV02 WP0 fidelity matrix, consumer DAG, and Shoal-style release gate. |
+| [EXISTENCE_LEAN_AUDIT_KIT.md](EXISTENCE_LEAN_AUDIT_KIT.md) | Exact rational SDPI/transfer core checks, Lean sorry/axiom audit protocol, WP0 statement-fidelity ledger, consumer DAG, and external Lean replay plan; no new 4D proof. |
 
 ## See also
 
