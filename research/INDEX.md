@@ -77,6 +77,7 @@ the historical working archive and are listed here for provenance only.
 | [ZERO_FREE_BDEGREE.md](ZERO_FREE_BDEGREE.md) | Analytic Perron-Frobenius classification for the zero-free to B-degree criterion, sharp threshold, and Wilson tuning evaluation. |
 | [ZERO_FREE_B_DEGREE.md](ZERO_FREE_B_DEGREE.md) | Exact two-state and d-state B-degree law for the zero-free to B-zero criterion, non-PSD and unbounded-degree counterexamples, AF-tuned zero-free families, and Wilson tuning evaluation |
 | [ZERO_FREE_BDEGREE_CRITERION.md](ZERO_FREE_BDEGREE_CRITERION.md) | Exact two-state iff and multi-state multiplicity correction for the -N log(lambda1/lambda0) >= a_*+eps criterion; maximal-strip tensor-power counterexample; 2D Wilson shift; 4D tuning scaling. |
+| [ZERO_FREE_PF_THRESHOLDS.md](ZERO_FREE_PF_THRESHOLDS.md) | Exact two-state and multi-state Perron-Frobenius classification, thresholds, and Wilson tuning checks for the zero-free to B-degree criterion. |
 
 ## Block averaging, operator inequalities, and obstructions
 
