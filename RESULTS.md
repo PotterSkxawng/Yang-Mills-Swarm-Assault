@@ -512,6 +512,7 @@ of the Yang-Mills mass gap.
 - **W37 openings 1-13 route-map meta synthesis** Adjudicates C=1 coherence claim (refuted; corrected scalar product-Gaussian C=2), exact zero-free->Bdeg classification, all-N closure obstruction, adaptive truncation, toron Ritz exclusion, 2D torus normalization, polymer Lemma-3 gap, and terminal landing counterexamples.
 - **W37 route-map meta 3: openings 28-40 synthesis** 68/68 independent exact checks pass; route-map delta for existence/UV/OPE/Borel/bridges/Lean openings; no actual-Wilson closure.
 - **H2 SDPI consumer chain audit** 344 exact checks pass; actual 4D SU(2) Wilson inputs remain OPEN; two finite-n threshold errata and 1/16-to-1/64 erratum flagged.
+- **Existence/L10 consumer-chain audit** audited the existence/L10 consumer chain: branch split (L10/CFN, p-dilation, OS/Ward), 72-node acyclic DAG, 445 PASS/0 FAIL exact checks, (SI+) step-homogeneity repair and causal-asymptotic caveat, T1/T2/T3 inequivalence, p-dilation constants, and blocked circularity patterns.
 
 ## See also
 

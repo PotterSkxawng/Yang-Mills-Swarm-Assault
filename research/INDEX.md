@@ -483,6 +483,7 @@ the historical working archive and are listed here for provenance only.
 | [EXTERNAL_WATCH.md](EXTERNAL_WATCH.md) | Late-window watch: Shoal ops/pr #948/#949, arhancanli Lean + coarse-flux obstruction notes, 4Y-M v5 commits, humanise Dec updates, new repo leads; no new 4D proof |
 | [EXTERNAL_WATCH_REPOS_LEAN.md](EXTERNAL_WATCH_REPOS_LEAN.md) | Snapshot 07:15Z: Shoal main unchanged (38/45 map); PR #945/#948 activity; static audits of qed3-mass-gap, bharathsrivats, ColinBundschu; 4Y-M StarDecimation deltas; no 4D gap input |
 | [W37_ROUTE_MAP_META3.md](W37_ROUTE_MAP_META3.md) | Synthesis of W37 openings 28-40: exact/algebraic deltas, errata, dead routes, next-wave recommendations; actual 4D SU(2) Wilson targets remain OPEN. |
+| [EXISTENCE_L10_CONSUMER_CHAIN.md](EXISTENCE_L10_CONSUMER_CHAIN.md) | Audits O4c/c2/T/(SI+)/CFN/p-dilation/I1/OPE/UV-OS/Ward: 72-node acyclic DAG, 445 exact checks, missing implications and circularity blockers |
 
 ## See also
 
