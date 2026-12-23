@@ -793,6 +793,7 @@ the historical working archive and are listed here for provenance only.
 | [X2_red_team_C16_replication_errata_and_Cauchy_min_closure.md](X2_red_team_C16_replication_errata_and_Cauchy_min_closure.md) | Independent exact replication of C16 combinatorics/plaquette/Wick/scheme/neutral/forcing results; PROVED uniform Cauchy-min constant 4/(3R); complex-B printed-source downgrade; exact errata; actual 4D Wilson targets OPEN |
 | [W38_O4C_QUADRATIC_CHANNEL_REDTEAM.md](W38_O4C_QUADRATIC_CHANNEL_REDTEAM.md) | Affine-quadratic tail classification, explicit (SI+)-compatible local Gaussian model straddling B_L, fixed-g to g^2 coefficient quantifier trap, complex-B source audit |
 | [C16_BRIDGE_M20_BEFF.md](C16_BRIDGE_M20_BEFF.md) | O4c/N_b row-sum exponent transfer M=20, five-way B_eff residual theorem, certified T1/T2/T5 shifts, sharp counterexamples, C16 consumer map |
+| [C16_BRIDGE_MASTER_TAIL_OBSTRUCTION.md](C16_BRIDGE_MASTER_TAIL_OBSTRUCTION.md) | Consumer-ready O4c/LOC2 plus tail-attractor closure theorem with exact R1/R2/R3 residual split, certified constants, and explicit l2 tail counterexamples to finite-dimensional spectral weakening |
 
 ## See also
 
