@@ -185,6 +185,7 @@ of the Yang-Mills mass gap.
 - **Gauge-invariant sectors, toron duality, and exact 2D Z2 compression testbeds** Exact 1-form symmetry block decomposition (finite abelian toy) and nondegenerate 4x4->2x2 Z2 sector-resolved BL/X_avg constants; remains TOY/no 4D Wilson claim.
 - **Opening 29 scout: c2 infinity, history, and the Gaussian-determinant tail attractor** Exact local matrix-cascade Q cross-terms (rank-one block), c2(0) scheme non-invariance, and slow-drift log-divergence frontier; actual 4D c2^inf=B_L remains OPEN.
 - **Weighted dilation-defect inverse and p4 logarithmic endpoint** Weighted inverse T theorem: bounded inversion iff K(w) finite; at p4 logarithmic weights have K infinite, exact one-log loss norm zeta(b)/16 for b above 1, and a positive resonance tower showing the b=1 threshold.
+- **Hypothesis-minimality audit of the rational SDPI/transfer Lean core and WP0 statement-fidelity matrix** PROVED (Lean core, standard axioms): 9 strengthened/weakened rational SDPI/transfer theorems, with conditional_gram_closure reduced from 13 to 9 hypotheses; all 9 remaining hypotheses have exact rational counterexample witnesses; ChallengeV02 WP0 audit and consumer DAG completed; 4D Wilson targets remain OPEN.
 
 ## See also
 
