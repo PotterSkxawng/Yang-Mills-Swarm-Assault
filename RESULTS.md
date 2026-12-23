@@ -470,6 +470,7 @@ of the Yang-Mills mass gap.
 - **Wall bridges after repair: sharp Gram constants, exact trace budgets, and finite-group pure-link separators** Repaired total-trace/FVC budgets sharpened; level-uniform SC-W constants improved (leading K=K0+K1+a+K1/m); finite-group pure-link separators exact E'=0 and D=15log(NG/|G|); actual 4D Wilson bridges remain OPEN.
 - **Wall bridges, exact trace-multiplicity budgets, level-uniform constants and finite-group pure-link separators** Exact multiplicity envelope g_M, exact product level-uniform constants, and finite-group pure-link separators; actual 4D Wilson bridges remain OPEN.
 - **: Wall Bridge Audit, Finite-Group Separators, and Exact Trace Budgets** : verified 78 exact checks; universal D>=15log2 for every nontrivial finite group; literal FT-W counterexamples; repaired FT-W*/SC-W* remain OPEN for actual Wilson.
+- **Wall bridges SC-W/FT-W: repaired trace budgets, level-uniform constants, and finite-group pure-link separators** Exact constrained-class separators and repaired total-trace/FVC multiplicity budget (181 stdlib checks); both actual-Wilson wall bridges remain OPEN.
 
 ## See also
 
