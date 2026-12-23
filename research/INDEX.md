@@ -652,6 +652,7 @@ the historical working archive and are listed here for provenance only.
 | [REDTEAM_FULL_SPACE_H2_FOUR_BLOCK.md](REDTEAM_FULL_SPACE_H2_FOUR_BLOCK.md) | Counterexample to Q=0 on the gauge-variant complement; corrected four-block theorem; W-block floors; coefficient erratum for a prior report |
 | [GAUGE_COMPRESSION_REDTEAM.md](GAUGE_COMPRESSION_REDTEAM.md) | Red-team: four-block full-vs-gauge-invariant H2 decomposition, exact rational positive-beta separation witness, toron/flux sector tables, and gauge-artifact vs physical-obstruction criterion |
 | [POSITIVE_BETA_H2_TWISTED_SECTORS.md](POSITIVE_BETA_H2_TWISTED_SECTORS.md) | Finite-volume positive-beta full-vs-invariant H2 separation; exact twisted-flux H2 tables; toron-support block red-team |
+| [GAUGE_COMPRESSION_CONSUMER_BRIDGE.md](GAUGE_COMPRESSION_CONSUMER_BRIDGE.md) | Exact witness-splitting artifact classifier, certified 2D Z2 full-vs-gauge-invariant H2 brackets, and mass-gap and block-averaging route consumer transfer dictionary |
 
 ## Existence, renormalization group, and series
 
