@@ -596,6 +596,7 @@ the historical working archive and are listed here for provenance only.
 | [EXACT_FINITE_N_SDPI_GRAM_CLOSURE.md](EXACT_FINITE_N_SDPI_GRAM_CLOSURE.md) | Exact finite-n SDPI Gram product and q-digamma boundary threshold; sharp C_A^0=1 no-margin closure K0+K1/c; scalar-block saturation and vanishing-margin counterexamples; Cor.102 ceiling vs Smith; actual Wilson OPEN. |
 | [R9_SDPI_EXACT_PRODUCT_COR102_CERTIFICATION.md](R9_SDPI_EXACT_PRODUCT_COR102_CERTIFICATION.md) | Exact-product and level-dependent greedy tower optima for the sharp SDPI Gram closure; certified constants, Theorem 101 consumer improvement, rational gap-target bounds; 46 exact checks, no actual Wilson claim. |
 | [SDPI_GRAM_EXACT_PRODUCT_CERTIFIED.md](SDPI_GRAM_EXACT_PRODUCT_CERTIFIED.md) | Rigorous interval certificates for sharp SDPI Gram closure, exact finite-n optimizer/threshold separation, and Cor. 102 gap constants; Wilson inputs remain OPEN. |
+| [EXACT_GRAM_THRESHOLD_AND_PRODUCT_OPTIMIZER.md](EXACT_GRAM_THRESHOLD_AND_PRODUCT_OPTIMIZER.md) | Necessary-sufficient general-block SDPI Gram threshold, exact finite-product optimizer for the sharp closure, and certified Cor. 102 constants |
 
 ## Existence, renormalization group, and series
 
