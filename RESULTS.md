@@ -260,6 +260,7 @@ of the Yang-Mills mass gap.
 - **Sharp Herglotz bounds, real-MGF extremal exclusion, and transport effectivity** Derived sharp Herglotz source bounds, excluded real-MGF extremals, and improved conformal transport thresholds for the zero-free analytic route.
 - **Sharp edge-exponent B-degree criterion, real-MGF convexity, and transport** Derived a sharp edge-exponent criterion, real-MGF convexity constants, and transport effectivity bounds for the zero-free to B-degree route.
 - **Zero-free strips, Herglotz bounds, and optimized transport effectivity** Derived optimized zero-free strip and Herglotz bounds with improved transport effectivity for the zero-free analytic route.
+- **Zero-free 2D wall retraction and transport audit** Retracted the 2D zero-wall claim and audited the zero-free strip and transport estimates for the analytic route.
 
 ## See also
 

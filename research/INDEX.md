@@ -178,6 +178,7 @@ the historical working archive and are listed here for provenance only.
 | [FIXEDBOX_TRACE_PURITY_BRIDGE.md](FIXEDBOX_TRACE_PURITY_BRIDGE.md) | Fixed-box trace at crossover: exact trace-purity-defect bridge, consumer threshold budgets, tail decision lemma, and exact rational 2+1D/4D Z2 certificates |
 | [CERTIFIED_FIXEDBOX_TRACES_W37.md](CERTIFIED_FIXEDBOX_TRACES_W37.md) | Exact rational/interval certification of 4D Z2 2x2x2 and 2+1D Z2 up to 4x4 fixed-box traces (X1, X2, gaps, twists), 4D SU(2) (1,1,1) truncation-tail table to beta=2/N=20, and certified free-gluon/toron obstructions |
 | [FLUX_TWIST_REDTEAM.md](FLUX_TWIST_REDTEAM.md) | Red-team audit of principal-box flux/twist splitting: positive-sector counterexample, independent 2+1D Z2 replication, and exact checks. |
+| [ZERO_FREE_TRANSPORT_AUDIT.md](ZERO_FREE_TRANSPORT_AUDIT.md) | Retraction of the 2D zero-wall claim and an audit of zero-free strip and transport estimates. |
 
 ## Existence, renormalization group, and series
 
