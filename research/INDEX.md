@@ -253,6 +253,7 @@ the historical working archive and are listed here for provenance only.
 | [R8_FIXED_MARGIN.md](R8_FIXED_MARGIN.md) | Exact block-operator bounds alpha(1-kappa)<=alpha_D, sharp cross/leakage lattice with separating 4x4 rational block, exact repaired 4x4 strict-gap certificate, scalar supremum theorem, and fixed-C_A0 quantifier audit for Opening 19 |
 | [Opening_19_R8_fixed_margin_cross_leakage_4x4_repair_scalar_extremals_R.md](Opening_19_R8_fixed_margin_cross_leakage_4x4_repair_scalar_extremals_R.md) | Fixed-margin cross/leakage and interpolation delta: unified sharp cross bound, exact 4x4 certificate repair, scalar extremum, quantifier audit, and exp(8K1/n0) Cor.102 constant-budget gain. |
 | [R8_REDTEAM.md](R8_REDTEAM.md) | Independent audit of delta^2<=mK2/n: new defect-excess bound, sharp scalar extremals, repaired 4x4 certificate, quantifier and public-artifact errata |
+| [REFEREE_CROSS_LEAKAGE.md](REFEREE_CROSS_LEAKAGE.md) | R2 referee card for Opening 19: sharpened delta^2<=alpha*beta*kappa bound, repaired exact rational 4x4 certificates, W29/W33/W36 errata, scalar extremals, fixed-margin quantifier audit. |
 
 ## Existence, renormalization group, and series
 
