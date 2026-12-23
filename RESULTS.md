@@ -398,6 +398,7 @@ of the Yang-Mills mass gap.
 - **Wilson-curve rigidity and the Bessel-recurrence defect** PROVED single-plaquette rigidity: W_n=0 all n plus |r_n|<=1 forces a Wilson law; finite truncations admit positive non-Wilson solutions; 2D rung-1 and 4D one-step blocked laws share leading defect 19/884736 beta^8 / (38/27)r_1^2.
 - **O4c/LOC2 audit: sharp Cauchy-min, 463 monomials, complex-B, K2 constants** Opening 28 audit sharpens Cauchy-min constant by factor 2 with exact extremal, reproduces 463 monomials, clarifies RG2 complex-B reading, and sharpens N_b^3 Wick constants; O4c/LOC2 remain PROVED-CONDITIONAL/OPEN.
 - **: Independent O4c/LOC2 audit - exact 463-monomial tree bound, sharp Cauchy-min, improved torus split** Exact 23-pairing/463-monomial certificates, sharpened Cauchy-min (4/r0, sharp extremal), polynomial-free C5 bound, and c0<=2 torus split (l^8, kappa_V=min(kappa0/2,3delta0/16)); O4c unconditionally still OPEN.
+- **Sharp Cauchy-min and linear N_b bounds for O4c/LOC2 (B3 breach-constructive)** Sharp Cauchy-min constant/exponent, exact 463 monomials, linear N_b row-sum bounds under LOC2*, and O4c log exponent 32 to 20 (conditional on the four named LOC2* readings).
 
 ## See also
 
