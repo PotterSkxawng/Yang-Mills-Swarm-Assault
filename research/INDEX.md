@@ -196,6 +196,7 @@ the historical working archive and are listed here for provenance only.
 | [EXACT_SERIES_SPINNET_AUDIT.md](EXACT_SERIES_SPINNET_AUDIT.md) | Resolves full beta^16 coefficient -3427667/11415217766400 via exact mixed-spin evaluation; audits area-16 supports/orbits and Borel/tolerance values |
 | [EXACT_SERIES_REFEREE.md](EXACT_SERIES_REFEREE.md) | R2 replication closing the OPEN full beta^16 coarse-activity coefficient, verifying 433-orbit all-half area-16 amplitudes and 80+24 mixed-spin amplitudes, reconciling /307/339 errata and sharpening Borel/majorant tolerance audits |
 | [NON_KP_POLYMER.md](NON_KP_POLYMER.md) | Exact 78-neighbour cube independence/bivariate polynomials, Sturm-certified local-zero ceiling 1.96162<2.2, area 6-16 support audit, and exact hybrid (G2-rest) certificate to 0.5402 with certified profile ceiling <=0.5404 |
+| [R12_NONKP_CEILINGS.md](R12_NONKP_CEILINGS.md) | Independent exact 78-neighbour cube compatibility polynomial, Shearer/clique-tree/tree ceilings all below 2.2, corrected KP root, canonical support counts and six-cube filling audit through area 16, and amended (FC<=16) non-modular gap. |
 
 ## Existence, renormalization group, and series
 
