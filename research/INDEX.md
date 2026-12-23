@@ -399,6 +399,7 @@ the historical working archive and are listed here for provenance only.
 | [AGGREGATE_TRACE_SPLIT_TWIST_FVC_FINITE_GROUP.md](AGGREGATE_TRACE_SPLIT_TWIST_FVC_FINITE_GROUP.md) | Sharp aggregate-trace FVC budget, multiplicity-aware split neutral/flux and twist budgets, and exact finite-group commuting-4-tuple defect table. |
 | [LEAN_RATIONAL_CORES.md](LEAN_RATIONAL_CORES.md) | Machine-checked Lean rational cores for the 4x4 Gram strict-gap certificate (repaired direction) and margin-scale erratum, plus independent axiom audit of new pure-core modules |
 | [COHERENCE_FIBRE_OBSTRUCTIONS.md](COHERENCE_FIBRE_OBSTRUCTIONS.md) | Exact weighted-vs-M2 fibre dictionary; product-measure T>=I (alpha_D<=1); reflection-positive Gaussian R_coh=3N(N-V)/(3N-V) ~ n'^4 refutes sharp R_coh<=C n'^3 in the non-Wilson RP class. |
+| [R2_REFEREE_REPLICATION.md](R2_REFEREE_REPLICATION.md) | Independent replication of W36 Opening-9 zero-free strip/disc, sharp Herglotz constants, beta-dependent and wide-strip toys, exact rho-optimisation, N_closure, and finite rStation comparator tests; two label/table errata and exact constants-to-transport table. |
 
 ## Existence, renormalization group, and series
 
