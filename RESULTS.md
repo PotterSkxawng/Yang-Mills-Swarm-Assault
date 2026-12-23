@@ -403,6 +403,7 @@ of the Yang-Mills mass gap.
 - **Opening 28: complex-B holomorphy, sharp Cauchy-min extremals, 463 monomials, and row-sum O4c/O4b+ constants** Opening 28 exact checks: 23 pairings/463 monomials, sharp Cauchy-min extremal M/(2r), row-sum O(N_b) Wick bound vs O(N_b^3) pointwise, and conditional O4b+ sharpening to N_b^3 g^4 (log exponent 20); O4c/LOC2 remains PROVED-CONDITIONAL.
 - **R1 Red-Team: O4c/LOC2, complex-B holomorphy, 23-pairing exact bounds** red-team: exact 463 differentiated Wick monomials, correct p0=24 internal-sum exponent, and polydisc-vs-Euclidean N_b pointwise classification; no unconditional (O4c) or 4D claim.
 - **O4c/LOC2 R2 audit: 463 monomials, Cauchy-min, torus split, constants** R2 audit: conditional (LOC2*)=>(O4c) chain survives 84/84 independent checks; errata: 437->463, O4AB pointwise N_b^{1+n/2}, missing BP_RG2 citation, chi norm 27.494; unconditional O4c/mass gap OPEN.
+- **Opening 28 scout: O4c/LOC2 chain, complex-B holomorphy, and exact 23/463 checks** 43/43 exact stdlib checks PASS; no unconditional O4c/LOC2 or mass-gap claim.
 
 ## See also
 
