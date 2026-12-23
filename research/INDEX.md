@@ -259,6 +259,7 @@ the historical working archive and are listed here for provenance only.
 | [R9_optimized_Gram_margin_and_tower_summability.md](R9_optimized_Gram_margin_and_tower_summability.md) | Verified optimization and errata; sharpened general-block Gram closure, exact optimizer, pq>1 tower summability, Cor. 102 margins. |
 | [R9_EXACT_GRAM_MARGIN.md](R9_EXACT_GRAM_MARGIN.md) | Exact-product replacement P(x)=prod(1+x/2^r) for exp(2K/n0), exact optimizer and K1* bracket, sharp polynomial-tower threshold pq>1, Cor. 102 gap/target tables; actual Wilson (M1)-(M4) still OPEN |
 | [R9_OPTIMIZED_GRAM_MARGIN.md](R9_OPTIMIZED_GRAM_MARGIN.md) | Exact optimizer K1*, m*, varpi_max and corrected boundary K; target-margin frontier; dyadic/polynomial/polylog tower summability; Cor. 102 propagation; conditional on open Wilson (M1)-(M3). |
+| [R9_optimized_Gram_margin_exact_dyadic_product_and_tower_summability.md](R9_optimized_Gram_margin_exact_dyadic_product_and_tower_summability.md) | Exact closed-form Gram optimizer and errata, exact dyadic product tightening (25x margin at K1=1), sharp polynomial tower pq>1 and log refinement, Cor. 102 Smith-target budgets |
 
 ## Existence, renormalization group, and series
 
