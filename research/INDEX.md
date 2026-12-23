@@ -185,6 +185,7 @@ the historical working archive and are listed here for provenance only.
 | [R4_ADAPTIVE_CERTIFIED_TRUNCATION.md](R4_ADAPTIVE_CERTIFIED_TRUNCATION.md) | Rigorous N_pos(beta) = alpha_* beta + c_log log beta + O(1), single-plaquette additive Lemma T, exact rational tail certificates, and  factor-2 erratum |
 | [BLOCKED_CLOSURE_OBSTRUCTION.md](BLOCKED_CLOSURE_OBSTRUCTION.md) | Obstruction to all-N exponential character closure and an all-b block-factor trade-off for the 4D coarse action. |
 | [ALL_N_CLOSURE.md](ALL_N_CLOSURE.md) | Exact all-N closure theorem via leading planar moments and _0F_3 order; m4/t^16=1/41472000; beta^10 bent-pair 3/524288; b=2 optimal; /W36 series reconciliation |
+| [AUDIT.md](AUDIT.md) | R1 audit of R3 closure impossibility: exact m4/t^16=1/41472000, beta^10=3/524288 ( flag false), all-b planar amplitude proof and b>=3 minimality gap, Hankel-rank scope correction |
 
 ## Existence, renormalization group, and series
 
