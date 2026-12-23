@@ -617,6 +617,7 @@ the historical working archive and are listed here for provenance only.
 | [2D_Z2_TUBE_THEOREM.md](2D_Z2_TUBE_THEOREM.md) | PROVED: epsilon_X=m^4/(1+m^4+m^8) and //S//=2 Lx m^4/(1+m^4+m^8) for all even Lx>=4 in the 2D Z2 gauge tube; exact all-length (BL)-vs-(X_avg) separator. |
 | [XAVG_HIDDEN_PAIR_REDTEAM.md](XAVG_HIDDEN_PAIR_REDTEAM.md) | Corrects product singleton-max status (earlier report Lemma D false, matching earlier report), keeps exact correlated-pair theorem/full-support failure, Dobrushin threshold erratum, and low-D audit. |
 | [XAVG_H2_PINNING_REFEREE_W38.md](XAVG_H2_PINNING_REFEREE_W38.md) | Independent audit, exact checks, and fixed-aspect pinning correction for C13 |
+| [WALLII_TESTBEDS.md](WALLII_TESTBEDS.md) | Exact Gaussian SC range (8,24], Sector2 active-fraction theorem, fixed-aspect C_A table and n'/M pinning failure outside J_h=0 |
 
 ## Existence, renormalization group, and series
 
