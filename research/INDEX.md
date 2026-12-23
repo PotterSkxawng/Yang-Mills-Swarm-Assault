@@ -338,6 +338,7 @@ the historical working archive and are listed here for provenance only.
 | [Wall_bridges_after_repair_sharp_Gram_constants_exact_trace_budgets_and.md](Wall_bridges_after_repair_sharp_Gram_constants_exact_trace_budgets_and.md) | Sharpened level-uniform Gram closure (R_n, sharp leading K, 400x varpi gain), exact multiplicity-sharpened FVC trace budgets and four FT-W counterexamples, finite-group pure-link forward/reverse separators with exact E'=0, and scope audit; actual Wilson OPEN. |
 | [WALL_BRIDGE_TRACE_BUDGETS_FINITE_GROUP_SEPARATORS.md](WALL_BRIDGE_TRACE_BUDGETS_FINITE_GROUP_SEPARATORS.md) | Repairs FT-W total-trace/FVC budget with sharp multiplicity envelope g_M, sharpens SC-W level-uniform constants to exact product Gamma_inf, and constructs forward/reverse pure-link separators for finite groups; actual Wilson remains OPEN. |
 | [WALL_BRIDGES_BUDGETS_SEPARATORS.md](WALL_BRIDGES_BUDGETS_SEPARATORS.md) | Repaired margin-scale optimizer (erratum), full-support finite-group forward separators, flat-family (H1) classification, and multiplicity-sharpened total-trace/FVC budget; actual Wilson bridges OPEN. |
+| [WALL_BRIDGES_EXACT.md](WALL_BRIDGES_EXACT.md) | Exact rational counterexamples to literal FT-W, sharp trace/multiplicity budgets, universal finite-group flat-refinement separators, and exact-product level-uniform growth optimisation (actual Wilson bridges OPEN). |
 
 ## Existence, renormalization group, and series
 
