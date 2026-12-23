@@ -171,6 +171,7 @@ of the Yang-Mills mass gap.
 - **Lindeberg boundary budget red-team audit and corrected formulas** Red-team audit corrects the single-plaquette log-density-ratio exponent, latent-Gaussian chi-squared, and B-form aspect factor in the Lindeberg boundary-budget route; actual Wilson (BC)/(G0) remain OPEN.
 - **Opening 30: repaired Theorem T, asymptotic step-homogeneity, and external audit** Conditional refinement: exact c_{2,k}≡c_2 can be weakened to tube-uniform O(g_k^2 polylog), sharp; no external B_eff input.
 - **Weighted inverse dilation-defect criterion, sharp p=4 log loss, and coexistence towers** Proved a general weighted inverse-T criterion K(w)<inf with sharp constant 16+R(w); sharp p=4 one-log loss 1/[16(gamma-1)]; coexistence/endpoint-saturation towers; exact-orbit and canonical-vs-defect constants.
+- **Constructive RG closing: (CF)_SN/(UCA*) common spec, recoupling signs and terminal constants** Opening 12 synthesis: repaired common specifications and implication chain (CF)_SN=>UCA*=>E, exact lattice spin-network amplitudes up to 18 faces, exact 6j sign data, terminal mismatch 8/27 and CB1 identities, and O4/Smith consumer separation; actual 4D SU(2) targets remain OPEN.
 
 ## See also
 

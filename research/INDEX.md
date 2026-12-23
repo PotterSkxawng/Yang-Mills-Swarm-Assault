@@ -101,6 +101,7 @@ the historical working archive and are listed here for provenance only.
 | [WEIGHTED_COHERENCE_M2_SCHUR_BRIDGE.md](WEIGHTED_COHERENCE_M2_SCHUR_BRIDGE.md) | Exact sharp weighted-coherence/M2 fibre-factor equivalence, direct compressed-operator and Schur criterion (naive additive forms refuted), and a one-parameter persistent non-Wilson reflection-positive Gaussian leakage family |
 | [W37_153_HIDDEN_HOLONOMY_EXACT.md](W37_153_HIDDEN_HOLONOMY_EXACT.md) | Exact rational two-wall sector certificates, sector-fraction refinement, staggered diagnostics, and rStation/Cohen Dobrushin audits (toy only; Wilson OPEN) |
 | [LINDEBERG_BOUNDARY_AUDIT.md](LINDEBERG_BOUNDARY_AUDIT.md) | Red-team audit of Opening 24: corrected SU(2) density-ratio exponent, latent Gaussian chi-squared, B-form aspect factor, product-toy normalization, and strong-coupling comparator scope. |
+| [W37_107_CONSTRUCTIVE_RG_BRIDGE.md](W37_107_CONSTRUCTIVE_RG_BRIDGE.md) | Opening 12 E2 bridge: precise (CF)_SN/(UCA*) common specification, exact implication ledger, recoupling sign/positivity checks, terminal-landing and O4 consumer constants |
 
 ## Existence, renormalization group, and series
 
