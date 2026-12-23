@@ -58,6 +58,7 @@ the historical working archive and are listed here for provenance only.
 | [PRINCIPAL_BOX_CTL_BRIDGE.md](PRINCIPAL_BOX_CTL_BRIDGE.md) | Exact (CTL)_s=(FV-LIM) dictionary, escape classification, interpolation lemma to real-time traces t>1, and sharp one-time bridge to (B_tun)/Smith E thresholds. |
 | [ZERO_FREE_DEGREE_CRITERION.md](ZERO_FREE_DEGREE_CRITERION.md) | Opening 6 B2: exact criterion q_M - log M_eff >= a_*; two-state exact, multi-state/maximal-strip/product counterexamples; Wilson comparators |
 | [ZERO_FREE_HERGLOTZ_TRANSPORT.md](ZERO_FREE_HERGLOTZ_TRANSPORT.md) | Sharp higher-order Caratheodory-Schwarz transport bound 8s/P/omega^m/(1-omega^m), Herglotz/MGF constants, single-plaquette exact strip, N_closure audit, rStation comparators |
+| [TORON_NEAR_THRESHOLD.md](TORON_NEAR_THRESHOLD.md) | Exact rational Ritz K=16 failure for all beta>=0.18 by scaling; K=10-23 optimized allowances; V_nz chart oscillation resolved |
 
 ## Block averaging, operator inequalities, and obstructions
 
