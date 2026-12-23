@@ -276,6 +276,7 @@ the historical working archive and are listed here for provenance only.
 | [SEAM_BOUNDARY.md](SEAM_BOUNDARY.md) | Exact 16-offset seam/overlap tables in v7 base-in-cube vs closed-link conventions; boundary-layer B(x) overlap is Theta(n'^4); cut-only conditional O(n'^3); product-Gaussian Theta(Lambda^4 n'^3) and dyadic aspect threshold. |
 | [SEAM_GRID_REDTEAM.md](SEAM_GRID_REDTEAM.md) | Red-team audit of Opening 22: closed-link vs v7 base-in-cube 16-offset seam counts, exact cut-overlap row sums and prior errata, linear-chaos constants, bulk-vs-boundary n'^4 check, L-aspect and boundary-only status |
 | [SEAM_REFEREE.md](SEAM_REFEREE.md) | Independent R2 replication of Opening 22: exact 16-offset seam counts, corrected full overlap row sum (erratum to W(n')), /155/158/162 checks, L-aspect quantifier audit, Wilson OPEN. |
+| [W37_201_SEAM_OFFSET_GRAM.md](W37_201_SEAM_OFFSET_GRAM.md) | Exact SITE/BASE offset seam counts, exact 16x16 cut-overlap cubics correcting row sum, boundary-only O(n^3) bounds, local Gaussian scan, L-aspect audit |
 
 ## Existence, renormalization group, and series
 
