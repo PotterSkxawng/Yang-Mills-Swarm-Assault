@@ -507,6 +507,7 @@ the historical working archive and are listed here for provenance only.
 | [CD_LAMBDA_THRESHOLD_AND_CLASS_COUNTEREXAMPLES.md](CD_LAMBDA_THRESHOLD_AND_CLASS_COUNTEREXAMPLES.md) | Quantitative CD-to-resampling-Poincare threshold for the finite-range Wilson class, with exact Gaussian and gauge-invariant bounded-density counterexamples showing uniform resampling-Poincare constants do not imply covariance decay outside that class. |
 | [CONDITIONAL_DENSITY_CURIE_WEISS_COUNTEREXAMPLE.md](CONDITIONAL_DENSITY_CURIE_WEISS_COUNTEREXAMPLE.md) | Curie-Weiss and smooth rotor laws with N-independent one-site conditional density bounds but resampling-Poincare constant O(1/N) |
 | [E4_COARSE_FINE_OBSTRUCTION.md](E4_COARSE_FINE_OBSTRUCTION.md) | A translation-invariant finite Z2 link model with uniform product coarse block law and exterior-determining fine support has E'=0 while averaged winding loops have positive variance, isolating the missing non-degeneracy lemma for 4D SU(2) Wilson. |
+| [Gauge_invariant_Wilson_mixture_covariance_witness_with_exact_2D_Z2_cer.md](Gauge_invariant_Wilson_mixture_covariance_witness_with_exact_2D_Z2_cer.md) | Mixture of Haar and flat-connection Wilson measures gives bounded gauge-invariant plaquette density with E_n/Var <= 128(n/L)^4 -> 0 along the UV wing; exact rational 2D Z2 tables certify identities and barriers. |
 
 ## Block averaging, operator inequalities, and obstructions
 
