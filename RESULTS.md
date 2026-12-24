@@ -590,6 +590,7 @@ of the Yang-Mills mass gap.
 - **Periodic non-centered moving-CFN: orbit-average B, exact counterexamples, and local SU(2) plaquette cascade audits** Exact periodic-orbit moving-coboundary theorem (orbit-average B_orb), abstract/local SU(2) counterexamples to centered period-mean inference, exact rational audit 46 PASS/0 FAIL, O4c torus polynomial erratum l^24->l^30; actual Wilson remains OPEN.
 - **Campaign C17: normalization-free moving-coboundary CFN, exact scalar classification, sharp asymptotic (SI+), and transient/Abel audits for literal L10** C17 synthesis: moving-CFN normalization erratum and repair; exact scalar classification (centered partial sums bounded); sharp asymptotic (SI+) log budget 32; optimal Abel 2M bound; saturated B_eff=B_L transient model; actual Wilson L10/(E1)/(SI+)/B_eff OPEN; 126/126 checks PASS.
 - **Certified C17 tube pinch, Lyapunov PSD certificate, and CFN scheme-shift law** Certified CFN tube pinch, Jordan Lyapunov PSD certificate, and I2 scheme-shift adjudication (actual Wilson OPEN).
+- **Quantifier collapse of asymptotic SI+, moving-coboundary characterization, and certified CFN testbed for L10** Quantifier collapse of uniform fixed-functional asymptotic (SI+) to exact (SI+); bounded moving-coboundary iff for fixed-B CFN with unique coefficient; exact periodic/summable/block-drift offset classification; saturated transient minimax and 4/h; certified 56/0 checks; actual Wilson L10 still OPEN.
 
 ## See also
 

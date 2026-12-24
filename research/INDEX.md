@@ -804,6 +804,7 @@ the historical working archive and are listed here for provenance only.
 | [L10_MOVING_COBOUNDARY.md](L10_MOVING_COBOUNDARY.md) | Exact iff theorem for bounded moving coboundaries, minimal moving-CFN replacing (SI+), saturated Gaussian counterexample with B_eff=B_L, 124 exact checks; actual Wilson L10 remains OPEN. |
 | [MOVING_COBOUNDARY_L10.md](MOVING_COBOUNDARY_L10.md) | Exact iff classification and moving-coordinate CFN theorem replacing step-homogeneity; certified constants, sharpness witnesses, errata, and acyclic dependency DAG |
 | [C17_CERTIFIED_TUBE_LYAPUNOV_NORMAL_FORM.md](C17_CERTIFIED_TUBE_LYAPUNOV_NORMAL_FORM.md) | Exact model-class certificates: sharp tube feasibility pinch, rational Lyapunov PSD certificate for the Jordan barrier, and anchored-vs-scheme CFN second-order adjudication |
+| [L10_SI_QUANTIFIER_CFN_CERTIFICATION.md](L10_SI_QUANTIFIER_CFN_CERTIFICATION.md) | Quantifier collapse theorem for uniform asymptotic (SI+), exact moving-coboundary iff and offset classification, transient/saturated counterexamples, and certified pure-stdlib testbed (56 PASS, 0 FAIL); actual Wilson L10 remains OPEN. |
 
 ## See also
 
