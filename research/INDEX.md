@@ -365,6 +365,7 @@ the historical working archive and are listed here for provenance only.
 | [WILSON_ZERO_COUPLING_SHARP_H1_BPLOC_MARGINS.md](WILSON_ZERO_COUPLING_SHARP_H1_BPLOC_MARGINS.md) | Sharp BP and BP_loc constants equal (1+1/n)^2 on every torus at beta_W=0, giving the exact all-tori H1 endpoint; positive coupling remains open with an exact route obstruction. |
 | [LAYERED_CLASS_FUNCTION_SEPARATORS_SU2.md](LAYERED_CLASS_FUNCTION_SEPARATORS_SU2.md) | Corrected latent-posterior phase rule, Peter-Weyl BP_loc rate, general real-class forward separator, and finite-beta plaquette property excluding actual Wilson |
 | [GAUGE_COMPRESSION_FULL_VS_INVARIANT_H2_UNIVERSAL_BOUNDS.md](GAUGE_COMPRESSION_FULL_VS_INVARIANT_H2_UNIVERSAL_BOUNDS.md) | Exact four-sector reconciliation, counterexample to the natural full-space zero-block claim, and two-sided universal lambda_min_perp bounds including a sharpened small-beta 4D Wilson estimate. |
+| [SU2_WILSON_FULLSPACE_FLOOR.md](SU2_WILSON_FULLSPACE_FLOOR.md) | The full-space H2 compression floor is strictly above 1 at every positive coupling, with exact small-coupling coefficient 3/(8 n-prime). |
 
 ## Block averaging, operator inequalities, and obstructions
 
