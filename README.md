@@ -3,7 +3,7 @@
 [![Status: OPEN](https://img.shields.io/badge/status-OPEN-red.svg)](#status)
 [![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-red.svg)](LICENSE)
 [![Evidence: labeled](https://img.shields.io/badge/evidence-labeled-2f6feb.svg)](docs/EVIDENCE_POLICY.md)
-[![Research reports: 844](https://img.shields.io/badge/research%20reports-844-2f6feb.svg)](research/INDEX.md)
+[![Research reports: 845](https://img.shields.io/badge/research%20reports-845-2f6feb.svg)](research/INDEX.md)
 [![Lean 4: 137 source files](https://img.shields.io/badge/Lean%204-137%20source%20files-6f42c1.svg)](lean/README.md)
 
 A structured, evidence-first research attack on the Clay Millennium Problem:
@@ -74,7 +74,7 @@ records point back to every layer.
 ```mermaid
 flowchart LR
     S["Primary sources<br/>papers, preprints, official statements"] --> L["Claim ledger<br/>51 claims, quotations, locators, hashes"]
-    L --> R["Research reports<br/>844 reports, proofs, counterexamples, computations"]
+    L --> R["Research reports<br/>845 reports, proofs, counterexamples, computations"]
     R --> A["Audits and consolidated review"]
     R --> F["Lean 4 workspace<br/>137 source files, 54 module groups"]
     A --> X["Errata and precedence"]
@@ -99,13 +99,13 @@ in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md), and the reading routes are in
 
 | Entry point | Exact scope | Count |
 | --- | --- | --- |
-| [Research index](research/INDEX.md) | Curated working reports: 182 on trace criteria and principal boxes, 461 on block averaging and operator obstructions, 201 on existence, renormalization, and series | 844 reports |
+| [Research index](research/INDEX.md) | Curated working reports: 182 on trace criteria and principal boxes, 462 on block averaging and operator obstructions, 201 on existence, renormalization, and series | 845 reports |
 | [Open problems](OPEN_PROBLEMS.md) | Numbered missing inputs and separation targets | 20 items in 4 groups |
 | [Claim ledger](ledger/CLAIMS.md) | Primary-source claims with status, quotations, locators, and recorded discrepancies | 51 claims |
 | [Lean workspace](lean/README.md) | Lean 4 source files for deterministic cores and interfaces | 137 files across 54 module groups |
 | [Errata](ERRATA.md) | Corrected constants, withdrawn claims, and precedence rules | Living record |
 | [Consolidated review](reviews/CONSOLIDATED_REVIEW.md) | Scope verdicts on accepted reductions, testbeds, and open inputs | Living record |
-| [Documentation graph](scripts/check_docs.py) | Markdown files with offline-verified relative links and anchors | 870 documents, 1,300+ links |
+| [Documentation graph](scripts/check_docs.py) | Markdown files with offline-verified relative links and anchors | 871 documents, 1,300+ links |
 
 ## Start here
 
