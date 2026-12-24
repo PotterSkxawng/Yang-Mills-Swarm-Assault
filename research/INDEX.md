@@ -228,6 +228,7 @@ the historical working archive and are listed here for provenance only.
 | [BLOCK_SPIN_OBSTRUCTION_REPAIR.md](BLOCK_SPIN_OBSTRUCTION_REPAIR.md) | Exact Z2 all-L dimension obstruction d>=2, exact 32/8 minimal trace dimension, d=1 transfer realization, and adjudication of naive spatial-link block-spin spectrum claims |
 | [COST20_MIXED_COMPLETENESS.md](COST20_MIXED_COMPLETENESS.md) | Exhaustive cost-20 mixed-spin classification (new families C: 35/216 rho_{1/2}^8 rho_1^6, D: 27/1024 rho_{1/2}^17 rho_{3/2}), exact partial beta^20 decomposition, and conditional Borel t=2 leading-log sign through cost 20. |
 | [FOUR_BLOCK_COMPRESSION_REPAIR.md](FOUR_BLOCK_COMPRESSION_REPAIR.md) | Corrected four-block H2 frontier, exact Z2 Walsh certificates, repaired 4D finite-torus separation |
+| [PRODUCT_GAUSSIAN_ALLCHAOS_KAPPA_BOUND.md](PRODUCT_GAUSSIAN_ALLCHAOS_KAPPA_BOUND.md) | Complete all-chaos proof of the sharp compressed-SDPI constant K=1/2 in the 1D product-Gaussian block model, with exact rational certification and sharpness. |
 
 ## Block averaging, operator inequalities, and obstructions
 
