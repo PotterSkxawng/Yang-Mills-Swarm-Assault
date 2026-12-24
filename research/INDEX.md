@@ -668,6 +668,7 @@ the historical working archive and are listed here for provenance only.
 | [PRINCIPAL_BOX_COARSE_OPERATOR_ERRATUM_AND_CTL_AUDIT.md](PRINCIPAL_BOX_COARSE_OPERATOR_ERRATUM_AND_CTL_AUDIT.md) | Exact finite-group certificates refute the naive coarse spatial-link transfer-operator identification used by the principal-box Schatten route in d>=2; fibre/OS repair required, 2D obstructions and thresholds survive with corrected floor factors, actual-Wilson (CTL)_s remains open. |
 | [PRINCIPAL_BOX_REPLICATION_REFEREE.md](PRINCIPAL_BOX_REPLICATION_REFEREE.md) | Clean-room replication confirms the principal-box route/2D-benchmark/floor/consumer results with new errata E-033-1 and E-033-2; actual 4D SU(2) Wilson targets remain OPEN. |
 | [FLOOR_LOCAL_CONULL_DISCONTINUITY.md](FLOOR_LOCAL_CONULL_DISCONTINUITY.md) | Corrects the fixed-L eventual floor-ray criterion to L-smooth, proves a variable-block eventual exactness theorem, and constructs a floor-local uniformly tight positive trace-class family with rational limit 0 and limsup exp(-t) on a conull set of irrational scales. |
+| [PRINCIPAL_BOX_BRIDGE_MARGIN_RATE_V2.md](PRINCIPAL_BOX_BRIDGE_MARGIN_RATE_V2.md) | Exact inverse margin-rate tradeoff, certified sensitivity of the dyadic gap rate to single-box strict margin, and an updated machine-checked consumer bridge from principal-box trace limits to Smith E and the mass gap, with all actual-Wilson inputs explicitly open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
