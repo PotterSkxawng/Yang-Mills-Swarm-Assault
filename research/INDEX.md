@@ -392,6 +392,7 @@ the historical working archive and are listed here for provenance only.
 | [C09_WALLS_CONSUMER_BRIDGE.md](C09_WALLS_CONSUMER_BRIDGE.md) | Consumer DAG and corrected exact fixed-coupling profile certificate; names every missing wall hypothesis and proves no strong-coupling result closes actual-Wilson mass-gap/block-averaging routes or existence. |
 | [C09_BRIDGE_CONSUMER_B2.md](C09_BRIDGE_CONSUMER_B2.md) | Corrected fixed-coupling lattice-gap certificate (margin 8.289342e-6, T0=11608), E-portal and H2/Borel boxes, and seven line-locked overclaim corrections; actual-Wilson E, mass gap, and H2 remain OPEN. |
 | [C09_EXACT_CORE_CERTIFICATE.md](C09_EXACT_CORE_CERTIFICATE.md) | Exact rational certificate and no-sorry Lean 4 core for degree-2 link matching, multi-sheet entropy growth, certified degree-2 tail bound, and 78-cube Sturm data. |
+| [STRONG_COUPLING_RERUN_MANIFEST.md](STRONG_COUPLING_RERUN_MANIFEST.md) | Single-command pure-stdlib rerun bundle reproduces 95 exact strong-coupling polymer/sheet assertions with SHA-256-pinned inputs and 8/8 corruption tests; fixed-coupling only. |
 
 ## Block averaging, operator inequalities, and obstructions
 
