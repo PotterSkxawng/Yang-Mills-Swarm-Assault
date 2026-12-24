@@ -278,6 +278,7 @@ the historical working archive and are listed here for provenance only.
 | [ANISOTROPIC_VNZ_SHAPE_THRESHOLDS.md](ANISOTROPIC_VNZ_SHAPE_THRESHOLDS.md) | Anisotropic V_nz corner law, exact sign thresholds, thin/prolate landscape, and certified constant-mode shape threshold |
 | [TORON_TWO_SIDED_SHAPE_THRESHOLDS.md](TORON_TWO_SIDED_SHAPE_THRESHOLDS.md) | Analytic thin and prolate asymptotics and certified interval brackets for the one-loop toron shape threshold, a prolate aspect erratum, and an exact anisotropic electric-flux competition criterion with shape-window transitions |
 | [EXACT_K238_TORON_RITZ_INTERVALS_ALL_BETA.md](EXACT_K238_TORON_RITZ_INTERVALS_ALL_BETA.md) | Two-sided rational inertia brackets for all 238 Ritz eigenvalues, all-beta threshold bracket [0.08815,0.08820], certified failure beta >= 0.0882 |
+| [TORON_VNZ_SIGN_CHART_GLUING.md](TORON_VNZ_SIGN_CHART_GLUING.md) | Exact heat-kernel reduction of the V_nz sign to a lattice-Gaussian lemma, exact chart gluing constants, and a singular-drift obstruction to naive flat-to-compact quotient transfer |
 
 ## Block averaging, operator inequalities, and obstructions
 
