@@ -640,6 +640,7 @@ of the Yang-Mills mass gap.
 - **Pinned clean rerun of UV-wing Gaussian and bounded-density barrier checks** Pinned 16-entry clean rerun of the UV-wing barrier checks passes byte-identically; independent clean-room recheck 42/42; minor quadratic Wick ratio erratum corrected (6/5, not 3/5).
 - **C17 Ledger Officer Audit: Series Baseline Reconciliation and Lane Control** Exact rational reconciliation shows the old boundary-support series and Borel jet are superseded by the connected-odd series; lane audit flags duplicate and stalled repair lanes.
 - **Corrected cost-16 Borel-Stokes jet and missing even-spin sector** Corrected cost<=16 Borel-Stokes jet and partial cost<=18 values after missing even-spin insertions; exact nonzero Stokes jump; 95/95 checks pass.
+- **Corrected series scope, public errata register, and consumer constants card** Corrected connected-odd cost<=16 series and Borel jet (Q0=-10477264, Q1=-457158936, Q2=-4768567617); public errata register for old-support full beta^18 claims; consumer scope card (actual 4D SU(2) Wilson E/mass gap/H2/O4c OPEN).
 
 ## See also
 
