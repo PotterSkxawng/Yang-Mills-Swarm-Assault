@@ -626,6 +626,7 @@ the historical working archive and are listed here for provenance only.
 | [FINAL_WILSON_DOSSIER.md](FINAL_WILSON_DOSSIER.md) | Final wave inventory, per-campaign ledger verdicts, exact constants, proof/obstruction table, errata, consumer map, and open inputs |
 | [W40_Opening_Ledger_Yang_Mills_Campaign_After_W39.md](W40_Opening_Ledger_Yang_Mills_Campaign_After_W39.md) | W40 opening ledger: actual 4D SU(2) Wilson targets remain open; priority missing lemmas, sharp no-gos, errata and backlog |
 | [SHARP_FINITE_GROUP_COMMUTING_TUPLE_BOUNDS.md](SHARP_FINITE_GROUP_COMMUTING_TUPLE_BOUNDS.md) | Exact finite-group bounds kappa_3>=21 (equality S_3) and defect D_4>=15 log 21, with an iff erratum and numeric repairs; model class only, actual Wilson open. |
+| [LAYERED_SEPARATOR_BP_LOC_REPAIR.md](LAYERED_SEPARATOR_BP_LOC_REPAIR.md) | A repaired averaged cube-counting proof restores BP_loc(n', 1-m^4) (15/16 at m=1/2) for the full-support layered sign-character separator after the per-cube phase bound was refuted. |
 
 ## Block averaging, operator inequalities, and obstructions
 
