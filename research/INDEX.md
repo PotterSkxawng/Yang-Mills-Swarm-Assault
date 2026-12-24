@@ -787,6 +787,7 @@ the historical working archive and are listed here for provenance only.
 | [O4_ORDER2_OBSTRUCTION.md](O4_ORDER2_OBSTRUCTION.md) | Exact O(4)-equivariant obstruction at Taylor order 2 in the d_C=5 quotient Q=V5/DF (Hom_O4(S,Q)=1) with explicit integer witness, sharpening the earlier B4 gap and requiring Q-sector subtraction. |
 | [BETA20_AREA20_BOREL_COST20.md](BETA20_AREA20_BOREL_COST20.md) | Exact beta^20 coefficient 634457894989/43834436222976000, complete area-20 support/orbit/amplitude census, complete cost-20 mixed-spin terms, and cumulative t=2 Borel log through cost 20 |
 | [SMOOTH_NONGAUSSIAN_RESAMPLING_COUNTEREXAMPLE.md](SMOOTH_NONGAUSSIAN_RESAMPLING_COUNTEREXAMPLE.md) | Explicit C-infinity full-support isotropic family with covariance condition number 1 and lambda_1 -> 0, sharpening the non-Gaussian boundary of the Gaussian UV-wing barrier |
+| [BOREL_JET_COST18.md](BOREL_JET_COST18.md) | Full 25-term exact t=2 Borel jet of the cost-18 coarse activity, sign-alternation/no-cancellation theorem, and exact composition jets |
 
 ## Existence, renormalization group, and series
 
