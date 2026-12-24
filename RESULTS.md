@@ -617,6 +617,7 @@ of the Yang-Mills mass gap.
 - **All-chaos compressed-SDPI bound kappa <= 1/(2 n'^2) in the product-Gaussian block testbed** proved kappa <= 1/(2 n'^2) for all product-Gaussian block-chaos sectors (sharp asymptotic constant 1/2 via adjacent (1,1) sector); 10489 exact checks PASS.
 - **Certified K=420 full-invariant toron Ritz intervals and all-beta exclusion** Certified K=420 full SO(3)-invariant toron Ritz spectrum with exact rational inertia intervals; B/delta=696.136142, Omega_allow>6.5455, reduced-model all-beta exclusion for beta>=0.0882060.
 - **Certified global sign of the toron one-loop potential on the Voronoi cube** Certified interval proof that the reduced one-loop toron potential V_nz is nonpositive on the fundamental Voronoi cube, equality only at the origin; exact chart-gluing checks; compact-quotient transfer remains conditional.
+- **Multi-defect twist frontier and fractional Fano cover catalogue for flux/twist traces** Exact multi-defect sharp frontier for flux/twist sector traces: complete 64-vertex fractional Fano cover catalogue in 4 orbits, cubic and rectangular shape slices, boundary sharpness witnesses, and non-uniform gain.
 
 ## See also
 
