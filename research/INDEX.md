@@ -249,6 +249,7 @@ the historical working archive and are listed here for provenance only.
 | [WILSON_NORM_ONLY_TAIL_REDTEAM.md](WILSON_NORM_ONLY_TAIL_REDTEAM.md) | Red-team verdict on C01-L5: the sharp norm-only tail is never attained by the actual Wilson transfer operator; exact centre-sector and positivity-shift ceilings quantified |
 | [CONSUMER_DAG_TUNED_BOX.md](CONSUMER_DAG_TUNED_BOX.md) | Acyclic consumer map from tuned-box transfer bounds to mass-gap and constructive-existence routes with exact constants and every missing Wilson hypothesis named |
 | [TUNED_BOX_CONSUMER_CONTRACT.md](TUNED_BOX_CONSUMER_CONTRACT.md) | Certified consumer contract for X<=1/8192 => D<=Phi_*(c)<2/137 => E, with explicit missing Wilson hypotheses and errata |
+| [TUNED_BOX_RATIONAL_CORE.md](TUNED_BOX_RATIONAL_CORE.md) | Kernel-checked sharp compression tail, purity sandwich, sparse-character counterexample, and exact tuned-box constant certificates |
 
 ## Block averaging, operator inequalities, and obstructions
 
