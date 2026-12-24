@@ -388,6 +388,7 @@ the historical working archive and are listed here for provenance only.
 | [EXACT_F12_14_16_18_MULTISHEET_CAPS.md](EXACT_F12_14_16_18_MULTISHEET_CAPS.md) | Exact finite enumeration of F=12/14/16/18 multi-sheet caps and new two/three-doubled sectors, sharp same-link-profile weight-gap counterexample, cube and Z2 scope testbeds; no actual-Wilson claim. |
 | [C09_REDTEAM_SUPPORT_COUNT_ERRATUM.md](C09_REDTEAM_SUPPORT_COUNT_ERRATUM.md) | Exact enumeration refutes the 6*5^{n-1} connected plaquette support count (105 vs 30 at n=2), forcing a proof-gap correction while numerical link/cap/tail constants survive. |
 | [C09_REDTEAM_REPLICATION.md](C09_REDTEAM_REPLICATION.md) | Clean-room replication PASS for finite polymer/sheet arithmetic and graph data; one display erratum; actual Wilson OPEN. |
+| [C09_L5_THRESHOLD_CROSSOVER_BOUNDARY_AUDIT.md](C09_L5_THRESHOLD_CROSSOVER_BOUNDARY_AUDIT.md) | Exact boundary audit of the strong-coupling threshold-to-crossover and Wilson tuning comparison: certified margins, corrected coupling normalization, c=0.05 boundary counterexample, and corrected-count profile robustness. |
 
 ## Block averaging, operator inequalities, and obstructions
 
