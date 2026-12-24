@@ -581,6 +581,7 @@ the historical working archive and are listed here for provenance only.
 | [C20_HOSTILE_LEDGER_AUDIT.md](C20_HOSTILE_LEDGER_AUDIT.md) | Deterministic claim-board audit with overlap flags and independent exact recomputation of inherited moonshot constants, plus four named errata |
 | [ALL_K_POSITIVE_THUE_MORSE_TRANSFER_PAIRS.md](ALL_K_POSITIVE_THUE_MORSE_TRANSFER_PAIRS.md) | Every finite order admits strictly positive rational symmetric PSD transfer pairs with Thue-Morse/Prouhet spectra and identical vacuum traces through order K but different mass gaps; explicit certified 8x8 K=3 pair. |
 | [FINITE_VOLUME_TORON_SURFACES_JETS_SU2.md](FINITE_VOLUME_TORON_SURFACES_JETS_SU2.md) | Exact surface enumeration on periodic small boxes gives rational strong-coupling jets through x^6 at beta 1.0 and 1.1 and exposes wrapped weight-4 toron finite-volume dominance. |
+| [CONSTRUCTIVE_QFT_SCALING_GAP_OBSTRUCTION.md](CONSTRUCTIVE_QFT_SCALING_GAP_OBSTRUCTION.md) | Proves a cutoff-scaling transfer-gap theorem and exact free-scalar/rational counterexamples separating five gap quantifiers; isolates the open rescaled volume-uniform Wilson gap lemma. |
 
 ## Block averaging, operator inequalities, and obstructions
 
