@@ -1459,6 +1459,7 @@ the historical working archive and are listed here for provenance only.
 | [Exact_finite_rank_CB1_threshold_frontier_and_certified_bridge_budget_t.md](Exact_finite_rank_CB1_threshold_frontier_and_certified_bridge_budget_t.md) | Exact finite-rank thresholds for the (CB1) bridge: sharp budget curve depends on terminal transfer-spectrum rank, rank-1 always closes, rank-4 fails at 1e-8, with exact rational certificates and bridge-budget table. |
 | [ACTUAL_WILSON_E_MASSGAP_H2_CONTRACT.md](ACTUAL_WILSON_E_MASSGAP_H2_CONTRACT.md) | Consumer-ready theorem cards, exact constants and corrected two-sided E cutoff for the dilation-defect bridge to E, mass gap and H2 |
 | [EXISTENCE_CLUSTER_COORDINATION.md](EXISTENCE_CLUSTER_COORDINATION.md) | Coordination census and line-locked constant reconciliation across seven existence-chain campaigns; no actual-Wilson status promoted. |
+| [EXTERNAL_RESEARCH_SYNTHESIS.md](EXTERNAL_RESEARCH_SYNTHESIS.md) | Verified external repos, Lean artifacts, papers and licences: no external artifact proves the 4D SU(2) Wilson mass gap; W40 replay recommendations |
 
 ## See also
 
