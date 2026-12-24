@@ -595,6 +595,7 @@ the historical working archive and are listed here for provenance only.
 | [HOSTILE_PHOENIX_FINITE_CORE.md](HOSTILE_PHOENIX_FINITE_CORE.md) | Certified finite rational core: positive 4x4 trace-bootstrap counterexample, Thue-Morse power sums, loop-moment counterexample, 2D RG mismatch, C20 thresholds; Lean 50 theorems audited; actual 4D SU(2) Wilson remains OPEN. |
 | [C20_CLEAN_RERUN.md](C20_CLEAN_RERUN.md) | Hash-pinned isolated twice-run tamper-tested reproduction of four C20 check suites: 1277/1277 PASS, zero non-stdlib dependencies. |
 | [EXTERNAL_PROOF_CLAIM_TRIAGE_AND_FIVE_ATTACKS.md](EXTERNAL_PROOF_CLAIM_TRIAGE_AND_FIVE_ATTACKS.md) | Primary-pinned triage of the newest finite-torus proof claim, SO(3) log-8 sector count, real-trace rate vanishing, nonabelian Griffiths disproof and Z2 Knabe obstructions, with exact credits and falsification tests. |
+| [Refutation_of_the_Schur_complement_DtN_gap_persistence_lemma.md](Refutation_of_the_Schur_complement_DtN_gap_persistence_lemma.md) | Exact rational 2x2 and 3x3 counterexamples to Schur-complement gap persistence plus the sharp scalar 2x2 threshold |
 
 ## Block averaging, operator inequalities, and obstructions
 
