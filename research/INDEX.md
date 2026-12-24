@@ -756,6 +756,7 @@ the historical working archive and are listed here for provenance only.
 | [SDPI_FINITE_HORIZON_NMINUS2_OPTIMIZER.md](SDPI_FINITE_HORIZON_NMINUS2_OPTIMIZER.md) | Exact finite-horizon n^-2 SDPI product optimizer, certified thresholds k=1..10, sharpened K1=1/16 calibration, and finite-vs-infinite optimizer separation; actual Wilson inputs remain open |
 | [SDPI_QUADRATIC_SINGLET_OBSTRUCTION.md](SDPI_QUADRATIC_SINGLET_OBSTRUCTION.md) | Exact Gaussian lemma shows the straight-path free-Maxwell L^2 SDPI obstruction survives in the gauge-invariant colour-singlet quadratic-chaos sector; actual compact 4D SU(2) Wilson inputs remain open. |
 | [CROSS_LEAKAGE_JOINT_K0K1_COUNTEREXAMPLE.md](CROSS_LEAKAGE_JOINT_K0K1_COUNTEREXAMPLE.md) | Exact rational counterexample shows finite-horizon (K0,K1) budget allocation need not be at a pure endpoint once the optimizer enters the interior-margin branch; Wilson instantiation remains open |
+| [SDPI_NMINUS2_FINITE_HORIZON_GAP_LAWS.md](SDPI_NMINUS2_FINITE_HORIZON_GAP_LAWS.md) | Exact Theta(4^-k) finite-horizon boundary-threshold and optimizer gaps with exact constants, and exact 2^-k vs 4^-k finite-horizon rate-gap laws; 115/115 exact rational checks. |
 
 ## Block averaging, operator inequalities, and obstructions
 
