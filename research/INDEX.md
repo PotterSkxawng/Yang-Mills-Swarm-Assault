@@ -701,6 +701,7 @@ the historical working archive and are listed here for provenance only.
 | [PRINCIPAL_TWIST_STRICT_MARGIN.md](PRINCIPAL_TWIST_STRICT_MARGIN.md) | Exact cubic principal-box reduction at q=2^34/63^8 with explicit constants; obstruction refuting uniform single-rectangle equivalence; 143-check audit. |
 | [mixed-time-sector-trace-gap-ordering-beta1.md](mixed-time-sector-trace-gap-ordering-beta1.md) | A mixed-time trace-order criterion certifies the beta=1 flux-sector gap hierarchy from two-time sector traces, while explicit positive-twist reflection-positive block operators with identical single-time data order the weight sectors oppositely. |
 | [STRONG_COUPLING_SHAPE_LP_WILSON.md](STRONG_COUPLING_SHAPE_LP_WILSON.md) | Exact strong-coupling attainment and ceiling tables applying cubic S3, rectangular S2 and generic shape-resolved LP thresholds to actual finite SU(2) Wilson boxes, plus an S2 formula erratum. |
+| [ALL_T_SEMIGROUP_TWIST_SHARPNESS.md](ALL_T_SEMIGROUP_TWIST_SHARPNESS.md) | Exact algebraic all-T positive-semigroup thresholds for cubic partial-twist classes, strictly below fixed-time LP constants, with proof that the restriction does not transfer to single-time finite-N Wilson thresholds. |
 
 ## Block averaging, operator inequalities, and obstructions
 
