@@ -825,6 +825,7 @@ the historical working archive and are listed here for provenance only.
 | [SMITH_DOUBLING_SHARPENED.md](SMITH_DOUBLING_SHARPENED.md) | Exact rational certificate replaces Smith C*=1708/25 by 68.18384, improving the E-driven uniform OS gap rate by >1.75x |
 | [UV_OS_REDTEAM.md](UV_OS_REDTEAM.md) | Exact sharp band comparison theorem, counterexample to a claimed g_*-sharpening, and UV-OS source-lock audit |
 | [UV_OS_REDTEAM_VERDICT.md](UV_OS_REDTEAM_VERDICT.md) | Independent source-page check corrects CRE (2.9) to (L+1), proves beta_B=0 Hyp collapse and vacuity of Lean trajectory_v/extensive_balaban under 0<=beta_B, and replicates UV-transfer algebra exactly. |
+| [BAND_ENVELOPE_LEAN_AUDIT.md](BAND_ENVELOPE_LEAN_AUDIT.md) | Sharp band-system comparison criterion, counterexample to universal g_*2, and exact 14-occurrence Lean print-lock register correcting the prior campaign undercounts |
 
 ## See also
 
