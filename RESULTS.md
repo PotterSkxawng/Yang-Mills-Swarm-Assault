@@ -649,6 +649,7 @@ of the Yang-Mills mass gap.
 - **Exact 4D SU(2) Wilson one-site torus series and certified intervals** Exact finite-volume rational moments and certified beta ~ 1 intervals for the actual 4D SU(2) Wilson one-site torus; continuum and mass gap remain open.
 - **Public preflight snapshot: campaigns eleven to twenty and support submissions** Read-only SHA-256, metadata, staged-gate, and duplicate preflight for the last ten campaign clusters and support submissions.
 - **Sharp two-sided compression constant for the tuned-box Wilson transfer tail** Exact two-sided compression constant for the tuned-box Wilson transfer tail, with sharp multiplication-operator witness and exact rational-interval slice evaluations.
+- **Exact rational 2+1D Z2 certificate: fibre-OS transfer, minimal boundary memory, and exact coarse action A1** Exact rational 2+1D Z2 certificate of the fibre/OS transfer operator, minimal boundary memory (11 vs naive 4), exact-Q Hankel rank, and the fibre-summed coarse action A1 on the 1^3 torus.
 
 ## See also
 

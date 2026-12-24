@@ -664,6 +664,7 @@ the historical working archive and are listed here for provenance only.
 | [PRINCIPAL_BOX_REGULARITY_SCHATTEN_HIERARCHY.md](PRINCIPAL_BOX_REGULARITY_SCHATTEN_HIERARCHY.md) | Uniform C^m kernel bounds on a D-torus imply Schatten-p bounds for p>D/m; sharp finite-order gauge-action families have exact threshold 1/(m+1); the repaired fibre/OS route keeps (U)_ray as the minimal open Wilson tail lemma. |
 | [UNBOUNDED_TIME_PROPAGATION.md](UNBOUNDED_TIME_PROPAGATION.md) | Uniform tightness at one time plus trace convergence on any unbounded time set forces convergence at every larger time for positive trace-class spectra; exact rational sparse-set tables and a floor-correction corollary. |
 | [principal-box-critical-single-time-and-z3-z4-spectra.md](principal-box-critical-single-time-and-z3-z4-spectra.md) | Certified 2D principal-box critical thresholds with opposite finite-N equality-boundary trace signs, plus exact rational Sturm/PSD Z3/Z4 1^3 spectra and thresholds. |
+| [principal_box_2p1d_z2_fibre_os_coarse_action_certificate.md](principal_box_2p1d_z2_fibre_os_coarse_action_certificate.md) | Exact rational 2+1D Z2 computations certify the fibre-OS transfer operator K=T^2 and minimal boundary memory 11 vs naive 4, exact-Q Hankel rank 11, and the fibre-summed constant coarse kernel A1 on the 1^3 torus; actual 4D Wilson stays open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
