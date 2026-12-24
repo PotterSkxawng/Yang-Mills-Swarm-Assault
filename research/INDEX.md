@@ -196,6 +196,7 @@ the historical working archive and are listed here for provenance only.
 | [GAUGE_COMPRESSION_TORON.md](GAUGE_COMPRESSION_TORON.md) | Exact gauge-compression theorem, 1D rational artifact counterexample, sharp 2D compression and exact toron-sector tables |
 | [C21_UV_WING_ALL_CHAOS_GAUSSIAN_BARRIER.md](C21_UV_WING_ALL_CHAOS_GAUSSIAN_BARRIER.md) | Proved all-chaos bounded-spectrum Gaussian barrier E_n(f)>= (m/M)Var(f), sharp constant, parity/degenerate boundary counterexamples; actual Wilson remains OPEN. |
 | [FIBRE_BARRIER.md](FIBRE_BARRIER.md) | Proves E_n(f) >= (a/b) Var(f) for bounded-density non-Gaussian measures; certifies a pure-holonomy-fibre witness violating BP(2,1/2) in 2D Z2 gauge |
+| [W38_353_ALL_CHAOS_GAUSSIAN_BARRIER.md](W38_353_ALL_CHAOS_GAUSSIAN_BARRIER.md) | Exact all-chaos Gaussian BP reduction, m/M lower bound with sharpness, and non-Gaussian random-environment counterexample |
 
 ## Block averaging, operator inequalities, and obstructions
 
