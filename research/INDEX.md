@@ -781,6 +781,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_to_W39_Handoff_Audit_Certified_State_Defects_and_Recommended_Targe.md](W38_to_W39_Handoff_Audit_Certified_State_Defects_and_Recommended_Targe.md) | Certified snapshot of session conservation, dossier and report coverage, queue defects, preflight failure causes, and W39 targets |
 | [Product_Gaussian_coherence_table_adjudication_and_residual_bounds.md](Product_Gaussian_coherence_table_adjudication_and_residual_bounds.md) | Exact correction of overlapping-cut coherence values; residual parallel-group computations; sharp C* remains OPEN in [1,2] |
 | [F18_CAP_CENSUS.md](F18_CAP_CENSUS.md) | Exact C07 seam/embedded cap census, six weight subgroups, R_caps18, and repaired endpoint margin |
+| [MULTISHEET_CLUSTER_REPAIR_05506.md](MULTISHEET_CLUSTER_REPAIR_05506.md) | Exact cluster-repair theorem fixing the direct multi-sheet tail proof and an exact rational polymer certificate extending the conditional C07 window to beta_W=0.5506, with 0.539/0.55/0.556 audits |
 
 ## Existence, renormalization group, and series
 
