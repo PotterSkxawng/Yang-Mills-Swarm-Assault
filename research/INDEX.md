@@ -764,6 +764,7 @@ the historical working archive and are listed here for provenance only.
 | [COR102_ARBITRARY_RATE_AND_N2_REDTEAM.md](COR102_ARBITRARY_RATE_AND_N2_REDTEAM.md) | Independent audit confirms the arbitrary-coarse-rate Corollary 102 optimizer, records exact constant/quantifier/DAG errata, refutes finite-horizon sharpness outside varpi0=1/2, and keeps Wilson inputs open |
 | [SDPI_GRAM_COR102_REFEREE.md](SDPI_GRAM_COR102_REFEREE.md) | Clean-room replication confirms Cor. 102 optimizer/DAG core and finite-horizon n^{-2} algebra, confirms inherited errata, records a display-bracket erratum in 15 conditional-gap upper endpoints, and keeps actual Wilson inputs open. |
 | [C07_H1_DIAGONAL_BOUNDARIES.md](C07_H1_DIAGONAL_BOUNDARIES.md) | Product Haar satisfies all-tori (H1), exact (H2), and sharp BP(n_k,1) yet admits no nontrivial Def.-44 continuum limit for canonical fields; exact rational certificates pin the small-k SU(2) corridor boundary (k=11 suffices at L=8, L_max_even=31654) and isolate the diagonal volume-growth requirement. |
+| [SDPI_THREE_CONSUMER_BRIDGE.md](SDPI_THREE_CONSUMER_BRIDGE.md) | Certified Theorem 101 rate-budget brackets, corrected p=2 exchange and varpi0 scope, three-consumer Wall-I/Wall-II/constructive-existence DAG, and exact missing Wilson hypotheses |
 
 ## Block averaging, operator inequalities, and obstructions
 
