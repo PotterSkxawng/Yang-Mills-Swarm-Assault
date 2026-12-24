@@ -297,6 +297,7 @@ the historical working archive and are listed here for provenance only.
 | [FLUX_TWIST_LEDGER_AUDIT.md](FLUX_TWIST_LEDGER_AUDIT.md) | Independent ledger reconciliation: seed constants and LP tables re-certified, four errata logged, lane conflicts flagged, and ledger items locked to exact labels and next tests |
 | [PARTIAL_TWIST_IDENTIFIABILITY.md](PARTIAL_TWIST_IDENTIFIABILITY.md) | Exact partial-twist identifiability dichotomy with six-twist erratum, heterogeneous twist-budget LP, neutral trace invariance, and positive-kernel order-blindness witnesses |
 | [FVC_FOUR_TORUS_SLACK_ALLOCATION.md](FVC_FOUR_TORUS_SLACK_ALLOCATION.md) | Sector-split FVC four-torus allocation with neutral purity; exhaustive proof that all-seven twists on all four tori uniquely maximize uniform twist-defect threshold; certified constants and prism p_flux erratum |
+| [CUBIC_PRINCIPAL_TWIST_RATIOS.md](CUBIC_PRINCIPAL_TWIST_RATIOS.md) | Exact cubic principal-box reduction of twisted ratios and neutral trace, a same-full-spectrum obstruction forcing sector-resolved convergence, and a corrected fixed-z sharpness kernel. |
 
 ## Block averaging, operator inequalities, and obstructions
 
