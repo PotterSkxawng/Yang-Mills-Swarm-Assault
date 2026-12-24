@@ -279,6 +279,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_TWO_SIDED_SHAPE_THRESHOLDS.md](TORON_TWO_SIDED_SHAPE_THRESHOLDS.md) | Analytic thin and prolate asymptotics and certified interval brackets for the one-loop toron shape threshold, a prolate aspect erratum, and an exact anisotropic electric-flux competition criterion with shape-window transitions |
 | [EXACT_K238_TORON_RITZ_INTERVALS_ALL_BETA.md](EXACT_K238_TORON_RITZ_INTERVALS_ALL_BETA.md) | Two-sided rational inertia brackets for all 238 Ritz eigenvalues, all-beta threshold bracket [0.08815,0.08820], certified failure beta >= 0.0882 |
 | [TORON_VNZ_SIGN_CHART_GLUING.md](TORON_VNZ_SIGN_CHART_GLUING.md) | Exact heat-kernel reduction of the V_nz sign to a lattice-Gaussian lemma, exact chart gluing constants, and a singular-drift obstruction to naive flat-to-compact quotient transfer |
+| [TORON_EXTENSION_OBSTRUCTION_LIFT_DETERMINANTS.md](TORON_EXTENSION_OBSTRUCTION_LIFT_DETERMINANTS.md) | No C1 SO(3)-invariant extension of the toron one-loop remainder exists; Lipschitz extensions are non-unique; flat-chart noncommuting one-loop determinants have exact unbounded lift dependence and heat coefficient a2=-(16/3)W(V). |
 
 ## Block averaging, operator inequalities, and obstructions
 
