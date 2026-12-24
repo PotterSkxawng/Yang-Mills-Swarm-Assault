@@ -623,6 +623,7 @@ the historical working archive and are listed here for provenance only.
 | [PUBLIC_PREFLIGHT_C11_C20_SUPPORT.md](PUBLIC_PREFLIGHT_C11_C20_SUPPORT.md) | Read-only SHA-256, metadata, staged-gate, and duplicate preflight for the last ten campaign clusters and support submissions. |
 | [W39_Errata_Register_and_Primary_Verification.md](W39_Errata_Register_and_Primary_Verification.md) | Verified W39 errata register (rev2): corrected coherence formulas, separator phase lemma and repaired BP_loc rate, product-Haar counts, trajectory threshold, series/jet/cost-18 constants, dyadic thresholds, 1/8192 bridge break, consumer cuts; actual-Wilson targets remain open |
 | [Consumer_DAG_and_circularity_audit_for_the_4D_SU_2_Wilson_opening_harv.md](Consumer_DAG_and_circularity_audit_for_the_4D_SU_2_Wilson_opening_harv.md) | Machine-checked 57-node consumer graph: all 21 actual-Wilson targets OPEN, 17 missing-hypothesis edges, 3 supersessions, 16 hazards, 0 cycles, 49/49 checks. |
+| [FINAL_WILSON_DOSSIER.md](FINAL_WILSON_DOSSIER.md) | Final wave inventory, per-campaign ledger verdicts, exact constants, proof/obstruction table, errata, consumer map, and open inputs |
 
 ## Block averaging, operator inequalities, and obstructions
 
