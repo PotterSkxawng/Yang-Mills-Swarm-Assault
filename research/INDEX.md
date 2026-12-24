@@ -752,6 +752,7 @@ the historical working archive and are listed here for provenance only.
 | [FIBRE_MARGIN_L6_SCALE_NO_GO.md](FIBRE_MARGIN_L6_SCALE_NO_GO.md) | Exact arithmetic on legal 4D block tori: c0=(M/n')^4=(L/n)^4=q^4 is tower-invariant but has infimum 1 (not attained) and supremum +infinity; explicit extremal legal towers refute any uniform-in-scale c0/q bound; S1 admissibility margin and base-site plaquette count certified by 13615 exact checks. |
 | [SDPI_GRAM_C07_VERDICT.md](SDPI_GRAM_C07_VERDICT.md) | Final C07 campaign verdict: finite-horizon n^-2 optimizer/asymptotics certified, corrected 19-node non-circular Cor. 102 DAG with arbitrary-rate optimizer audited and replicated, genuine finite SDPI realization and intermediate-law separator hierarchy, all actual-Wilson inputs remain open. |
 | [SDPI_GRAM_W40_LEDGER_AND_SCOPE_AUDIT.md](SDPI_GRAM_W40_LEDGER_AND_SCOPE_AUDIT.md) | Claim, lane, ledger, and errata audit with exact constant checks, corrected 19-node DAG, and scope separators; all actual-Wilson inputs remain open. |
+| [GENERAL_INPUT_RATE_COR102_THEOREM101_OPTIMIZER.md](GENERAL_INPUT_RATE_COR102_THEOREM101_OPTIMIZER.md) | Exact arbitrary-input-rate optimizers and phase transitions for the Cor. 102 and Theorem 101 propagation formulas, with rational-certified counterexamples to the fixed-1/2-rate scope; Wilson inputs remain open |
 
 ## Block averaging, operator inequalities, and obstructions
 
