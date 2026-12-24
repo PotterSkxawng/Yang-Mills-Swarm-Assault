@@ -591,6 +591,7 @@ the historical working archive and are listed here for provenance only.
 | [Independent_Referee_Replication_Seed_Moonshot_Theorems_and_Live_Single.md](Independent_Referee_Replication_Seed_Moonshot_Theorems_and_Live_Single.md) | Independent from-scratch replication confirms the seed moonshot theorems and live campaign results, records a dimension off-by-one erratum (2^K not 2^(K+1)), and confirms actual 4D SU(2) Wilson continuum and mass gap remain open. |
 | [SHARP_FINITE_DATA_BOUNDARIES.md](SHARP_FINITE_DATA_BOUNDARIES.md) | Trace-dimension and loop-moment obstructions sharpened to minimal dimension K+1 and minimal atom count, with explicit rational and atomic counterexamples, exact escape hatches, and a model-class separation for cross-framework synthesis. |
 | [C20_CONSUMER_DAG_OPEN_FRONTIER.md](C20_CONSUMER_DAG_OPEN_FRONTIER.md) | Certified consumer DAG over the accepted corpus: 28 open leaves, minimum proof frontier size four, 20 killed shortcut routes; actual 4D SU(2) Wilson remains open. |
+| [CONSUMER_CONTRACT_YM_E_MASSGAP_H2.md](CONSUMER_CONTRACT_YM_E_MASSGAP_H2.md) | Machine-checked scope-typed theorem statements and exact constants for the Yang-Mills E, H2 and mass-gap consumer interfaces, with inherited overclaims corrected and all actual 4D SU(2) Wilson targets marked OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
