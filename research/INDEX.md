@@ -450,6 +450,7 @@ the historical working archive and are listed here for provenance only.
 | [C12_F2_INDEPENDENT_CLEAN_RERUN.md](C12_F2_INDEPENDENT_CLEAN_RERUN.md) | Six pinned check suites (430 assertions) replay bit-identically in isolated sandboxes plus 74 independent stdlib re-derivations; all actual 4D Wilson claims remain open. |
 | [L10_SI_SOURCE_VERDICT_AND_ATTACK_MAP.md](L10_SI_SOURCE_VERDICT_AND_ATTACK_MAP.md) | Smith prints only the one-loop lock b_k=A_L conditional on full-state autonomy; two-loop c_2,k is not printed, so autonomy line-check cannot close (SI+); five ranked concrete attacks with exact credits. |
 | [UV_OS_BALABAN_SMITH_SYNTHESIS.md](UV_OS_BALABAN_SMITH_SYNTHESIS.md) | Campaign C13 final verdict: band/trajectory algebra, relaxation no-go, exact optimal dyadic constant, step-invariance obstruction, Lean/source lock errata, and open actual-Wilson frontier |
+| [TRAJECTORY_SHARP_UV_OS_CHAIN.md](TRAJECTORY_SHARP_UV_OS_CHAIN.md) | Corrected sharp trajectory UV-transfer threshold and certified shortest OS-core chain |
 
 ## Block averaging, operator inequalities, and obstructions
 
