@@ -790,6 +790,7 @@ the historical working archive and are listed here for provenance only.
 | [BOREL_JET_COST18.md](BOREL_JET_COST18.md) | Full 25-term exact t=2 Borel jet of the cost-18 coarse activity, sign-alternation/no-cancellation theorem, and exact composition jets |
 | [BOUNDED_DENSITY_BARRIER_AND_COST20_AUDIT.md](BOUNDED_DENSITY_BARRIER_AND_COST20_AUDIT.md) | All-chaos barrier lambda_n >= a/b for bounded-density product/Gaussian tilts; independent exact audit of cost-20 mixed families C,D |
 | [BP_LOC_LAYERED_SEPARATOR.md](BP_LOC_LAYERED_SEPARATOR.md) | PROVED BP_loc(n',1), eps=(n0/L0)^4, for deterministic common-mode compact-group layered pure-link separators (gauge-covariant repair), giving E+FVC+(H1)+RP+rank-one+BP_loc =/=> (H2)_diag with exact E'=0, C_A=infinity; 322-check stdlib certificate |
+| [Nonabelian_layered_separators_and_sharp_commuting_4_tuple_defect.md](Nonabelian_layered_separators_and_sharp_commuting_4_tuple_defect.md) | Proves N4(G)//G/>=21 for all nonabelian finite groups (>=8 all groups) and extends full-support E+FVC+(H1)+RP not=> (H2)_diag layered separators to every finite group |
 
 ## Existence, renormalization group, and series
 
