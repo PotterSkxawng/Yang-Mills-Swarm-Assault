@@ -743,6 +743,7 @@ the historical working archive and are listed here for provenance only.
 | [C06_CURVATURE_ROW_SPECTRA.md](C06_CURVATURE_ROW_SPECTRA.md) | Certified PSD, Sturm, interval and kernel certificates for the curvature-coupled row-reduced fibre chain, with exact boundary value n'=2L and the sharp two-coupling pinning threshold q_c=1 vs q_c>1; model-class only, actual Wilson OPEN. |
 | [fibre-schur-weighted-equality-certification.md](fibre-schur-weighted-equality-certification.md) | Exact-rational block-class certification corrects the lower Schur-bracket equality criterion, characterizes equality and strictness of the weighted-coherence bound, and gives sharp pointwise counterexamples where the weighted-coherence threshold fails. |
 | [FIBRE_MARGIN_REDTEAM_W40.md](FIBRE_MARGIN_REDTEAM_W40.md) | Red-team audit confirms hidden-layer, dense RP common-mode, layered, Gaussian, boundary, and quartic ordered-limit results in their true scopes, records the GKS enumeration and stale cubic flags, and keeps actual 4D SU(2) Wilson uniform fibre margin open. |
+| [FIBRE_BLOCK_REPLICATION_REFEREE.md](FIBRE_BLOCK_REPLICATION_REFEREE.md) | Clean-room replication of fibre-margin block algebra, Gaussian/Haar spectra, small-torus Z2 witnesses, layered-separator checks and consumer constants (221 PASS / 0 FAIL), with an exact 2D Z2 gauge expectation erratum (GKS bounds survive) and scope verdicts keeping actual Wilson targets OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 

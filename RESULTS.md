@@ -663,6 +663,7 @@ of the Yang-Mills mass gap.
 - **Clean-room rerun package for C04 flux/twist FVC weighted slack allocation and finite-N algebra** Clean-room reproducibility package certifies C04-L6 finite-N weighted slack allocation and five pinned C04 seed computation logs; actual Wilson inputs remain open.
 - **SU(2) near-flat rigidity, almost-flat noncommuting obstruction, and continuous curvature-localization no-go** Near-flat SU(2) rigidity on a fixed torus, an explicit almost-flat noncommuting obstruction to per-plaquette curvature pinning, and a no-go for exact-flat-lift tube localization in the continuous setting.
 - **Sharp effective-range fibre margin and sharp Schur ceiling for (W)<->M2** Exact block-class effective-range fibre margin and sharp Schur ceiling with rational certificate.
+- **Independent replication and referee note: fibre-margin block algebra, small-torus spectra, and exact 2D Z2 gauge erratum** Independent replication of the fibre-margin block algebra, Gaussian/Haar and small-torus spectra, layered-separator checks and consumer constants passes 221 exact checks; corrects the 2D Z2 gauge benchmark to P(+)=387/514, P(-)=127/514, E=130/257 (GKS bounds survive); actual Wilson targets remain OPEN.
 
 ## See also
 
