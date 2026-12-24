@@ -587,6 +587,7 @@ the historical working archive and are listed here for provenance only.
 | [SU2_WILSON_ONE_SITE_TORUS_SERIES.md](SU2_WILSON_ONE_SITE_TORUS_SERIES.md) | Exact rational strong-coupling coefficients and certified Chebyshev-Bessel intervals for the partition function and plaquette expectation of the actual 4D SU(2) Wilson action on a periodic one-site torus (finite volume only). |
 | [C20_4D_WILSON_SIX_PLAQUETTE_STAR_FUSION_NONCLOSURE.md](C20_4D_WILSON_SIX_PLAQUETTE_STAR_FUSION_NONCLOSURE.md) | Exact 4D SU(2) Wilson single-link star fusion generates connected 2-, 4- and 6-plaquette couplings (leading 320 x^6) and is certified non-factorizable at beta_W=1,2,4. |
 | [AF_Z2_FINITE_TORUS_TESTBED.md](AF_Z2_FINITE_TORUS_TESTBED.md) | Finite-group landscape enumeration and local heat-bath gap certificates with toy-to-Wilson scope audit |
+| [HOSTILE_AUDIT_CONSTRUCTIVE_QFT.md](HOSTILE_AUDIT_CONSTRUCTIVE_QFT.md) | Independent adversarial audit of the exact model theorems and live constructive-QFT and single-link decimation reports, with explicit errata and confirmed survivals |
 
 ## Block averaging, operator inequalities, and obstructions
 
