@@ -1314,6 +1314,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_OS_BALABAN_SMITH_SCOUT_ATTACK_MAP.md](UV_OS_BALABAN_SMITH_SCOUT_ATTACK_MAP.md) | Scout map of newest UV-OS/Balaban-Smith openings with five concrete credited attacks, an external no-transfer ledger, and exact audit checks. |
 | [FINITE_VOLUME_WILSON_DENSITY_SHARP.md](FINITE_VOLUME_WILSON_DENSITY_SHARP.md) | Exact plaquette count 6n^2(n+1)^2 sharpens the finite-volume SU(2) Wilson conditional-density floor to exp(-6 beta n^2(n+1)^2) >= exp(-24 beta n^4), correcting the n'=1 sharpness claim while kappa=infinity persists. |
 | [C15_CHIEF_VERDICT.md](C15_CHIEF_VERDICT.md) | Scope-tagged verdict: pointwise p=4 defect route and literal (R_0)=>E arrow refuted in the abstract class; repaired UPT bridge conditional; positive towers, CB0/CB1 and 1027/1028 boundaries certified; all actual-Wilson targets remain open. |
+| [DILATION_LOG_DEFECT_TARGET.md](DILATION_LOG_DEFECT_TARGET.md) | C15-L1 reduces to the absolute-log defect bound b>1; exact zeta(b)/16 two-weight norm; Smith volume-exponential terminal-response barrier. |
 
 ## See also
 
