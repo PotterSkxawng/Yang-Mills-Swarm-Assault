@@ -936,6 +936,7 @@ the historical working archive and are listed here for provenance only.
 | [DILATION_WEIGHT_HIERARCHY_TOWERS.md](DILATION_WEIGHT_HIERARCHY_TOWERS.md) | Exact two-weight inverse norm, complete log/iterated-log endpoint cone, and positivity-preserving tower saturation for the dilation defect |
 | [UVWING_B2_CONSUMER_BARRIERS.md](UVWING_B2_CONSUMER_BARRIERS.md) | Consumer-ready non-Gaussian resampling-Poincare barrier, exact Rademacher-mixture counterexample, and existence/UV/OPE DAG constants |
 | [UVWING_W38_GAUSSIAN_BOUNDARY.md](UVWING_W38_GAUSSIAN_BOUNDARY.md) | Scout state map; bounded-density Gaussian tilt barrier; Gaussian random-environment mixture counterexample; exact finite-volume table |
+| [EXACT_RG_ALL_N_F03_CLOSURE.md](EXACT_RG_ALL_N_F03_CLOSURE.md) | Exact theorem: all cumulants mu_n of 0F3(;2,2,2;z) are nonzero and alternate; kills every finite-N single-plaquette exponential closure in exact RG; certified rational proof. |
 
 ## See also
 
