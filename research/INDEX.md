@@ -333,6 +333,7 @@ the historical working archive and are listed here for provenance only.
 | [FIBRE_MARGIN_LEDGER_AUDIT.md](FIBRE_MARGIN_LEDGER_AUDIT.md) | Ledger audit of fibre margin alpha_D, D-block spectrum, and weighted M2: certified seed errata, lane-overlap map, and exact missing-estimate DAG for actual 4D SU(2) Wilson |
 | [ORDERED_PHASE_DBLOCK_SPECTRUM.md](ORDERED_PHASE_DBLOCK_SPECTRUM.md) | Exact flat-limit fibre spectrum (1-1/n')^3, finite-coupling drop below 1 in full space, gauge-invariant scope |
 | [FIBRE_MARGIN_C06L1_CERTIFIED_TOP_RUNG.md](FIBRE_MARGIN_C06L1_CERTIFIED_TOP_RUNG.md) | Exact relative-gap reduction for the fibre margin, certified strong-coupling top-rung actual-Wilson bound lambda_min(D_block)>0.7238, and the precise failing intermediate-law lemma. |
+| [FIBRE_SCHUR_THRESHOLD_AND_SHARP_CONSTANTS.md](FIBRE_SCHUR_THRESHOLD_AND_SHARP_CONSTANTS.md) | Exact block-operator comparison of fibre margin and Schur/SDPI threshold, sharp admissible counterexample, repaired W-M2 sharpness, and consumer implication. |
 
 ## Block averaging, operator inequalities, and obstructions
 
