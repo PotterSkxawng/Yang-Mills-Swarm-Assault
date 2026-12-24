@@ -810,6 +810,7 @@ the historical working archive and are listed here for provenance only.
 | [C17_X2_independent_replication_and_verdict_card_for_L10_E1_SI_CFN.md](C17_X2_independent_replication_and_verdict_card_for_L10_E1_SI_CFN.md) | Independent 83-check replication; new sign errata in earlier CFN identities, uniqueness/alternating-F adjudications, barrier table erratum; all actual Wilson inputs remain OPEN |
 | [TWO_SCALE_MOVING_CFN_L10.md](TWO_SCALE_MOVING_CFN_L10.md) | X3: removes b_k=A_L lock via bounded straight shift, repairs W37 moving-coboundary normalization/uniqueness, proves sharp leading-drift and slow-forcing frontiers, and gives minimal L_min++ for literal L10/(E1); actual Wilson remains OPEN. |
 | [L10_CFN_CONSUMER_BRIDGE.md](L10_CFN_CONSUMER_BRIDGE.md) | Corrected moving-CFN theorem, exact weighted-drift and dyadic-lag containment criteria, strict heterogeneity hierarchy witnesses, certified 67-check log, and mass-gap and block-averaging route consumer DAG orthogonality. |
+| [L10_CONSUMER_BRIDGE.md](L10_CONSUMER_BRIDGE.md) | B2 bridge/consumer: exact moving-coboundary CFN equivalence, weighted-summability containment with explicit P, sharp log-log separation hierarchy, canonical C17 contract and 37-node acyclic DAG; actual Wilson OPEN. |
 
 ## See also
 
