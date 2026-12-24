@@ -733,6 +733,7 @@ the historical working archive and are listed here for provenance only.
 | [Actual_Wilson_coherence_openings_fixed_star_correction_and_five_concre.md](Actual_Wilson_coherence_openings_fixed_star_correction_and_five_concre.md) | Line-locked opening map, certified correction to a 4-star weighted-coherence comparison, and five credited attacks for actual-Wilson character-chaos, weighted, seam and intermediate-law coherence |
 | [LOCAL_GAUSSIAN_COHERENCE_DICHOTOMY.md](LOCAL_GAUSSIAN_COHERENCE_DICHOTOMY.md) | Local finite-range 4D Gaussian block laws give Theta(n'^3) diagonal coherence and Theta(1) weighted coherence uniformly in torus size, while nonlocal rank-one covariance gives Theta(n'^4); any nonzero local coarse-fibre cross mode is discontinuous at the common-mode-free endpoint. |
 | [fibre-margin-w40-chief-synthesis.md](fibre-margin-w40-chief-synthesis.md) | Sharp effective-range fibre margin and Schur ceiling, effective-margin consumer DAG, quartic SU(2) flat-limit D-block spectrum, ordered-phase cap/feasibility, and errata; actual Wilson weak-coupling uniform fibre margin remains open. |
+| [FIBRE_MARGIN_W40_LEDGER_AUDIT.md](FIBRE_MARGIN_W40_LEDGER_AUDIT.md) | Exact audit adjudicating 2D Z2 expectation values, varpi decimal, quartic SU(2) ordered-phase constant (1-1/n')^4 superseding cubic, effective-margin (W)=>M2 criterion, Lean gap, and updated open missing-estimate DAG |
 
 ## Block averaging, operator inequalities, and obstructions
 
