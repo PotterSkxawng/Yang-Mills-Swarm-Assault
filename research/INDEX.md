@@ -769,6 +769,7 @@ the historical working archive and are listed here for provenance only.
 | [Coherence_Fibre_Cavalry_Audit_Product_Gaussian_C_1_Gap_Exact_Gram_Tabl.md](Coherence_Fibre_Cavalry_Audit_Product_Gaussian_C_1_Gap_Exact_Gram_Tabl.md) | Audit of sign-Gram C=1 gap, corrected Gram tables, weighted coherence 4-star, fibre-margin blocks and dense-RP/seam counterexamples with exact repairs |
 | [SHARP_TAIL_WEYL_GAP_CEILINGS.md](SHARP_TAIL_WEYL_GAP_CEILINGS.md) | Certified sharp-tail gap ceilings r<4/9, beta_cert(N) to N=12, and crossover cutoff drops |
 | [Public_audit_of_wave_candidate_outputs_and_archive_integrity.md](Public_audit_of_wave_candidate_outputs_and_archive_integrity.md) | Read-only static audit of candidate gates, collisions, labels, credits, and public-tree archive consistency |
+| [W38_to_W39_Handoff_Audit_Certified_State_Defects_and_Recommended_Targe.md](W38_to_W39_Handoff_Audit_Certified_State_Defects_and_Recommended_Targe.md) | Certified snapshot of session conservation, dossier and report coverage, queue defects, preflight failure causes, and W39 targets |
 
 ## Existence, renormalization group, and series
 
