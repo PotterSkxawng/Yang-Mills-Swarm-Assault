@@ -802,6 +802,7 @@ the historical working archive and are listed here for provenance only.
 | [MOVING_COBOUNDARY_CFN.md](MOVING_COBOUNDARY_CFN.md) | Explicit moving-coboundary normal form, sharp scalar discrepancy reduction, transient control, and scope corrections for (SI+)/CFN |
 | [L10_WEIGHTED_FORCING_AND_AUTONOMY.md](L10_WEIGHTED_FORCING_AND_AUTONOMY.md) | Sharp harmonic-convolution criterion for step-dependent L10 forcing, coupling-rate asymptotic (SI+) thresholds, autonomy=>SI+ reduction, and generic transient no-go for literal E1 (model-class; actual Wilson OPEN). |
 | [L10_MOVING_COBOUNDARY.md](L10_MOVING_COBOUNDARY.md) | Exact iff theorem for bounded moving coboundaries, minimal moving-CFN replacing (SI+), saturated Gaussian counterexample with B_eff=B_L, 124 exact checks; actual Wilson L10 remains OPEN. |
+| [MOVING_COBOUNDARY_L10.md](MOVING_COBOUNDARY_L10.md) | Exact iff classification and moving-coordinate CFN theorem replacing step-homogeneity; certified constants, sharpness witnesses, errata, and acyclic dependency DAG |
 
 ## See also
 
