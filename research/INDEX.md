@@ -748,6 +748,7 @@ the historical working archive and are listed here for provenance only.
 | [fibre-margin-quartic-ordered-cap-w40.md](fibre-margin-quartic-ordered-cap-w40.md) | Actual 4D SU(2) Wilson ordered-phase quartic spectrum caps any uniform full-space fibre margin at lambda_0 <= (1-1/(2n_0))^4, shrinks the Gram/(S) feasibility window, revises certified H2/BP/E constants, and corrects inherited overclaims; all actual-Wilson inputs remain OPEN. |
 | [fibre-margin-rational-core-certificate.md](fibre-margin-rational-core-certificate.md) | Machine-checked Lean 4 rational core and exact certificate for scalar fibre-margin and D-block algebra. |
 | [FIBRE_MARGIN_CLEAN_RERUN.md](FIBRE_MARGIN_CLEAN_RERUN.md) | Independent pure-stdlib rerun and pinned manifest reproducing seven accepted exact check suites and an 83-check clean-room recomputation of fibre-margin block constants, product-Haar counts, and the exact 4D Z2 Ising small-torus table. |
+| [FIBRE_MARGIN_W40_ATTACK_MAP.md](FIBRE_MARGIN_W40_ATTACK_MAP.md) | Scout map of the newest fibre-margin/D-block/weighted-M2 openings, five credited concrete attacks, propagated errata register, and exact remaining actual-Wilson leaves. |
 
 ## Block averaging, operator inequalities, and obstructions
 
