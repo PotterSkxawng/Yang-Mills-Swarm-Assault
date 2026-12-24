@@ -617,6 +617,7 @@ the historical working archive and are listed here for provenance only.
 | [Cross_Report_Constant_Registry_and_Certified_Corrections.md](Cross_Report_Constant_Registry_and_Certified_Corrections.md) | Registry of 45 current-wave headline constants with seven flagged conflicts/stale values, certified corrections, and an independent pure-stdlib check suite (101 assertions pass). |
 | [PUBLIC_CLAIM_HASH_AUDIT.md](PUBLIC_CLAIM_HASH_AUDIT.md) | Independent hash, artifact and clean-room replay audit of 679 candidate public packages: 675 digests verified, four reports reproduced byte-identically, a six-cell CE-1 truncation-table erratum corrected, and metadata, missing-artifact and duplicate-destination blockers flagged. |
 | [LEAN_CORE_AXIOM_CI.md](LEAN_CORE_AXIOM_CI.md) | Bounded kernel, axiom, token, and statement-fidelity CI over 19 Lean candidate cores; three certified finite cores, exact failures logged. |
+| [LEAN_BUILD_QUEUE.md](LEAN_BUILD_QUEUE.md) | Three-slot flock semaphore with refusal, timeout, and booking guarantees for concurrent Lean builds |
 
 ## Block averaging, operator inequalities, and obstructions
 
