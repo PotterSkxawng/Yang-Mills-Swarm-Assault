@@ -625,6 +625,7 @@ the historical working archive and are listed here for provenance only.
 | [Consumer_DAG_and_circularity_audit_for_the_4D_SU_2_Wilson_opening_harv.md](Consumer_DAG_and_circularity_audit_for_the_4D_SU_2_Wilson_opening_harv.md) | Machine-checked 57-node consumer graph: all 21 actual-Wilson targets OPEN, 17 missing-hypothesis edges, 3 supersessions, 16 hazards, 0 cycles, 49/49 checks. |
 | [FINAL_WILSON_DOSSIER.md](FINAL_WILSON_DOSSIER.md) | Final wave inventory, per-campaign ledger verdicts, exact constants, proof/obstruction table, errata, consumer map, and open inputs |
 | [W40_Opening_Ledger_Yang_Mills_Campaign_After_W39.md](W40_Opening_Ledger_Yang_Mills_Campaign_After_W39.md) | W40 opening ledger: actual 4D SU(2) Wilson targets remain open; priority missing lemmas, sharp no-gos, errata and backlog |
+| [SHARP_FINITE_GROUP_COMMUTING_TUPLE_BOUNDS.md](SHARP_FINITE_GROUP_COMMUTING_TUPLE_BOUNDS.md) | Exact finite-group bounds kappa_3>=21 (equality S_3) and defect D_4>=15 log 21, with an iff erratum and numeric repairs; model class only, actual Wilson open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
