@@ -820,6 +820,7 @@ the historical working archive and are listed here for provenance only.
 | [INCREMENT_POSITIVITY_SMITH_RG.md](INCREMENT_POSITIVITY_SMITH_RG.md) | Step-invariance of the one-step Gaussian coefficient proves b_j=A_L exactly and strict positivity of every Smith RG increment, removing the Remark 4.7 lower-half window gap. |
 | [SHARP_UV_TRANSFER.md](SHARP_UV_TRANSFER.md) | Exact band theorem: (C1) alone suffices and is sharp; U2 redundant; beta_B=1/7 optimal; n0=ceil(8E/A) sharp; 99 exact checks |
 | [SEED_CERTIFICATION.md](SEED_CERTIFICATION.md) | Exact-rational audit of Smith Lemma 9 doubling (110 PASS/0 FAIL), certified threshold boundary s_max, high-precision twist/flux constants, and exact M=2 / interval M=3-5 Gaussian block-Jacobi row sums. |
+| [UV_OS_CONSTANT_CERTIFICATES.md](UV_OS_CONSTANT_CERTIFICATES.md) | Exact-rational/interval certification of UV-transfer feasible region, defect/twist constants, and Bessel heat-kernel data (48 PASS / 0 FAIL) |
 
 ## See also
 
