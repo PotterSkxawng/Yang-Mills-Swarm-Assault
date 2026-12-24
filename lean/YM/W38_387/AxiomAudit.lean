@@ -1,0 +1,29 @@
+import YM.W38_387.Core
+
+#print axioms YM.W38_387.rowSum_eq_poly
+#print axioms YM.W38_387.rowSum_eq_s
+#print axioms YM.W38_387.rowSum_eq_shift
+#print axioms YM.W38_387.rowSum_values
+#print axioms YM.W38_387.rowSum_le_64_cube
+#print axioms YM.W38_387.rawUnion_eq_poly
+#print axioms YM.W38_387.rawUnion_excess_eq
+#print axioms YM.W38_387.rawUnion_excess_values
+#print axioms YM.W38_387.rawUnion_gt_rowSum
+#print axioms YM.W38_387.Rw_eq_poly
+#print axioms YM.W38_387.Rw_values
+#print axioms YM.W38_387.RwPrinted_4_eq_175
+#print axioms YM.W38_387.RwPrinted_ne_Rw_at_4
+#print axioms YM.W38_387.sixteen_Rw_le_64_cube
+#print axioms YM.W38_387.rat_sq_nonneg
+#print axioms YM.W38_387.sharp_eq_four_old
+#print axioms YM.W38_387.old_threshold_iff
+#print axioms YM.W38_387.sharp_threshold_iff
+#print axioms YM.W38_387.sharpNum_deriv_identity
+#print axioms YM.W38_387.sharp_threshold_four_times_old
+#print axioms YM.W38_387.old_threshold_not_exact
+#print axioms YM.W38_387.beta16_decomposition
+#print axioms YM.W38_387.area16_amplitude_sum
+#print axioms YM.W38_387.area16_clog_numerator
+#print axioms YM.W38_387.cost16_bulk_numerator
+#print axioms YM.W38_387.cost16_total_numerator
+#print axioms YM.W38_387.cost16_chain

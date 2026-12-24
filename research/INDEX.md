@@ -703,6 +703,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_SHARP_R9_LEAN_AND_SEAM.md](W38_SHARP_R9_LEAN_AND_SEAM.md) | Kernel-checked sharp /4 margin-scale optimizer and C_B* closure algebra, seam polynomial identities, 37 audited Lean theorems, 60/0 pure-stdlib checks, and old-/16 regime discrepancy |
 | [W38_CERTIFIED_LEAN_SHARP4_PAIR_CI.md](W38_CERTIFIED_LEAN_SHARP4_PAIR_CI.md) | Kernel-checked sharp /4 threshold and pair-certificate algebra; 2214 exact checks; read-only public Lean audit/CI gate |
 | [LEAN_AUDIT_AND_PRODUCT_GAUSSIAN_C1_REFEREE.md](LEAN_AUDIT_AND_PRODUCT_GAUSSIAN_C1_REFEREE.md) | Kernel-checked Lean pair certificate closing product-Gaussian C=1 audit; clean-compile/axiom audit of 23 W38 Lean files; 23/23 exact replication |
+| [LEAN_CORE_AXIOM_AUDIT_CI.md](LEAN_CORE_AXIOM_AUDIT_CI.md) | 27 Lean theorems (seam row-sum overcount, sharp /4 threshold counterexample, exact beta16/cost16 arithmetic), complete axiom audit, and 49-check independent CI gate |
 
 ## Existence, renormalization group, and series
 
