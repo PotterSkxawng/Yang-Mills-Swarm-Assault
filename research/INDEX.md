@@ -740,6 +740,7 @@ the historical working archive and are listed here for provenance only.
 | [C06_sharp_effective_margin_and_schur_ceiling.md](C06_sharp_effective_margin_and_schur_ceiling.md) | Exact block-class theorems: optimal effective margin rho=//(P_R D^{-1}P_R)/_R// with kappa<=rho W/n'^2, corrected (W)=>M2 criterion, exact Schur-bracket equality, and sharp attainable ceiling sup alpha_SDPI=a0/(1-a0 K_W/n'^2) when a0 K_W<n'^2 with unboundedness at threshold. |
 | [FIBRE_MARGIN_FULL_CHAOS_COUNTEREXAMPLE_SCOPE.md](FIBRE_MARGIN_FULL_CHAOS_COUNTEREXAMPLE_SCOPE.md) | Exact all-chaos proof that the dense reflection-positive common-mode Gaussian has a uniform full-space fibre margin (alpha_D <= 46 at block fraction 1/16) while weighted coherence and M2 still fail, sharpening the fibre-margin obstruction classification and hidden-layer scope. |
 | [SU2_FIBRE_SECOND_ORDER.md](SU2_FIBRE_SECOND_ORDER.md) | Exact rational perturbation theory gives R(beta_W)=1+2/n'-beta_W^2/(4n'^2)+O(beta_W^3) for the projected single-plaquette mode on every legal finite 4D SU(2) Wilson torus, showing the first-order rigidity is unstable at second order without proving any uniform fibre margin. |
+| [C06_CURVATURE_ROW_SPECTRA.md](C06_CURVATURE_ROW_SPECTRA.md) | Certified PSD, Sturm, interval and kernel certificates for the curvature-coupled row-reduced fibre chain, with exact boundary value n'=2L and the sharp two-coupling pinning threshold q_c=1 vs q_c>1; model-class only, actual Wilson OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
