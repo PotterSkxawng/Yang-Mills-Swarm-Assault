@@ -448,6 +448,7 @@ the historical working archive and are listed here for provenance only.
 | [L10_E_MASSGAP_H2_CONSUMER_CONTRACT.md](L10_E_MASSGAP_H2_CONSUMER_CONTRACT.md) | Typed dependency DAG and exact constants for the L10/(E1)/(SI+) conditional chain feeding the E interface; zero-edge boundary for mass gap and H2; five overclaim and stale-source corrections |
 | [MOVING_COBOUNDARY_ALGEBRA_CERTIFICATE.md](MOVING_COBOUNDARY_ALGEBRA_CERTIFICATE.md) | Exact symbolic/rational certificate for moving-coboundary classification, sharp Abel lemma, normalization and forcing-sign errata, and saturated transient minimax; actual Wilson OPEN. |
 | [C12_F2_INDEPENDENT_CLEAN_RERUN.md](C12_F2_INDEPENDENT_CLEAN_RERUN.md) | Six pinned check suites (430 assertions) replay bit-identically in isolated sandboxes plus 74 independent stdlib re-derivations; all actual 4D Wilson claims remain open. |
+| [L10_SI_SOURCE_VERDICT_AND_ATTACK_MAP.md](L10_SI_SOURCE_VERDICT_AND_ATTACK_MAP.md) | Smith prints only the one-loop lock b_k=A_L conditional on full-state autonomy; two-loop c_2,k is not printed, so autonomy line-check cannot close (SI+); five ranked concrete attacks with exact credits. |
 
 ## Block averaging, operator inequalities, and obstructions
 
