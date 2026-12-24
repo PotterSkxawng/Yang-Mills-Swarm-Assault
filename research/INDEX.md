@@ -1000,6 +1000,7 @@ the historical working archive and are listed here for provenance only.
 | [SEAM_DISCOUNTED_CLUSTER_TAIL.md](SEAM_DISCOUNTED_CLUSTER_TAIL.md) | Refined unfolded-component tail with seam/excess discount; exact Fraction certificate at beta_W=14/25 |
 | [SPINNET_AREA18_POSITIVITY.md](SPINNET_AREA18_POSITIVITY.md) | Exhaustive exact positivity of 20,135 cube-boundary spin-network supports through area 18; adjacent-seam proof repair and C07 census reconciliation |
 | [Q8_NONABELIAN_CF_COUNTEREXAMPLE.md](Q8_NONABELIAN_CF_COUNTEREXAMPLE.md) | Exact Q8 subset SU(2) class-function counterexample showing (UCA*) does not imply unweighted (CF)_SN, with rational certificates and weighted character-norm contraction theorem |
+| [BIDISC_CFN.md](BIDISC_CFN.md) | Certified 1.01863921<=C<4/3 (linear class C=1) for the O4c bidisc extremal; exact bounded-partial-sum criterion for non-autonomous affine moving coboundaries |
 
 ## See also
 

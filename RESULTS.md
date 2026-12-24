@@ -612,6 +612,7 @@ of the Yang-Mills mass gap.
 - **Chief Referee C09-C12: adjudicated ledger, errata, and exact checks** C09-C12 regional adjudication: full beta^18=-5694677477/547930452787200; product-Gaussian C*=1 downgraded to proof sketch (OPEN in [1,2]); C11 model-class fibre counterexamples; C12 sharp SDPI constants and E1-E4 errata; 64/64 independent checks.
 - **Lean statement fidelity: WP0, public docs, and external formalizations** Certified statement-fidelity audit: 41/41 checks pass; no public Lean theorem proves WP0/Clay; key stale doc/Lean anchors and patches recorded ( legacy /16 vs earlier sharp /4; W2A class; W2B sSup; W9A vacuous bridge; 3 code sorry in 2 files).
 - **Sharp product-Gaussian coherence C*=1 via capacity/variance lemma** sharp product-Gaussian coherence C*=1 proved by a capacity/variance lemma; all-g R_coh<=n'^3 in the product-Gaussian testbed (actual Wilson open).
+- **Bidisc mixed-derivative extremal and non-autonomous moving-CFN classification** bidisc extremal bracket [1.01863921,4/3) with linear class exact 1; non-autonomous moving-CFN classification theorem.
 
 ## See also
 
