@@ -714,6 +714,7 @@ the historical working archive and are listed here for provenance only.
 | [EDGE_CENSUS_ENDPOINT_AUDIT.md](EDGE_CENSUS_ENDPOINT_AUDIT.md) | Independent exact enumeration resolves the embedded-support count dispute and audits the parity-profile endpoint certificate |
 | [W38_CERTIFIED_REPLICATION_AND_PS.md](W38_CERTIFIED_REPLICATION_AND_PS.md) | Pure-stdlib certified interval/exact replication suite; Lemma PS proved, closing product-Gaussian sharp coherence C_*=1 |
 | [CERTIFIED_REPLICATION_ENGINE_COHERENCE_AUDIT.md](CERTIFIED_REPLICATION_ENGINE_COHERENCE_AUDIT.md) | Standalone exact/interval replication suite (80 checks, 0 fail) and exact counterexample to the nested A-seam orthogonality step in the product-Gaussian R_coh <= n'^3 proof |
+| [EXACT_REPLICATION_AUDIT.md](EXACT_REPLICATION_AUDIT.md) | 100/100 exact-rational checks; two certified earlier table errata (7 overstated N_min entries, 7 non-upper displayed ceilings). |
 
 ## Existence, renormalization group, and series
 
