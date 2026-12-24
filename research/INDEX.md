@@ -597,6 +597,7 @@ the historical working archive and are listed here for provenance only.
 | [EXTERNAL_PROOF_CLAIM_TRIAGE_AND_FIVE_ATTACKS.md](EXTERNAL_PROOF_CLAIM_TRIAGE_AND_FIVE_ATTACKS.md) | Primary-pinned triage of the newest finite-torus proof claim, SO(3) log-8 sector count, real-trace rate vanishing, nonabelian Griffiths disproof and Z2 Knabe obstructions, with exact credits and falsification tests. |
 | [Refutation_of_the_Schur_complement_DtN_gap_persistence_lemma.md](Refutation_of_the_Schur_complement_DtN_gap_persistence_lemma.md) | Exact rational 2x2 and 3x3 counterexamples to Schur-complement gap persistence plus the sharp scalar 2x2 threshold |
 | [EXTERNAL_LEAN_4Y_M_AUDIT_W39.md](EXTERNAL_LEAN_4Y_M_AUDIT_W39.md) | Static-clean MIT Lean library at 6cc48089ce (693/693 axioms consistent) with exact rational StarCert replay; mass-gap and box-certificate claims are conditional reductions, README counts stale, kernel replay open. |
+| [EXTERNAL_YATES_DEC2026_LATTICE_DELTA_W39.md](EXTERNAL_YATES_DEC2026_LATTICE_DELTA_W39.md) | Fresh Zenodo/arXiv/literature sweep finds a 403-record unrefereed December 2026 lattice-gauge preprint series and independently checks its 4D SU(2) Wilson constants: log-Sobolev range beta<3/16, two-live-link maximal correlation beta/(1+beta), and a single-plaquette local-minimum obstruction to trace-forced negative curvature. |
 
 ## Block averaging, operator inequalities, and obstructions
 
