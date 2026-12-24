@@ -514,6 +514,7 @@ the historical working archive and are listed here for provenance only.
 | [UVWING_X2_REFEREE_BARRIERS_AND_ERRATA.md](UVWING_X2_REFEREE_BARRIERS_AND_ERRATA.md) | X2 replication: 114/114 exact checks pass; two scope errata corrected; actual Wilson open |
 | [SEPARATED_PARITY_WILSON_LOOP_BOUNDARY.md](SEPARATED_PARITY_WILSON_LOOP_BOUNDARY.md) | Hidden parity triples at toroidal separation L/3 yield smooth full-support scalar-covariance witnesses at every cube size below L/3 and a gauge-invariant U(1) Wilson-loop analogue, leaving actual 4D SU(2) Wilson open. |
 | [UV_WING_BRIDGE_CONSUMER_DAG.md](UV_WING_BRIDGE_CONSUMER_DAG.md) | Exact C16 consumer DAG with Gaussian/bounded-density barrier constants, Wall-II endpoint threshold, SVG-W budget, and named missing Wilson hypotheses |
+| [UV_WING_B2_SCOPE_AND_E_MASSGAP_H2_CONSUMER_CARD.md](UV_WING_B2_SCOPE_AND_E_MASSGAP_H2_CONSUMER_CARD.md) | Scope audit and errata for the UV-wing resampling barriers, with certified exact consumer statements and constants for Smith E, the conditional mass-gap chain, and the (H2) endpoint; actual Wilson remains open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
