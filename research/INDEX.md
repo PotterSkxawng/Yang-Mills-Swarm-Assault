@@ -747,6 +747,7 @@ the historical working archive and are listed here for provenance only.
 | [SMALL_TORUS_Z2_SPECTRUM_BOUNDARY_AND_TRUNCATION.md](SMALL_TORUS_Z2_SPECTRUM_BOUNDARY_AND_TRUNCATION.md) | Exact rational boundary audit: 14-point 2D Z2 gauge D_block spectrum stays above 1 and rises to 4/3; single-plaquette drift starts positive at sixth order; 4D anchor count C=1/n'^2 holds at n'=1 and n'=M/2; SU(2) j<=1/2 truncation fails above beta=1.0444568 while j<=1 is positive at beta=2 until beta=2.4331808. |
 | [fibre-margin-quartic-ordered-cap-w40.md](fibre-margin-quartic-ordered-cap-w40.md) | Actual 4D SU(2) Wilson ordered-phase quartic spectrum caps any uniform full-space fibre margin at lambda_0 <= (1-1/(2n_0))^4, shrinks the Gram/(S) feasibility window, revises certified H2/BP/E constants, and corrects inherited overclaims; all actual-Wilson inputs remain OPEN. |
 | [fibre-margin-rational-core-certificate.md](fibre-margin-rational-core-certificate.md) | Machine-checked Lean 4 rational core and exact certificate for scalar fibre-margin and D-block algebra. |
+| [FIBRE_MARGIN_CLEAN_RERUN.md](FIBRE_MARGIN_CLEAN_RERUN.md) | Independent pure-stdlib rerun and pinned manifest reproducing seven accepted exact check suites and an 83-check clean-room recomputation of fibre-margin block constants, product-Haar counts, and the exact 4D Z2 Ising small-torus table. |
 
 ## Block averaging, operator inequalities, and obstructions
 
