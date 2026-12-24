@@ -420,6 +420,7 @@ the historical working archive and are listed here for provenance only.
 | [COMPLEX_B_HOLOMORPHY_PRINT_LOCK.md](COMPLEX_B_HOLOMORPHY_PRINT_LOCK.md) | Page-image audit of Balaban RG2 locks printed analyticity in B, records that no explicit complex superscript is printed on B, reconstructs complex-B holomorphy from the printed proof, and absorbs the missing note constant into a'. |
 | [CAUCHY_CHAIN_SHARPENING.md](CAUCHY_CHAIN_SHARPENING.md) | Improved inner-polydisc mixed-derivative ceiling 13/10 and exact six-leg minimal-tree chain count improving the p0=24 lower bound by a factor 720 |
 | [C11_L4_SCALAR_RESIDUAL_AND_SCALE_SECTION.md](C11_L4_SCALAR_RESIDUAL_AND_SCALE_SECTION.md) | Exact scalar two-loop residual erratum, minimal scalar matching lemma, and certified scale-section obstruction |
+| [SHARP_UNIFORM_BACKGROUND_O4C_RATES.md](SHARP_UNIFORM_BACKGROUND_O4C_RATES.md) | Exact spanning-tree/leg counting doubles the LOC2*->O4c kernel decay-rate ceiling from delta0/2 to delta0 and raises the finite-torus comparison ceiling to min(kappa0,delta0/4), with certified constants, c0 histogram, and sharp rate frontiers. |
 
 ## Block averaging, operator inequalities, and obstructions
 
