@@ -844,6 +844,7 @@ the historical working archive and are listed here for provenance only.
 | [I1_OPE_WARD_REDTEAM.md](I1_OPE_WARD_REDTEAM.md) | Independent exact replication (20,249 checks): sparse-channel bottleneck, endpoint log-window theorem, errata, and conditional scalar reconstruction DAG; actual Wilson inputs OPEN. |
 | [WEIGHTED_LQ_LP_AND_SUBTRACTION_ERROR_REDTEAM.md](WEIGHTED_LQ_LP_AND_SUBTRACTION_ERROR_REDTEAM.md) | Exact weighted conditional-expectation theorem (q vs p atom-floor phase transition), two-parameter subtraction-error exponent, lower-mixing counterexample, and C19 boundary audit; 12362 PASS/0 FAIL. |
 | [C19_CONSUMER_BRIDGE.md](C19_CONSUMER_BRIDGE.md) | Exact Lp/centered weighted conditional-expectation constants, tower floor criterion, general kappa_*<1 survival iff theorem, exact channel subtraction constants, consumer DAG, and free-QFT counterexamples; 24,241 exact checks. |
+| [CONSUMER_DAG_SCALE_ADAPTIVE_FLOOR.md](CONSUMER_DAG_SCALE_ADAPTIVE_FLOOR.md) | Acyclic consumer DAG, exact constants, tower-martingale floor loss, and sharp scale-adaptive channel-floor criterion (106 exact checks) |
 
 ## See also
 
