@@ -782,6 +782,7 @@ the historical working archive and are listed here for provenance only.
 | [Product_Gaussian_coherence_table_adjudication_and_residual_bounds.md](Product_Gaussian_coherence_table_adjudication_and_residual_bounds.md) | Exact correction of overlapping-cut coherence values; residual parallel-group computations; sharp C* remains OPEN in [1,2] |
 | [F18_CAP_CENSUS.md](F18_CAP_CENSUS.md) | Exact C07 seam/embedded cap census, six weight subgroups, R_caps18, and repaired endpoint margin |
 | [MULTISHEET_CLUSTER_REPAIR_05506.md](MULTISHEET_CLUSTER_REPAIR_05506.md) | Exact cluster-repair theorem fixing the direct multi-sheet tail proof and an exact rational polymer certificate extending the conditional C07 window to beta_W=0.5506, with 0.539/0.55/0.556 audits |
+| [INDEX_CONTACT_M2_OBSTRUCTION.md](INDEX_CONTACT_M2_OBSTRUCTION.md) | Exact B4 certificate: Hom(Lambda^2,End F)=10 (six contact parameters beyond Smith Prop block) and Hom(Sym^2 R4 x R4,V5/DF)=4, a four-channel m=2 gap in Smith's FT1/Ward representation reduction; C19 verifier errata. |
 
 ## Existence, renormalization group, and series
 
