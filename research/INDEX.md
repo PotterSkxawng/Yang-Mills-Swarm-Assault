@@ -817,6 +817,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_OS_TRANSFER_AND_BALABAN_SMITH_LOCKS.md](UV_OS_TRANSFER_AND_BALABAN_SMITH_LOCKS.md) | Campaign C18: sharp single-condition UV-transfer theorem, E+-/window/counterexample obstructions, conditional existence chain, and print-lock patches (Clay OPEN). |
 | [UV_OS_TRANSFER_SHARP_AND_LAST_WINDOW.md](UV_OS_TRANSFER_SHARP_AND_LAST_WINDOW.md) | Exact sharp UV-transfer thresholds, rational last-window counterexample to the (0.31) reading, and conditional closure via step-independence of b_j |
 | [UV_TRANSFER_SHARPNESS_AND_OS_SEPARATION.md](UV_TRANSFER_SHARPNESS_AND_OS_SEPARATION.md) | Exact feasible set and sharp window witness for Smith Prop. 4.30; LF2 density-envelope no-go; B4-symmetrized Gaussian E1/E4 separation. |
+| [INCREMENT_POSITIVITY_SMITH_RG.md](INCREMENT_POSITIVITY_SMITH_RG.md) | Step-invariance of the one-step Gaussian coefficient proves b_j=A_L exactly and strict positivity of every Smith RG increment, removing the Remark 4.7 lower-half window gap. |
 
 ## See also
 
