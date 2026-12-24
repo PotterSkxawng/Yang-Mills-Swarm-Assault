@@ -325,6 +325,7 @@ the historical working archive and are listed here for provenance only.
 | [Coherence_to_M2_transport_and_base_in_cube_seam_offset_audit.md](Coherence_to_M2_transport_and_base_in_cube_seam_offset_audit.md) | Conditional transport audit, BASE seam row sum 96n'^3 vs SITE 64n'^3, and non-lift of product-Gaussian C=1 to Wilson |
 | [Independent_Replication_of_Sharp_Product_Gaussian_Coherence_Weighted_L.md](Independent_Replication_of_Sharp_Product_Gaussian_Coherence_Weighted_L.md) | Clean-room replication of C=1 coherence, 8-star K_W>=2, n'=2 and 4-star errata, cross-A gap in claimed K_W<=2, and actual-Wilson scope |
 | [NONGAUSSIAN_SU2_COHERENCE_BOUNDARIES.md](NONGAUSSIAN_SU2_COHERENCE_BOUNDARIES.md) | Correlated-halves and asymmetric-map counterexamples at 2 n'^3, product-Haar SU(2) character degeneracy, and leading Wilson character-channel bounds |
+| [Coherence_to_M2_consumer_bridge_exact_constants_and_missing_Wilson_inp.md](Coherence_to_M2_consumer_bridge_exact_constants_and_missing_Wilson_inp.md) | Conditional DAG from coherence/weighted/seam constants to SDPI Gram closure and mass-gap bounds, with every actual-Wilson hypothesis named |
 
 ## Block averaging, operator inequalities, and obstructions
 
