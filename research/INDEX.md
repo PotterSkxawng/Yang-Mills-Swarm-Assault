@@ -218,6 +218,7 @@ the historical working archive and are listed here for provenance only.
 | [FINAL_SYNTHESIS_AND_NEXT_WAVE_LEDGER.md](FINAL_SYNTHESIS_AND_NEXT_WAVE_LEDGER.md) | Consolidated exact results, constants, obstructions, errata, and open-problem targets |
 | [W39_Opening_Ledger_W38_Results_Errata_and_Backlog.md](W39_Opening_Ledger_W38_Results_Errata_and_Backlog.md) | Live W38 synthesis into 27 W39 openings plus late-W37 backlog, verdicts, retired routes, and 102 exact checks. |
 | [coherence_full_gram.md](coherence_full_gram.md) | Corrects W37 full-Gram coherence table entries, proves orthogonal B-subset decomposition, shows per-B route fails at n'=6, and keeps product-Gaussian C=1 all-chaos proof OPEN in [1,2]. |
+| [SHARP_PRODUCT_GAUSSIAN_COHERENCE_C1.md](SHARP_PRODUCT_GAUSSIAN_COHERENCE_C1.md) | Proves R_coh(g)<=n'^3 for all mean-zero coarse g in the product-Gaussian straight-path testbed, C*=1, replacing the invalid A-seam sign-Gram step; actual Wilson remains open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
