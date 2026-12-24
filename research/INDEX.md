@@ -983,6 +983,7 @@ the historical working archive and are listed here for provenance only.
 | [External_Watch_4_Fresh_Delta_Licence_Ledger_SO_3_Count_Replay.md](External_Watch_4_Fresh_Delta_Licence_Ledger_SO_3_Count_Replay.md) | Primary-source watch 10:40-11:32Z, credit/licence ledger, and independent stdlib replay of the d-torus Z2 topological count. |
 | [STATEMENT_FIDELITY_W38_LEAN_AUDIT.md](STATEMENT_FIDELITY_W38_LEAN_AUDIT.md) | Certified public Lean/doc audit (41 PASS/0 FAIL): 101 files, 3 sorry in 2 files, 0 code axioms; exact WP0 mismatch ledger D1-D6 and patches; legacy /16 vs sharp earlier /4. |
 | [O4C_CASCADE_CAVALRY.md](O4C_CASCADE_CAVALRY.md) | Exact 15D Wick saturation, 23/463 pairing census, sharp monotone log-Cesaro frontier with spike counterexample, and complex-B/Cauchy-min audit |
+| [External_research_synthesis_and_certified_audit_for_W38_W39.md](External_research_synthesis_and_certified_audit_for_W38_W39.md) | Primary-source ledger, GF(2) torus cocycle theorem, and replays of external certificates; no 4D SU(2) Wilson gap input |
 
 ## See also
 
