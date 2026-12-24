@@ -735,6 +735,7 @@ the historical working archive and are listed here for provenance only.
 | [fibre-margin-w40-chief-synthesis.md](fibre-margin-w40-chief-synthesis.md) | Sharp effective-range fibre margin and Schur ceiling, effective-margin consumer DAG, quartic SU(2) flat-limit D-block spectrum, ordered-phase cap/feasibility, and errata; actual Wilson weak-coupling uniform fibre margin remains open. |
 | [FIBRE_MARGIN_W40_LEDGER_AUDIT.md](FIBRE_MARGIN_W40_LEDGER_AUDIT.md) | Exact audit adjudicating 2D Z2 expectation values, varpi decimal, quartic SU(2) ordered-phase constant (1-1/n')^4 superseding cubic, effective-margin (W)=>M2 criterion, Lean gap, and updated open missing-estimate DAG |
 | [FLAT_LIMIT_SU2_DBLOCK_SPECTRUM_CORRECTION.md](FLAT_LIMIT_SU2_DBLOCK_SPECTRUM_CORRECTION.md) | Corrects the 4D SU(2) Wilson flat-limit full-space D-block minimum from (1-1/n')^3 to exact (1-1/n')^4 with one-vertex holonomy-conjugation minimizers and infimum 1/16; removes the cubic single-link claim for SU(2), confirms the Z2 branch, and strengthens the ordered-phase a0 lower edge to (2n0/(2n0-1))^4. |
+| [Weak_coupling_drop_of_the_full_space_single_link_D_block_mode_in_4D_SU.md](Weak_coupling_drop_of_the_full_space_single_link_D_block_mode_in_4D_SU.md) | On finite 4D SU(2) Wilson tori the full-space single-link fibre mode has exact Rayleigh quotient 1 - 3/(16 n') beta_W^2 + O(beta_W^3), dropping below 1 at small coupling; combined with the ordered-phase drop this gives a two-sided full-space window below 1. |
 
 ## Block averaging, operator inequalities, and obstructions
 
