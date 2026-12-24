@@ -368,6 +368,7 @@ the historical working archive and are listed here for provenance only.
 | [SU2_WILSON_FULLSPACE_FLOOR.md](SU2_WILSON_FULLSPACE_FLOOR.md) | The full-space H2 compression floor is strictly above 1 at every positive coupling, with exact small-coupling coefficient 3/(8 n-prime). |
 | [BPLOC_GAUGE_INVARIANT_CERTIFICATES.md](BPLOC_GAUGE_INVARIANT_CERTIFICATES.md) | Exact rational PSD/Sturm certificates for gauge-invariant local BP_loc quotient; erratum per-cube witness isolated; finite toy sharp quotient 1 |
 | [GAUGE_COMPRESSION_REDTEAM_FOUR_BLOCK_ERRATA.md](GAUGE_COMPRESSION_REDTEAM_FOUR_BLOCK_ERRATA.md) | Exact four-block counterexample refutes the general two-block full-space H2 formula; certifies corrected W/K_g criterion, lambda_min_perp<=1 survival, mislabeled C_B(2) values, and sharp 3 beta^2/(16 n') positive-beta coefficient; actual-Wilson H2/H2_diag remain OPEN. |
+| [REFEREE_PURE_LINK_BPLOC_SEPARATORS.md](REFEREE_PURE_LINK_BPLOC_SEPARATORS.md) | Independent reruns and exact from-scratch checks confirm constrained pure-link BP_loc, separator, defect, and gauge-compression results; actual 4D SU(2) Wilson targets remain open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
