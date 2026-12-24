@@ -492,6 +492,7 @@ the historical working archive and are listed here for provenance only.
 | [C15_L2_bridge_certificates.md](C15_L2_bridge_certificates.md) | Exact rational certificates and corruption tests for the repaired dilation-defect bridge: sharp two-box feasibility region d+17eps<=2/137, operator/PSD/Sturm spectra, and high-precision E-threshold roots. |
 | [DILATION_DEFECT_ENVELOPE_DIAGONAL_ERRATUM.md](DILATION_DEFECT_ENVELOPE_DIAGONAL_ERRATUM.md) | Exact finite-horizon testbed and erratum: H(eps)/q^4 is cross-weight K(q^{4j},q^{4j}eps); diagonal K with w=q^{4j}/eps is disjoint and refuted by power/log/factorial witnesses. |
 | [C15_TOWER_REDTEAM_AUDIT.md](C15_TOWER_REDTEAM_AUDIT.md) | Certified source errata on two-state pressure, tower realization, log-envelope constant and absolute-log normalization; survival of core C15-L4 theorems and OPEN verdict on C15-L1 |
+| [DILATION_DEFECT_INDEPENDENT_REPLICATION.md](DILATION_DEFECT_INDEPENDENT_REPLICATION.md) | Clean-room exact replication, referee verdicts, and certified errata for the dilation-defect, tower, bridge, and 1027/1028 boundary results |
 
 ## Block averaging, operator inequalities, and obstructions
 
