@@ -892,6 +892,7 @@ the historical working archive and are listed here for provenance only.
 | [Sharp_product_Gaussian_coherence_constant_C_1_complete_proof_and_certi.md](Sharp_product_Gaussian_coherence_constant_C_1_complete_proof_and_certi.md) | PROVED C*=1 for all-chaos product-Gaussian coherence; closes residual proof gap; certifies erratum witness |
 | [PRODUCT_GAUSSIAN_COHERENCE_C1.md](PRODUCT_GAUSSIAN_COHERENCE_C1.md) | Exact all-chaos proof that R_coh(g) <= n'^3 in the 4D straight-path product-Gaussian testbed, closing earlier Lemma PS; 3326 exact checks |
 | [SHARP_WEIGHTED_COHERENCE_K2.md](SHARP_WEIGHTED_COHERENCE_K2.md) | Exact 4D product-Gaussian weighted coherence constant is 2: the 8-edge vertex star refutes Lemma L and K_W=1; a matching cut-count lemma proves K_W<=2. |
+| [Product_law_coherence_beyond_Gaussianity_and_non_abelian_character_cha.md](Product_law_coherence_beyond_Gaussianity_and_non_abelian_character_cha.md) | Product-law lift of the sharp C=1 coherence theorem to symmetric iid two-half laws, product-Haar SU(2) character-chaos degeneracy, non-abelian coupled testbeds, and exact rational certification. |
 
 ## Existence, renormalization group, and series
 
