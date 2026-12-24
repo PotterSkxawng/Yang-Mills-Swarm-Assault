@@ -382,6 +382,7 @@ the historical working archive and are listed here for provenance only.
 | [MULTISHEET_SEAM_ENTROPY_TAIL.md](MULTISHEET_SEAM_ENTROPY_TAIL.md) | Sharpened embedded multi-sheet constant, certified single-sheet seam entropy tail, F=12 entropy-start obstruction, and uniform k>=2 seam-sector bound |
 | [LOCAL_POSITIVITY_CEILING_NOGO.md](LOCAL_POSITIVITY_CEILING_NOGO.md) | Exact 78-neighbour cube-graph local ladder all fails at beta=2.2; zero-tail finite-low profile ceilings certified <=1.08344 |
 | [multisheet-cap-amplitude-anomaly.md](multisheet-cap-amplitude-anomaly.md) | Exact state-table and Euler-characteristic classification explains the F=18 cap anomaly, proves it first occurs at F=18, and computes the complete F=18 two-doubled-plaquette cap sector (540 pairs). |
+| [POLYMER_REPRESENTATION_VERDICT.md](POLYMER_REPRESENTATION_VERDICT.md) | Exact SU(2) seam-tensor signs obstruct positive local loop-gas/FK representations, local criteria stop below crossover, profile-only weights fail, and the surviving sheet gas needs vector-valued seam weights and a degree-aware all-order tail. |
 
 ## Block averaging, operator inequalities, and obstructions
 
