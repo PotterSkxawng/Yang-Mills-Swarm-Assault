@@ -847,6 +847,7 @@ the historical working archive and are listed here for provenance only.
 | [CONSUMER_DAG_SCALE_ADAPTIVE_FLOOR.md](CONSUMER_DAG_SCALE_ADAPTIVE_FLOOR.md) | Acyclic consumer DAG, exact constants, tower-martingale floor loss, and sharp scale-adaptive channel-floor criterion (106 exact checks) |
 | [C19_FINITE_CORE_CERTIFICATE.md](C19_FINITE_CORE_CERTIFICATE.md) | Lean 4 core (50 theorems, standard axioms) plus exact rational certificate (5178 PASS/0 FAIL) for C19 channel power, subtraction and finite-state floor/martingale lemmas. |
 | [C19_REPRO_MINIMAX_AUDIT.md](C19_REPRO_MINIMAX_AUDIT.md) | Pure-stdlib independent verifier (219 PASS/0 FAIL): channel sigma=7-min(w,d-kappa), d_C<=5 subtraction, B4 Hom table, fresh-tree density floor/martingale, Ward/F3 DAG; exact minimax correction and minor errata to prior reports; Wilson inputs OPEN. |
+| [W38_C19_SCOUT_CONTACT_WARD.md](W38_C19_SCOUT_CONTACT_WARD.md) | Exact 10-dim frame contact space, 3-dim canonical orbit, 7-dim noncanonical gap; certified C19 channel/subtraction constants and top attacks |
 
 ## See also
 
