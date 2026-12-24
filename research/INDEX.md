@@ -437,6 +437,7 @@ the historical working archive and are listed here for provenance only.
 | [Tube_Sharp_Moving_CFN_Constant_C_v_Certified_Thresholds_and_Unimodalit.md](Tube_Sharp_Moving_CFN_Constant_C_v_Certified_Thresholds_and_Unimodalit.md) | Tube-adaptive sharp moving-CFN constant C_v^tube (eliminating 16/9*2^M), strict dominance and asymptotic sharpness, certified log10 U_* margin roots dropping ~6.3 decades, and a unimodality domain-gap erratum with explicit abstract counterexample |
 | [L10_STEP_HOMOGENEITY_COLLAPSE_AUTONOMY_FL1.md](L10_STEP_HOMOGENEITY_COLLAPSE_AUTONOMY_FL1.md) | Literal (SI+)_as^32 collapses to exact (SI+) for coupling-independent coefficients; full-state autonomy is sufficient but not printed in the source; exact scalar countermodels show Smith's printed bounds do not imply actual-Wilson step-homogeneity, naming the precise failing lemma. |
 | [C12_L2_SHARP_MOVING_CFN.md](C12_L2_SHARP_MOVING_CFN.md) | Exact residual identity yields a sharp moving-CFN constant matched to 30 digits, minimal B-uniqueness with sharp constant-u counterexample, and exact minimax and averaged constants for saturated transients; all Wilson targets remain open. |
+| [Scalar_reduction_for_moving_CFN_Dini_modulus_ceiling_and_dyadic_forcin.md](Scalar_reduction_for_moving_CFN_Dini_modulus_ceiling_and_dyadic_forcin.md) | Dini-modulus scalar reduction, sharp continuous/non-uniform counterexamples, and exact dyadic forcing criterion |
 
 ## Block averaging, operator inequalities, and obstructions
 
