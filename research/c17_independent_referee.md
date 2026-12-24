@@ -1,0 +1,58 @@
+# Independent Referee and Replication of the C17 Exact Series, Borel Jet, Orbit Tables, and Cost-20 Ledger
+
+## Integrator card
+
+- **Exact claims / labels:**
+  1. `PROVED` (independent exact rational recomputation, 84/84 checks PASS): the restricted boundary-support series and Borel jets reported by the seeds are arithmetically correct; the nine known even-spin-insertion monomials give the exact corrections `Q0=-2,104,704`, `Q1=-96,880,704`, `Q2=-1,064,856,696`, `G0=76,896`, `G1=-1,918,368`, reproducing corrected cost<=16 `Q=(-10,477,264,-457,158,936,-4,768,567,617)`, `G=(342,938,-8,234,652)`, and corrected partial cost<=18 `Q=(-34,139,920,-1,628,460,408,-18,677,772,597)`, `G=(1,000,234,-25,981,644)`.
+  2. `PROVED` (exact algebra on the published cost-18 monomial sums; enumeration itself is earlier report's): the five new cost-18 connected-odd monomials have exact amplitude sums `10/243`, `29/1296`, `7/1152`, `3/32`, `275/512`; they give beta^18 leading term `36757/32614907904`, full corrected `beta^18 = -7963164917/547930452787200`, leading-log `K=3,860,480`, cumulative cost<=18 `K=38,000,400`, and extend the exact corrected cost<=18 jet to
+     `Q=(-38,000,400,-1,831,151,992,-21,234,143,413)`, `G=(1,124,746,-29,498,956)`.
+  3. `COUNTEREXAMPLE` / `ERRATUM` (scope of prior cost-20 claims): earlier report/491/earlier report cost-20 "completeness" and partial `beta^20 = 57,453,578,057/21,917,218,111,488,000 + A20/2^20` hold only inside the restricted boundary-support ansatz. In the connected-odd expansion the nine known missing monomials already add `+7,075,507,289/3,287,582,716,723,200` at beta^20, shifting the known partial to `313,870,879,951/65,751,654,334,464,000` before the new cost-18 tail (`-320,557/391,378,894,848`), whose inclusion gives known partial `260,017,303,951/65,751,654,334,464,000`. The old cost<=20 leading-log numerator `-33,016,720` is superseded by known connected-odd terms at `-38,981,904` before the still-unenumerated cost-20 even-spin insertions; the old threshold `A20 > -412,709/524,288` is therefore not a valid full connected-odd criterion.
+  4. `PROVED` (independent table/orbit audit + new exact S^3-moment evaluator): area-16 table 433 orbits / 16,568 supports / sum `15007/4096`; area-18 table 1,764 orbits / 101,616 supports / weighted sum `41081/16384`, exact distribution `73696/32768 + 26880/131072 + 880/16384 + 32/524288 + 128*(-1/262144)`; total through area 18 is 2,197 orbits / 122,029 supports. The 106 missing-even-spin orbits split as 105 table rows (4,392 configs) plus one heavy row (16 configs, `1/648` each, total `2/81`), matching all nine published sums. New evaluator reproduces area4 `1/8`, area8 `1/128`, minimal cost-10 even-spin counterexample `1/128`, a negative area-18 Möbius representative `-1/262144`, mixed-family A `1/648`, and a family-C-area14 representative `1/5184`.
+  5. `PROVED` (independent exact arithmetic): the earlier report rational certificates checked here pass: `1027<q<1028`, `D(1027)>2/137>D(1028)`, C2 flat-layer pushforward ratio `2^240` and tower non-independence `rho_{S2} != rho_{S1}`, the trace-branch bracket `f(4868549/1e10)<2/2055<f(4868550/1e10)`, and the derivative certificate at `alpha=0.9999`. Its Lean kernel run was not repeated here; only the arithmetic was independently reproduced.
+- **Scope:** all results are exact finite strong-coupling graph/spin-network formal-series statements on the local `8^4` torus (plus the earlier report model/constrained-class arithmetic). They are **not** actual 4D SU(2) Wilson existence, H2, O4c, mass-gap routeI, or mass-gap theorems; all actual-Wilson targets remain `OPEN`. The earlier report closed-negative-support counterexample (`-2^{-31}` at area 32) was not re-evaluated in this slot and is not counted as independently replicated here.
+- **Constants:** `Q` values are coefficients of `1/pi` in `B E(t)=sum_N A_N u^N log u+analytic`, `u=1-t/2`. Restricted old cost<=18 `Q=(-32,035,216,-1,531,579,704,-17,612,915,901)`. Corrected full cost<=18 `Q=(-38,000,400,-1,831,151,992,-21,234,143,413)`. Known connected-odd cost<=20 `Q=(-38,981,904,-1,896,988,792,-22,307,213,269)` (still missing cost-20 even-spin insertions and area-20 all-half leading term).
+- **Files:** `the working archive report/REPORT.md`, `checks.py` -> `checks.log` (84 PASS / 0 FAIL), `spin_eval.py` -> `spin_eval.log` (all assertions pass), `CLAIM.md`.
+- **One-line public summary:** Independent exact replication confirms the area-16/18 tables, Möbius negative amplitudes, even-spin correction, completed cost-18 series/jet, and earlier report arithmetic, while refuting the scope of the old cost-20 partial beta^20/completeness ledger and supplying the exact connected-odd beta^20 and cost<=20 jet corrections.
+- **Opening exploited:** earlier report missing even-spin sector vs earlier report/142/147/456 old-support series/jet; earlier report/491 cost-20 families and partial beta^20; earlier report/326/329/330/332 corrected ledger; earlier report arithmetic certificates.
+- **Ledger item moved:** C17-L6 (`PROVED` independent replication with explicit cost-20 erratum), C17-L2 (full corrected cost<=18 jet Q0-Q2 supplied conditional on earlier report enumeration), C17-L1/L4 referee verdicts and scope corrections.
+
+---
+
+## 1. Exact replication method and checks
+
+`checks.py` is a pure-stdlib independent implementation written from the definitions; it imports no seed code and reads only read-only tables. It recomputes:
+1. `rho_{n/2}(beta)=(n+1)I_{n+1}/I_1` as exact `Fraction` series through beta^22 and sums the restricted, missing-even-spin, and earlier report cost-18 monomial lists.
+2. The exact Borel `t=2` jet via the hypergeometric log coefficients and all-order product rule, through `Q_0,Q_1,Q_2` and raw `G_0,G_1`, plus descendants and Stokes ratios.
+3. Orbit/support/distribution counts from the area-16 and area-18 amplitude tables, missing-even-spin orbit tables (including the separately stored heavy orbit), and the cost-20 mixed-candidate table.
+4. Independent exact rational bounds for the earlier report `q`, `D(n)`, C2 layer, and FT-W trace-branch claims.
+5. Five deliberate mutant-rejection tests (altered beta16, old `Q0`, area-18 sum, cost-10 amplitude, q bound); all are rejected.
+
+Result: `TOTAL CHECKS 84 PASS 84 FAIL 0`, ending `earlier report REFEREE HARNESS PASS`. A separate raw-line audit of the 122,029-support area-18 list confirmed all area counts and distinctness with 0 defects; full boundary/connectivity re-audit of the raw list was already performed by earlier report and was not repeated in the final fast harness.
+
+`spin_eval.py` is a second independent evaluator: it expands symmetric-power SU(2) matrices in unit quaternions, integrates each link over `S^3` with exact rational moments, and contracts the tensor network by variable elimination. Validation and spot checks (`spin_eval.log`, all PASS): single-link Weingarten identities `int chi_{1/2}^2=1`, `int chi_{1/2}^4=2`, `int chi_1^2=1`, `int chi_{3/2}^2=1`, `int chi_{1/2}^6=5`; area4 `1/8`; area8 `1/128`; the minimal cost-10 even-spin counterexample `1/128`; a negative area-18 Möbius representative `-1/262144`; family A representative `1/648`; and a family-C (area-14 `((1,8),(2,6))`) representative `1/5184` (10.7 s).
+
+## 2. Exact series and Borel jet ledger
+
+Restricted old-support values reproduced exactly: `beta^16=-3427667/11415217766400`, `beta^18=-5694677477/547930452787200`, partial `beta^20` including mixed C,D `=57453578057/21917218111488000`; old cost<=16 `Q=(-8,372,560,-360,278,232,-3,703,710,921)`, cost<=18 `Q=(-32,035,216,-1,531,579,704,-17,612,915,901)`.
+
+Corrections from the nine known even-spin monomials (verified from 105 light rows + heavy orbit row):
+`beta^10:+1/16384`, `beta^12:-19/786432`, `beta^14:+12631/849346560`, `beta^16:+65267/13589544960`, `beta^18:-12025021/2283043553280`, and the newly computed `beta^20:+7075507289/3287582716723200`. The latter changes the known beta^20 partial from `2.62139e-6` to `4.77358e-6` before cost-18 tails.
+
+earlier report's five new cost-18 monomial sums were independently checked algebraically: `(1,8)(2,5):10/243`, `(1,10)(2,4):29/1296`, `(1,12)(2,3):7/1152`, `(1,14)(2,2):3/32`, `(1,16)(2,1):275/512`. They give `beta^18` leading term `36757/32614907904`, hence full corrected `beta^18=-7963164917/547930452787200`; cost-18 `K=3,860,480` and cumulative `38,000,400`; `beta^20` subleading `-320557/391378894848`; and exact corrected full cost<=18 jet `Q=(-38,000,400,-1,831,151,992,-21,234,143,413)`, `G=(1,124,746,-29,498,956)`. This supplies the `Q1,Q2` values left OPEN in earlier report once earlier report's cost-18 inventory is accepted. The full connected-odd known partial beta^20 including these terms is `260017303951/65751654334464000 = 3.9545363e-6`. Remaining unknown inputs for full beta^20 are the area-20 all-half sum `A20` and the cost-20 even-spin insertion families (not part of earlier report's restricted A-D census).
+
+Known connected-odd cost<=20 jet partial (restricted old cost<=20 + nine missing + five cost-18): `Q=(-38,981,904,-1,896,988,792,-22,307,213,269)`. Its `Q0` is already strictly more negative than the old-support `-33,016,720`; nevertheless the old `A20 > -412,709/524,288` threshold is not a valid full connected-odd criterion because unspecified cost-20 even-spin monomials also enter `Q0`.
+
+## 3. Orbit tables, missing-even-spin bookkeeping, and scope verdicts
+
+- Area-16/18 tables: 2,197 orbits / 122,029 supports, exact distributions and positive-only/negative sums confirmed. Four negative area-18 orbits (size 32 each, `-1/262144`) confirmed from table and independently evaluated representative.
+- Missing-even-spin table bookkeeping: `missing_even_orbits.csv` has 105 rows / 4,392 configs and `heavy_orbit_moments.csv` has the 106th orbit / 16 configs (`16x1/648=2/81`), totaling 106 orbits / 4,408 configs and all nine published monomial sums. This is a bookkeeping clarification, not a refutation.
+- `C17-L1`: table and corrected beta^18 aggregation PASS; full cost<=18 enumeration is earlier report's, whose aggregate monomial sums reproduce all constants; the old "no cost-18 mixed terms / complete beta^18=-5694677477/..." claims are refuted outside the restricted subclass (also explicit cost-18 witness in earlier report).
+- `C17-L2`: corrected cost<=16 and full cost<=18 `Q0-Q2` verified/supplied; old "complete cost<=18 jet" is restricted-only; full all-order resummation/Stokes remains `OPEN`.
+- `C17-L4`: refined orbit tables and Möbius amplitudes independently PASS. earlier report's closed-support negative area-32 claim was not independently re-evaluated here; it remains an unrefuted high-impact certificate for the integrator to verify, and all-area classification remains `OPEN`.
+- `C17-L3/L7/L8`: no independent legal-torus or actual-Wilson advance claimed here; all actual 4D SU(2) Wilson targets remain `OPEN`. All results are finite strong-coupling spin-network statements only.
+
+**Final labels:** independent exact replication and corrected connected-odd cost-18 series/jet: `PROVED` (computer-assisted algebra; enumeration inherited from earlier report); cost-20 completeness/partial-beta^20 scope error: `COUNTEREXAMPLE`/`ERRATUM`; area-16/18 tables, Möbius amplitudes, minimal cost-10 counterexample, earlier report arithmetic: `PROVED` finite; earlier report closed-negative certificate and all actual-Wilson targets: not independently verified here / `OPEN`.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)
