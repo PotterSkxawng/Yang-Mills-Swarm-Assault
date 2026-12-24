@@ -564,6 +564,7 @@ the historical working archive and are listed here for provenance only.
 | [OS_AQFT_route_to_4D_SU_2_Wilson_reduction_to_a_uniform_continuum_estim.md](OS_AQFT_route_to_4D_SU_2_Wilson_reduction_to_a_uniform_continuum_estim.md) | The Osterwalder-Schrader/AQFT route for 4D SU(2) Wilson reduces to one open uniform UV-OS plus physical-mass-gap estimate (UCE); Gaussian, convergent strong-coupling, and single-plaquette exact-RG shortcuts are blocked by exact no-gos, with exact SU(2) character and center-twist identities verified. |
 | [SU2_WILSON_RAW_LINK_GIBBS_GAP_OBSTRUCTION.md](SU2_WILSON_RAW_LINK_GIBBS_GAP_OBSTRUCTION.md) | Exact weak-coupling obstruction to raw-link spectral independence and Gibbs-Poincare proofs: continuous-time heat-bath gap collapses as beta^{-1} at every fixed torus volume. |
 | [LOOP_EQUATION_MOMENT_CEILING_SU2.md](LOOP_EQUATION_MOMENT_CEILING_SU2.md) | Exact single-plaquette SU(2) loop-equation results: all-order Prouhet moment counterexamples, full IBP hierarchy determinacy, sharp truncation interval W_6 in [-1,5/3] with attained endpoints, and a 4D structural obstruction; 108 exact checks pass. |
+| [TENSORNET_CUT_RANK_OBSTRUCTION.md](TENSORNET_CUT_RANK_OBSTRUCTION.md) | Finite bond dimension D cannot match the first N+1 character levels of the one-step blocked 4D SU(2) Wilson marginal unless D >= (N+1)(N+2)(2N+3)/6; exact all-order closure needs infinite cut rank. |
 
 ## Block averaging, operator inequalities, and obstructions
 
