@@ -212,6 +212,7 @@ the historical working archive and are listed here for provenance only.
 | [MOMENT_BOOTSTRAP_NOGO_AND_CONSUMER_BRIDGE.md](MOMENT_BOOTSTRAP_NOGO_AND_CONSUMER_BRIDGE.md) | Exact same-rank moment-bootstrap counterexamples (K=2,3), sharp one-moment gap constants, rank/tail Newton-Weyl interface, and acyclic consumer DAG. |
 | [External_primary_sources_Dec_19_23_SU_3_Griffiths_counterexample_and_v.md](External_primary_sources_Dec_19_23_SU_3_Griffiths_counterexample_and_v.md) | W38 external papers: new Hexagon counterexample/formalizations, independent Z2 certificate replay, monitoring deltas and W38 implications |
 | [CHIEF_REFEREE_C18_C22.md](CHIEF_REFEREE_C18_C22.md) | Referee verdict across C18-C22: sharp C18 band criterion and exact counterexamples; C19 B4 selection/1373 adjudication; C20 CB1 threshold; C21 Gaussian/tilt barriers; C22 nonabelian separators |
+| [EXACT_SERIES_CERTIFIED.md](EXACT_SERIES_CERTIFIED.md) | Independent area-16 support/spin-network re-evaluation; counterexample to old E_c1 series from even-spin faces with nonzero mod-2 boundary; corrected coefficients and combinatorial checks |
 
 ## Block averaging, operator inequalities, and obstructions
 
