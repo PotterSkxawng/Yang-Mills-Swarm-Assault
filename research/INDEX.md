@@ -520,6 +520,7 @@ the historical working archive and are listed here for provenance only.
 | [SMOOTH_HIDDEN_MODE_COUNTEREXAMPLES.md](SMOOTH_HIDDEN_MODE_COUNTEREXAMPLES.md) | Smooth scalar-covariance measures with arbitrary fixed-order independence give resampling-Poincare ratio -> 0 for every cube side; gauge-invariant parity separator; Wilson targets remain open. |
 | [C17_CORRECTED_SERIES_BOREL_JET.md](C17_CORRECTED_SERIES_BOREL_JET.md) | Chief adjudication: missing even-spin sectors correct the exact E_c1 series from beta^10 onward and the cost-16 Borel jet |
 | [C17_LEDGER_OFFICER_AUDIT.md](C17_LEDGER_OFFICER_AUDIT.md) | Exact reconciliation of the old-support vs connected-odd strong-coupling series and Borel baseline, scope erratum on mixed-spin completeness, and live lane-overlap/stall audit. |
+| [CORRECTED_COARSE_ACTIVITY_SERIES_AND_BOREL_JET.md](CORRECTED_COARSE_ACTIVITY_SERIES_AND_BOREL_JET.md) | Connected even-spin insertions omitted at cost 10 refute the old beta^10..beta^18 coefficients and cost<=18 Borel jet; exact corrected coefficients and t=2 jet through cost 16 are given with the cost-18 residual isolated. |
 
 ## Block averaging, operator inequalities, and obstructions
 
