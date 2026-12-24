@@ -357,6 +357,7 @@ the historical working archive and are listed here for provenance only.
 | [SDPI_GRAM_CONSUMER_BRIDGE_WALL_II.md](SDPI_GRAM_CONSUMER_BRIDGE_WALL_II.md) | Certified non-circular consumer DAG, cross-campaign interface constants, exact rate-budget frontier for the SDPI Gram closure, and named missing Wilson hypotheses; no actual-Wilson claim. |
 | [SDPI_CONSUMER_CONTRACT_E_H2_MASS_GAP.md](SDPI_CONSUMER_CONTRACT_E_H2_MASS_GAP.md) | Consumer-ready H2/mass-gap theorem cards and exact constants from the sharp SDPI Gram chain, with E separation, non-circular DAG, and nine certified errata. |
 | [EXACT_PRODUCT_SDP_THRESHOLDS_LEAN_CORE.md](EXACT_PRODUCT_SDP_THRESHOLDS_LEAN_CORE.md) | Exact brackets for SDPI boundary thresholds, Cor. 102 rational constants, Schur counterexamples, and axiom/statement-fidelity audit |
+| [LAYERED_PHASE_ERRATUM_AND_SEPARATOR_SURVIVAL.md](LAYERED_PHASE_ERRATUM_AND_SEPARATOR_SURVIVAL.md) | Odd-line exterior posterior omitted: exact witness 1/10 > 1/16 = m^4, corrected per-mode ceiling m^2, separator survives at BP_loc(n',1) |
 
 ## Block averaging, operator inequalities, and obstructions
 
