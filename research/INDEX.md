@@ -628,6 +628,7 @@ the historical working archive and are listed here for provenance only.
 | [SHARP_FINITE_GROUP_COMMUTING_TUPLE_BOUNDS.md](SHARP_FINITE_GROUP_COMMUTING_TUPLE_BOUNDS.md) | Exact finite-group bounds kappa_3>=21 (equality S_3) and defect D_4>=15 log 21, with an iff erratum and numeric repairs; model class only, actual Wilson open. |
 | [LAYERED_SEPARATOR_BP_LOC_REPAIR.md](LAYERED_SEPARATOR_BP_LOC_REPAIR.md) | A repaired averaged cube-counting proof restores BP_loc(n', 1-m^4) (15/16 at m=1/2) for the full-support layered sign-character separator after the per-cube phase bound was refuted. |
 | [SU2_RESPONSE_NORM_COUNTEREXAMPLE.md](SU2_RESPONSE_NORM_COUNTEREXAMPLE.md) | Explicit SU(2) fundamental-character mode refutes the claimed n'-link response norm and per-cube ceiling in layered separators; exact robustness sweep of load-bearing lemmas. |
+| [CERTIFIED_CONSTANTS_RECONCILIATION.md](CERTIFIED_CONSTANTS_RECONCILIATION.md) | Independent audit confirms scheme/kappa/toron-Ritz constants, corrects two n=80 truncation tables, resolves K=210 671.58 vs 680.32 as trial widths a=6/5 vs a=1; model-only, actual Wilson open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
