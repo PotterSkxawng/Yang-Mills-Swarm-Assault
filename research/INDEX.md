@@ -942,6 +942,7 @@ the historical working archive and are listed here for provenance only.
 | [SDPI_COR102_CHAIN_DAG_AND_SHARP_CONSTANTS.md](SDPI_COR102_CHAIN_DAG_AND_SHARP_CONSTANTS.md) | Exact rational certificates, proof-carrying dependency DAG, finite-horizon sharpening, and the minimal open Wilson Gram package. |
 | [WILSON_FEASIBLE_SDPI_PRODUCT_OPTIMIZER.md](WILSON_FEASIBLE_SDPI_PRODUCT_OPTIMIZER.md) | Independent PSD/LDL, Sturm and rational-interval certificates for the sharp SDPI Gram product optimizer, corruption tests, constant/erratum audit, and a product-Haar lower-bound restriction m<=a on Wilson margins |
 | [SDPI_GRAM_CLEANROOM_REPRO_PACKAGE.md](SDPI_GRAM_CLEANROOM_REPRO_PACKAGE.md) | Independent stdlib rerun (78/78 checks) and SHA-256 dependency manifest for SDPI Gram/optimizer/Cor. 102 arithmetic; actual Wilson inputs remain open. |
+| [SDPI_GRAM_COR102_ATTACK_REGISTER.md](SDPI_GRAM_COR102_ATTACK_REGISTER.md) | Line-locked Cor. 102 dependency DAG, reconciled sharp constants, quantifier locks, and five concrete proof-or-refutation attacks with exact source credits |
 
 ## Existence, renormalization group, and series
 
