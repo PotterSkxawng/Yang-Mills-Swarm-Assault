@@ -638,6 +638,7 @@ the historical working archive and are listed here for provenance only.
 | [TUNED_BOX_WILSON_TRANSFER_TRACE_W40_LEDGER_AUDIT.md](TUNED_BOX_WILSON_TRANSFER_TRACE_W40_LEDGER_AUDIT.md) | Line-locked audit of the tuned-box Wilson campaign ledger: verified shared constants, confirmed the full-class block-supremum retraction and propagation gaps, ordered the fixed-slice ceilings, and flagged stale board rows, pending lanes, and red-team errata. |
 | [WILSON_TWO_SIDED_SHARP_CONSTANT.md](WILSON_TWO_SIDED_SHARP_CONSTANT.md) | Exact sharp constant of the full two-sided compression class with a multiplication-operator extremizer, strictly improving the prior explicit bound on the interior branch and certifying sharper finite-slice Wilson tail bounds. |
 | [WILSON_SLICE_BLOCK_CLASS_SUPREMUM_AND_SECTOR_TAILS.md](WILSON_SLICE_BLOCK_CLASS_SUPREMUM_AND_SECTOR_TAILS.md) | Exact block-class supremum log dim H_N at every beta, cutoff and time plus certified beta=1 sector trace tails |
+| [actual_wilson_beta1_two_sided_ceiling.md](actual_wilson_beta1_two_sided_ceiling.md) | Exact rational proof that on the actual 4D SU(2) Wilson (1,1,1) slice at beta=1, every transfer operator in the two-sided positivity class (in particular the actual Wilson operator) satisfies X_1 > 23/8192, with sharp class constant and corrected pinning-chain audit. |
 
 ## Block averaging, operator inequalities, and obstructions
 
