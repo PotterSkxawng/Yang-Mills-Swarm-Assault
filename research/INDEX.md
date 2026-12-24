@@ -395,6 +395,7 @@ the historical working archive and are listed here for provenance only.
 | [STRONG_COUPLING_RERUN_MANIFEST.md](STRONG_COUPLING_RERUN_MANIFEST.md) | Single-command pure-stdlib rerun bundle reproduces 95 exact strong-coupling polymer/sheet assertions with SHA-256-pinned inputs and 8/8 corruption tests; fixed-coupling only. |
 | [STRONG_COUPLING_OPENINGS_W39.md](STRONG_COUPLING_OPENINGS_W39.md) | Line-locked C09 seed reconciliation (0.55615 margin corrected to 1.009e-6; 0.600203 crossing withdrawn; A20/beta20 task closed) and five concrete unclaimed attack lanes with exact credits. |
 | [CUBE_POLYMER_RECENTERING.md](CUBE_POLYMER_RECENTERING.md) | Exact finite-star and 2^4-torus Sturm/Rouche certificates show the nearest local negative zero limits only the unshifted Taylor series, not local positivity at w_cube(2.2). |
+| [CONSTRUCTIVE_RG_C10_VERDICT.md](CONSTRUCTIVE_RG_C10_VERDICT.md) | Finite-group, SU(2), spectral and wrapping layers resolved with exact constants and counterexamples; all actual-Wilson targets remain open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
