@@ -752,6 +752,7 @@ the historical working archive and are listed here for provenance only.
 | [Certified_Lean_4_sharp_SDPIGram_closure_and_dyadic_tower_bounds.md](Certified_Lean_4_sharp_SDPIGram_closure_and_dyadic_tower_bounds.md) | Kernel-checked scalar sharp W38 Gram closure, sharpness, and rational dyadic product bounds (46 theorems, standard axioms only) |
 | [EXTERNAL_LEAN_REPLAY_W38.md](EXTERNAL_LEAN_REPLAY_W38.md) | Public-only audit of licensed external Lean: OpenAI 9507-file hash/tokenizer/import-graph audit exposes stale PublicTheory hash in verified-sources/joint-check logs; static checks for qed3, bharath area-law, Colin, humanise; Colin Weylchar kernel replay with empty axioms; full builds OPEN. |
 | [LEAN_CREDIT_AXIOM_CI.md](LEAN_CREDIT_AXIOM_CI.md) | Reproducible Lean compile/axiom gate, credit and licence ledger, and snapshot audit of campaign Lean cores and certificate JSON. |
+| [CERTIFIED_AUDITS.md](CERTIFIED_AUDITS.md) | Independent exact Fraction audits: corrected product-Gaussian Gram table and exhaustive k=3 signed-packing vertices; exact 1x1 odd parity erratum (15/2 vs 9) in an earlier report; fibre, Gram-optimizer and truncation certificates |
 
 ## Existence, renormalization group, and series
 
