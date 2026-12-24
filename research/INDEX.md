@@ -313,6 +313,7 @@ the historical working archive and are listed here for provenance only.
 | [FLUX_TWIST_CLEAN_RERUN_PACKAGE.md](FLUX_TWIST_CLEAN_RERUN_PACKAGE.md) | Independent 63-check clean-room rerun and byte-identical replay of six flux/twist logs with pinned manifest and corruption controls |
 | [FLUX_TWIST_OPENINGS_ATTACKS.md](FLUX_TWIST_OPENINGS_ATTACKS.md) | Line-locked map of newest flux/twist results and five credit-tagged attacks on FVC slack, twisted-ratio extraction, semigroup sharpness, 4D Z2 separators, and centre sensitivity |
 | [TIME_RESOLVED_FLUX_SECTOR_GAPS.md](TIME_RESOLVED_FLUX_SECTOR_GAPS.md) | Sector traces as Euclidean-time Hausdorff moments give a sharp finite-time gap window, single-snapshot no-go, and a reflection-positive thermal switching witness |
+| [Weighted_coherence_W_Lemma_L_counterexample_K_W_2_and_Wilson_obstructi.md](Weighted_coherence_W_Lemma_L_counterexample_K_W_2_and_Wilson_obstructi.md) | Exact full-Gram weighted coherence: 4-star erratum, 8-star refutes Lemma L and K_W=1, proves K_W>=2, fixes n-prime=2 boundary, isolates Wilson non-lift |
 
 ## Block averaging, operator inequalities, and obstructions
 
