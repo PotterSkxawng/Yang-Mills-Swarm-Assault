@@ -662,6 +662,7 @@ the historical working archive and are listed here for provenance only.
 | [UNIFORM_DEFECT_TOWERS.md](UNIFORM_DEFECT_TOWERS.md) | E4 certification: all-level uniform coexistence and critical positive towers, corrected J/log(1+e^-32) limits, integrality classification, sharp p=4 weight frontier, 371 exact checks. |
 | [ALL_CHAOS_GAUSSIAN_BARRIER.md](ALL_CHAOS_GAUSSIAN_BARRIER.md) | Nonlinear functions cannot beat the exact linear constant in bounded-spectrum Gaussian models; sharp theorem plus exact rational certificates; actual Wilson open |
 | [GAUSSIAN_QUADRATIC_BARRIER.md](GAUSSIAN_QUADRATIC_BARRIER.md) | Exact m/M resampling lower bound for all Wick quadratic observables, with rational certificates |
+| [UVWING_RANDOM_ENV_WITNESS.md](UVWING_RANDOM_ENV_WITNESS.md) | Explicit gauge-invariant RP mixture of 4D SU(2) Wilson fibers with E'_n/Var -> 0 along UV-wing scales; fixed-coupling Wilson open |
 
 ## Existence, renormalization group, and series
 
