@@ -680,6 +680,7 @@ the historical working archive and are listed here for provenance only.
 | [ANISOTROPIC_SHAPE_THRESHOLD_ENCLOSURES.md](ANISOTROPIC_SHAPE_THRESHOLD_ENCLOSURES.md) | Certified rational brackets at seven beta grid points plus exact monotonicity-in-beta enclose the thin and prolate toron shape crossings for every beta in [0.1,10] in the reduced one-loop/free-rotor model. |
 | [K420_RITZ_CERT_A21_20.md](K420_RITZ_CERT_A21_20.md) | Exact rational inertia certificate for all 420 full-degree-4 even/odd Ritz eigenvalues with threshold bracket [0.088178914, 0.088182446] and failure for beta >= 0.088182446 in the reduced constant-mode toron model. |
 | [GLOBAL_VNZ_SIGN_THETA_REDUCTION_AND_TRANSFER.md](GLOBAL_VNZ_SIGN_THETA_REDUCTION_AND_TRANSFER.md) | Theta/product-formula reduction of the global V_nz sign to one explicit scalar inequality (PROOF SKETCH WITH GAPS; small-t region proved, inequality verified numerically), exact boundary-chart gluing constants, and compact-quotient (B0) failure transfer extended to every beta>=0.0882 with a sharp cutoff-method obstruction below 0.08815; actual 4D Wilson remains OPEN. |
+| [PRINCIPAL_LIFT_CENTRE_CLUSTER_OBSTRUCTION.md](PRINCIPAL_LIFT_CENTRE_CLUSTER_OBSTRUCTION.md) | Principal lift unique on the dense stratum avoiding -I but cannot extend across centre strata: exact cluster intervals, oscillation 3*pi^4, and separation from the bounded compact lift W_c; reduced holonomy model only, actual Wilson OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
