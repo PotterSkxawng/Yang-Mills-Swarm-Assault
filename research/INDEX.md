@@ -1002,6 +1002,7 @@ the historical working archive and are listed here for provenance only.
 | [Q8_NONABELIAN_CF_COUNTEREXAMPLE.md](Q8_NONABELIAN_CF_COUNTEREXAMPLE.md) | Exact Q8 subset SU(2) class-function counterexample showing (UCA*) does not imply unweighted (CF)_SN, with rational certificates and weighted character-norm contraction theorem |
 | [BIDISC_CFN.md](BIDISC_CFN.md) | Certified 1.01863921<=C<4/3 (linear class C=1) for the O4c bidisc extremal; exact bounded-partial-sum criterion for non-autonomous affine moving coboundaries |
 | [MOVING_CFN_CAUCHY_MIN.md](MOVING_CFN_CAUCHY_MIN.md) | Exact non-autonomous affine-quadratic CFN criterion, tolerance counterexample, and Cauchy-min endpoint/axis theorem with 29 exact checks |
+| [BIDISC_CAUCHY_MIN_BRACKET.md](BIDISC_CAUCHY_MIN_BRACKET.md) | Certified 1.0109<C<1.3 bracket for the uniform D_{R/2} mixed-derivative constant, retracting the 4/(3R) sharpness claim. |
 
 ## See also
 
