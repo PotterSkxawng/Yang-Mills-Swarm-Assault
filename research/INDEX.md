@@ -553,6 +553,7 @@ the historical working archive and are listed here for provenance only.
 | [INDEPENDENT_REPLICATION_W39.md](INDEPENDENT_REPLICATION_W39.md) | Clean-room replication passes coherence, phase-boundary, Ritz and flat-support claims; finds a false layered BP_loc phase-selection lemma and a frontier-formula erratum. |
 | [Boundary_audit_of_certified_interval_engines_tail_truncation_verifier_.md](Boundary_audit_of_certified_interval_engines_tail_truncation_verifier_.md) | Exact-rational boundary audit: fail-open theta tail counterexample, 6/6 verifier mutations rejected, sharp Schmidt rank thresholds, K=1 extension, and three confirmed errata. |
 | [CONSUMER_DAG_WALLS_EXACT_CONSTANTS.md](CONSUMER_DAG_WALLS_EXACT_CONSTANTS.md) | Consumer DAG for the 4D SU(2) Yang-Mills existence and block/coherence sides; all actual-Wilson targets remain open. |
+| [CONSUMER_CONTRACT_E_MASS_GAP_H2.md](CONSUMER_CONTRACT_E_MASS_GAP_H2.md) | Scope-enforced consumer-ready statements and certified constants for Smith E, the E-conditional mass gap consequence and (H2), with a 18-entry overclaim register; all actual 4D SU(2) Wilson targets remain OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
