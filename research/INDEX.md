@@ -318,6 +318,7 @@ the historical working archive and are listed here for provenance only.
 | [WEIGHTED_COHERENCE_FULL_GRAM.md](WEIGHTED_COHERENCE_FULL_GRAM.md) | Exact cross-A erratum to weighted coherence tables, finite threshold refutation, and sharp K_W=1 conditional on Lemma L |
 | [WILSON_COHERENCE_FAILURE_LEMMA.md](WILSON_COHERENCE_FAILURE_LEMMA.md) | Audits product-Gaussian C=1 chain; proves exact Wilson failure lemma and signed cut-channel conditional bound; actual Wilson open. |
 | [Weighted_coherence_in_the_product_Gaussian_block_average_testbed_full_.md](Weighted_coherence_in_the_product_Gaussian_block_average_testbed_full_.md) | Exact full-Gram weighted coherence corrections, eight-star counterexample to the 1/n' bound, and proved two-sided bound 2 <= K_W <= 12/5. |
+| [PRODUCT_GRAM_SEAM_CEILINGS.md](PRODUCT_GRAM_SEAM_CEILINGS.md) | Exact product-law cross-A Gram identity, seam-orthogonality criterion, sharp single-edge ceiling 2, n'=2 boundary correction, and canonical coherence claim ledger |
 
 ## Block averaging, operator inequalities, and obstructions
 
