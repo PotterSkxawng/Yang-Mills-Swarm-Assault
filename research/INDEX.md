@@ -1288,6 +1288,7 @@ the historical working archive and are listed here for provenance only.
 | [CONSTRUCTIVE_CONTINUUM_LEDGER_AUDIT.md](CONSTRUCTIVE_CONTINUUM_LEDGER_AUDIT.md) | Live ledger audit: 20/20 slots validly claimed, 8/8 ledger items covered, 18/20 reports at snapshot, zero hard scope overclaims, one overlap pair and four multi-claimant items flagged with reproducible pure-stdlib checks. |
 | [RELAXATION_SEPARATORS_UV_STABILITY.md](RELAXATION_SEPARATORS_UV_STABILITY.md) | Exact history-class theorems separating band, per-step interval, one-sided band, and extensive-only relaxations of the UV-stability transfer. |
 | [SMITH_LEMMA_10_75_OPTIMAL_CONSTANT.md](SMITH_LEMMA_10_75_OPTIMAL_CONSTANT.md) | Exact rational minimum C_opt = 68.1822091741... of the four-step scalar envelope in Smith Lemma 10.75; dyadic defect-doubling constant improves 68.18384 to 68.18221 and the conditional gap-rate coefficient from 0.0046 to 0.00465, with a compact rational certificate. |
+| [UV_OS_BALABAN_SMITH_SCOUT_ATTACK_MAP.md](UV_OS_BALABAN_SMITH_SCOUT_ATTACK_MAP.md) | Scout map of newest UV-OS/Balaban-Smith openings with five concrete credited attacks, an external no-transfer ledger, and exact audit checks. |
 
 ## See also
 
