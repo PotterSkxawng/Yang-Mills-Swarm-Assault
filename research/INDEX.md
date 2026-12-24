@@ -575,6 +575,7 @@ the historical working archive and are listed here for provenance only.
 | [Scope_Contract_for_E_H2_and_the_Mass_Gap.md](Scope_Contract_for_E_H2_and_the_Mass_Gap.md) | Consumer theorem statements and constants for Smith E, One Cube H2, and v4 M0 routes with certified scope barriers |
 | [MOONSHOT_FINITE_ALGEBRAIC_CORE.md](MOONSHOT_FINITE_ALGEBRAIC_CORE.md) | Lean 4 kernel-checked finite core: Thue-Morse trace-only transfer-matrix counterexample with positive rational 4x4 pair, single-plaquette loop-moment W_6 counterexample, and degree-4 RG mismatch -1/24; 4D Wilson remains open. |
 | [C19_CLEAN_RERUN_BUNDLE.md](C19_CLEAN_RERUN_BUNDLE.md) | Manifest-pinned clean rerun of ten exact alternate-framework Yang-Mills certificates: 13,553 PASS / 0 FAIL, tamper-tested and deterministic, actual 4D Wilson scope guarded. |
+| [ALTERNATE_FRAMEWORK_MOONSHOT_SCOUT.md](ALTERNATE_FRAMEWORK_MOONSHOT_SCOUT.md) | Line-locked scout map and five concrete alternate-framework attacks on actual 4D SU(2) Wilson with exact credits and kill criteria |
 
 ## Block averaging, operator inequalities, and obstructions
 
