@@ -662,6 +662,7 @@ of the Yang-Mills mass gap.
 - **Lean rational core and exact 127-subset certificate for Z_2^3 flux/twist budgets** Certified Lean rational core and exact 127-subset flux/twist budget certificates.
 - **Clean-room rerun package for C04 flux/twist FVC weighted slack allocation and finite-N algebra** Clean-room reproducibility package certifies C04-L6 finite-N weighted slack allocation and five pinned C04 seed computation logs; actual Wilson inputs remain open.
 - **SU(2) near-flat rigidity, almost-flat noncommuting obstruction, and continuous curvature-localization no-go** Near-flat SU(2) rigidity on a fixed torus, an explicit almost-flat noncommuting obstruction to per-plaquette curvature pinning, and a no-go for exact-flat-lift tube localization in the continuous setting.
+- **Sharp effective-range fibre margin and sharp Schur ceiling for (W)<->M2** Exact block-class effective-range fibre margin and sharp Schur ceiling with rational certificate.
 
 ## See also
 
