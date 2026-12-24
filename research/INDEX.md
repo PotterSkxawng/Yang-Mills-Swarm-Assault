@@ -667,6 +667,7 @@ the historical working archive and are listed here for provenance only.
 | [principal_box_2p1d_z2_fibre_os_coarse_action_certificate.md](principal_box_2p1d_z2_fibre_os_coarse_action_certificate.md) | Exact rational 2+1D Z2 computations certify the fibre-OS transfer operator K=T^2 and minimal boundary memory 11 vs naive 4, exact-Q Hankel rank 11, and the fibre-summed constant coarse kernel A1 on the 1^3 torus; actual 4D Wilson stays open. |
 | [PRINCIPAL_BOX_COARSE_OPERATOR_ERRATUM_AND_CTL_AUDIT.md](PRINCIPAL_BOX_COARSE_OPERATOR_ERRATUM_AND_CTL_AUDIT.md) | Exact finite-group certificates refute the naive coarse spatial-link transfer-operator identification used by the principal-box Schatten route in d>=2; fibre/OS repair required, 2D obstructions and thresholds survive with corrected floor factors, actual-Wilson (CTL)_s remains open. |
 | [PRINCIPAL_BOX_REPLICATION_REFEREE.md](PRINCIPAL_BOX_REPLICATION_REFEREE.md) | Clean-room replication confirms the principal-box route/2D-benchmark/floor/consumer results with new errata E-033-1 and E-033-2; actual 4D SU(2) Wilson targets remain OPEN. |
+| [FLOOR_LOCAL_CONULL_DISCONTINUITY.md](FLOOR_LOCAL_CONULL_DISCONTINUITY.md) | Corrects the fixed-L eventual floor-ray criterion to L-smooth, proves a variable-block eventual exactness theorem, and constructs a floor-local uniformly tight positive trace-class family with rational limit 0 and limsup exp(-t) on a conull set of irrational scales. |
 
 ## Block averaging, operator inequalities, and obstructions
 
