@@ -633,6 +633,7 @@ the historical working archive and are listed here for provenance only.
 | [BP_LOC_SIGN_CHARACTER_REPAIR.md](BP_LOC_SIGN_CHARACTER_REPAIR.md) | Crossing-mode audit repairs the layered BP_loc rate to 1-m^2 tanh^2(K_s atanh m), just above 3/4 at legal geometry |
 | [CONSUMER_ASCENT_THRESHOLDS.md](CONSUMER_ASCENT_THRESHOLDS.md) | Exact threshold hierarchy R_*=5.17079056 < R_vol < R_c=14.32547591 < R_lin; least floor-safe integer ratios 15 (X<=c) and 6 (D<=2/137); stale required-threshold clause corrected |
 | [ACTUAL_WEIGHT6_OPE_CHANNEL_B4_SO4.md](ACTUAL_WEIGHT6_OPE_CHANNEL_B4_SO4.md) | Actual weight-six dictionary resolves the 1373/1048/889 conflict and fixes sigma=1 kappa<1 |
+| [COST18_EVEN_SPIN_FAMILY.md](COST18_EVEN_SPIN_FAMILY.md) | A 17,472-configuration cost-18 even-spin family with exact coefficient 275/512 and the corrected partial cost-20 series/Borel ledger |
 
 ## Block averaging, operator inequalities, and obstructions
 
