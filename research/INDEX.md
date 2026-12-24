@@ -331,6 +331,7 @@ the historical working archive and are listed here for provenance only.
 | [COHERENCE_RIGIDITY_COMMON_MODE_GAUSSIAN.md](COHERENCE_RIGIDITY_COMMON_MODE_GAUSSIAN.md) | Exact rank-one Gaussian phase diagram: any nonzero coarse-fibre cross covariance yields Theta(n'^4) coherence while zero cross covariance yields zero; product coherence is discontinuous and requires exact common-mode elimination |
 | [FIBRE_MARGIN_CHIEF_SYNTHESIS.md](FIBRE_MARGIN_CHIEF_SYNTHESIS.md) | Chief synthesis: certified (W)<->M2 sharp constants, non-Wilson hidden-mode/common-mode obstructions, and the actual-Wilson missing-estimate DAG. |
 | [FIBRE_MARGIN_LEDGER_AUDIT.md](FIBRE_MARGIN_LEDGER_AUDIT.md) | Ledger audit of fibre margin alpha_D, D-block spectrum, and weighted M2: certified seed errata, lane-overlap map, and exact missing-estimate DAG for actual 4D SU(2) Wilson |
+| [ORDERED_PHASE_DBLOCK_SPECTRUM.md](ORDERED_PHASE_DBLOCK_SPECTRUM.md) | Exact flat-limit fibre spectrum (1-1/n')^3, finite-coupling drop below 1 in full space, gauge-invariant scope |
 
 ## Block averaging, operator inequalities, and obstructions
 
