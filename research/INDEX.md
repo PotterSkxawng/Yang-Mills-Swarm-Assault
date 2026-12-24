@@ -275,6 +275,7 @@ the historical working archive and are listed here for provenance only.
 | [REFLECTION_POSITIVE_ALL_RAY_OBSTRUCTION.md](REFLECTION_POSITIVE_ALL_RAY_OBSTRUCTION.md) | Finite positive spectra with sum below one have strictly positive PSD reflection-positive transfer realizations; an explicit rational prime/composite family satisfies all-ray convergence, uniform tightness and uniform Schatten bounds yet fails full principal-box trace convergence. |
 | [TORON_K238_ALL_BETA_CERTIFICATION.md](TORON_K238_ALL_BETA_CERTIFICATION.md) | Independent K=238 exact certificate plus accepted K=238 two-sided and K=420 full-invariant certificates (Omega>6.5455, best failure beta>=0.0882 at a=21/20), consumer control matrix, extension/lift/conical obstructions, anisotropic flux thresholds and scope verdicts |
 | [TORON_LEDGER_AUDIT.md](TORON_LEDGER_AUDIT.md) | Independent audit of lane ownership, claim overlaps, table integrity, and exact seed-constant reconciliation; actual Wilson targets remain OPEN. |
+| [ANISOTROPIC_VNZ_SHAPE_THRESHOLDS.md](ANISOTROPIC_VNZ_SHAPE_THRESHOLDS.md) | Anisotropic V_nz corner law, exact sign thresholds, thin/prolate landscape, and certified constant-mode shape threshold |
 
 ## Block averaging, operator inequalities, and obstructions
 
