@@ -694,6 +694,7 @@ the historical working archive and are listed here for provenance only.
 | [toron_clean_rerun_manifest.md](toron_clean_rerun_manifest.md) | Runnable pure-stdlib clean-tree manifest reproduces ten key campaign checks and independently re-verifies all 238-state Ritz brackets and threshold constants (10/10 entries, 2/2 corruption tests rejected; model-only, actual Wilson open). |
 | [TORON_PRINCIPAL_BOX_OPENINGS_W40.md](TORON_PRINCIPAL_BOX_OPENINGS_W40.md) | Line-locked refresh of the toron/principal-box campaign: exact replay of the accepted K=238 Ritz certificate sharpens thresholds, compact-quotient traces are independently reproduced, stale consumer constants are corrected, external sources supply no toron theorem, and five concrete attacks are ranked with credits. |
 | [TORON_COMPACT_ALLBETA.md](TORON_COMPACT_ALLBETA.md) | Exact all-beta Peter-Weyl comparison on SU(2)^3/SO(3)_Ad with the centre-invariant lift W_c brackets the compact toron transition at 0.0735<beta_c<0.076, strictly below the flat-chart Ritz threshold 0.0882, with exact sectorwise non-failure up to beta=1/6. |
+| [C04_FLUX_TWIST_VERDICT.md](C04_FLUX_TWIST_VERDICT.md) | Independent exact audit re-certifies finite-N flux/twist constants, the 64-vertex Fano cover catalogue, 127-subset and S3/S2 thresholds, and sharp boundary kernels; actual-Wilson principal-box inputs remain open and an inherited matrix-print erratum and sibling check-log discrepancy are flagged. |
 
 ## Block averaging, operator inequalities, and obstructions
 
