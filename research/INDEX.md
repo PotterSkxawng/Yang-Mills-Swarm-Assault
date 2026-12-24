@@ -345,6 +345,7 @@ the historical working archive and are listed here for provenance only.
 | [FIBRE_MARGIN_RATIONAL_CORE.md](FIBRE_MARGIN_RATIONAL_CORE.md) | Machine-checked rational core of the fibre-margin sandwich, scalar families, tower/count arithmetic and product-Gaussian finite spectra, with independent exact certificate (112 PASS) |
 | [C06_CLEAN_RERUN_MANIFEST.md](C06_CLEAN_RERUN_MANIFEST.md) | All three seed suites replay byte-identically (72/55/322 pass), a clean-room stdlib rerun passes 194/194 checks with a hash-pinned manifest, and four minor seed errata are logged |
 | [FIBRE_MARGIN_ATTACK_MAP.md](FIBRE_MARGIN_ATTACK_MAP.md) | Scout map of newest openings, five concrete attacks, and adjudicated errata |
+| [SU2_WILSON_FIBRE_SECOND_ORDER.md](SU2_WILSON_FIBRE_SECOND_ORDER.md) | Exact small-coupling perturbation of the unit-plaquette fibre mode: R(beta)=(1+2/n')-beta^2/n'^2+O(beta^3), with no first-order drift. |
 
 ## Block averaging, operator inequalities, and obstructions
 
