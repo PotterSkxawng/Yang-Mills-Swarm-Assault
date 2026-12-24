@@ -426,6 +426,7 @@ the historical working archive and are listed here for provenance only.
 | [C11_TAIL_OBSTRUCTION_ERRATA.md](C11_TAIL_OBSTRUCTION_ERRATA.md) | Corrects the CE-1 Hilbert-cascade data (obstruction survives repaired plus CE-2), separates (SI+) from history independence, and flags a kernel-constant conflict; actual-Wilson targets remain open. |
 | [REPLICATION_C11_X2.md](REPLICATION_C11_X2.md) | Clean-room replication of exact Wick/tree-localization, constant, scheme, obstruction, threshold, plaquette and dependency-graph results (63/63 PASS), with two errata notes and all actual 4D Wilson targets left open. |
 | [TOTAL_CONTRACTION_NEUTRAL_BOUNDARY_COUNTEREXAMPLES.md](TOTAL_CONTRACTION_NEUTRAL_BOUNDARY_COUNTEREXAMPLES.md) | Exact noise-propagation erratum and sharp p=1 threshold; pure-unitary infinite-dimensional neutral cascade with residual divergence; finite-dimensional neutral robustness and hidden quadratic visibility at eigenvalue one; actual-Wilson targets remain open. |
+| [C11_WALL_INTERFACE_BRIDGE.md](C11_WALL_INTERFACE_BRIDGE.md) | Typed 51-node interface DAG, exact constants, conditional principal-box import theorem, and a PSTS separation showing scalar C11 outputs cannot reach the trace wall without independent one-box transfer input. |
 
 ## Block averaging, operator inequalities, and obstructions
 
