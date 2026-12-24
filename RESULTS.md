@@ -592,6 +592,7 @@ of the Yang-Mills mass gap.
 - **Certified C17 tube pinch, Lyapunov PSD certificate, and CFN scheme-shift law** Certified CFN tube pinch, Jordan Lyapunov PSD certificate, and I2 scheme-shift adjudication (actual Wilson OPEN).
 - **Quantifier collapse of asymptotic SI+, moving-coboundary characterization, and certified CFN testbed for L10** Quantifier collapse of uniform fixed-functional asymptotic (SI+) to exact (SI+); bounded moving-coboundary iff for fixed-B CFN with unique coefficient; exact periodic/summable/block-drift offset classification; saturated transient minimax and 4/h; certified 56/0 checks; actual Wilson L10 still OPEN.
 - **L10 moving-CFN quantifier audit, (SI+_as) collapse, constant erratum, scalar classification** X1: moving-CFN definition/uniqueness repairs; (SI+_as) collapses for fixed functionals; C_e factor 25/16 erratum; scalar classification; 86 PASS.
+- **Two-scale moving CFN, one-loop lock removal, and sharp step/forcing frontiers for L10/(E1)** : two-scale moving CFN removes the one-loop lock for T1/T2; normalization/unique-sum errata repaired; log-drift and slow-forcing thresholds sharp; L_min++ minimal; 4D SU(2) Wilson L10 remains OPEN.
 
 ## See also
 
