@@ -601,6 +601,7 @@ the historical working archive and are listed here for provenance only.
 | [Independent_Hand_Proof_Audit_of_a_Certified_SU_3_Lattice_Plaquette_Bou.md](Independent_Hand_Proof_Audit_of_a_Certified_SU_3_Lattice_Plaquette_Bou.md) | Line-by-line audit of the analytic transfer layer behind a certified fixed-beta SU(3) lattice plaquette bound finds no gap or erratum; exact constants rechecked, and a fresh community census rerun flagged as same-party. |
 | [EXTERNAL_MONITOR_CREDIT_CONTINUITY.md](EXTERNAL_MONITOR_CREDIT_CONTINUITY.md) | Fresh primary-source watch with 22 new open-licensed Yates preprints line-locked and a consolidated source credit and licence register |
 | [EXTERNAL_SOURCE_PROVENANCE_AUDIT.md](EXTERNAL_SOURCE_PROVENANCE_AUDIT.md) | Primary-source provenance, line locks, and licence/credit boundaries for six external Yang-Mills source families. |
+| [CROSS_WAVE_OPENING_CARDS.md](CROSS_WAVE_OPENING_CARDS.md) | Independent exact rechecks of cross-wave constants, one conservative remainder-bound erratum, and exploitation routing for 4D SU(2) Wilson openings |
 
 ## Block averaging, operator inequalities, and obstructions
 
