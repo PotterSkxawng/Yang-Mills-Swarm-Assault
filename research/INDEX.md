@@ -677,6 +677,7 @@ the historical working archive and are listed here for provenance only.
 | [WALL_BRIDGE_BPLOC_LAYERED_SEPARATOR.md](WALL_BRIDGE_BPLOC_LAYERED_SEPARATOR.md) | Proves BP_loc(n',1-m^4) for full-support nonabelian layered finite-group separators and shows even BP_loc does not force (H2)_diag |
 | [WALL_BRIDGES_NONABELIAN_BPLOC_DICHOTOMY_INERT_LABEL.md](WALL_BRIDGES_NONABELIAN_BPLOC_DICHOTOMY_INERT_LABEL.md) | Completes nonabelian BP_loc for arbitrary flat-coarse laws, proves the (H1)<->single-orbit dichotomy, and shows (H1)+(H2)+BP_loc+RP+gap does not imply E in extended PSTS class |
 | [LAYERED_NONABELIAN_SEPARATORS.md](LAYERED_NONABELIAN_SEPARATORS.md) | Proves D=(16-2^(4-d))/T/log(N_d(G)//G/) for nonabelian flat-layer separators, sharp N_4(G)//G/>=8 iff Z_2, and flat-layer H1 obstruction. |
+| [LAYERED_BP_LOC_CLASS_OPT.md](LAYERED_BP_LOC_CLASS_OPT.md) | Proves BP_loc(n_k, varpi) for the full-support latent-line forward separator for every finite group (varpi=1-m^2 v >= 3/4), sharpens the split-failure constant to (9/64) rho*(G) L0/n0 with exact rho* LP values, and closes the nonabelian BP_loc audit gap. |
 
 ## Existence, renormalization group, and series
 
