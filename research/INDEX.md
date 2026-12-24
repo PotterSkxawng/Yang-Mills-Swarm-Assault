@@ -814,6 +814,7 @@ the historical working archive and are listed here for provenance only.
 | [L10_CFN_LEAN_CORE.md](L10_CFN_LEAN_CORE.md) | Lean 4 + exact Fraction certificate for the C17 L10/CFN/SI+ rational core |
 | [CERTIFIED_RERUN_CFN_THRESHOLDS.md](CERTIFIED_RERUN_CFN_THRESHOLDS.md) | Pure-stdlib rational-interval certification of constants and T1/T5/pinch/alpha=1/2 absorption thresholds (z=64 log(1+z), log10 u*=165.208917197...), independent 56-check exact-algebra replication, and 16-script C17 reproducibility audit (1068 PASS / 0 FAIL) |
 | [SCALAR_REDUCTION_L10.md](SCALAR_REDUCTION_L10.md) | Automatic state-moving coboundary reduces fixed-B CFN to the scalar sequence b_k=c_{2,k}(R_*^G); exact criterion, explicit C_v, normalization erratum, sharp rate and transient/saturated checks. |
+| [UV_OS_TRANSFER_AND_BALABAN_SMITH_LOCKS.md](UV_OS_TRANSFER_AND_BALABAN_SMITH_LOCKS.md) | Campaign C18: sharp single-condition UV-transfer theorem, E+-/window/counterexample obstructions, conditional existence chain, and print-lock patches (Clay OPEN). |
 
 ## See also
 
