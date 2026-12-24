@@ -491,6 +491,7 @@ the historical working archive and are listed here for provenance only.
 | [COEXISTENCE_TOWER_WEIGHT_CRITERION.md](COEXISTENCE_TOWER_WEIGHT_CRITERION.md) | An orbit-constant admissible weight uniformizes the positive coexistence tower claimed to defeat every admissible weight; exact weight criterion, sharp constants, and weight-adapted positive-tower theorem. |
 | [C15_L2_bridge_certificates.md](C15_L2_bridge_certificates.md) | Exact rational certificates and corruption tests for the repaired dilation-defect bridge: sharp two-box feasibility region d+17eps<=2/137, operator/PSD/Sturm spectra, and high-precision E-threshold roots. |
 | [DILATION_DEFECT_ENVELOPE_DIAGONAL_ERRATUM.md](DILATION_DEFECT_ENVELOPE_DIAGONAL_ERRATUM.md) | Exact finite-horizon testbed and erratum: H(eps)/q^4 is cross-weight K(q^{4j},q^{4j}eps); diagonal K with w=q^{4j}/eps is disjoint and refuted by power/log/factorial witnesses. |
+| [C15_TOWER_REDTEAM_AUDIT.md](C15_TOWER_REDTEAM_AUDIT.md) | Certified source errata on two-state pressure, tower realization, log-envelope constant and absolute-log normalization; survival of core C15-L4 theorems and OPEN verdict on C15-L1 |
 
 ## Block averaging, operator inequalities, and obstructions
 
