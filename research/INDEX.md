@@ -688,6 +688,7 @@ the historical working archive and are listed here for provenance only.
 | [Adversarial_audit_of_the_K_238_toron_Ritz_certificate_and_toron_thresh.md](Adversarial_audit_of_the_K_238_toron_Ritz_certificate_and_toron_thresh.md) | Exact independent audit confirms the reduced-model K=238 Ritz constants and the conditional Toron control matrix, records explicit rounding, wording and Family-B countermodel errata, verifies the sharpened thresholds 0.0882/0.254, and leaves actual 4D Wilson targets open. |
 | [CLEANROOM_REFEREE_TORON_K238_K420.md](CLEANROOM_REFEREE_TORON_K238_K420.md) | Clean-room rebuild and exact-inertia referee of the K=238 two-sided toron Ritz certificate, adjudication of the K=420 a=11/10 record, and independent certification of the canonical K=420 a=21/20 threshold 0.088182446 and Omega>6.547290; actual 4D Wilson remains open. |
 | [NONZERO_MOMENTUM_CONES_CW_SIGN.md](NONZERO_MOMENTUM_CONES_CW_SIGN.md) | Boundary-case audit of the reduced toron model: nonzero-momentum zero modes of the adjoint fiber operator, non-uniform conical slope at identity holonomy, and exact scaling showing positive cW restores (B°); actual Wilson remains open. |
+| [TORON_CONSUMER_DAG_V2.md](TORON_CONSUMER_DAG_V2.md) | Consumer DAG v2 and exact recomputation from the accepted two-sided K=238 Ritz certificate, with refined thresholds, escape factors, named missing hypotheses and no-edge certificates for the mass-gap, block-averaging and constructive-existence routes. |
 
 ## Block averaging, operator inequalities, and obstructions
 
