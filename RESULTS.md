@@ -656,6 +656,7 @@ of the Yang-Mills mass gap.
 - **Full degree-4 K=420 Ritz interval certificate at a=21/20 and certified all-beta threshold** Full degree-4 K=420 toron Ritz certificate at a=21/20: exact 72-cluster bracket, Omega_allow(1) in (6.547290,6.547291), and certified (B^o) failure for all beta >= 0.088182446 < 0.0882 (reduced constant-mode model).
 - **Principal-stratum lift and centre-stratum cluster obstruction for lift-derived toron determinants** Principal-stratum lift uniqueness, exact centre-stratum cluster sets ([0,3 pi^4] all-central), and sharp oscillation 3 pi^4 obstruct continuous lift-derived Ad-invariant determinants; W_c lies outside the principal cluster set.
 - **Kernel-Checked Rational Core and Independent Certificate for the K=238 Toron Ritz Threshold** Kernel-checked Lean rational core and independent inertia/Taylor certificate for the K=238 toron Ritz intervals and all-beta threshold at a=21/20 and a=1, with one rounding erratum repaired.
+- **Four-torus FVC weighted slack allocation: exact sector-split theorem, measurement-budget frontier, and neutral-purity allowances** Exact four-torus FVC weighted slack-allocation frontier with certified constants and neutral-purity rank-r allowances; actual-Wilson inputs remain open.
 
 ## See also
 
