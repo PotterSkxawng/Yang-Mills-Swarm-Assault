@@ -424,6 +424,7 @@ the historical working archive and are listed here for provenance only.
 | [PINNED_GAUSSIAN_DETERMINANT_BEFF.md](PINNED_GAUSSIAN_DETERMINANT_BEFF.md) | Exact rational pinned one-plaquette SU(2) Wilson Gaussian-determinant cascade gives B_eff^pin=5511863/18874368 with PSD/interval certificates and a local-data obstruction; actual 4D Balaban B_eff remains OPEN. |
 | [C11_L3_EXACT_P24_WICK_15D.md](C11_L3_EXACT_P24_WICK_15D.md) | Exact finite-poset chain counts sharpen the six-leg p0=24 lower witness by a factor approaching 720, and a diagonal Gaussian witness saturates all five row-sum Wick channels simultaneously at 15D; actual-Wilson targets remain open. |
 | [C11_TAIL_OBSTRUCTION_ERRATA.md](C11_TAIL_OBSTRUCTION_ERRATA.md) | Corrects the CE-1 Hilbert-cascade data (obstruction survives repaired plus CE-2), separates (SI+) from history independence, and flags a kernel-constant conflict; actual-Wilson targets remain open. |
+| [REPLICATION_C11_X2.md](REPLICATION_C11_X2.md) | Clean-room replication of exact Wick/tree-localization, constant, scheme, obstruction, threshold, plaquette and dependency-graph results (63/63 PASS), with two errata notes and all actual 4D Wilson targets left open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
