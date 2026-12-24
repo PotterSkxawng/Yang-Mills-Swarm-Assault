@@ -236,6 +236,7 @@ the historical working archive and are listed here for provenance only.
 | [TUNED_BOX_TRANSFER_TRACE_SYNTHESIS.md](TUNED_BOX_TRANSFER_TRACE_SYNTHESIS.md) | Chief synthesis of tuned-box Wilson transfer: exact identity, sharp norm-only and two-sided truncation bounds, sharpened fixed-box scope limit, beta=1 tables, and conditional consumer contract; actual targets OPEN. |
 | [TUNED_BOX_LEDGER_AND_LANE_AUDIT.md](TUNED_BOX_LEDGER_AND_LANE_AUDIT.md) | Line-locked audit of the tuned-box transfer campaign ledger: verified constants, corrected O(864) tail label, reconciled lanes and overlaps |
 | [WILSON_TWO_SIDED_TAIL_BOUND.md](WILSON_TWO_SIDED_TAIL_BOUND.md) | Exact two-sided spectral bound on the Wilson commutator weight strictly improves the sharp norm-only character-truncation tail at every finite box. |
+| [PSD_INDEX_TCERT_SLICE.md](PSD_INDEX_TCERT_SLICE.md) | Sharpened all-time trace thresholds T_cert(3/2)=16 and T_cert(2)=27 with exact rational tail intervals and the sharp nmax=4 bottleneck mu*>0.507840 for T=26 |
 
 ## Block averaging, operator inequalities, and obstructions
 
