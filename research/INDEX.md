@@ -822,6 +822,7 @@ the historical working archive and are listed here for provenance only.
 | [SEED_CERTIFICATION.md](SEED_CERTIFICATION.md) | Exact-rational audit of Smith Lemma 9 doubling (110 PASS/0 FAIL), certified threshold boundary s_max, high-precision twist/flux constants, and exact M=2 / interval M=3-5 Gaussian block-Jacobi row sums. |
 | [UV_OS_CONSTANT_CERTIFICATES.md](UV_OS_CONSTANT_CERTIFICATES.md) | Exact-rational/interval certification of UV-transfer feasible region, defect/twist constants, and Bessel heat-kernel data (48 PASS / 0 FAIL) |
 | [C18_UV_OS_TESTBED.md](C18_UV_OS_TESTBED.md) | Exact finite-group/Gaussian testbed, 42 PASS/0 FAIL, plus two exact band-admissible counterexamples showing both Smith Prop 4.30 comparisons can fail at beta_B=0 |
+| [SMITH_DOUBLING_SHARPENED.md](SMITH_DOUBLING_SHARPENED.md) | Exact rational certificate replaces Smith C*=1708/25 by 68.18384, improving the E-driven uniform OS gap rate by >1.75x |
 
 ## See also
 
