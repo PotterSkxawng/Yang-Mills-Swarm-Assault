@@ -789,6 +789,7 @@ the historical working archive and are listed here for provenance only.
 | [SMOOTH_NONGAUSSIAN_RESAMPLING_COUNTEREXAMPLE.md](SMOOTH_NONGAUSSIAN_RESAMPLING_COUNTEREXAMPLE.md) | Explicit C-infinity full-support isotropic family with covariance condition number 1 and lambda_1 -> 0, sharpening the non-Gaussian boundary of the Gaussian UV-wing barrier |
 | [BOREL_JET_COST18.md](BOREL_JET_COST18.md) | Full 25-term exact t=2 Borel jet of the cost-18 coarse activity, sign-alternation/no-cancellation theorem, and exact composition jets |
 | [BOUNDED_DENSITY_BARRIER_AND_COST20_AUDIT.md](BOUNDED_DENSITY_BARRIER_AND_COST20_AUDIT.md) | All-chaos barrier lambda_n >= a/b for bounded-density product/Gaussian tilts; independent exact audit of cost-20 mixed families C,D |
+| [BP_LOC_LAYERED_SEPARATOR.md](BP_LOC_LAYERED_SEPARATOR.md) | PROVED BP_loc(n',1), eps=(n0/L0)^4, for deterministic common-mode compact-group layered pure-link separators (gauge-covariant repair), giving E+FVC+(H1)+RP+rank-one+BP_loc =/=> (H2)_diag with exact E'=0, C_A=infinity; 322-check stdlib certificate |
 
 ## Existence, renormalization group, and series
 
