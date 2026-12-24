@@ -1,19 +1,30 @@
-import YM.W36D.SDPIGramUpgrades
 import YM.W37_377.Core
 
 /-!
-# Sharp Gram closure and optimizer algebra (rational core)
+# YM.SharpGram.Core
 
-Self-contained exact rational algebra upgrading the scalar Gram closure of the
-public rational block-algebra core to the sharper general-block closure
+Kernel-checkable rational core for the sharp Gram frontier:
 
-  `C_B^sharp(n) = (1 + K0/n) * (1 + r*K1/(n - K1))`,  `r = u/m`,
+* the sharp single-step closure `C_B^*(n) = (1 + K0/n) (1 + (u/m) K1/(n - K1))`
+  (first-order constant `r K1`, `r = u/m`), with only `n > K1`;
+* the exact scalar-Gram frontier identity and the sharp converse: an explicit
+  rational `2 x 2` block attains the frontier, so no smaller `C_B` works in the
+  three-scalar-bound box;
+* dominance over the older lossy closure constant
+  `1 + (K0 + 2 K1 + 4 u K1/m)/n` under `K0 + 2 K1 <= n`;
+* the leading-exponent margin optimizer threshold `K1* = n0 (1-a)^2/[4(1+a)]`
+  (four times the older `/16` threshold) and the exact finite-`n` boundary
+  quadratic `16 K1^2 + 12 n0 K1 - 3 n0^2 = 0` with rational root bracket;
+* the single-edge Hermite sector leakage bound
+  `kappa(p, delta) <= kappa(1/2, delta) = 1/(16 n^2 + 8 n + 1)` for
+  `delta = 1/(2n)`, including a formal counterexample to the mis-typed
+  intermediate formula `1/((n')^2 + 2 n' + 1) = 1/25` at `n = 2`.
 
-valid for every `n > K1`, together with its exact first-order expansion, its
-strict comparison with the older `1 + (K0 + 2K1 + 4rK1)/n` constant, and the
-`4x`-sharper optimizer threshold `K1* = n0 (1-a)^2/(4(1+a))`.
-All statements are exact finite-rational statements; no measure-theoretic or
-4D Wilson claim is formalized here.
+Imports only `Init` transitively (base rational block core plus the public
+tower-product core); no Mathlib, no `sorry`, no custom `axiom`, no
+`native_decide`. Everything here is exact rational algebra/conditional
+consumer algebra; no actual 4D SU(2) Wilson estimate or mass-gap statement is
+proved.
 -/
 
 namespace YM.SharpGram
@@ -22,701 +33,963 @@ open YM.W32D
 open YM.W32D.Block2
 open YM.W37_377
 
-/-- Budget ratio `r = u/m` (`u = CA0`, `m` the margin). -/
-def rOf (u m : Rat) : Rat := u / m
+/-! ## Sharp closure constant and elementary identities -/
 
-/-- Sharp conditional Gram constant
-`C_B^sharp(n) = (1 + K0/n) * (1 + r K1/(n - K1))`. -/
-def cSharp (K0 K1 r n : Rat) : Rat :=
+/-- Sharp closure constant with explicit ratio `r`: `(1 + K0/n)(1 + r K1/(n-K1))`. -/
+def sharpCB_r (K0 K1 n r : Rat) : Rat :=
   (1 + K0 / n) * (1 + r * K1 / (n - K1))
 
-/-- Equivalent expanded form of `cSharp`. -/
-def cSharpAlt (K0 K1 r n : Rat) : Rat :=
-  (1 + K0 / n) * (1 + (r - 1) * K1 / n) / (1 - K1 / n)
+/-- Sharp closure constant in split-margin variables `u`, `m`: `r = u/m`. -/
+def sharpCB (K0 K1 n u m : Rat) : Rat :=
+  sharpCB_r K0 K1 n (u / m)
 
-/-- Older scalar closure constant `1 + (K0 + 2K1 + 4 r K1)/n`. -/
-def cOld (K0 K1 r n : Rat) : Rat :=
-  1 + (K0 + 2 * K1 + 4 * r * K1) / n
+/-- Closed-form ratio identity
+`(1 + r K1/(n-K1)) = (1 - K1/n + r(K1/n))/(1 - K1/n)`. -/
+theorem sharpCB_r_closed (K0 K1 n r : Rat) (hn : n ≠ 0) (hK : n - K1 ≠ 0) :
+    sharpCB_r K0 K1 n r =
+      (1 + K0 / n) * ((1 + (r - 1) * (K1 / n)) / (1 - K1 / n)) := by
+  unfold sharpCB_r
+  have hid : 1 + r * K1 / (n - K1) =
+      (1 - K1 / n + r * (K1 / n)) / (1 - K1 / n) := by
+    simp only [Rat.div_def]
+    grind
+  rw [hid]
+  have hnum : 1 - K1 / n + r * (K1 / n) = 1 + (r - 1) * (K1 / n) := by grind
+  rw [hnum]
 
-/-- First-order constant `K_inf = K0 + r K1`. -/
-def Kinf (K0 K1 r : Rat) : Rat := K0 + r * K1
+theorem sharpCB_eq_alt (K0 K1 n u m : Rat) (hn : n ≠ 0) (hK : n - K1 ≠ 0) :
+    sharpCB K0 K1 n u m =
+      (1 + K0 / n) * ((1 + (u / m - 1) * (K1 / n)) / (1 - K1 / n)) := by
+  unfold sharpCB
+  exact sharpCB_r_closed K0 K1 n (u / m) hn hK
 
-/-- Sharp boundary/interior threshold `K1* = n0 (1-a)^2/(4(1+a))`. -/
+/-- Exact scalar Gram frontier: with `alpha < CA`, Gram PSD at `CB > 0`
+is equivalent to the one-dimensional frontier inequality
+`beta + deltaSq/(CA - alpha) <= CB`. -/
+theorem gram_frontier_iff {B : Block2} {Bc CA CB : Rat}
+    (hD : 0 < B.D) (hS : 0 < B.S) (hBc : 0 ≤ Bc)
+    (hCA : 0 < CA) (hCB : 0 < CB) (hαlt : B.alpha < CA) :
+    B.gramPSD Bc CA CB ↔ B.beta Bc + B.deltaSq Bc / (CA - B.alpha) ≤ CB := by
+  have hA := B.A_pos_of hD hS
+  have hαpos := B.alpha_pos hD hS
+  have hβnon := B.beta_nonneg hD hS hBc
+  have hκnon := B.kappa_nonneg hD hS
+  have hden : 0 < CA - B.alpha := by grind
+  have hδeq := B.deltaSq_eq_alpha_beta_kappa hD hS Bc
+  have hδnon : 0 ≤ B.deltaSq Bc := by
+    rw [hδeq]
+    exact Rat.mul_nonneg (Rat.mul_nonneg (Rat.le_of_lt hαpos) hβnon) hκnon
+  rw [B.gramPSD_iff_margins hD hS hBc hCA hCB]
+  constructor
+  · intro h
+    have hβle : B.beta Bc ≤ CB := h.2.1
+    have hδle : B.deltaSq Bc ≤ (CA - B.alpha) * (CB - B.beta Bc) := h.2.2
+    have hδle' : B.deltaSq Bc ≤ (CB - B.beta Bc) * (CA - B.alpha) := by
+      rw [Rat.mul_comm]
+      exact hδle
+    have hdiv : B.deltaSq Bc / (CA - B.alpha) ≤ CB - B.beta Bc :=
+      (rat_div_le_iff hden).mpr hδle'
+    grind
+  · intro hle
+    have hdivle : B.deltaSq Bc / (CA - B.alpha) ≤ CB - B.beta Bc := by grind
+    have hδle : B.deltaSq Bc ≤ (CB - B.beta Bc) * (CA - B.alpha) :=
+      (rat_div_le_iff hden).mp hdivle
+    have hδle' : B.deltaSq Bc ≤ (CA - B.alpha) * (CB - B.beta Bc) := by
+      rw [Rat.mul_comm]
+      exact hδle
+    have hβle : B.beta Bc ≤ CB := by
+      have hnon : 0 ≤ B.deltaSq Bc / (CA - B.alpha) := rat_div_nonneg hδnon hden
+      grind
+    exact ⟨by grind, hβle, hδle'⟩
+
+/-- Elementary monotonicity of the split ratio `alpha/(CA-alpha)`. -/
+theorem alpha_ratio_le (α CA m : Rat) (hCA : 0 < CA) (hm : 0 < m)
+    (hα : α ≤ CA - m) :
+    α / (CA - α) ≤ (CA - m) / m := by
+  have hden : 0 < CA - α := by grind
+  rw [rat_div_le_iff hden]
+  have hrhs : ((CA - m) / m) * (CA - α) = (CA - m) * (CA - α) / m := by
+    simp only [Rat.div_def]
+    grind
+  rw [hrhs, rat_le_div_iff hm]
+  have hnon : 0 ≤ CA * (CA - m - α) :=
+    Rat.mul_nonneg (Rat.le_of_lt hCA) (by grind)
+  grind
+
+/-- Scalar frontier bound under the three sharp hypotheses
+`alpha <= u - m`, `beta0 <= 1 + K0/n`, `kappa <= K1/n` with `n > K1`. -/
+theorem sharp_frontier_le {B : Block2} {Bc CA m K0 K1 n : Rat}
+    (hD : 0 < B.D) (hS : 0 < B.S) (hBc : 0 ≤ Bc)
+    (hm : 0 < m) (hK0 : 0 ≤ K0) (hK1 : 0 ≤ K1) (hn : 0 < n)
+    (hK1n : K1 < n) (hα : B.alpha ≤ CA - m)
+    (hβ0 : B.beta0 Bc ≤ 1 + K0 / n) (hκ : B.kappa ≤ K1 / n) :
+    B.beta Bc + B.deltaSq Bc / (CA - B.alpha) ≤ sharpCB K0 K1 n CA m := by
+  have hA := B.A_pos_of hD hS
+  have hαpos := B.alpha_pos hD hS
+  have hCA : 0 < CA := by grind
+  have hαlt : B.alpha < CA := by grind
+  have hβnon := B.beta_nonneg hD hS hBc
+  have hκnon := B.kappa_nonneg hD hS
+  have hκlt := B.kappa_lt_one hD hS
+  have hβ0non : 0 ≤ B.beta0 Bc := by
+    unfold Block2.beta0
+    exact rat_div_nonneg hBc hA
+  have hκmaxnon : 0 ≤ K1 / n := rat_div_nonneg hK1 hn
+  have h1submax : 1 - K1 / n = (n - K1) / n := by
+    simp only [Rat.div_def]
+    grind
+  have hκmaxlt : K1 / n < 1 := by
+    have hpos : 0 < (n - K1) / n := rat_div_pos (by grind) hn
+    rw [← h1submax] at hpos
+    grind
+  have hκmpos : 0 < 1 - K1 / n := by grind
+  have hκpos : 0 < 1 - B.kappa := by grind
+  have hβeq := B.beta_eq hD hS Bc
+  have hδeq := B.deltaSq_eq_alpha_beta_kappa hD hS Bc
+  -- beta upper bound
+  have hβ_div : B.beta Bc ≤ (1 + K0 / n) / (1 - B.kappa) := by
+    rw [hβeq]
+    exact rat_div_le_div_right hβ0 hκpos
+  -- r = CA/m >= 1
+  have hr_ge : 1 ≤ CA / m := by
+    rw [rat_le_div_iff hm]
+    grind
+  have hratio := alpha_ratio_le B.alpha CA m hCA hm hα
+  have hβκ_non : 0 ≤ B.beta Bc * B.kappa := Rat.mul_nonneg hβnon hκnon
+  have hstep1 : (B.alpha / (CA - B.alpha)) * (B.beta Bc * B.kappa) ≤
+      ((CA - m) / m) * (B.beta Bc * B.kappa) :=
+    Rat.mul_le_mul_of_nonneg_right hratio hβκ_non
+  have hκle : B.beta Bc * B.kappa ≤ B.beta Bc * (K1 / n) :=
+    Rat.mul_le_mul_of_nonneg_left hκ hβnon
+  have hratio_non : 0 ≤ (CA - m) / m := rat_div_nonneg (by grind) hm
+  have hstep2 : ((CA - m) / m) * (B.beta Bc * B.kappa) ≤
+      ((CA - m) / m) * (B.beta Bc * (K1 / n)) :=
+    Rat.mul_le_mul_of_nonneg_left hκle hratio_non
+  have hr_eq : (CA - m) / m = CA / m - 1 := by
+    simp only [Rat.div_def]
+    grind
+  have hδdiv : B.deltaSq Bc / (CA - B.alpha) ≤
+      (CA / m - 1) * B.beta Bc * (K1 / n) := by
+    rw [hδeq]
+    have hrew : B.alpha * B.beta Bc * B.kappa / (CA - B.alpha) =
+        (B.alpha / (CA - B.alpha)) * (B.beta Bc * B.kappa) := by
+      simp only [Rat.div_def]
+      grind
+    rw [hrew]
+    have h := Rat.le_trans hstep1 hstep2
+    rw [hr_eq] at h
+    have hrew2 : ((CA / m - 1) * B.beta Bc) * (K1 / n) =
+        (CA / m - 1) * (B.beta Bc * (K1 / n)) := by grind
+    rw [← hrew2] at h
+    exact h
+  have hfac_non : 0 ≤ 1 + (CA / m - 1) * (K1 / n) := by
+    have hnon : 0 ≤ (CA / m - 1) * (K1 / n) :=
+      Rat.mul_nonneg (by grind) hκmaxnon
+    grind
+  have hfront1 : B.beta Bc + B.deltaSq Bc / (CA - B.alpha) ≤
+      B.beta Bc * (1 + (CA / m - 1) * (K1 / n)) := by
+    have hsum : B.beta Bc + (CA / m - 1) * B.beta Bc * (K1 / n) =
+        B.beta Bc * (1 + (CA / m - 1) * (K1 / n)) := by grind
+    grind
+  have hβ_mul : B.beta Bc * (1 + (CA / m - 1) * (K1 / n)) ≤
+      (1 + K0 / n) * ((1 + (CA / m - 1) * (K1 / n)) / (1 - B.kappa)) := by
+    have h1 := Rat.mul_le_mul_of_nonneg_right hβ_div hfac_non
+    have hrew : ((1 + K0 / n) / (1 - B.kappa)) * (1 + (CA / m - 1) * (K1 / n)) =
+        (1 + K0 / n) * ((1 + (CA / m - 1) * (K1 / n)) / (1 - B.kappa)) := by
+      simp only [Rat.div_def]
+      grind
+    rw [hrew] at h1
+    exact h1
+  have hmono : (1 + (CA / m - 1) * (K1 / n)) / (1 - B.kappa) ≤
+      (1 + (CA / m - 1) * (K1 / n)) / (1 - K1 / n) :=
+    rat_div_le_div_left hfac_non hκmpos (by grind)
+  have hβ0max : 0 ≤ 1 + K0 / n := by
+    have hnon : 0 ≤ K0 / n := rat_div_nonneg hK0 hn
+    grind
+  have hstep3 : (1 + K0 / n) * ((1 + (CA / m - 1) * (K1 / n)) / (1 - B.kappa)) ≤
+      (1 + K0 / n) * ((1 + (CA / m - 1) * (K1 / n)) / (1 - K1 / n)) :=
+    Rat.mul_le_mul_of_nonneg_left hmono hβ0max
+  have hclosed := sharpCB_eq_alt K0 K1 n CA m (Rat.ne_of_gt hn) (by grind : n - K1 ≠ 0)
+  have hstep3' : (1 + K0 / n) * ((1 + (CA / m - 1) * (K1 / n)) / (1 - K1 / n)) =
+      sharpCB K0 K1 n CA m := hclosed.symm
+  rw [hstep3'] at hstep3
+  exact Rat.le_trans (Rat.le_trans hfront1 hβ_mul) hstep3
+
+theorem sharp_gramPSD {B : Block2} {Bc CA m K0 K1 n : Rat}
+    (hD : 0 < B.D) (hS : 0 < B.S) (hBc : 0 ≤ Bc)
+    (hm : 0 < m) (hK0 : 0 ≤ K0) (hK1 : 0 ≤ K1) (hn : 0 < n)
+    (hK1n : K1 < n) (hα : B.alpha ≤ CA - m)
+    (hβ0 : B.beta0 Bc ≤ 1 + K0 / n) (hκ : B.kappa ≤ K1 / n)
+    (hCA : 0 < CA) :
+    B.gramPSD Bc CA (sharpCB K0 K1 n CA m) := by
+  have hA := B.A_pos_of hD hS
+  have hαpos := B.alpha_pos hD hS
+  have hαlt : B.alpha < CA := by grind
+  have hden : 0 < CA - B.alpha := by grind
+  have hra_pos : 0 < CA / m := rat_div_pos hCA hm
+  have hden_pos : 0 < n - K1 := by grind
+  have hterm_non : 0 ≤ (CA / m) * K1 / (n - K1) :=
+    rat_div_nonneg (Rat.mul_nonneg (Rat.le_of_lt hra_pos) hK1) hden_pos
+  have hfactor : 0 < 1 + (CA / m) * K1 / (n - K1) := by grind
+  have hfirst : 0 < 1 + K0 / n := by
+    have hnon : 0 ≤ K0 / n := rat_div_nonneg hK0 hn
+    grind
+  have hCBpos : 0 < sharpCB K0 K1 n CA m := by
+    unfold sharpCB sharpCB_r
+    exact Rat.mul_pos hfirst hfactor
+  rw [gram_frontier_iff hD hS hBc hCA hCBpos hαlt]
+  exact sharp_frontier_le hD hS hBc hm hK0 hK1 hn hK1n hα hβ0 hκ
+
+/-! ## The `n^{-2}` leakage variant (consumer for weighted coherence) -/
+
+/-- Sharp `n^{-2}`-leakage closure constant
+`(1 + K0/n)(1 + (u/m) K1/(n^2 - K1))`. -/
+def sharpCB2 (K0 K1 n u m : Rat) : Rat :=
+  (1 + K0 / n) * (1 + (u / m) * K1 / (n ^ 2 - K1))
+
+theorem sharpCB2_eq_alt (K0 K1 n u m : Rat) (hn : n ≠ 0) (hK : n ^ 2 - K1 ≠ 0) :
+    sharpCB2 K0 K1 n u m =
+      (1 + K0 / n) * ((1 + (u / m - 1) * (K1 / n ^ 2)) / (1 - K1 / n ^ 2)) := by
+  unfold sharpCB2
+  have hid : 1 + (u / m) * K1 / (n ^ 2 - K1) =
+      (1 - K1 / n ^ 2 + (u / m) * (K1 / n ^ 2)) / (1 - K1 / n ^ 2) := by
+    simp only [Rat.div_def]
+    grind
+  rw [hid]
+  have hnum : 1 - K1 / n ^ 2 + (u / m) * (K1 / n ^ 2) =
+      1 + (u / m - 1) * (K1 / n ^ 2) := by grind
+  rw [hnum]
+
+theorem sharp_frontier_le2 {B : Block2} {Bc CA m K0 K1 n : Rat}
+    (hD : 0 < B.D) (hS : 0 < B.S) (hBc : 0 ≤ Bc)
+    (hm : 0 < m) (hK0 : 0 ≤ K0) (hK1 : 0 ≤ K1) (hn : 0 < n)
+    (hK1n : K1 < n ^ 2) (hα : B.alpha ≤ CA - m)
+    (hβ0 : B.beta0 Bc ≤ 1 + K0 / n) (hκ : B.kappa ≤ K1 / n ^ 2) :
+    B.beta Bc + B.deltaSq Bc / (CA - B.alpha) ≤ sharpCB2 K0 K1 n CA m := by
+  have hA := B.A_pos_of hD hS
+  have hαpos := B.alpha_pos hD hS
+  have hCA : 0 < CA := by grind
+  have hαlt : B.alpha < CA := by grind
+  have hβnon := B.beta_nonneg hD hS hBc
+  have hκnon := B.kappa_nonneg hD hS
+  have hκlt := B.kappa_lt_one hD hS
+  have hβ0non : 0 ≤ B.beta0 Bc := by
+    unfold Block2.beta0
+    exact rat_div_nonneg hBc hA
+  have hn2pos : 0 < n ^ 2 := rat_sq_pos hn
+  have hκmaxnon : 0 ≤ K1 / n ^ 2 := rat_div_nonneg hK1 hn2pos
+  have h1submax : 1 - K1 / n ^ 2 = (n ^ 2 - K1) / n ^ 2 := by
+    simp only [Rat.div_def]
+    grind
+  have hκmpos : 0 < 1 - K1 / n ^ 2 := by
+    have hpos : 0 < (n ^ 2 - K1) / n ^ 2 := rat_div_pos (by grind) hn2pos
+    rw [← h1submax] at hpos
+    grind
+  have hκpos : 0 < 1 - B.kappa := by grind
+  have hβeq := B.beta_eq hD hS Bc
+  have hδeq := B.deltaSq_eq_alpha_beta_kappa hD hS Bc
+  have hβ_div : B.beta Bc ≤ (1 + K0 / n) / (1 - B.kappa) := by
+    rw [hβeq]
+    exact rat_div_le_div_right hβ0 hκpos
+  have hr_ge : 1 ≤ CA / m := by
+    rw [rat_le_div_iff hm]
+    grind
+  have hratio := alpha_ratio_le B.alpha CA m hCA hm hα
+  have hβκ_non : 0 ≤ B.beta Bc * B.kappa := Rat.mul_nonneg hβnon hκnon
+  have hstep1 : (B.alpha / (CA - B.alpha)) * (B.beta Bc * B.kappa) ≤
+      ((CA - m) / m) * (B.beta Bc * B.kappa) :=
+    Rat.mul_le_mul_of_nonneg_right hratio hβκ_non
+  have hκle : B.beta Bc * B.kappa ≤ B.beta Bc * (K1 / n ^ 2) :=
+    Rat.mul_le_mul_of_nonneg_left hκ hβnon
+  have hratio_non : 0 ≤ (CA - m) / m := rat_div_nonneg (by grind) hm
+  have hstep2 : ((CA - m) / m) * (B.beta Bc * B.kappa) ≤
+      ((CA - m) / m) * (B.beta Bc * (K1 / n ^ 2)) :=
+    Rat.mul_le_mul_of_nonneg_left hκle hratio_non
+  have hr_eq : (CA - m) / m = CA / m - 1 := by
+    simp only [Rat.div_def]
+    grind
+  have hδdiv : B.deltaSq Bc / (CA - B.alpha) ≤
+      (CA / m - 1) * B.beta Bc * (K1 / n ^ 2) := by
+    rw [hδeq]
+    have hrew : B.alpha * B.beta Bc * B.kappa / (CA - B.alpha) =
+        (B.alpha / (CA - B.alpha)) * (B.beta Bc * B.kappa) := by
+      simp only [Rat.div_def]
+      grind
+    rw [hrew]
+    have h := Rat.le_trans hstep1 hstep2
+    rw [hr_eq] at h
+    have hrew2 : ((CA / m - 1) * B.beta Bc) * (K1 / n ^ 2) =
+        (CA / m - 1) * (B.beta Bc * (K1 / n ^ 2)) := by grind
+    rw [← hrew2] at h
+    exact h
+  have hfac_non : 0 ≤ 1 + (CA / m - 1) * (K1 / n ^ 2) := by
+    have hnon : 0 ≤ (CA / m - 1) * (K1 / n ^ 2) :=
+      Rat.mul_nonneg (by grind) hκmaxnon
+    grind
+  have hfront1 : B.beta Bc + B.deltaSq Bc / (CA - B.alpha) ≤
+      B.beta Bc * (1 + (CA / m - 1) * (K1 / n ^ 2)) := by
+    have hsum : B.beta Bc + (CA / m - 1) * B.beta Bc * (K1 / n ^ 2) =
+        B.beta Bc * (1 + (CA / m - 1) * (K1 / n ^ 2)) := by grind
+    grind
+  have hβ_mul : B.beta Bc * (1 + (CA / m - 1) * (K1 / n ^ 2)) ≤
+      (1 + K0 / n) * ((1 + (CA / m - 1) * (K1 / n ^ 2)) / (1 - B.kappa)) := by
+    have h1 := Rat.mul_le_mul_of_nonneg_right hβ_div hfac_non
+    have hrew : ((1 + K0 / n) / (1 - B.kappa)) * (1 + (CA / m - 1) * (K1 / n ^ 2)) =
+        (1 + K0 / n) * ((1 + (CA / m - 1) * (K1 / n ^ 2)) / (1 - B.kappa)) := by
+      simp only [Rat.div_def]
+      grind
+    rw [hrew] at h1
+    exact h1
+  have hmono : (1 + (CA / m - 1) * (K1 / n ^ 2)) / (1 - B.kappa) ≤
+      (1 + (CA / m - 1) * (K1 / n ^ 2)) / (1 - K1 / n ^ 2) :=
+    rat_div_le_div_left hfac_non hκmpos (by grind)
+  have hβ0max : 0 ≤ 1 + K0 / n := by
+    have hnon : 0 ≤ K0 / n := rat_div_nonneg hK0 hn
+    grind
+  have hstep3 : (1 + K0 / n) * ((1 + (CA / m - 1) * (K1 / n ^ 2)) / (1 - B.kappa)) ≤
+      (1 + K0 / n) * ((1 + (CA / m - 1) * (K1 / n ^ 2)) / (1 - K1 / n ^ 2)) :=
+    Rat.mul_le_mul_of_nonneg_left hmono hβ0max
+  have hn0 : n ≠ 0 := Rat.ne_of_gt hn
+  have hKneq : n ^ 2 - K1 ≠ 0 := by grind
+  have hclosed := sharpCB2_eq_alt K0 K1 n CA m hn0 hKneq
+  have hstep3' : (1 + K0 / n) * ((1 + (CA / m - 1) * (K1 / n ^ 2)) / (1 - K1 / n ^ 2)) =
+      sharpCB2 K0 K1 n CA m := hclosed.symm
+  rw [hstep3'] at hstep3
+  exact Rat.le_trans (Rat.le_trans hfront1 hβ_mul) hstep3
+
+theorem sharp_gramPSD2 {B : Block2} {Bc CA m K0 K1 n : Rat}
+    (hD : 0 < B.D) (hS : 0 < B.S) (hBc : 0 ≤ Bc)
+    (hm : 0 < m) (hK0 : 0 ≤ K0) (hK1 : 0 ≤ K1) (hn : 0 < n)
+    (hK1n : K1 < n ^ 2) (hα : B.alpha ≤ CA - m)
+    (hβ0 : B.beta0 Bc ≤ 1 + K0 / n) (hκ : B.kappa ≤ K1 / n ^ 2)
+    (hCA : 0 < CA) :
+    B.gramPSD Bc CA (sharpCB2 K0 K1 n CA m) := by
+  have hA := B.A_pos_of hD hS
+  have hαpos := B.alpha_pos hD hS
+  have hαlt : B.alpha < CA := by grind
+  have hra_pos : 0 < CA / m := rat_div_pos hCA hm
+  have hn2pos : 0 < n ^ 2 := rat_sq_pos hn
+  have hden_pos : 0 < n ^ 2 - K1 := by grind
+  have hterm_non : 0 ≤ (CA / m) * K1 / (n ^ 2 - K1) :=
+    rat_div_nonneg (Rat.mul_nonneg (Rat.le_of_lt hra_pos) hK1) hden_pos
+  have hfactor : 0 < 1 + (CA / m) * K1 / (n ^ 2 - K1) := by grind
+  have hfirst : 0 < 1 + K0 / n := by
+    have hnon : 0 ≤ K0 / n := rat_div_nonneg hK0 hn
+    grind
+  have hCBpos : 0 < sharpCB2 K0 K1 n CA m := by
+    unfold sharpCB2
+    exact Rat.mul_pos hfirst hfactor
+  rw [gram_frontier_iff hD hS hBc hCA hCBpos hαlt]
+  exact sharp_frontier_le2 hD hS hBc hm hK0 hK1 hn hK1n hα hβ0 hκ
+
+theorem example_sharpCB2_two : sharpCB2 0 1 2 2 1 = 5 / 3 := by
+  unfold sharpCB2
+  simp only [Rat.div_def]
+  grind
+
+theorem example_sharpCB2_four : sharpCB2 0 1 4 2 1 = 17 / 15 := by
+  unfold sharpCB2
+  simp only [Rat.div_def]
+  grind
+
+/-- For `n >= 1`, the `n^{-2}` closure constant is no larger than the `n^{-1}`
+closure constant (same three scalar hypotheses with `kappa <= K1/n^2`). -/
+theorem sharpCB2_le_sharpCB {K0 K1 n u m : Rat} (hK0 : 0 ≤ K0) (hK1 : 0 ≤ K1)
+    (hn : 1 ≤ n) (hK1n : K1 < n) (hm : 0 < m) (hu : 0 ≤ u) :
+    sharpCB2 K0 K1 n u m ≤ sharpCB K0 K1 n u m := by
+  have hden1 : 0 < n - K1 := by grind
+  have hden2 : 0 < n ^ 2 - K1 := by
+    have : n <= n ^ 2 := by
+      have hnm1 : 0 ≤ n - 1 := by grind
+      have hmul := Rat.mul_nonneg (Rat.le_of_lt (by grind : (0 : Rat) < n)) hnm1
+      have hid : n * (n - 1) = n ^ 2 - n := by grind
+      grind
+    grind
+  have hle_den : n - K1 ≤ n ^ 2 - K1 := by
+    have : n <= n ^ 2 := by
+      have hnm1 : 0 ≤ n - 1 := by grind
+      have hmul := Rat.mul_nonneg (Rat.le_of_lt (by grind : (0 : Rat) < n)) hnm1
+      have hid : n * (n - 1) = n ^ 2 - n := by grind
+      grind
+    grind
+  have hrK1_non : 0 ≤ (u / m) * K1 :=
+    Rat.mul_nonneg (rat_div_nonneg hu hm) hK1
+  have hdiv_le : (u / m) * K1 / (n ^ 2 - K1) ≤ (u / m) * K1 / (n - K1) :=
+    rat_div_le_div_left hrK1_non hden1 hle_den
+  have hfac1 : 1 + (u / m) * K1 / (n ^ 2 - K1) ≤ 1 + (u / m) * K1 / (n - K1) := by
+    grind
+  have hfirst_non : 0 ≤ 1 + K0 / n := by
+    have hnon : 0 ≤ K0 / n := rat_div_nonneg hK0 (by grind)
+    grind
+  unfold sharpCB2 sharpCB sharpCB_r
+  exact Rat.mul_le_mul_of_nonneg_left hfac1 hfirst_non
+
+/-! ## Explicit scalar attainer and sharp converse -/
+
+/-- Explicit positive rational scalar block attaining `alpha = u - m`,
+`beta0 = 1 + K0/n`, `kappa = K1/n` for `0 < K1 < n`, `0 < u - m`. -/
+def attainerBlock (_K0 K1 n m u : Rat) : Block2 :=
+  let t := u - m
+  { A := t * K1 * (n - K1), C := K1, D := n / (t * (n - K1)) }
+
+/-- Coarse block weight `Bc = (1 + K0/n) A` for the attainer. -/
+def attainerBc (K0 K1 n m u : Rat) : Rat :=
+  (1 + K0 / n) * (attainerBlock K0 K1 n m u).A
+
+theorem attainer_A_pos (K0 K1 n m u : Rat) (hK1 : 0 < K1) (hK1n : K1 < n)
+    (ht : 0 < u - m) : 0 < (attainerBlock K0 K1 n m u).A := by
+  unfold attainerBlock
+  exact Rat.mul_pos (Rat.mul_pos ht hK1) (by grind)
+
+theorem attainer_D_pos (K0 K1 n m u : Rat) (hK1 : 0 < K1) (hK1n : K1 < n)
+    (ht : 0 < u - m) : 0 < (attainerBlock K0 K1 n m u).D := by
+  unfold attainerBlock
+  apply rat_div_pos
+  · grind
+  · exact Rat.mul_pos ht (by grind)
+
+theorem attainer_S_eq (K0 K1 n m u : Rat) (hK1 : 0 < K1) (hK1n : K1 < n)
+    (ht : 0 < u - m) :
+    (attainerBlock K0 K1 n m u).S = (u - m) * K1 * (n - K1) ^ 2 / n := by
+  have hn : n ≠ 0 := by grind
+  have hkn : n - K1 ≠ 0 := by grind
+  have ht0 : u - m ≠ 0 := Rat.ne_of_gt ht
+  have hK1ne : K1 ≠ 0 := Rat.ne_of_gt hK1
+  unfold Block2.S attainerBlock
+  simp only [Rat.div_def]
+  grind
+
+theorem attainer_S_pos (K0 K1 n m u : Rat) (hK1 : 0 < K1) (hK1n : K1 < n)
+    (ht : 0 < u - m) : 0 < (attainerBlock K0 K1 n m u).S := by
+  rw [attainer_S_eq K0 K1 n m u hK1 hK1n ht]
+  apply rat_div_pos
+  · apply Rat.mul_pos
+    · exact Rat.mul_pos ht hK1
+    · exact rat_sq_pos (by grind)
+  · grind
+
+theorem attainer_alpha (K0 K1 n m u : Rat) (hK1 : 0 < K1) (hK1n : K1 < n)
+    (ht : 0 < u - m) : (attainerBlock K0 K1 n m u).alpha = u - m := by
+  have hn : n ≠ 0 := by grind
+  have hkn : n - K1 ≠ 0 := by grind
+  have ht0 : u - m ≠ 0 := Rat.ne_of_gt ht
+  have hK1ne : K1 ≠ 0 := Rat.ne_of_gt hK1
+  unfold Block2.alpha
+  rw [attainer_S_eq K0 K1 n m u hK1 hK1n ht]
+  unfold attainerBlock
+  simp only [Rat.div_def]
+  grind
+
+theorem attainer_kappa (K0 K1 n m u : Rat) (hK1 : 0 < K1) (hK1n : K1 < n)
+    (ht : 0 < u - m) : (attainerBlock K0 K1 n m u).kappa = K1 / n := by
+  have hn : n ≠ 0 := by grind
+  have hkn : n - K1 ≠ 0 := by grind
+  have ht0 : u - m ≠ 0 := Rat.ne_of_gt ht
+  have hK1ne : K1 ≠ 0 := Rat.ne_of_gt hK1
+  unfold Block2.kappa attainerBlock
+  simp only [Rat.div_def]
+  grind
+
+theorem attainer_beta0 (K0 K1 n m u : Rat) (hK1 : 0 < K1) (hK1n : K1 < n)
+    (ht : 0 < u - m) :
+    (attainerBlock K0 K1 n m u).beta0 (attainerBc K0 K1 n m u) = 1 + K0 / n := by
+  have hAne : (attainerBlock K0 K1 n m u).A ≠ 0 :=
+    Rat.ne_of_gt (attainer_A_pos K0 K1 n m u hK1 hK1n ht)
+  unfold Block2.beta0 attainerBc
+  simp only [Rat.div_def]
+  grind
+
+theorem attainer_beta (K0 K1 n m u : Rat) (hK1 : 0 < K1) (hK1n : K1 < n)
+    (ht : 0 < u - m) :
+    (attainerBlock K0 K1 n m u).beta (attainerBc K0 K1 n m u) =
+      (1 + K0 / n) / (1 - K1 / n) := by
+  have hD := attainer_D_pos K0 K1 n m u hK1 hK1n ht
+  have hS := attainer_S_pos K0 K1 n m u hK1 hK1n ht
+  rw [(attainerBlock K0 K1 n m u).beta_eq hD hS (attainerBc K0 K1 n m u)]
+  rw [attainer_beta0 K0 K1 n m u hK1 hK1n ht, attainer_kappa K0 K1 n m u hK1 hK1n ht]
+
+theorem attainer_frontier (K0 K1 n m u : Rat) (hK1 : 0 < K1) (hK1n : K1 < n)
+    (hm : 0 < m) (ht : 0 < u - m) :
+    (attainerBlock K0 K1 n m u).beta (attainerBc K0 K1 n m u) +
+        (attainerBlock K0 K1 n m u).deltaSq (attainerBc K0 K1 n m u) /
+          (u - (attainerBlock K0 K1 n m u).alpha) = sharpCB K0 K1 n u m := by
+  have hD := attainer_D_pos K0 K1 n m u hK1 hK1n ht
+  have hS := attainer_S_pos K0 K1 n m u hK1 hK1n ht
+  rw [attainer_alpha K0 K1 n m u hK1 hK1n ht]
+  have hsub : u - (u - m) = m := by grind
+  rw [hsub]
+  rw [(attainerBlock K0 K1 n m u).deltaSq_eq_alpha_beta_kappa hD hS
+    (attainerBc K0 K1 n m u)]
+  rw [attainer_alpha K0 K1 n m u hK1 hK1n ht, attainer_beta K0 K1 n m u hK1 hK1n ht,
+    attainer_kappa K0 K1 n m u hK1 hK1n ht]
+  have hn : n ≠ 0 := by grind
+  have hm0 : m ≠ 0 := by grind
+  have hkn : n - K1 ≠ 0 := by grind
+  rw [sharpCB_eq_alt K0 K1 n u m hn hkn]
+  simp only [Rat.div_def]
+  grind
+
+/-- **Sharp converse**: for every admissible parameter tuple there is an
+explicit scalar block for which Gram at `(u, CB)` holds iff `CB >= C_B^*`. -/
+theorem sharp_converse {K0 K1 n m u CB : Rat} (hK0 : 0 ≤ K0) (hK1 : 0 < K1)
+    (hK1n : K1 < n) (hm : 0 < m) (hmu : m < u) (hCB : 0 < CB) :
+    (attainerBlock K0 K1 n m u).gramPSD (attainerBc K0 K1 n m u) u CB ↔
+      sharpCB K0 K1 n u m ≤ CB := by
+  have ht : 0 < u - m := by grind
+  have hD := attainer_D_pos K0 K1 n m u hK1 hK1n ht
+  have hS := attainer_S_pos K0 K1 n m u hK1 hK1n ht
+  have hA := attainer_A_pos K0 K1 n m u hK1 hK1n ht
+  have hfirst : 0 < 1 + K0 / n := by
+    have hnon : 0 ≤ K0 / n := rat_div_nonneg hK0 (by grind)
+    grind
+  have hBcpos : 0 < attainerBc K0 K1 n m u := by
+    unfold attainerBc
+    exact Rat.mul_pos hfirst hA
+  have hBcnon : 0 ≤ attainerBc K0 K1 n m u := Rat.le_of_lt hBcpos
+  have hu : 0 < u := by grind
+  have hαlt : (attainerBlock K0 K1 n m u).alpha < u := by
+    rw [attainer_alpha K0 K1 n m u hK1 hK1n ht]
+    grind
+  rw [gram_frontier_iff hD hS hBcnon hu hCB hαlt]
+  rw [attainer_frontier K0 K1 n m u hK1 hK1n hm ht]
+
+theorem sharp_converse_fail {K0 K1 n m u CB : Rat} (hK0 : 0 ≤ K0) (hK1 : 0 < K1)
+    (hK1n : K1 < n) (hm : 0 < m) (hmu : m < u) (hCB : 0 < CB)
+    (hlt : CB < sharpCB K0 K1 n u m) :
+    ¬ (attainerBlock K0 K1 n m u).gramPSD (attainerBc K0 K1 n m u) u CB := by
+  intro h
+  have hle := (sharp_converse hK0 hK1 hK1n hm hmu hCB).mp h
+  grind
+
+/-! ## Dominance over the older lossy closure constant -/
+
+/-- Older lossy closure constant `1 + (K0 + 2 K1 + 4 u K1/m)/n`. -/
+def oldCB (K0 K1 u m n : Rat) : Rat :=
+  1 + (K0 + 2 * K1 + 4 * u * K1 / m) / n
+
+theorem sharpCB_le_old {K0 K1 u m n : Rat} (hn : 0 < n) (hu : 0 ≤ u) (hm : 0 < m)
+    (hK0 : 0 ≤ K0) (hK1 : 0 ≤ K1) (hKn : K0 + 2 * K1 ≤ n) :
+    sharpCB K0 K1 n u m ≤ oldCB K0 K1 u m n := by
+  have hden_non : 0 ≤ n - K1 := by grind
+  have hden_pos : 0 < n - K1 := by
+    by_cases hK1z : K1 = 0
+    · rw [hK1z]; grind
+    · have : 0 < K1 := by grind
+      grind
+  have hr_non : 0 ≤ u / m := rat_div_nonneg hu hm
+  have hrK1_non : 0 ≤ (u / m) * K1 := Rat.mul_nonneg hr_non hK1
+  have hnK : n + K0 ≤ 2 * (n - K1) := by grind
+  have h1 : (u / m) * K1 * (n + K0) / (n - K1) ≤ (u / m) * K1 * 2 := by
+    rw [rat_div_le_iff hden_pos]
+    have h2 := Rat.mul_le_mul_of_nonneg_left hnK hrK1_non
+    have h3 : (u / m) * K1 * 2 * (n - K1) = 2 * ((u / m) * K1) * (n - K1) := by grind
+    have h4 : (u / m) * K1 * 2 = 2 * ((u / m) * K1) := by grind
+    grind
+  have hnum : K0 + (u / m) * K1 * (n + K0) / (n - K1) ≤
+      K0 + 2 * K1 + 4 * (u / m) * K1 := by
+    have hstep : 2 * ((u / m) * K1) ≤ 2 * K1 + 4 * ((u / m) * K1) := by
+      have : 0 ≤ 2 * K1 + 2 * ((u / m) * K1) := by
+        have hA : 0 ≤ 2 * K1 := by grind
+        have hB : 0 ≤ 2 * ((u / m) * K1) := by grind
+        grind
+      grind
+    grind
+  have hdiv := rat_div_le_div_right hnum hn
+  -- show sharpCB = 1 + (K0 + (u/m)*K1*(n+K0)/(n-K1))/n and oldCB = 1 + (K0+2K1+4(u/m)K1)/n
+  have hsharp_eq : sharpCB K0 K1 n u m =
+      1 + (K0 + (u / m) * K1 * (n + K0) / (n - K1)) / n := by
+    have hn0 : n ≠ 0 := Rat.ne_of_gt hn
+    have hkn : n - K1 ≠ 0 := Rat.ne_of_gt hden_pos
+    unfold sharpCB sharpCB_r
+    simp only [Rat.div_def]
+    grind
+  have hold_eq : oldCB K0 K1 u m n =
+      1 + (K0 + 2 * K1 + 4 * (u / m) * K1) / n := by
+    unfold oldCB
+    have hneq : 0 < n := hn
+    have hmm : m ≠ 0 := Rat.ne_of_gt hm
+    have hn0 : n ≠ 0 := Rat.ne_of_gt hn
+    have hrew : 4 * u * K1 / m = 4 * (u / m) * K1 := by
+      simp only [Rat.div_def]
+      grind
+    rw [hrew]
+  rw [hsharp_eq, hold_eq]
+  grind
+
+/-! ## Leading-exponent optimizer threshold (sharp /4 vs old /16) -/
+
+/-- Sharp leading-exponent boundary threshold `n0 (1-a)^2 / (4 (1+a))`. -/
 def K1starSharp (n0 a : Rat) : Rat :=
   n0 * (1 - a) ^ 2 / (4 * (1 + a))
 
-/-- The earlier threshold `n0 (1-a)^2/(16(1+a))`. -/
-def K1starOld (n0 a : Rat) : Rat :=
-  n0 * (1 - a) ^ 2 / (16 * (1 + a))
+theorem four_mul_K1star {n0 a : Rat} (h : 1 + a ≠ 0) :
+    4 * K1star n0 a = K1starSharp n0 a := by
+  unfold K1star K1starSharp
+  simp only [Rat.div_def]
+  grind
 
-/-- Optimizer form `K_inf(m) = K0 + K1 + K1 u0 / m`. -/
-def optKinf (K0 K1 u0 m : Rat) : Rat :=
-  K0 + K1 + K1 * u0 / m
+theorem K1starSharp_pos {n0 a : Rat} (hn0 : 0 < n0) (ha0 : 0 ≤ a) (ha1 : a < 1) :
+    0 < K1starSharp n0 a := by
+  unfold K1starSharp
+  apply rat_div_pos
+  · exact Rat.mul_pos hn0 (rat_sq_pos (by grind))
+  · exact Rat.mul_pos (by decide) (by grind)
 
-/-- Derivative numerator (positive denominator) of
-`-log(u0+m) - 2*K_inf(m)/n0`: `2 K1 u0 (u0+m) - n0 m^2`. -/
-def optDerivSharp (n0 K1 u0 m : Rat) : Rat :=
-  2 * K1 * u0 * (u0 + m) - n0 * m ^ 2
+theorem K1star_lt_sharp {n0 a : Rat} (hn0 : 0 < n0) (ha0 : 0 ≤ a) (ha1 : a < 1) :
+    K1star n0 a < K1starSharp n0 a := by
+  have h4 := four_mul_K1star (n0 := n0) (a := a) (by grind : 1 + a ≠ 0)
+  have hpos : 0 < K1starSharp n0 a := K1starSharp_pos hn0 ha0 ha1
+  have hposold : 0 < K1star n0 a := by
+    unfold K1star
+    apply rat_div_pos
+    · exact Rat.mul_pos hn0 (rat_sq_pos (by grind))
+    · exact Rat.mul_pos (by decide) (by grind)
+  grind
 
-/-- `r = u/m` is positive when `u > m > 0`. -/
-theorem rOf_pos {u m : Rat} (hm : 0 < m) (hum : m < u) : 0 < rOf u m := by
-  unfold rOf
-  exact rat_div_pos (by grind) hm
-
-/-- `r = u/m > 1` when `u > m > 0`. -/
-theorem one_lt_rOf {u m : Rat} (hm : 0 < m) (hum : m < u) : 1 < rOf u m := by
-  unfold rOf
-  rw [Rat.lt_iff_sub_pos]
-  have hdiff : u / m - 1 = (u - m) / m := by
+/-- Boundary-stationarity algebraic equivalence: the stationary condition
+`n0 (1-a)^2 = 2 K1 (1+a)((1+a)+(1-a))` is exactly `K1 = K1starSharp`. -/
+theorem lead_boundary_stationary_iff (n0 K1 a : Rat) (h1a : 1 + a ≠ 0) :
+    n0 * (1 - a) ^ 2 = 2 * K1 * (1 + a) * ((1 + a) + (1 - a)) ↔
+      K1 = K1starSharp n0 a := by
+  unfold K1starSharp
+  constructor
+  · intro h
+    have h' : n0 * (1 - a) ^ 2 = 4 * K1 * (1 + a) := by grind
     simp only [Rat.div_def]
     grind
-  rw [hdiff]
-  exact rat_div_pos (by grind) hm
-
-/-- `cSharp` is positive under the natural sign conditions. -/
-theorem cSharp_pos {K0 K1 r n : Rat} (hn : 0 < n) (hK1n : K1 < n)
-    (hK0 : 0 ≤ K0) (hK1 : 0 ≤ K1) (hr : 0 ≤ r) :
-    0 < cSharp K0 K1 r n := by
-  unfold cSharp
-  apply Rat.mul_pos
-  · have hterm : 0 ≤ K0 / n := rat_div_nonneg hK0 hn
-    grind
-  · have hd : 0 < n - K1 := by grind
-    have hterm : 0 ≤ r * K1 / (n - K1) :=
-      rat_div_nonneg (Rat.mul_nonneg hr hK1) hd
-    grind
-
-/-- `cSharp >= 1` under the natural sign conditions. -/
-theorem one_le_cSharp {K0 K1 r n : Rat} (hn : 0 < n) (hK1n : K1 < n)
-    (hK0 : 0 ≤ K0) (hK1 : 0 ≤ K1) (hr : 0 ≤ r) :
-    1 ≤ cSharp K0 K1 r n := by
-  unfold cSharp
-  have hf1 : 1 ≤ 1 + K0 / n := by
-    have : 0 ≤ K0 / n := rat_div_nonneg hK0 hn
-    grind
-  have hd : 0 < n - K1 := by grind
-  have hf2 : 1 ≤ 1 + r * K1 / (n - K1) := by
-    have : 0 ≤ r * K1 / (n - K1) :=
-      rat_div_nonneg (Rat.mul_nonneg hr hK1) hd
-    grind
-  have hf1non : 0 ≤ 1 + K0 / n := by
-    have : 0 ≤ K0 / n := rat_div_nonneg hK0 hn
-    grind
-  have hf2non : 0 ≤ 1 + r * K1 / (n - K1) := by
-    have : 0 ≤ r * K1 / (n - K1) :=
-      rat_div_nonneg (Rat.mul_nonneg hr hK1) hd
-    grind
-  have hmul := rat_mul_le_mul hf1 hf2 (by decide : (0 : Rat) ≤ 1) hf1non
-  grind
-
-/-- Expanded-form identity for `cSharp`. -/
-theorem cSharp_eq_alt {K0 K1 r n : Rat} (hn : n ≠ 0) (hKn : n - K1 ≠ 0) :
-    cSharp K0 K1 r n = cSharpAlt K0 K1 r n := by
-  unfold cSharp cSharpAlt
-  simp only [Rat.div_def]
-  grind
-
-/-- Exact first-order expansion:
-`n (cSharp - 1) = K_inf + r (K0 + K1) K1/(n - K1)`. -/
-theorem cSharp_first_order {K0 K1 r n : Rat} (hn : n ≠ 0) (hKn : n - K1 ≠ 0) :
-    n * (cSharp K0 K1 r n - 1) =
-      Kinf K0 K1 r + r * (K0 + K1) * K1 / (n - K1) := by
-  unfold cSharp Kinf
-  simp only [Rat.div_def]
-  grind
-
-/-- `cSharp` is antitone in `n` for `K0,K1,r >= 0` and `n > K1`. -/
-theorem cSharp_antitone {K0 K1 r n1 n2 : Rat}
-    (hK0 : 0 ≤ K0) (hK1 : 0 ≤ K1) (hr : 0 ≤ r)
-    (hK1n1 : K1 < n1) (hn12 : n1 ≤ n2) :
-    cSharp K0 K1 r n2 ≤ cSharp K0 K1 r n1 := by
-  have hn1 : 0 < n1 := by grind
-  have hn1K : 0 < n1 - K1 := by grind
-  have hn2K : 0 ≤ n2 - K1 := by grind
-  unfold cSharp
-  have hf1 : 1 + K0 / n2 ≤ 1 + K0 / n1 := by
-    have h := rat_div_le_div_left hK0 hn1 hn12
-    grind
-  have hf2 : 1 + r * K1 / (n2 - K1) ≤ 1 + r * K1 / (n1 - K1) := by
-    have h := rat_div_le_div_left (Rat.mul_nonneg hr hK1) hn1K (by grind : n1 - K1 ≤ n2 - K1)
-    grind
-  have hf2non : 0 ≤ 1 + r * K1 / (n2 - K1) := by
-    have h := rat_div_nonneg (Rat.mul_nonneg hr hK1) (by grind : 0 < n2 - K1)
-    grind
-  have hf1non : 0 ≤ 1 + K0 / n1 := by
-    have h := rat_div_nonneg hK0 hn1
-    grind
-  exact rat_mul_le_mul hf1 hf2 hf2non hf1non
-
-/-- Exact improvement over the older closure constant for `n >= K0 + 2K1`. -/
-theorem cSharp_le_old {K0 K1 r n : Rat}
-    (hK0 : 0 ≤ K0) (hK1 : 0 ≤ K1) (hr : 0 ≤ r)
-    (hn : 0 < n) (hK1n : K1 < n) (hKn : K0 + 2 * K1 ≤ n) :
-    cSharp K0 K1 r n ≤ cOld K0 K1 r n := by
-  have hK1nn : 0 < n - K1 := by grind
-  have hden : 0 < n * (n - K1) := Rat.mul_pos hn hK1nn
-  rw [Rat.le_iff_sub_nonneg]
-  have hdiff : cOld K0 K1 r n - cSharp K0 K1 r n =
-      K1 * (n * (2 + 3 * r) - r * K0 - (2 + 4 * r) * K1) / (n * (n - K1)) := by
-    unfold cSharp cOld
+  · intro h
+    rw [h]
     simp only [Rat.div_def]
     grind
-  rw [hdiff]
-  apply rat_div_nonneg _ hden
-  have hnum : 0 ≤ K1 * (n * (2 + 3 * r) - r * K0 - (2 + 4 * r) * K1) := by
-    have hmul : 0 ≤ (n - (K0 + 2 * K1)) * (2 + 3 * r) :=
-      Rat.mul_nonneg (by grind) (by grind)
-    have hrew : K1 * (n * (2 + 3 * r) - r * K0 - (2 + 4 * r) * K1) =
-        K1 * ((n - (K0 + 2 * K1)) * (2 + 3 * r) + (K0 + K1) * (2 + 2 * r)) := by
+
+/-- The leading-exponent interior optimizer equation `n0 m^2 = 2 K1 u0 (u0+m)`
+has at most one positive solution. -/
+theorem lead_stationary_unique {n0 K1 u0 m1 m2 : Rat} (hn0 : 0 < n0)
+    (_hK1 : 0 ≤ K1) (hu0 : 0 < u0) (hm1 : 0 < m1) (hm2 : 0 < m2)
+    (h1 : n0 * m1 ^ 2 = 2 * K1 * u0 * (u0 + m1))
+    (h2 : n0 * m2 ^ 2 = 2 * K1 * u0 * (u0 + m2)) :
+    m1 = m2 := by
+  by_cases hEq : m1 = m2
+  · exact hEq
+  · exfalso
+    have hsub : (m1 - m2) * (n0 * (m1 + m2) - 2 * K1 * u0) = 0 := by grind
+    have hposdiff : m1 - m2 ≠ 0 := by intro hz; apply hEq; grind
+    have hsum : n0 * (m1 + m2) = 2 * K1 * u0 := by
+      rcases Rat.mul_eq_zero.mp hsub with h | h
+      · exact absurd h hposdiff
+      · grind
+    have hinner_pos : 0 < (m1 + m2) * (u0 + m1) - m1 ^ 2 := by
+      have h1p : 0 < m1 * u0 := Rat.mul_pos hm1 hu0
+      have h2p : 0 < m2 * u0 := Rat.mul_pos hm2 hu0
+      have h3p : 0 < m2 * m1 := Rat.mul_pos hm2 hm1
+      have hrew : (m1 + m2) * (u0 + m1) - m1 ^ 2 =
+          m1 * u0 + m2 * u0 + m2 * m1 := by grind
+      rw [hrew]
       grind
-    rw [hrew]
-    apply Rat.mul_nonneg hK1
-    have h2 : 0 ≤ (K0 + K1) * (2 + 2 * r) :=
-      Rat.mul_nonneg (by grind) (by grind)
+    have hprod_pos : 0 < n0 * ((m1 + m2) * (u0 + m1) - m1 ^ 2) :=
+      Rat.mul_pos hn0 hinner_pos
+    have hzero : n0 * ((m1 + m2) * (u0 + m1) - m1 ^ 2) = 0 := by
+      have htmp : n0 * ((m1 + m2) * (u0 + m1)) = n0 * m1 ^ 2 := by
+        calc n0 * ((m1 + m2) * (u0 + m1))
+            = (n0 * (m1 + m2)) * (u0 + m1) := by grind
+          _ = (2 * K1 * u0) * (u0 + m1) := by rw [hsum]
+          _ = n0 * m1 ^ 2 := h1.symm
+      grind
     grind
-  exact hnum
 
-/-! ## Sharp scalar Gram closure -/
+/-! ## Exact finite-n rigorous-bound switch and rational bracket -/
 
-/-- Monotonicity of `a/(1-a)` for `0 ≤ a ≤ b < 1`. -/
-theorem ratio_one_sub_mono {a b : Rat} (_ha0 : 0 ≤ a) (hab : a ≤ b) (hb1 : b < 1) :
-    a / (1 - a) ≤ b / (1 - b) := by
-  have h1a : 0 < 1 - a := by grind
-  have h1b : 0 < 1 - b := by grind
-  rw [Rat.le_iff_sub_nonneg]
-  have hdiff : b / (1 - b) - a / (1 - a) =
-      (b - a) / ((1 - b) * (1 - a)) := by
+/-- Finite-`n` rigorous-bound parameter `C = 2 K1/n0 + 8 K1^2/(3 n0^2)`. -/
+def rigC (n0 K1 : Rat) : Rat :=
+  2 * K1 / n0 + 8 * K1 ^ 2 / (3 * n0 ^ 2)
+
+/-- Boundary polynomial `16 K1^2 + 12 n0 K1 - 3 n0^2`. -/
+def bdPoly (n0 K1 : Rat) : Rat :=
+  16 * K1 ^ 2 + 12 * n0 * K1 - 3 * n0 ^ 2
+
+theorem rigC_half_iff (n0 K1 : Rat) (hn0 : n0 ≠ 0) :
+    rigC n0 K1 = 1 / 2 ↔ bdPoly n0 K1 = 0 := by
+  unfold rigC bdPoly
+  simp only [Rat.div_def]
+  constructor <;> intro h <;> grind
+
+theorem bdPoly_lt_of_lt {n0 K1 K2 : Rat} (hn0 : 0 < n0) (h0 : 0 ≤ K1)
+    (h12 : K1 < K2) : bdPoly n0 K1 < bdPoly n0 K2 := by
+  unfold bdPoly
+  have hdiff : 16 * K2 ^ 2 + 12 * n0 * K2 - 3 * n0 ^ 2 -
+      (16 * K1 ^ 2 + 12 * n0 * K1 - 3 * n0 ^ 2) =
+      (K2 - K1) * (16 * (K1 + K2) + 12 * n0) := by grind
+  have hpos : 0 < (K2 - K1) * (16 * (K1 + K2) + 12 * n0) := by
+    apply Rat.mul_pos (by grind)
+    have hK2 : 0 ≤ K2 := by grind
+    have hsum : 0 ≤ K1 + K2 := by grind
+    have h1 : 0 ≤ 16 * (K1 + K2) := Rat.mul_nonneg (by decide) hsum
+    have h2 : 0 < 12 * n0 := Rat.mul_pos (by decide) hn0
+    grind
+  grind
+
+theorem bdPoly_at_quarter {n0 : Rat} : bdPoly n0 (n0 / 4) = n0 ^ 2 := by
+  unfold bdPoly
+  simp only [Rat.div_def]
+  grind
+
+theorem bdRoot_lt_leading {n0 K1 : Rat} (hn0 : 0 < n0) (_hK1 : 0 ≤ K1)
+    (hroot : bdPoly n0 K1 = 0) : K1 < n0 / 4 := by
+  by_cases h : K1 < n0 / 4
+  · exact h
+  · exfalso
+    have hle : n0 / 4 ≤ K1 := by grind
+    have hquarter_nonneg : 0 ≤ n0 / 4 := by
+      have : 0 < n0 / 4 := rat_div_pos hn0 (by decide)
+      grind
+    have hmono : bdPoly n0 (n0 / 4) ≤ bdPoly n0 K1 := by
+      by_cases heq : K1 = n0 / 4
+      · rw [heq]
+        exact Rat.le_refl
+      · have hlt : n0 / 4 < K1 := by grind
+        exact Rat.le_of_lt (bdPoly_lt_of_lt hn0 hquarter_nonneg hlt)
+    rw [hroot, bdPoly_at_quarter] at hmono
+    have hsqpos : 0 < n0 ^ 2 := rat_sq_pos hn0
+    grind
+
+theorem bdPoly_two_lo : bdPoly 2 (79 / 200) < 0 := by
+  unfold bdPoly
+  simp only [Rat.div_def]
+  grind
+
+theorem bdPoly_two_hi : 0 < bdPoly 2 (99 / 250) := by
+  unfold bdPoly
+  simp only [Rat.div_def]
+  grind
+
+/-- Any nonnegative rational root of the `n0 = 2` boundary quadratic lies in
+the certified bracket `(79/200, 99/250)`; the decimal root is `0.3956439...`. -/
+theorem bdRoot_two_bracket {K1 : Rat} (hK1 : 0 ≤ K1) (hroot : bdPoly 2 K1 = 0) :
+    79 / 200 < K1 ∧ K1 < 99 / 250 := by
+  constructor
+  · by_cases h : 79 / 200 < K1
+    · exact h
+    · exfalso
+      have hle : K1 ≤ 79 / 200 := by grind
+      have hmono : bdPoly 2 K1 ≤ bdPoly 2 (79 / 200) := by
+        by_cases heq : K1 = 79 / 200
+        · rw [heq]
+          exact Rat.le_refl
+        · have hlt : K1 < 79 / 200 := by grind
+          exact Rat.le_of_lt (bdPoly_lt_of_lt (by decide) hK1 hlt)
+      rw [hroot] at hmono
+      have hlo := bdPoly_two_lo
+      grind
+  · by_cases h : K1 < 99 / 250
+    · exact h
+    · exfalso
+      have hle : 99 / 250 ≤ K1 := by grind
+      have hmono : bdPoly 2 (99 / 250) ≤ bdPoly 2 K1 := by
+        by_cases heq : K1 = 99 / 250
+        · rw [heq]
+          exact Rat.le_refl
+        · have hlt : 99 / 250 < K1 := by grind
+          exact Rat.le_of_lt (bdPoly_lt_of_lt (by decide)
+            (by simp only [Rat.div_def]; grind) hlt)
+      rw [hroot] at hmono
+      have hhi := bdPoly_two_hi
+      grind
+
+/-! ## Single-edge Hermite sector leakage bound and erratum witness -/
+
+/-- `q(p) = p (1-p)`, maximized at `p = 1/2` with value `1/4`. -/
+def sectorQ (p : Rat) : Rat := p * (1 - p)
+
+/-- Rational sector leakage function `kappa = q delta^2/(1 + delta + q delta^2)`. -/
+def sectorKappaQ (q delta : Rat) : Rat :=
+  q * delta ^ 2 / (1 + delta + q * delta ^ 2)
+
+/-- Single-edge Hermite sector leakage in the variable `p`. -/
+def sectorKappa (p delta : Rat) : Rat := sectorKappaQ (sectorQ p) delta
+
+theorem sectorQ_le_quarter (p : Rat) : sectorQ p ≤ 1 / 4 := by
+  unfold sectorQ
+  have hsq : 0 ≤ (p - 1 / 2) ^ 2 := rat_sq_nonneg (p - 1 / 2)
+  have hid : 1 / 4 - p * (1 - p) = (p - 1 / 2) ^ 2 := by grind
+  grind
+
+theorem sectorQ_nonneg {p : Rat} (h0 : 0 ≤ p) (h1 : p ≤ 1) : 0 ≤ sectorQ p := by
+  unfold sectorQ
+  exact Rat.mul_nonneg h0 (by grind)
+
+theorem sectorQ_half : sectorQ (1 / 2) = 1 / 4 := by
+  unfold sectorQ
+  simp only [Rat.div_def]
+  grind
+
+theorem sectorKappaQ_mono {q q' delta : Rat} (hq : 0 ≤ q) (hqq : q ≤ q')
+    (hdelta : 0 < delta) : sectorKappaQ q delta ≤ sectorKappaQ q' delta := by
+  unfold sectorKappaQ
+  have hd : 0 < 1 + delta + q * delta ^ 2 := by
+    have hqδ : 0 ≤ q * delta ^ 2 := Rat.mul_nonneg hq (rat_sq_nonneg delta)
+    grind
+  have hd' : 0 < 1 + delta + q' * delta ^ 2 := by
+    have hqδ : 0 ≤ q' * delta ^ 2 := Rat.mul_nonneg (by grind) (rat_sq_nonneg delta)
+    grind
+  rw [rat_div_le_iff hd]
+  have hmul : q' * delta ^ 2 / (1 + delta + q' * delta ^ 2) * (1 + delta + q * delta ^ 2) =
+      q' * delta ^ 2 * (1 + delta + q * delta ^ 2) / (1 + delta + q' * delta ^ 2) := by
     simp only [Rat.div_def]
     grind
-  rw [hdiff]
-  exact rat_div_nonneg (by grind) (Rat.mul_pos h1b h1a)
+  rw [hmul, rat_le_div_iff hd']
+  have hdiff : q' * delta ^ 2 * (1 + delta + q * delta ^ 2) -
+      q * delta ^ 2 * (1 + delta + q' * delta ^ 2) =
+      (q' - q) * delta ^ 2 * (1 + delta) := by grind
+  have hnon : 0 ≤ (q' - q) * delta ^ 2 * (1 + delta) := by
+    apply Rat.mul_nonneg
+    · exact Rat.mul_nonneg (by grind) (rat_sq_nonneg delta)
+    · grind
+  grind
 
-/-- **Sharp conditional Gram-constant bound**: under
-`alpha <= CA0 - m`, `beta0 <= 1 + K0/n`, `kappa <= K1/n` with
-`m > 0`, `K0,K1 >= 0`, `n > K1`,
-`C_B^Gram(CA0) <= (1 + K0/n) (1 + r K1/(n - K1))` with `r = CA0/m`. -/
-theorem gramCB_le_sharp {B : Block2} {Bc CA0 m K0 K1 n : Rat}
-    (hD : 0 < B.D) (hS : 0 < B.S) (hBc : 0 ≤ Bc)
-    (hm : 0 < m) (hK0 : 0 ≤ K0) (hK1 : 0 ≤ K1)
-    (hn : 0 < n) (hK1n : K1 < n)
-    (hα : B.alpha ≤ CA0 - m)
-    (hβ0 : B.beta0 Bc ≤ 1 + K0 / n)
-    (hκ : B.kappa ≤ K1 / n) :
-    B.gramCB Bc CA0 ≤ cSharp K0 K1 (rOf CA0 m) n := by
-  have hA : 0 < B.A := B.A_pos_of hD hS
-  have hαpos : 0 < B.alpha := B.alpha_pos hD hS
-  have hα0 : 0 ≤ B.alpha := Rat.le_of_lt hαpos
-  have hCA0pos : 0 < CA0 := by grind
-  have hCA0ge : m < CA0 := by grind
-  have hune : CA0 - m > 0 := by grind
-  have hκ0 : 0 ≤ B.kappa := B.kappa_nonneg hD hS
-  have hκlt : B.kappa < 1 := B.kappa_lt_one hD hS
-  have hnne : n ≠ 0 := Rat.ne_of_gt hn
-  have hK1nne : n - K1 ≠ 0 := by grind
-  have hκden : 0 < 1 - B.kappa := by grind
-  have hknlt1 : K1 / n < 1 := by
-    rw [Rat.lt_iff_sub_pos]
-    have hdiff : 1 - K1 / n = (n - K1) / n := by
-      simp only [Rat.div_def]
-      grind
-    rw [hdiff]
-    exact rat_div_pos (by grind) hn
-  have hκ_le_kn : B.kappa ≤ K1 / n := hκ
-  have hK1div0 : 0 ≤ K1 / n := rat_div_nonneg hK1 hn
-  have hβ_eq : B.beta Bc = B.beta0 Bc / (1 - B.kappa) :=
-    B.beta_eq hD hS Bc
-  have hnum_nonneg : 0 ≤ 1 + K0 / n := by
-    have : 0 ≤ K0 / n := rat_div_nonneg hK0 hn
+theorem sectorKappa_le {p delta : Rat} (h0 : 0 ≤ p) (h1 : p ≤ 1) (hd : 0 < delta) :
+    sectorKappa p delta ≤ sectorKappa (1 / 2) delta := by
+  unfold sectorKappa
+  have hq := sectorQ_nonneg h0 h1
+  have hqle := sectorQ_le_quarter p
+  rw [sectorQ_half]
+  exact sectorKappaQ_mono hq hqle hd
+
+theorem sectorKappa_half_eq (delta : Rat) :
+    sectorKappa (1 / 2) delta = delta ^ 2 / (4 + 4 * delta + delta ^ 2) := by
+  unfold sectorKappa sectorKappaQ sectorQ
+  simp only [Rat.div_def]
+  grind
+
+/-- Exact single-edge maximum at `p = 1/2` and `delta = 1/(2n)`:
+`kappa = 1/(16 n^2 + 8 n + 1)`. -/
+theorem sectorKappa_erratum {n : Rat} (hn : 0 < n) :
+    sectorKappa (1 / 2) (1 / (2 * n)) = 1 / (16 * n ^ 2 + 8 * n + 1) := by
+  rw [sectorKappa_half_eq]
+  have hn0 : n ≠ 0 := Rat.ne_of_gt hn
+  simp only [Rat.div_def]
+  grind
+
+theorem sectorKappa_square_form {n : Rat} (hn : 0 < n) :
+    sectorKappa (1 / 2) (1 / (2 * n)) = 1 / (4 * n + 1) ^ 2 := by
+  rw [sectorKappa_erratum hn]
+  simp only [Rat.div_def]
+  grind
+
+theorem sectorKappa_le_n {n : Rat} (hn : 0 < n) :
+    sectorKappa (1 / 2) (1 / (2 * n)) ≤ 1 / (16 * n ^ 2) := by
+  rw [sectorKappa_erratum hn]
+  have hd1 : 0 < 16 * n ^ 2 := Rat.mul_pos (by decide) (rat_sq_pos hn)
+  have hle : 16 * n ^ 2 ≤ 16 * n ^ 2 + 8 * n + 1 := by
+    have h8 : 0 < 8 * n := Rat.mul_pos (by decide) hn
     grind
-  have hβ_le_ratio : B.beta Bc ≤ (1 + K0 / n) / (1 - B.kappa) := by
-    rw [hβ_eq]
-    exact rat_div_le_div_right hβ0 hκden
-  have hrpos : 0 < rOf CA0 m := rOf_pos hm hCA0ge
-  have hr1 : 1 < rOf CA0 m := one_lt_rOf hm hCA0ge
-  have hr0 : 0 ≤ rOf CA0 m := Rat.le_of_lt hrpos
-  have hgap_pos : 0 < CA0 - B.alpha := by grind
-  have halpha_ratio : B.alpha / (CA0 - B.alpha) ≤ rOf CA0 m - 1 := by
-    have h1 : B.alpha / (CA0 - B.alpha) ≤ B.alpha / m :=
-      rat_div_le_div_left hα0 hm (by grind : m ≤ CA0 - B.alpha)
-    have h2 : B.alpha / m ≤ (CA0 - m) / m :=
-      rat_div_le_div_right hα hm
-    have h3 : (CA0 - m) / m = rOf CA0 m - 1 := by
-      unfold rOf
-      simp only [Rat.div_def]
-      grind
-    exact Rat.le_trans h1 (by rwa [h3] at h2)
-  have h_term_le : B.alpha * B.kappa / (CA0 - B.alpha) ≤
-      (rOf CA0 m - 1) * B.kappa := by
-    have heq : B.alpha * B.kappa / (CA0 - B.alpha) =
-        (B.alpha / (CA0 - B.alpha)) * B.kappa := by
-      simp only [Rat.div_def]
-      grind
-    rw [heq]
-    exact Rat.mul_le_mul_of_nonneg_right halpha_ratio hκ0
-  have hfactor0 : 0 ≤ 1 + (rOf CA0 m - 1) * B.kappa := by
-    have hm1 : 0 ≤ rOf CA0 m - 1 := by grind
-    have := Rat.mul_nonneg hm1 hκ0
-    grind
-  have hgram_eq : B.gramCB Bc CA0 =
-      B.beta Bc * (1 + B.alpha * B.kappa / (CA0 - B.alpha)) := by
-    unfold Block2.gramCB
-    rw [B.deltaSq_eq_alpha_beta_kappa hD hS Bc]
-    simp only [Rat.div_def]
-    grind
-  have hstep1 : B.gramCB Bc CA0 ≤
-      B.beta Bc * (1 + (rOf CA0 m - 1) * B.kappa) := by
-    rw [hgram_eq]
-    apply Rat.mul_le_mul_of_nonneg_left _ (B.beta_nonneg hD hS hBc)
-    grind
-  have hβnon := B.beta_nonneg hD hS hBc
-  have hstep2 : B.beta Bc * (1 + (rOf CA0 m - 1) * B.kappa) ≤
-      ((1 + K0 / n) / (1 - B.kappa)) * (1 + (rOf CA0 m - 1) * B.kappa) :=
-    Rat.mul_le_mul_of_nonneg_right hβ_le_ratio hfactor0
-  have hstep3 : ((1 + K0 / n) / (1 - B.kappa)) *
-      (1 + (rOf CA0 m - 1) * B.kappa) ≤
-      (1 + K0 / n) * (1 + rOf CA0 m * B.kappa / (1 - B.kappa)) := by
-    have hrew : ((1 + K0 / n) / (1 - B.kappa)) *
-        (1 + (rOf CA0 m - 1) * B.kappa) =
-        (1 + K0 / n) * ((1 + (rOf CA0 m - 1) * B.kappa) / (1 - B.kappa)) := by
-      simp only [Rat.div_def]
-      grind
-    rw [hrew]
-    apply Rat.mul_le_mul_of_nonneg_left _ hnum_nonneg
-    have hratio_eq : (1 + (rOf CA0 m - 1) * B.kappa) / (1 - B.kappa) =
-        1 + rOf CA0 m * B.kappa / (1 - B.kappa) := by
-      simp only [Rat.div_def]
-      grind
-    rw [hratio_eq]
-    exact Rat.le_refl
-  have hratio_mono : B.kappa / (1 - B.kappa) ≤
-      (K1 / n) / (1 - K1 / n) :=
-    ratio_one_sub_mono hκ0 hκ_le_kn hknlt1
-  have hstep4 : rOf CA0 m * B.kappa / (1 - B.kappa) ≤
-      rOf CA0 m * (K1 / n) / (1 - K1 / n) := by
-    have h1 : rOf CA0 m * (B.kappa / (1 - B.kappa)) ≤
-        rOf CA0 m * ((K1 / n) / (1 - K1 / n)) :=
-      Rat.mul_le_mul_of_nonneg_left hratio_mono hr0
-    have h2 : rOf CA0 m * (B.kappa / (1 - B.kappa)) =
-        rOf CA0 m * B.kappa / (1 - B.kappa) := by
-      simp only [Rat.div_def]; grind
-    have h3 : rOf CA0 m * ((K1 / n) / (1 - K1 / n)) =
-        rOf CA0 m * (K1 / n) / (1 - K1 / n) := by
-      simp only [Rat.div_def]; grind
-    rwa [h2, h3] at h1
-  have hstep5 : rOf CA0 m * (K1 / n) / (1 - K1 / n) =
-      rOf CA0 m * K1 / (n - K1) := by
-    simp only [Rat.div_def]
-    grind
-  have hfinal_le : 1 + rOf CA0 m * B.kappa / (1 - B.kappa) ≤
-      1 + rOf CA0 m * K1 / (n - K1) := by
-    rw [← hstep5]
-    grind
-  have hfull : (1 + K0 / n) * (1 + rOf CA0 m * B.kappa / (1 - B.kappa)) ≤
-      cSharp K0 K1 (rOf CA0 m) n := by
-    unfold cSharp
-    exact Rat.mul_le_mul_of_nonneg_left hfinal_le hnum_nonneg
-  exact Rat.le_trans hstep1 (Rat.le_trans hstep2 (Rat.le_trans hstep3 hfull))
-
-/-- **Sharp conditional Gram closure (PSD form)**: the same hypotheses yield
-`gramPSD Bc CA0 (cSharp K0 K1 (CA0/m) n)`; only `n > K1` is required. -/
-theorem gramPSD_sharp {B : Block2} {Bc CA0 m K0 K1 n : Rat}
-    (hD : 0 < B.D) (hS : 0 < B.S) (hBc : 0 ≤ Bc)
-    (hm : 0 < m) (hK0 : 0 ≤ K0) (hK1 : 0 ≤ K1)
-    (hn : 0 < n) (hK1n : K1 < n)
-    (hα : B.alpha ≤ CA0 - m)
-    (hβ0 : B.beta0 Bc ≤ 1 + K0 / n)
-    (hκ : B.kappa ≤ K1 / n) :
-    B.gramPSD Bc CA0 (cSharp K0 K1 (rOf CA0 m) n) := by
-  have hαpos : 0 < B.alpha := B.alpha_pos hD hS
-  have hCA0 : 0 < CA0 := by grind
-  have hαlt : B.alpha < CA0 := by grind
-  have hrnon : 0 ≤ rOf CA0 m :=
-    Rat.le_of_lt (rOf_pos hm (by grind : m < CA0))
-  have hCBpos : 0 < cSharp K0 K1 (rOf CA0 m) n :=
-    cSharp_pos hn hK1n hK0 hK1 hrnon
-  exact (B.gramPSD_iff_gramCB hD hS hBc hαlt hCBpos).mpr
-    (gramCB_le_sharp hD hS hBc hm hK0 hK1 hn hK1n hα hβ0 hκ)
-
-/-- Statement-fidelity check: with `r = CA0/m`, `cOld` is exactly the earlier
-closure constant `1 + (K0 + 2K1 + 4 CA0 K1/m)/n`. -/
-theorem cOld_eq_optK_form {K0 K1 CA0 m n : Rat} (_hm : m ≠ 0) :
-    cOld K0 K1 (rOf CA0 m) n =
-      1 + (K0 + 2 * K1 + 4 * CA0 * K1 / m) / n := by
-  unfold cOld rOf
-  simp only [Rat.div_def]
-  grind
-
-/-! ## Sharpness witness: rational 2x2 block attaining `cSharp` -/
-
-/-- Scalar extremizer block `(A,C,D) = (9/100, 1/10, 10/9)`. -/
-def extBlock : Block2 := Block2.mk (9 / 100) (1 / 10) (10 / 9)
-
-/-- Coarse weight `Bc = 99/1000`. -/
-def extBc : Rat := 99 / 1000
-
-theorem ext_S : extBlock.S = 81 / 1000 := by
-  unfold extBlock Block2.S
-  simp only [Rat.div_def]
-  grind
-
-theorem ext_alpha : extBlock.alpha = 1 := by
-  unfold extBlock Block2.alpha Block2.S
-  simp only [Rat.div_def]
-  grind
-
-theorem ext_kappa : extBlock.kappa = 1 / 10 := by
-  unfold extBlock Block2.kappa
-  simp only [Rat.div_def]
-  grind
-
-theorem ext_beta0 : extBlock.beta0 extBc = 11 / 10 := by
-  unfold extBlock extBc Block2.beta0
-  simp only [Rat.div_def]
-  grind
-
-theorem ext_beta : extBlock.beta extBc = 11 / 9 := by
-  unfold extBlock extBc Block2.beta Block2.S
-  simp only [Rat.div_def]
-  grind
-
-theorem ext_deltaSq : extBlock.deltaSq extBc = 11 / 90 := by
-  unfold extBlock extBc Block2.deltaSq Block2.S
-  simp only [Rat.div_def]
-  grind
-
-theorem ext_gramCB : extBlock.gramCB extBc 3 = 77 / 60 := by
-  unfold Block2.gramCB
-  rw [ext_beta, ext_deltaSq, ext_alpha]
-  simp only [Rat.div_def]
-  grind
-
-theorem ext_cSharp : cSharp 1 1 (rOf 3 2) 10 = 77 / 60 := by
-  unfold cSharp rOf
-  simp only [Rat.div_def]
-  grind
-
-theorem ext_cOld : cOld 1 1 (rOf 3 2) 10 = 19 / 10 := by
-  unfold cOld rOf
-  simp only [Rat.div_def]
-  grind
-
-/-- The extremizer saturates the sharp closure constant exactly. -/
-theorem ext_attains_cSharp :
-    extBlock.gramCB extBc 3 = cSharp 1 1 (rOf 3 2) 10 := by
-  rw [ext_gramCB, ext_cSharp]
-
-/-- The sharp constant is strictly smaller than the old closure constant on the
-extremizer (`77/60 < 19/10`). -/
-theorem ext_sharp_strict_old :
-    cSharp 1 1 (rOf 3 2) 10 < cOld 1 1 (rOf 3 2) 10 := by
-  rw [ext_cSharp, ext_cOld]
-  simp only [Rat.div_def]
-  grind
-
-/-- The extremizer satisfies the sharp Gram hypotheses at
-`(K0,K1,n,m,CA0) = (1,1,10,2,3)`. -/
-theorem ext_gramPSD : extBlock.gramPSD extBc 3 (77 / 60) := by
-  have hD : 0 < extBlock.D := by
-    unfold extBlock
-    exact rat_div_pos (by decide : (0 : Rat) < 10) (by decide : (0 : Rat) < 9)
-  have hS : 0 < extBlock.S := by
-    rw [ext_S]
-    exact rat_div_pos (by decide : (0 : Rat) < 81) (by decide : (0 : Rat) < 1000)
-  have hBc : 0 ≤ extBc := by
-    unfold extBc
-    exact rat_div_nonneg (by decide : (0 : Rat) ≤ 99) (by decide : (0 : Rat) < 1000)
-  have h := gramPSD_sharp (B := extBlock) (Bc := extBc) (CA0 := 3) (m := 2)
-    (K0 := 1) (K1 := 1) (n := 10)
-    hD hS hBc
-    (by decide) (by decide) (by decide) (by decide) (by decide)
-    (by rw [ext_alpha]; grind)
-    (by rw [ext_beta0]; grind)
-    (by rw [ext_kappa]; exact Rat.le_refl)
-  rw [ext_cSharp] at h
+  have h := rat_div_le_div_left (a := (1 : Rat)) (c := 16 * n ^ 2)
+    (b := 16 * n ^ 2 + 8 * n + 1) (by decide) hd1 hle
   exact h
 
-/-- Exact Gram threshold of the extremizer: for every `CB > 0`,
-`gramPSD` holds iff `77/60 <= CB`. -/
-theorem ext_gram_threshold (CB : Rat) (hCB : 0 < CB) :
-    extBlock.gramPSD extBc 3 CB ↔ 77 / 60 ≤ CB := by
-  have hD : 0 < extBlock.D := by
-    unfold extBlock
-    exact rat_div_pos (by decide : (0 : Rat) < 10) (by decide : (0 : Rat) < 9)
-  have hS : 0 < extBlock.S := by
-    rw [ext_S]
-    exact rat_div_pos (by decide : (0 : Rat) < 81) (by decide : (0 : Rat) < 1000)
-  have hBc : 0 ≤ extBc := by
-    unfold extBc
-    exact rat_div_nonneg (by decide : (0 : Rat) ≤ 99) (by decide : (0 : Rat) < 1000)
-  have hαlt : extBlock.alpha < 3 := by rw [ext_alpha]; grind
-  have hiff := extBlock.gramPSD_iff_gramCB (Bc := extBc) (CA := 3) (CB := CB)
-    hD hS hBc hαlt hCB
-  rw [hiff, ext_gramCB]
-
-/-! ## Sharp optimizer algebra and the `4x` threshold -/
-
-/-- `x^2 <= x` for `0 <= x <= 1`. -/
-theorem sq_le_self_of_zero_one {x : Rat} (h0 : 0 ≤ x) (h1 : x ≤ 1) :
-    x ^ 2 ≤ x := by
-  rw [rat_pow_two]
-  have h := Rat.mul_le_mul_of_nonneg_left h1 h0
-  grind
-
-/-- Boundary value of the sharp optimizer budget:
-`K_inf = K0 + 2 K1/(1-a)` at `u0 = 1+a`, `m = 1-a`. -/
-theorem optKinf_boundary {K0 K1 a : Rat} (ha : 1 - a ≠ 0) :
-    optKinf K0 K1 (1 + a) (1 - a) = K0 + 2 * K1 / (1 - a) := by
-  unfold optKinf
-  have hsum : 1 - a + (1 + a) = 2 := by grind
-  have hrew : K1 * (1 + a) / (1 - a) + K1 = 2 * K1 / (1 - a) := by
-    have h := congrArg (fun t => K1 * t / (1 - a)) hsum
-    simp only [Rat.div_def] at h ⊢
+/-- Formal counterexample to the mis-typed intermediate formula
+`1/((n')^2 + 2 n' + 1)` at `n' = 2n = 4`: the true value is `1/81`, while
+that expression evaluates to `1/25`. -/
+theorem sector_erratum_witness :
+    sectorKappa (1 / 2) (1 / 4) = 1 / 81 ∧ (1 : Rat) / 81 ≠ 1 / 25 := by
+  constructor
+  · have h := sectorKappa_erratum (n := (2 : Rat)) (by decide)
+    have harg : (1 : Rat) / (2 * 2) = 1 / 4 := by
+      simp only [Rat.div_def]; grind
+    have hpow : (2 : Rat) ^ 2 = 4 := by decide
+    rw [← harg]
+    rw [hpow] at h
+    have hval : (16 : Rat) * 4 + 8 * 2 + 1 = 81 := by grind
+    simpa [hval] using h
+  · simp only [Rat.div_def]
     grind
-  grind
 
-/-- `K_inf(m) = K0 + r K1` with `r = (u0+m)/m`. -/
-theorem optKinf_eq_Kinf {K0 K1 u0 m : Rat} (hm : m ≠ 0) :
-    optKinf K0 K1 u0 m = Kinf K0 K1 ((u0 + m) / m) := by
-  unfold optKinf Kinf
+/-! ## Concrete calibrations -/
+
+theorem example_sharpCB_eq : sharpCB 0 (1 / 2) 2 2 1 = 5 / 3 := by
+  unfold sharpCB sharpCB_r
   simp only [Rat.div_def]
   grind
 
-/-- Stationarity equation for `optDerivSharp`:
-`2 K1 u0 (u0+m) = n0 m^2` iff `m^2 = (2 K1 u0/n0)(u0+m)`. -/
-theorem optDerivSharp_stationary_iff {n0 K1 u0 m : Rat}
-    (hn0 : n0 ≠ 0) (_hm : m ≠ 0) :
-    optDerivSharp n0 K1 u0 m = 0 ↔
-      m ^ 2 = (2 * K1 * u0 / n0) * (u0 + m) := by
-  unfold optDerivSharp
-  constructor
-  · intro h
-    have h' : 2 * K1 * u0 * (u0 + m) = n0 * m ^ 2 := by grind
-    have := congrArg (fun t => t / n0) h'
-    simp only [Rat.div_def] at this ⊢
-    grind
-  · intro h
-    have h' : 2 * K1 * u0 * (u0 + m) = n0 * m ^ 2 := by
-      have h2 := congrArg (fun t => t * n0) h
-      simp only [Rat.div_def] at h2 ⊢
-      grind
-    grind
-
-/-- Explicit boundary value of the derivative numerator at
-`u0 = 1+a`, `m = 1-a`:
-`optDerivSharp n0 K1 (1+a) (1-a) = 4(1+a)K1 - n0(1-a)^2`. -/
-theorem optDerivSharp_boundary (n0 K1 a : Rat) :
-    optDerivSharp n0 K1 (1 + a) (1 - a) =
-      4 * (1 + a) * K1 - n0 * (1 - a) ^ 2 := by
-  unfold optDerivSharp
-  have hsum : (1 + a) + (1 - a) = 2 := by grind
-  rw [hsum, rat_pow_two]
-  grind
-
-/-- **Exact `4x` boundary/interior threshold**: at `m = 1-a`, the derivative
-numerator is `<= 0` iff `K1 <= K1starSharp n0 a = n0(1-a)^2/(4(1+a))`. -/
-theorem optDerivSharp_threshold_iff {n0 K1 a : Rat}
-    (_hn0 : 0 < n0) (ha : 1 + a > 0) :
-    optDerivSharp n0 K1 (1 + a) (1 - a) ≤ 0 ↔
-      K1 ≤ K1starSharp n0 a := by
-  rw [optDerivSharp_boundary]
-  unfold K1starSharp
-  have hden : 0 < 4 * (1 + a) := by grind
-  constructor
-  · intro h
-    have h' : 4 * (1 + a) * K1 ≤ n0 * (1 - a) ^ 2 := by grind
-    rw [rat_le_div_iff hden]
-    grind
-  · intro h
-    have h' := (rat_le_div_iff hden).mp h
-    grind
-
-/-- The sharp threshold is exactly four times the earlier threshold. -/
-theorem K1starSharp_eq_four_mul_old {n0 a : Rat} (ha : 1 + a ≠ 0) :
-    K1starSharp n0 a = 4 * K1starOld n0 a := by
-  unfold K1starSharp K1starOld
+theorem example_oldCB_eq : oldCB 0 (1 / 2) 2 1 2 = 7 / 2 := by
+  unfold oldCB
   simp only [Rat.div_def]
   grind
 
-/-- Exact calibration: `n0 = 2, a = 0` gives `K1* = 1/2` (old value `1/8`). -/
-theorem K1starSharp_two_zero : K1starSharp 2 0 = 1 / 2 := by
+theorem example_sharp_le_old : sharpCB 0 (1 / 2) 2 2 1 ≤ oldCB 0 (1 / 2) 2 1 2 := by
+  rw [example_sharpCB_eq, example_oldCB_eq]
+  simp only [Rat.div_def]
+  grind
+
+theorem example_K1starSharp_two_zero : K1starSharp 2 0 = 1 / 2 := by
   unfold K1starSharp
   simp only [Rat.div_def]
   grind
 
-theorem K1starOld_two_zero : K1starOld 2 0 = 1 / 8 := by
-  unfold K1starOld
+theorem example_K1star_old_two_zero : K1star 2 0 = 1 / 8 := by
+  unfold K1star
   simp only [Rat.div_def]
   grind
 
-/-- **Boundary dominance for the sharp threshold**: for `0 <= a < 1`,
-`n0 > 0`, `K1 >= 0`, `K1 <= K1starSharp n0 a`, the derivative numerator is
-`<= 0` at every margin `m >= 1-a`; the optimum lies on the boundary `u = 2`. -/
-theorem opt_boundary_dominates_sharp {n0 K1 a m : Rat}
-    (hn0 : 0 < n0) (ha0 : 0 ≤ a) (ha1 : a < 1) (hK1 : 0 ≤ K1)
-    (hK : K1 ≤ K1starSharp n0 a) (hm : 1 - a ≤ m) :
-    optDerivSharp n0 K1 (1 + a) m ≤ 0 := by
-  have hu0 : 0 < 1 + a := by grind
-  have hbase0 : 0 ≤ 1 - a := by grind
-  have hbase1 : 1 - a ≤ 1 := by grind
-  have hbasepos : 0 < 1 - a := by grind
-  have hmpos : 0 < m := by grind
-  have hden : 0 < 4 * (1 + a) := by grind
-  have hK' : K1 * (4 * (1 + a)) ≤ n0 * (1 - a) ^ 2 := by
-    have h := (rat_le_div_iff hden).mp hK
-    grind
-  have hK'' : 4 * (1 + a) * K1 ≤ n0 * (1 - a) := by
-    have hsq : (1 - a) ^ 2 ≤ 1 - a := sq_le_self_of_zero_one hbase0 hbase1
-    have hmul : n0 * (1 - a) ^ 2 ≤ n0 * (1 - a) :=
-      Rat.mul_le_mul_of_nonneg_left hsq (Rat.le_of_lt hn0)
-    grind
-  have hlin : (1 + a) * K1 ≤ n0 * (1 - a) := by
-    have hxnon : 0 ≤ (1 + a) * K1 :=
-      Rat.mul_nonneg (by grind) hK1
-    have hx4 : (1 + a) * K1 ≤ 4 * ((1 + a) * K1) := by grind
-    have h4eq : 4 * ((1 + a) * K1) = 4 * (1 + a) * K1 := by grind
-    have hx4' : (1 + a) * K1 ≤ 4 * (1 + a) * K1 := by
-      rw [← h4eq]
-      exact hx4
-    exact Rat.le_trans hx4' hK''
-  have hbracket : 2 * K1 * (1 + a) - n0 * (m + (1 - a)) ≤ 0 := by
-    have h2 : 2 * K1 * (1 + a) ≤ 2 * (n0 * (1 - a)) := by
-      have := Rat.mul_le_mul_of_nonneg_left hlin (by decide : (0 : Rat) ≤ 2)
-      grind
-    have hmge : 2 * (1 - a) ≤ m + (1 - a) := by grind
-    have hmul : n0 * (2 * (1 - a)) ≤ n0 * (m + (1 - a)) :=
-      Rat.mul_le_mul_of_nonneg_left hmge (Rat.le_of_lt hn0)
-    grind
-  have hb : optDerivSharp n0 K1 (1 + a) (1 - a) ≤ 0 :=
-    (optDerivSharp_threshold_iff (n0 := n0) (K1 := K1) (a := a) hn0 hu0).mpr hK
-  have hdiff : optDerivSharp n0 K1 (1 + a) m =
-      optDerivSharp n0 K1 (1 + a) (1 - a) +
-        (m - (1 - a)) * (2 * K1 * (1 + a) - n0 * (m + (1 - a))) := by
-    unfold optDerivSharp
-    simp only [rat_pow_two]
-    grind
-  rw [hdiff]
-  have hprod : (m - (1 - a)) *
-      (2 * K1 * (1 + a) - n0 * (m + (1 - a))) ≤ 0 := by
-    have hbr2 : 0 ≤ n0 * (m + (1 - a)) - 2 * K1 * (1 + a) := by grind
-    have hprod2 : 0 ≤ (m - (1 - a)) *
-        (n0 * (m + (1 - a)) - 2 * K1 * (1 + a)) :=
-      Rat.mul_nonneg (by grind) hbr2
-    have heq : (m - (1 - a)) *
-        (2 * K1 * (1 + a) - n0 * (m + (1 - a))) =
-        -((m - (1 - a)) *
-          (n0 * (m + (1 - a)) - 2 * K1 * (1 + a))) := by grind
-    rw [heq]
-    grind
+/-- Exact rational extremizer block `(A,C,D,Bc) = (1, 1/3, 10/9, 11/10)`. -/
+def calBlock : Block2 := { A := 1, C := 1 / 3, D := 10 / 9 }
+
+theorem calBlock_alpha : calBlock.alpha = 1 := by
+  unfold calBlock Block2.alpha Block2.S
+  simp only [Rat.div_def]
   grind
 
-/-- Stationary-point identity:
-if `m^2 = (2 K1 u0/n0)(u0+m)` with `n0,u0,m > 0`, then
-`2 K_inf(m)/n0 = 2K0/n0 + m/u0`. -/
-theorem optKinf_stationary_identity {n0 K0 K1 u0 m : Rat}
-    (hn0 : 0 < n0) (hu0 : 0 < u0) (hm : 0 < m)
-    (hst : m ^ 2 = (2 * K1 * u0 / n0) * (u0 + m)) :
-    2 * optKinf K0 K1 u0 m / n0 = 2 * K0 / n0 + m / u0 := by
-  have hn0ne : n0 ≠ 0 := Rat.ne_of_gt hn0
-  have hu0ne : u0 ≠ 0 := Rat.ne_of_gt hu0
-  have hmne : m ≠ 0 := Rat.ne_of_gt hm
-  have humne : u0 + m ≠ 0 := by grind
-  unfold optKinf
-  simp only [Rat.div_def] at hst ⊢
+theorem calBlock_kappa : calBlock.kappa = 1 / 10 := by
+  unfold calBlock Block2.kappa
+  simp only [Rat.div_def]
   grind
 
-/-! ## Dyadic tower summability with the sharp closure -/
+theorem calBlock_beta0 : calBlock.beta0 (11 / 10) = 11 / 10 := by
+  unfold calBlock Block2.beta0
+  simp only [Rat.div_def]
+  grind
 
-/-- Under `n >= 2 K1`, `K1/(n-K1) <= 2 K1/n`. -/
-theorem kappa_le_two_kappa {K1 n : Rat} (hn : 0 < n) (hK1 : 0 ≤ K1)
-    (h2 : 2 * K1 ≤ n) : K1 / (n - K1) ≤ 2 * K1 / n := by
-  have hK1n : K1 < n := by grind
-  have hden1 : 0 < n - K1 := by grind
-  have hden2 : 0 < n * (n - K1) := Rat.mul_pos hn hden1
-  rw [Rat.le_iff_sub_nonneg]
-  have hdiff : 2 * K1 / n - K1 / (n - K1) =
-      K1 * (n - 2 * K1) / (n * (n - K1)) := by
-    simp only [Rat.div_def]
-    grind
-  rw [hdiff]
-  exact rat_div_nonneg (Rat.mul_nonneg hK1 (by grind)) hden2
+theorem calBlock_frontier :
+    calBlock.beta (11 / 10) +
+        calBlock.deltaSq (11 / 10) / ((4 / 3) - calBlock.alpha) =
+      sharpCB 1 1 10 (4 / 3) (1 / 3) := by
+  unfold calBlock Block2.beta Block2.deltaSq Block2.alpha Block2.S
+  unfold sharpCB sharpCB_r
+  simp only [Rat.div_def]
+  grind
 
-/-- Split bound: for `n >= 2 K1`, `cSharp` is bounded by the product of two
-elementary dyadic factors. -/
-theorem cSharp_le_split {K0 K1 r n : Rat}
-    (hn : 0 < n) (hK0 : 0 ≤ K0) (hK1 : 0 ≤ K1) (hr : 0 ≤ r)
-    (h2 : 2 * K1 ≤ n) :
-    cSharp K0 K1 r n ≤ (1 + K0 / n) * (1 + 2 * r * K1 / n) := by
-  unfold cSharp
-  have hK1n : K1 < n := by grind
-  have hmono : r * (K1 / (n - K1)) ≤ r * (2 * K1 / n) :=
-    Rat.mul_le_mul_of_nonneg_left (kappa_le_two_kappa hn hK1 h2) hr
-  have hleft : r * K1 / (n - K1) = r * (K1 / (n - K1)) := by
-    simp only [Rat.div_def]; grind
-  have hright : 2 * r * K1 / n = r * (2 * K1 / n) := by
-    simp only [Rat.div_def]; grind
-  have hfac : 1 + r * K1 / (n - K1) ≤ 1 + 2 * r * K1 / n := by
-    rw [hleft, hright]
-    grind
-  have hnum : 0 ≤ 1 + K0 / n := by
-    have : 0 ≤ K0 / n := rat_div_nonneg hK0 hn
-    grind
-  exact Rat.mul_le_mul_of_nonneg_left hfac hnum
+theorem calBlock_frontier_value :
+    sharpCB 1 1 10 (4 / 3) (1 / 3) = 143 / 90 := by
+  unfold sharpCB sharpCB_r
+  simp only [Rat.div_def]
+  grind
 
-/-- **Sharp dyadic tower summability**: along `n_j = n0 * 2^j`, if
-`2 K1 <= n0`, `2 K0 < n0`, `4 r K1 < n0`, every tower constant bounded by
-`cSharp K0 K1 r n_j` has total product bounded by
-`n0/(n0 - 2K0) * n0/(n0 - 4rK1)`. -/
-theorem sharp_tower_product_le {n0 K0 K1 r : Rat}
-    (hn0 : 0 < n0) (hK0 : 0 ≤ K0) (hK1 : 0 ≤ K1) (hr : 0 ≤ r)
-    (h2K1 : 2 * K1 ≤ n0)
-    (h2K0 : 2 * K0 < n0) (h4rK1 : 4 * r * K1 < n0)
-    {CB : Nat → Rat} (hCB0 : ∀ j, 0 ≤ CB j)
-    (hCB : ∀ j, CB j ≤ cSharp K0 K1 r (n0 * pow2 j)) (J : Nat) :
-    prod CB J ≤ (n0 / (n0 - 2 * K0)) * (n0 / (n0 - 4 * r * K1)) := by
-  let f : Nat → Rat := fun j => 1 + K0 / (n0 * pow2 j)
-  let g : Nat → Rat := fun j => 1 + (2 * r * K1) / (n0 * pow2 j)
-  have hpoint : ∀ j, CB j ≤ f j * g j := by
-    intro j
-    have hp : 0 < pow2 j := pow2_pos j
-    have hp1 : (1 : Rat) ≤ pow2 j := pow2_ge_one j
-    have hnj : 0 < n0 * pow2 j := Rat.mul_pos hn0 hp
-    have h2 : 2 * K1 ≤ n0 * pow2 j := by
-      have hmul : 2 * K1 * 1 ≤ 2 * K1 * pow2 j :=
-        Rat.mul_le_mul_of_nonneg_left hp1 (by grind : (0 : Rat) ≤ 2 * K1)
-      have hnp : n0 * 1 ≤ n0 * pow2 j :=
-        Rat.mul_le_mul_of_nonneg_left hp1 (Rat.le_of_lt hn0)
-      grind
-    have hs := cSharp_le_split (K0 := K0) (K1 := K1) (r := r)
-      (n := n0 * pow2 j) hnj hK0 hK1 hr h2
-    have hfg : f j * g j =
-        (1 + K0 / (n0 * pow2 j)) * (1 + 2 * r * K1 / (n0 * pow2 j)) := rfl
-    exact Rat.le_trans (hCB j) (by rw [hfg]; exact hs)
-  have hle : prod CB J ≤ prod (fun j => f j * g j) J :=
-    prod_le_prod hCB0 hpoint J
-  have hmul : prod (fun j => f j * g j) J = prod f J * prod g J :=
-    (prod_mul_prod f g J).symm
-  rw [hmul] at hle
-  have hf := dyadic_tower_prod_le (n0 := n0) (K := K0) hn0 hK0 h2K0 J
-  have hK2 : 0 ≤ 2 * r * K1 := Rat.mul_nonneg (Rat.mul_nonneg (by decide) hr) hK1
-  have h4eq : 2 * (2 * r * K1) = 4 * r * K1 := by grind
-  have hg := dyadic_tower_prod_le (n0 := n0) (K := 2 * r * K1) hn0 hK2
-    (by rw [h4eq]; exact h4rK1) J
-  rw [h4eq] at hg
-  have hf0 : 0 ≤ prod f J := by
-    apply prod_nonneg
-    intro j
-    have h : 0 ≤ K0 / (n0 * pow2 j) :=
-      rat_div_nonneg hK0 (Rat.mul_pos hn0 (pow2_pos j))
-    have h' : f j = 1 + K0 / (n0 * pow2 j) := rfl
-    rw [h']; grind
-  have hg0 : 0 ≤ prod g J := by
-    apply prod_nonneg
-    intro j
-    have h : 0 ≤ (2 * r * K1) / (n0 * pow2 j) :=
-      rat_div_nonneg hK2 (Rat.mul_pos hn0 (pow2_pos j))
-    have h' : g j = 1 + (2 * r * K1) / (n0 * pow2 j) := rfl
-    rw [h']; grind
-  have hbf : 0 ≤ n0 / (n0 - 2 * K0) :=
-    Rat.le_of_lt (rat_div_pos hn0 (by grind))
-  have hprod := rat_mul_le_mul hf hg hg0 hbf
-  exact Rat.le_trans hle hprod
+theorem calBlock_gram : calBlock.gramPSD (11 / 10) (4 / 3) (143 / 90) := by
+  have hD : 0 < calBlock.D := by
+    unfold calBlock; simp only [Rat.div_def]; grind
+  have hS : 0 < calBlock.S := by
+    unfold calBlock Block2.S; simp only [Rat.div_def]; grind
+  have hBc : 0 ≤ (11 : Rat) / 10 := by simp only [Rat.div_def]; grind
+  have hCA : 0 < (4 : Rat) / 3 := by simp only [Rat.div_def]; grind
+  have hCB : 0 < (143 : Rat) / 90 := by simp only [Rat.div_def]; grind
+  rw [calBlock.gramPSD_iff_margins hD hS hBc hCA hCB]
+  unfold Block2.gramMargins Block2.alpha Block2.beta Block2.deltaSq Block2.S
+  unfold calBlock
+  simp only [Rat.div_def]
+  grind
+
+theorem calBlock_gram_fail : ¬ calBlock.gramPSD (11 / 10) (4 / 3) 1 := by
+  have hD : 0 < calBlock.D := by
+    unfold calBlock; simp only [Rat.div_def]; grind
+  have hS : 0 < calBlock.S := by
+    unfold calBlock Block2.S; simp only [Rat.div_def]; grind
+  have hBc : 0 ≤ (11 : Rat) / 10 := by simp only [Rat.div_def]; grind
+  have hCA : 0 < (4 : Rat) / 3 := by simp only [Rat.div_def]; grind
+  have hCB : 0 < (1 : Rat) := by decide
+  have hαlt : calBlock.alpha < 4 / 3 := by
+    rw [calBlock_alpha]; simp only [Rat.div_def]; grind
+  rw [gram_frontier_iff hD hS hBc hCA hCB hαlt]
+  rw [calBlock_frontier, calBlock_frontier_value]
+  simp only [Rat.div_def]
+  grind
+
+end YM.SharpGram

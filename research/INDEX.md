@@ -704,6 +704,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_CERTIFIED_LEAN_SHARP4_PAIR_CI.md](W38_CERTIFIED_LEAN_SHARP4_PAIR_CI.md) | Kernel-checked sharp /4 threshold and pair-certificate algebra; 2214 exact checks; read-only public Lean audit/CI gate |
 | [LEAN_AUDIT_AND_PRODUCT_GAUSSIAN_C1_REFEREE.md](LEAN_AUDIT_AND_PRODUCT_GAUSSIAN_C1_REFEREE.md) | Kernel-checked Lean pair certificate closing product-Gaussian C=1 audit; clean-compile/axiom audit of 23 W38 Lean files; 23/23 exact replication |
 | [LEAN_CORE_AXIOM_AUDIT_CI.md](LEAN_CORE_AXIOM_AUDIT_CI.md) | 27 Lean theorems (seam row-sum overcount, sharp /4 threshold counterexample, exact beta16/cost16 arithmetic), complete axiom audit, and 49-check independent CI gate |
+| [W38_SHARP_GRAM_LEAN_CI.md](W38_SHARP_GRAM_LEAN_CI.md) | Init-only Lean sharp R9 Gram closure/converse, threshold and sector erratum certificates, plus public-tree verification CI |
 
 ## Existence, renormalization group, and series
 
