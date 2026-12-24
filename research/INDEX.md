@@ -531,6 +531,7 @@ the historical working archive and are listed here for provenance only.
 | [LEGAL_TORUS_FINITE_TESTBEDS.md](LEGAL_TORUS_FINITE_TESTBEDS.md) | Exact Q8/2T 2D L=2 censuses, all-square-L complexified 2D U(1) lift exclusion, and legal L=8 central-cocycle minimum-weight certificate: several candidate action-2 mechanisms excluded; general noncentral real and nonabelian complex legal-torus membership remains open. |
 | [BETA18_MOBIUS_REDTEAM_AUDIT.md](BETA18_MOBIUS_REDTEAM_AUDIT.md) | Area-16/18 orbit tables and four area-18 Mobius -1/262144 amplitudes survive; explicit cost-18 mixed spin-network witness (amplitude 1/24576) refutes complete beta-18/no-cost-18-mixed claims, corrected partial beta-18 -3455397773/136982613196800 |
 | [c17_independent_referee.md](c17_independent_referee.md) | Independent exact replication confirms area-16/18 tables, Mobius amplitudes, even-spin correction, completed cost-18 series/jet, and arithmetic; corrects the scope of cost-20 partial beta20 claims. |
+| [SU2_STRIP_BOUNDARY_REDTEAM.md](SU2_STRIP_BOUNDARY_REDTEAM.md) | Exact SU(2) strip decimation red-team: zero-coupling and negative-coupling sign counterexamples, certified finite-coupling non-Wilson mismatches, strong-coupling asymptotic sign, and single-loop scope verdict. |
 
 ## Block averaging, operator inequalities, and obstructions
 
