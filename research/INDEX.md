@@ -264,6 +264,7 @@ the historical working archive and are listed here for provenance only.
 | [FLOOR_COMPATIBLE_PRINCIPAL_SEQUENCES.md](FLOOR_COMPATIBLE_PRINCIPAL_SEQUENCES.md) | Exact floor-compatibility census, cumulative-defect obstruction, and sharp floor-correction continuity results for principal floor boxes |
 | [PRINCIPAL_BOX_CERTIFIED_BENCHMARKS.md](PRINCIPAL_BOX_CERTIFIED_BENCHMARKS.md) | Machine-checked interval certificates for 2D SU(2)/U(1) principal-box thresholds, spectra, and atom counts; exact rational finite-group Sturm/PSD certificate; finite-window indistinguishability obstruction for (P)_s |
 | [FINITE_GROUP_D4_BLOCK_SPIN_CERT.md](FINITE_GROUP_D4_BLOCK_SPIN_CERT.md) | Exact rational D4 and Z_q testbeds certify all-L block-spin equivariance, exact coarse kernels A_K, ray RG-LIM limits, and a non-straight sector obstruction. |
+| [PRINCIPAL_BOX_X1_AUDIT.md](PRINCIPAL_BOX_X1_AUDIT.md) | Adversarial audit of the conditional (ALIM-mod-C)+(SCH_p) principal-box route with repaired Schatten-tail step, exact analytic-tube hypothesis, strict-positivity counterexample, and floor/ray errata; actual 4D Wilson CTL/P remain open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
