@@ -739,6 +739,7 @@ the historical working archive and are listed here for provenance only.
 | [PRODUCT_GAUSSIAN_COHERENCE_REDTEAM.md](PRODUCT_GAUSSIAN_COHERENCE_REDTEAM.md) | Red-team audit: A-seam orthogonality counterexample (1/8) invalidates the W37 C=1 proof; exact cross-A Gram tests find no R_coh>n'^3; C* open in [1,2]. |
 | [C25_B1_STRICTPOS_PERron_WALL_BRIDGES.md](C25_B1_STRICTPOS_PERron_WALL_BRIDGES.md) | Exact primitive positive 5x5 Perron-1 transfer pair with equal traces n=1..3 and distinct gaps; K=3 Thue-Morse positive 8x8 pair; explicit C25 to mass-gap and block-averaging routes consumer chains and missing short-tail lemma. |
 | [SHARP_R9_GRAM_AND_MOMENT_NOGO.md](SHARP_R9_GRAM_AND_MOMENT_NOGO.md) | Lean-checked sharp scalar Gram closure with /4 threshold and extremizer, plus a rational order-2 moment family showing transfer-matrix bootstrap cannot bound a spectral gap from two moments. |
+| [C25_F2_Independent_Reproducibility_Package_and_Certified_Computations.md](C25_F2_Independent_Reproducibility_Package_and_Certified_Computations.md) | Independent stdlib rerun (60 PASS/0 FAIL), 13/14 C25 claim replays, manifest/dependency audit, finite-coupling 2D RG certificate, and product-Gaussian C=1 repair audit. |
 
 ## Existence, renormalization group, and series
 
