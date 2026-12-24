@@ -200,6 +200,7 @@ the historical working archive and are listed here for provenance only.
 | [LEAN_REDTEAM.md](LEAN_REDTEAM.md) | Adversarial C23 red-team: 356/356 Init-only public theorems standard-axiom kernel-checked; 88/356 in-tree axiom coverage; open-elab CI gate bypass proves False with zero findings; W37_377 /16 vs sharp /4, DeltaPerp sSup, doc/path errata, external-replay snapshot |
 | [W38_LEAN_VERIFICATION_CI.md](W38_LEAN_VERIFICATION_CI.md) | Adversarial Lean/Axiom CI gate with public-tree policy audit, kernel-replayed W38 cores, public-doc errata, external static replay, and kernel-checked boundary counterexamples |
 | [Certified_rational_interval_replication_engine_and_W38_constant_audit.md](Certified_rational_interval_replication_engine_and_W38_constant_audit.md) | Independent pure-stdlib exact/interval replication of W38/W37 constants, series, counterexamples, and operator certificates (222 PASS / 0 FAIL) |
+| [CERTIFIED_REPLICATION_ENGINE_AUDIT.md](CERTIFIED_REPLICATION_ENGINE_AUDIT.md) | Exact rational/interval engine, 47-check replication audit (47 PASS/0 FAIL), sharp finite-n optimizer certificate, and minor C13 erratum. |
 
 ## Block averaging, operator inequalities, and obstructions
 
