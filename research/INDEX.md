@@ -648,6 +648,7 @@ the historical working archive and are listed here for provenance only.
 | [actual_wilson_block_class_supremum_redteam.md](actual_wilson_block_class_supremum_redteam.md) | The proposed full block/PSD-class supremum is infinite (log 65 > log 15 at N=1; log 4641 > log 1359 at N=4); the finite log dim H_N value is exact only for K supported on the retained block, while beta~1 tails and conditional truncation certificates are independently confirmed. |
 | [WILSON_SLICE_BLOCK_SUPREMUM_AND_TAILS_REFEREE_AUDIT.md](WILSON_SLICE_BLOCK_SUPREMUM_AND_TAILS_REFEREE_AUDIT.md) | Clean-room replication confirms the compressed block-class sharp ceiling, all sector trace tails and the actual-Wilson beta=1 fixed-slice ceiling; the literal untruncated supremum formula is refuted by an unbounded symmetry-respecting counterexample; minor printed-digit and bound-direction errata are recorded. |
 | [SHARP_TWO_SIDED_TAIL_OPTIMUM.md](SHARP_TWO_SIDED_TAIL_OPTIMUM.md) | Exact sharp optimum C(s,mu) of the two-sided compression tail bound, strict domination of inherited two-sided and positivity-shift bounds with rational witnesses, and certified sharper finite Wilson-slice ceiling. |
+| [CONSUMER_DAG_V2_TUNED_BOX_WILSON.md](CONSUMER_DAG_V2_TUNED_BOX_WILSON.md) | Acyclic 64-node consumer graph mapping accepted tuned-box Wilson results to Wall-I/Wall-II/existence chains with exact constants and explicit missing hypotheses |
 
 ## Block averaging, operator inequalities, and obstructions
 
