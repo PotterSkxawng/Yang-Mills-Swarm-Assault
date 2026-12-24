@@ -356,6 +356,7 @@ the historical working archive and are listed here for provenance only.
 | [COARSE_H1_DIAGONAL_LIMIT_REDTEAM.md](COARSE_H1_DIAGONAL_LIMIT_REDTEAM.md) | Diagonal vs all-tori (H1) quantifier split, exact collective-mode and trivial-limit boundary counterexamples, and removal of bounded renormalization regularity from the Cor. 102 diagonal consumer theorem. |
 | [SDPI_GRAM_CONSUMER_BRIDGE_WALL_II.md](SDPI_GRAM_CONSUMER_BRIDGE_WALL_II.md) | Certified non-circular consumer DAG, cross-campaign interface constants, exact rate-budget frontier for the SDPI Gram closure, and named missing Wilson hypotheses; no actual-Wilson claim. |
 | [SDPI_CONSUMER_CONTRACT_E_H2_MASS_GAP.md](SDPI_CONSUMER_CONTRACT_E_H2_MASS_GAP.md) | Consumer-ready H2/mass-gap theorem cards and exact constants from the sharp SDPI Gram chain, with E separation, non-circular DAG, and nine certified errata. |
+| [EXACT_PRODUCT_SDP_THRESHOLDS_LEAN_CORE.md](EXACT_PRODUCT_SDP_THRESHOLDS_LEAN_CORE.md) | Exact brackets for SDPI boundary thresholds, Cor. 102 rational constants, Schur counterexamples, and axiom/statement-fidelity audit |
 
 ## Block averaging, operator inequalities, and obstructions
 
