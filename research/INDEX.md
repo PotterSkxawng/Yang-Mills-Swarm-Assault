@@ -742,6 +742,7 @@ the historical working archive and are listed here for provenance only.
 | [SHARP_R9_GRAM_AND_MOMENT_NOGO.md](SHARP_R9_GRAM_AND_MOMENT_NOGO.md) | Lean-checked sharp scalar Gram closure with /4 threshold and extremizer, plus a rational order-2 moment family showing transfer-matrix bootstrap cannot bound a spectral gap from two moments. |
 | [C25_F2_Independent_Reproducibility_Package_and_Certified_Computations.md](C25_F2_Independent_Reproducibility_Package_and_Certified_Computations.md) | Independent stdlib rerun (60 PASS/0 FAIL), 13/14 C25 claim replays, manifest/dependency audit, finite-coupling 2D RG certificate, and product-Gaussian C=1 repair audit. |
 | [MOONSHOT_FRAMEWORK_MAP_AND_MOMENT_BOOTSTRAP_NOGO.md](MOONSHOT_FRAMEWORK_MAP_AND_MOMENT_BOOTSTRAP_NOGO.md) | State map of alternate 4D SU(2) YM frameworks, three concrete attacks, and exact all-K transfer-matrix moment-matching counterexample |
+| [CHIEF_REFEREE_C01_C04_TRIAGE.md](CHIEF_REFEREE_C01_C04_TRIAGE.md) | Certified triage of C01-C04 with parity/K=112 corrections, rho_N=3 erratum, earlier coarse-transfer counterexample, earlier blind LP correction, and cross-checks (59 PASS/0 FAIL). |
 
 ## Existence, renormalization group, and series
 
