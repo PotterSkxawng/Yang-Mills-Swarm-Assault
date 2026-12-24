@@ -252,6 +252,7 @@ the historical working archive and are listed here for provenance only.
 | [TUNED_BOX_RATIONAL_CORE.md](TUNED_BOX_RATIONAL_CORE.md) | Kernel-checked sharp compression tail, purity sandwich, sparse-character counterexample, and exact tuned-box constant certificates |
 | [C01_CLEAN_RERUN.md](C01_CLEAN_RERUN.md) | Independent manifest-pinned pure-stdlib rerun: 12/12 checks (129 subchecks), 12/12 seed hashes, 12/12 tamper detections, exact dependency record |
 | [TUNED_BOX_ATTACK_TARGETS.md](TUNED_BOX_ATTACK_TARGETS.md) | Exact-credit source map, top-five attack list, constants, and scope corrections for the 4D SU(2) Wilson tuned-box transfer trace |
+| [D_SU2_TUNED_BOX_AND_POTTS.md](D_SU2_TUNED_BOX_AND_POTTS.md) | Exact rational-interval tuned-box transfer trace curve for 2+1D SU(2) single-plaquette Wilson theory and a local Potts-chain benchmark |
 
 ## Block averaging, operator inequalities, and obstructions
 
