@@ -962,6 +962,7 @@ the historical working archive and are listed here for provenance only.
 | [SDPI_GRAM_COR102_ATTACK_REGISTER.md](SDPI_GRAM_COR102_ATTACK_REGISTER.md) | Line-locked Cor. 102 dependency DAG, reconciled sharp constants, quantifier locks, and five concrete proof-or-refutation attacks with exact source credits |
 | [INTERMEDIATE_SDP_GRAM_SUMMABILITY_AND_BUDGET_OPTIMIZER.md](INTERMEDIATE_SDP_GRAM_SUMMABILITY_AND_BUDGET_OPTIMIZER.md) | Exact summability characterization of intermediate-law SDPI towers, rational counterexample towers separating power-law uniformity from termwise decay, and the exact budgeted leakage optimizer with phase transition |
 | [C08_CLASS_FUNCTION_SEPARATORS_WILSON_TESTBED.md](C08_CLASS_FUNCTION_SEPARATORS_WILSON_TESTBED.md) | Exact finite-group and SU(2)-class testbeds certify E'=0, C_A=infinity for real class functions in deterministic layered separators and rank-1-vs-full temporal transfer at zero vs nonzero temporal plaquette coupling; actual 4D SU(2) Wilson targets remain OPEN. |
+| [C08_OPENING_MAP_AND_TOP_FIVE_ATTACKS.md](C08_OPENING_MAP_AND_TOP_FIVE_ATTACKS.md) | Line-locked opening map and five concrete next attacks for the Wilson H2/H1/BP_loc/gauge-compression/separator programme, with exact credits, kill tests, and the exact missing Wilson input. |
 
 ## Existence, renormalization group, and series
 
