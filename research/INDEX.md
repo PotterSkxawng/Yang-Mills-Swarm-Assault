@@ -348,6 +348,7 @@ the historical working archive and are listed here for provenance only.
 | [SU2_WILSON_FIBRE_SECOND_ORDER.md](SU2_WILSON_FIBRE_SECOND_ORDER.md) | Exact small-coupling perturbation of the unit-plaquette fibre mode: R(beta)=(1+2/n')-beta^2/n'^2+O(beta^3), with no first-order drift. |
 | [SDPI_GRAM_THRESHOLD_AND_PROPAGATION_AUDIT.md](SDPI_GRAM_THRESHOLD_AND_PROPAGATION_AUDIT.md) | Claim, lane, and ledger audit with threshold and propagation disambiguation, exact inherited-constant checks, scope separators, and a varpi0=1/2 quantifier repair; all Wilson inputs remain open. |
 | [LEVEL_DEPENDENT_THEOREM101_SPLIT_OPTIMUM.md](LEVEL_DEPENDENT_THEOREM101_SPLIT_OPTIMUM.md) | Exact recurrence for the level-dependent Theorem 101 optimum, with certified benchmark improvement over Cor. 102 and constant-margin rates |
+| [FINITE_LEVEL_SDPI_PRODUCT_OPTIMIZER.md](FINITE_LEVEL_SDPI_PRODUCT_OPTIMIZER.md) | Exact finite-horizon optimizer, thresholds, three-norm cross-leakage frontier, and conditional Wilson constants; actual Wilson inputs remain open |
 
 ## Block averaging, operator inequalities, and obstructions
 
