@@ -1324,6 +1324,7 @@ the historical working archive and are listed here for provenance only.
 | [4D_SU2_WILSON_BAKRY_EMERY_CEILING.md](4D_SU2_WILSON_BAKRY_EMERY_CEILING.md) | Exact linkwise curvature threshold beta=1/3, CD failure for beta>1/3, and global CD holds for beta<1/15 on actual finite-volume 4D SU(2) Wilson theory. |
 | [QUEUE_AUDIT_2.md](QUEUE_AUDIT_2.md) | Read-only audit of the Wave 39 submission inbox: clean latest packages, superseded copies, blocked destinations, orphan directory, and cross-wave ordering hazards |
 | [Exact_testbed_certification_of_cross_A_Gram_A_seam_orthogonality_and_f.md](Exact_testbed_certification_of_cross_A_Gram_A_seam_orthogonality_and_f.md) | Exact finite testbeds confirm the product-Gaussian cross-A Gram and A-seam counterexample, exhibit a non-Gaussian product law with the same Gram and finite-group Haar degeneracy, and audit wrapping and n'=2 boundaries; actual Wilson remains open. |
+| [COHERENCE_CONSUMER_CONTRACT_V2.md](COHERENCE_CONSUMER_CONTRACT_V2.md) | Corrected actual-Wilson scope contract for coherence-based mass-gap transport: rate-exponent thresholds, coherence-price gap ceiling, weighted-constant downgrade to [2,12/5], and open Wilson inputs |
 
 ## Existence, renormalization group, and series
 
