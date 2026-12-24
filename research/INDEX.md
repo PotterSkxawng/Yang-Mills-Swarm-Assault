@@ -711,6 +711,7 @@ the historical working archive and are listed here for provenance only.
 | [FLUX_TWIST_MULTIDEFECT_BRIDGE.md](FLUX_TWIST_MULTIDEFECT_BRIDGE.md) | Sharp multi-defect 64-vertex twist-to-trace bridge, exact four-torus FVC weighted-slack functional and calibrated allocations, strict multi-defect witness, and consumer DAG with every missing Wilson input named. |
 | [FLUX_TWIST_DATA_BOX_ORACLE.md](FLUX_TWIST_DATA_BOX_ORACLE.md) | Exact data-box supremum and decision oracle for flux/twist interval data, calibrated consumer cards for E, the mass gap and H2, exact constants and W40 scope audit. |
 | [LEAN_RATIONAL_CORE_127_SUBSET_Z2_3_FLUX_TWIST.md](LEAN_RATIONAL_CORE_127_SUBSET_Z2_3_FLUX_TWIST.md) | Kernel-checked Lean 4 core and exact rational certificate for finite-N Z_2^3 Walsh identities, sharp all-127-subset twist-budget LP table, blind-sector and sharpness witnesses, and the rational scalar threshold. |
+| [C04_FVC_WEIGHTED_SLACK_CLEANROOM_RERUN.md](C04_FVC_WEIGHTED_SLACK_CLEANROOM_RERUN.md) | Independent 56-check clean-room certification of the four-torus FVC weighted slack allocation, 127-subset LP constants, shape tables, 47,089-profile optima, certified roots, neutral purity, sharp kernels, and five byte-identical pinned seed reruns with corruption controls. |
 
 ## Block averaging, operator inequalities, and obstructions
 
