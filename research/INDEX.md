@@ -731,6 +731,7 @@ the historical working archive and are listed here for provenance only.
 | [coherence-core-formalization.md](coherence-core-formalization.md) | Lean 4 kernel-checked finite product-Gaussian coherence core and exact certificate: corrected 4-star law, 8-star K_W>=2 and Lemma L refutation, n'=2 boundary, V2 arithmetic; actual Wilson remains open. |
 | [C05_CLEANROOM_RERUN.md](C05_CLEANROOM_RERUN.md) | Independent pinned clean-room replay of 15 coherence/weighted checks (58,846 assertions, 0 failures), two deterministic clean-room verifiers (125 checks), and 8 negative controls; confirms corrected 4-star values, 8-star sharp weighted family, n'=2 boundary; actual 4D SU(2) Wilson coherence remains open. |
 | [Actual_Wilson_coherence_openings_fixed_star_correction_and_five_concre.md](Actual_Wilson_coherence_openings_fixed_star_correction_and_five_concre.md) | Line-locked opening map, certified correction to a 4-star weighted-coherence comparison, and five credited attacks for actual-Wilson character-chaos, weighted, seam and intermediate-law coherence |
+| [LOCAL_GAUSSIAN_COHERENCE_DICHOTOMY.md](LOCAL_GAUSSIAN_COHERENCE_DICHOTOMY.md) | Local finite-range 4D Gaussian block laws give Theta(n'^3) diagonal coherence and Theta(1) weighted coherence uniformly in torus size, while nonlocal rank-one covariance gives Theta(n'^4); any nonzero local coarse-fibre cross mode is discontinuous at the common-mode-free endpoint. |
 
 ## Block averaging, operator inequalities, and obstructions
 
