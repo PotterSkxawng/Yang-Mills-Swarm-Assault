@@ -749,6 +749,7 @@ the historical working archive and are listed here for provenance only.
 | [fibre-margin-rational-core-certificate.md](fibre-margin-rational-core-certificate.md) | Machine-checked Lean 4 rational core and exact certificate for scalar fibre-margin and D-block algebra. |
 | [FIBRE_MARGIN_CLEAN_RERUN.md](FIBRE_MARGIN_CLEAN_RERUN.md) | Independent pure-stdlib rerun and pinned manifest reproducing seven accepted exact check suites and an 83-check clean-room recomputation of fibre-margin block constants, product-Haar counts, and the exact 4D Z2 Ising small-torus table. |
 | [FIBRE_MARGIN_W40_ATTACK_MAP.md](FIBRE_MARGIN_W40_ATTACK_MAP.md) | Scout map of the newest fibre-margin/D-block/weighted-M2 openings, five credited concrete attacks, propagated errata register, and exact remaining actual-Wilson leaves. |
+| [FIBRE_MARGIN_L6_SCALE_NO_GO.md](FIBRE_MARGIN_L6_SCALE_NO_GO.md) | Exact arithmetic on legal 4D block tori: c0=(M/n')^4=(L/n)^4=q^4 is tower-invariant but has infimum 1 (not attained) and supremum +infinity; explicit extremal legal towers refute any uniform-in-scale c0/q bound; S1 admissibility margin and base-site plaquette count certified by 13615 exact checks. |
 
 ## Block averaging, operator inequalities, and obstructions
 
