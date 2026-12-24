@@ -690,6 +690,7 @@ the historical working archive and are listed here for provenance only.
 | [NONZERO_MOMENTUM_CONES_CW_SIGN.md](NONZERO_MOMENTUM_CONES_CW_SIGN.md) | Boundary-case audit of the reduced toron model: nonzero-momentum zero modes of the adjoint fiber operator, non-uniform conical slope at identity holonomy, and exact scaling showing positive cW restores (B°); actual Wilson remains open. |
 | [TORON_CONSUMER_DAG_V2.md](TORON_CONSUMER_DAG_V2.md) | Consumer DAG v2 and exact recomputation from the accepted two-sided K=238 Ritz certificate, with refined thresholds, escape factors, named missing hypotheses and no-edge certificates for the mass-gap, block-averaging and constructive-existence routes. |
 | [WILSON_SCOPE_FIREWALL_TORON_W40.md](WILSON_SCOPE_FIREWALL_TORON_W40.md) | Recertified sharp toron thresholds, consumer contract for Smith E, H2 and the mass gap, and corrected overclaims; all actual 4D Wilson targets remain open. |
+| [TORON_K238_LEAN_CERT.md](TORON_K238_LEAN_CERT.md) | LEAN 4 Init-only kernel-checked rational core and independent machine-checkable inertia/Taylor certificate for the K=238 constant-mode toron Ritz intervals, two-sided all-beta threshold, Omega allowance, and statement-fidelity audit. |
 
 ## Block averaging, operator inequalities, and obstructions
 
