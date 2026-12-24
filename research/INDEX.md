@@ -468,6 +468,7 @@ the historical working archive and are listed here for provenance only.
 | [C14_LEDGER_ERRATA_AUDIT.md](C14_LEDGER_ERRATA_AUDIT.md) | Line-locked ledger audit: finite-volume density constant factor-2 correction and extremal-log maximizer missing 1/log L correction, plus cross-seed constant certification. |
 | [Physical_weight_6_dictionary_quotient_and_first_order_d_C_6_B4_channel.md](Physical_weight_6_dictionary_quotient_and_first_order_d_C_6_B4_channel.md) | Physical weight-6 dictionary has dimension 500 and an 889-dimensional B4-equivariant first-order residual-frame channel survives; the ambient multiplicity 1373 is corrected to 889. |
 | [WEIGHTED_I1_OPERATOR_FLOOR.md](WEIGHTED_I1_OPERATOR_FLOOR.md) | Sharp large-field admissibility exponent 7A0/4, exact varpi gap, and a multiscale accumulation obstruction isolating the failing floor lemma. |
+| [Weight_6_B4_multiplicity_correction_and_exact_d_C_5_subtraction.md](Weight_6_B4_multiplicity_correction_and_exact_d_C_5_subtraction.md) | Ambient 1373 is an overcount; actual first-order multiplicity lies in [1,1048], and exact d_C<=5 subtraction requires the full 142-dimensional space including the 36-dimensional quotient |
 
 ## Block averaging, operator inequalities, and obstructions
 
