@@ -1,0 +1,40 @@
+import YM.W38_382.Core
+import YM.W38_382.Seam
+
+#print axioms YM.W38_382.rat_pow_two
+#print axioms YM.W38_382.rat_div_nonneg
+#print axioms YM.W38_382.rat_div_pos
+#print axioms YM.W38_382.rat_le_div_iff
+#print axioms YM.W38_382.rat_mul_le_mul
+#print axioms YM.W38_382.Kinf_eq_ratio
+#print axioms YM.W38_382.CBstar_n_minus_one_eq
+#print axioms YM.W38_382.Kinf_at_boundary
+#print axioms YM.W38_382.stationary_iff
+#print axioms YM.W38_382.threshold_iff
+#print axioms YM.W38_382.stationary_unique
+#print axioms YM.W38_382.Kinf_strictAnti
+#print axioms YM.W38_382.boundary_dominates
+#print axioms YM.W38_382.K1star4_eq_four_mul_old
+#print axioms YM.W38_382.old_boundary_value
+#print axioms YM.W38_382.old_boundary_a0
+#print axioms YM.W38_382.example_K1star4
+#print axioms YM.W38_382.example_K1starOld
+#print axioms YM.W38_382.example_threshold_ratio
+#print axioms YM.W38_382.example_stationary_rational
+#print axioms YM.W38_382.example_Kinf_rational
+#print axioms YM.W38_382.example_deriv_bracket_lo
+#print axioms YM.W38_382.example_deriv_bracket_hi
+#print axioms YM.W38_382.example_Kinf_at_boundary_K1_half
+#print axioms YM.W38_382.Seam.rat_pow_two
+#print axioms YM.W38_382.Seam.rat_pow_three
+#print axioms YM.W38_382.Seam.rat_pow_four
+#print axioms YM.W38_382.Seam.rat_sq_nonneg
+#print axioms YM.W38_382.Seam.Rcut_eq
+#print axioms YM.W38_382.Seam.Tfull_eq_16_Rcut_add
+#print axioms YM.W38_382.Seam.correction_square
+#print axioms YM.W38_382.Seam.correction_pos
+#print axioms YM.W38_382.Seam.Tfull_gt_16_Rcut
+#print axioms YM.W38_382.Seam.rawUnion_eq
+#print axioms YM.W38_382.Seam.Tfull_values
+#print axioms YM.W38_382.Seam.Rcut_values
+#print axioms YM.W38_382.Seam.rawUnion_at2
