@@ -930,6 +930,7 @@ the historical working archive and are listed here for provenance only.
 | [SDPI_GRAM_COR102_DAG_N2.md](SDPI_GRAM_COR102_DAG_N2.md) | Conditional Corollary 102 chain closed with certified acyclic dependency DAG, sharp constants, and exact n^{-2} thresholds; actual Wilson inputs remain open. |
 | [N2_SDPI_GRAM_OPTIMIZER_AND_FRONTIER.md](N2_SDPI_GRAM_OPTIMIZER_AND_FRONTIER.md) | Exact finite-product optimizer and rational-certified thresholds on the n-2 SDPI Gram branch plus the constrained frontier. |
 | [C07_L1_SDPI_GRAM_CHAIN_AND_REFINED_RATES.md](C07_L1_SDPI_GRAM_CHAIN_AND_REFINED_RATES.md) | Complete C07-L1 proof chain with input independence, exact beta_W=0 window, precise open intermediate-rung lemma, and refined 0.11663 conditional rate |
+| [SDPI_GRAM_N2_MARGIN_PHASE_TRANSITION.md](SDPI_GRAM_N2_MARGIN_PHASE_TRANSITION.md) | Exact n^-2 margin envelope, critical-margin c/n phase transition, and certified product-optimizer boundary thresholds |
 
 ## Existence, renormalization group, and series
 
