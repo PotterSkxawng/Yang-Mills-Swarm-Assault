@@ -573,6 +573,7 @@ the historical working archive and are listed here for provenance only.
 | [TRACE_BOUNDARY_FIXED_DIMENSION.md](TRACE_BOUNDARY_FIXED_DIMENSION.md) | Newton identities fix the trace-bootstrap threshold at dimension d=K+1 (d=K+2 if the Perron eigenvalue is known), with exact strictly positive rational counterexample pairs at the sharp boundary; actual 4D SU(2) Wilson remains open. |
 | [MOONSHOT_CONSUMER_DAG_WALL_BRIDGE.md](MOONSHOT_CONSUMER_DAG_WALL_BRIDGE.md) | Maps alternate-framework results to actual-Wilson consumer terminals with exact constants and named missing hypotheses; actual Wilson stays OPEN. |
 | [Scope_Contract_for_E_H2_and_the_Mass_Gap.md](Scope_Contract_for_E_H2_and_the_Mass_Gap.md) | Consumer theorem statements and constants for Smith E, One Cube H2, and v4 M0 routes with certified scope barriers |
+| [MOONSHOT_FINITE_ALGEBRAIC_CORE.md](MOONSHOT_FINITE_ALGEBRAIC_CORE.md) | Lean 4 kernel-checked finite core: Thue-Morse trace-only transfer-matrix counterexample with positive rational 4x4 pair, single-plaquette loop-moment W_6 counterexample, and degree-4 RG mismatch -1/24; 4D Wilson remains open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
