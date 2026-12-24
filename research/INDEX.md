@@ -612,6 +612,7 @@ the historical working archive and are listed here for provenance only.
 | [CAMPAIGN_LANE_CONTROL_COMPLIANCE_AUDIT.md](CAMPAIGN_LANE_CONTROL_COMPLIANCE_AUDIT.md) | Snapshot compliance audit of directive, ledger, and dossier freshness across 20 live research campaigns; flags one stale dossier and one orphaned ledger lane. |
 | [CERTIFIED_COMPUTATION_AUDIT_C01_C05.md](CERTIFIED_COMPUTATION_AUDIT_C01_C05.md) | Independent pass/fail audit with corrected constants and explicit errata for principal-box interval certificates, constant-mode Ritz traces, and weighted-coherence 4-star values |
 | [CERTIFIED_COMPUTATION_AUDIT_C06_C10.md](CERTIFIED_COMPUTATION_AUDIT_C06_C10.md) | Clean-room rerun of 257 C06-C10 exact checks; one anchor-count refutation and minor errata |
+| [C11_C15_CERTIFIED_COMPUTATION_AUDIT.md](C11_C15_CERTIFIED_COMPUTATION_AUDIT.md) | Independent clean-room rerun of C11-C15 certified computations with pass/fail table and nine localized errata |
 
 ## Block averaging, operator inequalities, and obstructions
 
