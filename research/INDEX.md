@@ -791,6 +791,7 @@ the historical working archive and are listed here for provenance only.
 | [BOUNDED_DENSITY_BARRIER_AND_COST20_AUDIT.md](BOUNDED_DENSITY_BARRIER_AND_COST20_AUDIT.md) | All-chaos barrier lambda_n >= a/b for bounded-density product/Gaussian tilts; independent exact audit of cost-20 mixed families C,D |
 | [BP_LOC_LAYERED_SEPARATOR.md](BP_LOC_LAYERED_SEPARATOR.md) | PROVED BP_loc(n',1), eps=(n0/L0)^4, for deterministic common-mode compact-group layered pure-link separators (gauge-covariant repair), giving E+FVC+(H1)+RP+rank-one+BP_loc =/=> (H2)_diag with exact E'=0, C_A=infinity; 322-check stdlib certificate |
 | [Nonabelian_layered_separators_and_sharp_commuting_4_tuple_defect.md](Nonabelian_layered_separators_and_sharp_commuting_4_tuple_defect.md) | Proves N4(G)//G/>=21 for all nonabelian finite groups (>=8 all groups) and extends full-support E+FVC+(H1)+RP not=> (H2)_diag layered separators to every finite group |
+| [BRIDGE_REPAIRS_AND_BOUNDARY_CERTIFICATES.md](BRIDGE_REPAIRS_AND_BOUNDARY_CERTIFICATES.md) | C22/C23 exploitation: rank-repaired (H1)+(H2)+BP_loc not=>E separator, certified q in (1027,1028) and cyclic sharp transition, earlier multi-layer erratum, earlier reconciliation, FT-W boundary bound, Lean rational core. |
 
 ## Existence, renormalization group, and series
 
