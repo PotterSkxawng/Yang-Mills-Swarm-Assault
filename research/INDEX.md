@@ -618,6 +618,7 @@ the historical working archive and are listed here for provenance only.
 | [PUBLIC_CLAIM_HASH_AUDIT.md](PUBLIC_CLAIM_HASH_AUDIT.md) | Independent hash, artifact and clean-room replay audit of 679 candidate public packages: 675 digests verified, four reports reproduced byte-identically, a six-cell CE-1 truncation-table erratum corrected, and metadata, missing-artifact and duplicate-destination blockers flagged. |
 | [LEAN_CORE_AXIOM_CI.md](LEAN_CORE_AXIOM_CI.md) | Bounded kernel, axiom, token, and statement-fidelity CI over 19 Lean candidate cores; three certified finite cores, exact failures logged. |
 | [LEAN_BUILD_QUEUE.md](LEAN_BUILD_QUEUE.md) | Three-slot flock semaphore with refusal, timeout, and booking guarantees for concurrent Lean builds |
+| [LEAN_PUBLIC_CI_AUDIT.md](LEAN_PUBLIC_CI_AUDIT.md) | Independent source-level audit of the public Lean tree and Wave 39 Lean submissions: unresolved audit imports, sorry/native_decide policy mismatch, stale module map/paths, and pre-merge fixes for six submissions; actual Wilson remains OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
