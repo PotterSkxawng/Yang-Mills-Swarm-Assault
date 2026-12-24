@@ -453,6 +453,7 @@ the historical working archive and are listed here for provenance only.
 | [TRAJECTORY_SHARP_UV_OS_CHAIN.md](TRAJECTORY_SHARP_UV_OS_CHAIN.md) | Corrected sharp trajectory UV-transfer threshold and certified shortest OS-core chain |
 | [step-invariance-obstruction-balaban-smith.md](step-invariance-obstruction-balaban-smith.md) | Line-level audit and a block-spin counterexample show rescaling invariance does not imply step invariance of Balaban-Smith Gaussian-factor constants; conditional increment positivity rests on an unproved, generally false identification. |
 | [UV_TRANSFER_THREE_CLASS_PHASE_DIAGRAM.md](UV_TRANSFER_THREE_CLASS_PHASE_DIAGRAM.md) | Exact sharp thresholds, critical exponent nu=2, n0 criterion, and SU(2) Wilson instantiation for three admissible trajectory classes |
+| [DYADIC_DOUBLING_EXACT_OPTIMUM.md](DYADIC_DOUBLING_EXACT_OPTIMUM.md) | Exact rational optimum at seed 2/137, sharp self-consistent seed threshold bracket, and improved certified gap rate 29/6250 |
 
 ## Block averaging, operator inequalities, and obstructions
 
