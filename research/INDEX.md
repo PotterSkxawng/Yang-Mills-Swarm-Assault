@@ -513,6 +513,7 @@ the historical working archive and are listed here for provenance only.
 | [UVWING_REDTEAM_W39.md](UVWING_REDTEAM_W39.md) | Red-team audit of UV-wing barriers: Gaussian all-chaos and bounded-density barriers confirmed, smooth non-Gaussian counterexample repaired to a bounded test, winding-loop/coset/random-walk constants replicated, and SPIN/character and coarse-local wording errata recorded. |
 | [UVWING_X2_REFEREE_BARRIERS_AND_ERRATA.md](UVWING_X2_REFEREE_BARRIERS_AND_ERRATA.md) | X2 replication: 114/114 exact checks pass; two scope errata corrected; actual Wilson open |
 | [SEPARATED_PARITY_WILSON_LOOP_BOUNDARY.md](SEPARATED_PARITY_WILSON_LOOP_BOUNDARY.md) | Hidden parity triples at toroidal separation L/3 yield smooth full-support scalar-covariance witnesses at every cube size below L/3 and a gauge-invariant U(1) Wilson-loop analogue, leaving actual 4D SU(2) Wilson open. |
+| [UV_WING_BRIDGE_CONSUMER_DAG.md](UV_WING_BRIDGE_CONSUMER_DAG.md) | Exact C16 consumer DAG with Gaussian/bounded-density barrier constants, Wall-II endpoint threshold, SVG-W budget, and named missing Wilson hypotheses |
 
 ## Block averaging, operator inequalities, and obstructions
 
