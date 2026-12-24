@@ -598,6 +598,7 @@ of the Yang-Mills mass gap.
 - **C19 certified OPE channel subtraction, damped endpoint window, aggregate bound, B4 parity and dependency DAG** 28256 exact builder checks + 43931 independent verifier checks pass, 22/22 corruption mutations rejected; finite algebra PROVED, Wilson chain PROVED-CONDITIONAL, actual Wilson OPEN.
 - **C19 independent reproducibility package, minimax correction, and audit** Independent C19 verifier 219/0; corrected prior absolute-budget quantifier; minor errata to prior reports; Wilson (I1)/(I2)/E OPEN.
 - **Uniform Polymer Response, Rigorous UPT Bridge, Exact Curved-Log Constants** Uniform KP polymer response theorem closes the wrapping-polymer Lipschitz step in (UPT)=>(R0)=>E with explicit constants; exact curved-log inverse constants and a density-norm counterexample certified by 966 checks.
+- **All-exponent log-loss norms, curved-log phase boundary, and tower audit** Proved exact all-exponent p=4 log-loss cross-weight norm zeta(beta)/16 for beta>=alpha+1 and curved-log phase boundary a=1, certified rational intervals, identified a V3 tower erratum, and ran 423 exact checks with 10 corruption tests.
 
 ## See also
 

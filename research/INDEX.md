@@ -657,6 +657,7 @@ the historical working archive and are listed here for provenance only.
 | [GAUGE_COMPRESSION_CORE.md](GAUGE_COMPRESSION_CORE.md) | Axiom-clean Lean core + exact Fraction certificates: 1D Z2 4->2 frontiers, 2D/3D Walsh frontiers, 4D beta=0 n'/(n'+2) separation, positive-beta exact single-link bounds, audit/errata |
 | [C15_REPRO_RERUN.md](C15_REPRO_RERUN.md) | F2 reproducibility package, exact 1D theorem, 2D BL/H2 certificates, low-K/3D/toron reruns, C15 audit |
 | [GAUGE_COMPRESSION_SECTOR_TESTBEDS.md](GAUGE_COMPRESSION_SECTOR_TESTBEDS.md) | Isotypic compression is one-way: full-space H2 differs from gauge-invariant H2 (1D Z2 ring C_A^min 1 vs 0); exact toron-weight theorem; 1D-3D testbeds and gauge-artifact criterion. |
+| [DILATION_LOG_NORM_CURVED_WEIGHTS.md](DILATION_LOG_NORM_CURVED_WEIGHTS.md) | Exact cross-weight norm zeta(beta)/16 for all real beta>=alpha+1, curved-log index-4 phase boundary a=1, certified intervals, tower V3 erratum, and corruption tests |
 
 ## Existence, renormalization group, and series
 
