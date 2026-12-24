@@ -583,6 +583,7 @@ the historical working archive and are listed here for provenance only.
 | [FINITE_VOLUME_TORON_SURFACES_JETS_SU2.md](FINITE_VOLUME_TORON_SURFACES_JETS_SU2.md) | Exact surface enumeration on periodic small boxes gives rational strong-coupling jets through x^6 at beta 1.0 and 1.1 and exposes wrapped weight-4 toron finite-volume dominance. |
 | [CONSTRUCTIVE_QFT_SCALING_GAP_OBSTRUCTION.md](CONSTRUCTIVE_QFT_SCALING_GAP_OBSTRUCTION.md) | Proves a cutoff-scaling transfer-gap theorem and exact free-scalar/rational counterexamples separating five gap quantifiers; isolates the open rescaled volume-uniform Wilson gap lemma. |
 | [4D_WILSON_SINGLE_LINK_DECIMATION_NOGO.md](4D_WILSON_SINGLE_LINK_DECIMATION_NOGO.md) | Exact no-go: single-link marginal of actual 4D SU(2) Wilson weight contains 15 six-link loops with coefficient beta^2/8 |
+| [C20_ADVERSARIAL_AUDIT_MONOTONICITY_GAP_AND_CLAIM_RECHECKS.md](C20_ADVERSARIAL_AUDIT_MONOTONICITY_GAP_AND_CLAIM_RECHECKS.md) | Independent exact audit finds a repairable global-monotonicity proof gap in the positive-transfer threshold lemma, confirms live exact-arithmetic claims, and flags one minor Phi_* wording slip; all actual-Wilson targets remain open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
