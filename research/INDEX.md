@@ -251,6 +251,7 @@ the historical working archive and are listed here for provenance only.
 | [TUNED_BOX_CONSUMER_CONTRACT.md](TUNED_BOX_CONSUMER_CONTRACT.md) | Certified consumer contract for X<=1/8192 => D<=Phi_*(c)<2/137 => E, with explicit missing Wilson hypotheses and errata |
 | [TUNED_BOX_RATIONAL_CORE.md](TUNED_BOX_RATIONAL_CORE.md) | Kernel-checked sharp compression tail, purity sandwich, sparse-character counterexample, and exact tuned-box constant certificates |
 | [C01_CLEAN_RERUN.md](C01_CLEAN_RERUN.md) | Independent manifest-pinned pure-stdlib rerun: 12/12 checks (129 subchecks), 12/12 seed hashes, 12/12 tamper detections, exact dependency record |
+| [TUNED_BOX_ATTACK_TARGETS.md](TUNED_BOX_ATTACK_TARGETS.md) | Exact-credit source map, top-five attack list, constants, and scope corrections for the 4D SU(2) Wilson tuned-box transfer trace |
 
 ## Block averaging, operator inequalities, and obstructions
 
