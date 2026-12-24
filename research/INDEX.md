@@ -537,6 +537,7 @@ the historical working archive and are listed here for provenance only.
 | [CORRECTED_PARTIAL_SERIES_LEAN_CERT.md](CORRECTED_PARTIAL_SERIES_LEAN_CERT.md) | Lean 4 kernel certificate for the corrected-partial series through beta^18 and cost<=16 Borel jet, with a statement-fidelity erratum for the legacy beta^18 module |
 | [EXACT_SERIES_BOREL_RERUN.md](EXACT_SERIES_BOREL_RERUN.md) | Hash-pinned pure-stdlib clean rerun reproducing the campaign exact series, Borel-Stokes jet, cost-20 mixed-family and combinatorial constants with 60/60 checks and flagging a beta^18 baseline-scope subtlety. |
 | [EVEN_SPIN_GAP_COARSE_WILSON_SERIES.md](EVEN_SPIN_GAP_COARSE_WILSON_SERIES.md) | Independent exact audit confirms omitted even-spin insertions in the coarse Wilson series and maps five concrete attacks |
+| [corrected_borel_stokes_even_spin.md](corrected_borel_stokes_even_spin.md) | Exact recomputation corrects the strong-coupling Borel-Stokes and H2 constants after the missing even-spin sector while t=2 non-cancellation survives. |
 
 ## Block averaging, operator inequalities, and obstructions
 
