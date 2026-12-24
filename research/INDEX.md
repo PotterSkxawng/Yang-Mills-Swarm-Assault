@@ -309,6 +309,7 @@ the historical working archive and are listed here for provenance only.
 | [ANISOTROPIC_SWITCHING_BOUNDARY_AUDIT.md](ANISOTROPIC_SWITCHING_BOUNDARY_AUDIT.md) | Exact limits, free-rotor boundary phase diagram and erratum, Bernstein 2D Z2 dominance certificates, and actual-Wilson no-switching margin. |
 | [FLUX_TWIST_CONSUMER_BRIDGE.md](FLUX_TWIST_CONSUMER_BRIDGE.md) | Exact consumer DAG and calibrated thresholds from finite-volume flux/twist sector algebra to Wall-I, Wall-II, and the constructive-existence route, with missing Wilson inputs named |
 | [FLUX_TWIST_CONSUMER_CARDS.md](FLUX_TWIST_CONSUMER_CARDS.md) | Consumer-ready theorem cards, exact constants, and overclaim corrections bridging finite-volume flux/twist sector algebra to E, the mass gap, and H2. |
+| [C04_FINITE_WALSH_LEAN_CORE.md](C04_FINITE_WALSH_LEAN_CORE.md) | Lean 4 kernel proof of Walsh identities, all-127-subset sharp LP constants, rational threshold, sharpness, blind obstruction, and partial-twist certificate core |
 
 ## Block averaging, operator inequalities, and obstructions
 
