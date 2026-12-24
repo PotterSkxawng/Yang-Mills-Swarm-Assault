@@ -816,6 +816,7 @@ the historical working archive and are listed here for provenance only.
 | [SCALAR_REDUCTION_L10.md](SCALAR_REDUCTION_L10.md) | Automatic state-moving coboundary reduces fixed-B CFN to the scalar sequence b_k=c_{2,k}(R_*^G); exact criterion, explicit C_v, normalization erratum, sharp rate and transient/saturated checks. |
 | [UV_OS_TRANSFER_AND_BALABAN_SMITH_LOCKS.md](UV_OS_TRANSFER_AND_BALABAN_SMITH_LOCKS.md) | Campaign C18: sharp single-condition UV-transfer theorem, E+-/window/counterexample obstructions, conditional existence chain, and print-lock patches (Clay OPEN). |
 | [UV_OS_TRANSFER_SHARP_AND_LAST_WINDOW.md](UV_OS_TRANSFER_SHARP_AND_LAST_WINDOW.md) | Exact sharp UV-transfer thresholds, rational last-window counterexample to the (0.31) reading, and conditional closure via step-independence of b_j |
+| [UV_TRANSFER_SHARPNESS_AND_OS_SEPARATION.md](UV_TRANSFER_SHARPNESS_AND_OS_SEPARATION.md) | Exact feasible set and sharp window witness for Smith Prop. 4.30; LF2 density-envelope no-go; B4-symmetrized Gaussian E1/E4 separation. |
 
 ## See also
 
