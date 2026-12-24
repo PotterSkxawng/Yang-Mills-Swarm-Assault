@@ -344,6 +344,7 @@ the historical working archive and are listed here for provenance only.
 | [FIBRE_MARGIN_CONSUMER_BRIDGE.md](FIBRE_MARGIN_CONSUMER_BRIDGE.md) | Decides the fibre-margin bridge question: sufficient conditional, conservative not necessary, exact q-criterion; consumer-ready H2/E/mass-gap cards, sharpened feasibility budget, and certified erratum corrections |
 | [FIBRE_MARGIN_RATIONAL_CORE.md](FIBRE_MARGIN_RATIONAL_CORE.md) | Machine-checked rational core of the fibre-margin sandwich, scalar families, tower/count arithmetic and product-Gaussian finite spectra, with independent exact certificate (112 PASS) |
 | [C06_CLEAN_RERUN_MANIFEST.md](C06_CLEAN_RERUN_MANIFEST.md) | All three seed suites replay byte-identically (72/55/322 pass), a clean-room stdlib rerun passes 194/194 checks with a hash-pinned manifest, and four minor seed errata are logged |
+| [FIBRE_MARGIN_ATTACK_MAP.md](FIBRE_MARGIN_ATTACK_MAP.md) | Scout map of newest openings, five concrete attacks, and adjudicated errata |
 
 ## Block averaging, operator inequalities, and obstructions
 
