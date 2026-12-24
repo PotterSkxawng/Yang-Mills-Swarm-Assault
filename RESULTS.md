@@ -613,6 +613,7 @@ of the Yang-Mills mass gap.
 - **Lean statement fidelity: WP0, public docs, and external formalizations** Certified statement-fidelity audit: 41/41 checks pass; no public Lean theorem proves WP0/Clay; key stale doc/Lean anchors and patches recorded ( legacy /16 vs earlier sharp /4; W2A class; W2B sSup; W9A vacuous bridge; 3 code sorry in 2 files).
 - **Sharp product-Gaussian coherence C*=1 via capacity/variance lemma** sharp product-Gaussian coherence C*=1 proved by a capacity/variance lemma; all-g R_coh<=n'^3 in the product-Gaussian testbed (actual Wilson open).
 - **Bidisc mixed-derivative extremal and non-autonomous moving-CFN classification** bidisc extremal bracket [1.01863921,4/3) with linear class exact 1; non-autonomous moving-CFN classification theorem.
+- **O(4)-equivariant Taylor-order-2 quotient obstruction in C19 OPE subtraction** proves Hom_O4(Sym^2 R4 x R4, V5/DF)=1 at Taylor order 2 with explicit integer witness, sharpening the C19 d_C=5 quotient obstruction beyond B4 symmetry.
 
 ## See also
 
