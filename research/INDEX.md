@@ -291,6 +291,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_CONSUMER_SCOPE_BRIDGE.md](TORON_CONSUMER_SCOPE_BRIDGE.md) | Exact rational consumer constants and scope-guarded implications for (B°), (B_tun), E, (H2), and the mass gap |
 | [TORON_K210_RATIONAL_CORE.md](TORON_K210_RATIONAL_CORE.md) | Lean-kernel-checked rational bounds and exact Sylvester inertia certificates for the K=210 degree-4 torus Ritz obstruction |
 | [TORON_K210_CLEAN_RERUN.md](TORON_K210_CLEAN_RERUN.md) | Clean-room stdlib-only rerun reproduces exact K=210/K=238 toron Ritz certificates, all-beta table, odd-sector erratum, and 1027/1028 boundary; manifest and dependency list included. |
+| [TORON_PRINCIPAL_BOX_SCOUT_AND_CONSTANT_REGISTER.md](TORON_PRINCIPAL_BOX_SCOUT_AND_CONSTANT_REGISTER.md) | External-source verdict, reconciled constants, errata, new K=210 anisotropic brackets, five attacks |
 
 ## Block averaging, operator inequalities, and obstructions
 
