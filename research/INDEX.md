@@ -805,6 +805,7 @@ the historical working archive and are listed here for provenance only.
 | [MOVING_COBOUNDARY_L10.md](MOVING_COBOUNDARY_L10.md) | Exact iff classification and moving-coordinate CFN theorem replacing step-homogeneity; certified constants, sharpness witnesses, errata, and acyclic dependency DAG |
 | [C17_CERTIFIED_TUBE_LYAPUNOV_NORMAL_FORM.md](C17_CERTIFIED_TUBE_LYAPUNOV_NORMAL_FORM.md) | Exact model-class certificates: sharp tube feasibility pinch, rational Lyapunov PSD certificate for the Jordan barrier, and anchored-vs-scheme CFN second-order adjudication |
 | [L10_SI_QUANTIFIER_CFN_CERTIFICATION.md](L10_SI_QUANTIFIER_CFN_CERTIFICATION.md) | Quantifier collapse theorem for uniform asymptotic (SI+), exact moving-coboundary iff and offset classification, transient/saturated counterexamples, and certified pure-stdlib testbed (56 PASS, 0 FAIL); actual Wilson L10 remains OPEN. |
+| [critical_log_heterogeneity_cfn.md](critical_log_heterogeneity_cfn.md) | Exact critical exponent alpha=1 limit 1/A for log-heterogeneous CFN drift, geometric transient minimax C/2 and sharp averaged bounds, plus moving-CFN normalization/uniqueness/quantifier audits (model-class PROVED/certified; actual Wilson OPEN). |
 
 ## See also
 
