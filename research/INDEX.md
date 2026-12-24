@@ -551,6 +551,7 @@ the historical working archive and are listed here for provenance only.
 | [Exact_low_dimensional_degree_optimal_and_finite_group_testbeds_for_pro.md](Exact_low_dimensional_degree_optimal_and_finite_group_testbeds_for_pro.md) | Exact testbeds show weighted coherence is dimension-critical at 4D, degree-1 star8 maximizes the weighted ratio, uniform finite groups have zero cut projections, and stale 4-star/K_W=1 citations are audited. |
 | [SCALAR_REDUCTION_REDTEAM_AUDIT.md](SCALAR_REDUCTION_REDTEAM_AUDIT.md) | Adversarial audit of the O4c/L10/CFN scalar-reduction chain: finite-depth estimator A_L erratum, composition maximum logging erratum, two quantifier/uniformity clarifications, and 76/76 independent survival checks. |
 | [INDEPENDENT_REPLICATION_W39.md](INDEPENDENT_REPLICATION_W39.md) | Clean-room replication passes coherence, phase-boundary, Ritz and flat-support claims; finds a false layered BP_loc phase-selection lemma and a frontier-formula erratum. |
+| [Boundary_audit_of_certified_interval_engines_tail_truncation_verifier_.md](Boundary_audit_of_certified_interval_engines_tail_truncation_verifier_.md) | Exact-rational boundary audit: fail-open theta tail counterexample, 6/6 verifier mutations rejected, sharp Schmidt rank thresholds, K=1 extension, and three confirmed errata. |
 
 ## Block averaging, operator inequalities, and obstructions
 
