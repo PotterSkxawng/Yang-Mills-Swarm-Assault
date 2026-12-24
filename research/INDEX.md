@@ -523,6 +523,7 @@ the historical working archive and are listed here for provenance only.
 | [CORRECTED_COARSE_ACTIVITY_SERIES_AND_BOREL_JET.md](CORRECTED_COARSE_ACTIVITY_SERIES_AND_BOREL_JET.md) | Connected even-spin insertions omitted at cost 10 refute the old beta^10..beta^18 coefficients and cost<=18 Borel jet; exact corrected coefficients and t=2 jet through cost 16 are given with the cost-18 residual isolated. |
 | [BOREL_STOKES_DESCENDANT_JET.md](BOREL_STOKES_DESCENDANT_JET.md) | Exact Q2 composition rule and second-order Stokes jumps through beta^-2 for three nonlinear descendants of the corrected cost-16 spin-network activity, with a sign-aligned no-cancellation certificate. |
 | [beta18_missing_even_spin_cost18.md](beta18_missing_even_spin_cost18.md) | Exact cost-10 counterexample, exhaustive cost-18 missing even-spin enumeration (20,528 configs, 393 orbits), and four of five exact monomial amplitudes |
+| [borel_stokes_jet18_erratum.md](borel_stokes_jet18_erratum.md) | Independent exact cost-18 Borel jet reproduction plus corrected-partial jet from missing even-spin monomials; remaining cost-18 input isolated |
 
 ## Block averaging, operator inequalities, and obstructions
 
