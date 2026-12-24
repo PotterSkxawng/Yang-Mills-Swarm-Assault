@@ -480,6 +480,7 @@ the historical working archive and are listed here for provenance only.
 | [C14_CONSUMER_DAG_BRIDGE.md](C14_CONSUMER_DAG_BRIDGE.md) | Accepted C14/C19 weighted-OPE, subtraction, Ward/F3 and reconstruction results attach to the global consumer graph only at I2 as a sufficient four-root refinement; Wall-I (E) and Wall-II (H2_diag, Def-44, Z/AC) are untouched, with exact constants and cut sets. |
 | [E_MASS_GAP_H2_WILSON_SCOPE_CARD.md](E_MASS_GAP_H2_WILSON_SCOPE_CARD.md) | Scope-locked consumer card and exact constants for the E-seed, mass-gap routes (E and Wall-II H2/BP), and H2 compression, with eleven errata and 475 exact checks. |
 | [F1_CORE_FORMALIZATION_CERTIFICATE.md](F1_CORE_FORMALIZATION_CERTIFICATE.md) | Self-contained Lean core for channel/subtraction thresholds, adaptive cutoff, cap-1 lower bound, WPD floor, plaquette-count arithmetic; exact 384-element B4 weight-6 certificate |
+| [C14_INDEPENDENT_RERUN_PACKAGE.md](C14_INDEPENDENT_RERUN_PACKAGE.md) | Clean one-command rerun certifies the C14 finite/kinematic core with 347 exact checks and zero failures, including the 1373-dimensional first-order weight-6 channel, the {0,4,5} subtraction lattice, weighted floor criteria and Ward/reconstruction DAG. |
 
 ## Block averaging, operator inequalities, and obstructions
 
