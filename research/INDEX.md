@@ -659,6 +659,7 @@ the historical working archive and are listed here for provenance only.
 | [PRINCIPAL_BOX_TIME_SET_DETERMINATION_2.md](PRINCIPAL_BOX_TIME_SET_DETERMINATION_2.md) | Uniform exponential tightness plus convergence on any unbounded or positive-accumulation time set forces the full trace limit for finite-multiplicity positive spectra, while an explicit Gamma-density pair shows sparse Blaschke-convergent time sets fail in the weighted finite-measure class. |
 | [PRINCIPAL_4D_Z2_2X1X1.md](PRINCIPAL_4D_Z2_2X1X1.md) | Exact rational 32-dimensional reduction of the 4D Z2 Wilson transfer operator on the spatial 2x1x1 torus gives 31 positive excited atoms and certified box-time thresholds 37 (tanh beta=1/2) and 15 (tanh beta=1/3), with a 1x1x1 reduction check and finite-group volume-growth separator; actual 4D SU(2) Wilson targets remain open. |
 | [PRINCIPAL_BOX_CHAIN_RG_OBSTRUCTION.md](PRINCIPAL_BOX_CHAIN_RG_OBSTRUCTION.md) | Repairs the shortest-chain reduction and tail step for the principal-box trace limit, and constructs a strictly positive reflection-positive cubic transfer family with nontrivial all-ray coarse limit that fails full trace convergence. |
+| [principal-box-p-s-hankel-variational-4d-benchmarks.md](principal-box-p-s-hankel-variational-4d-benchmarks.md) | Exact Hankel determinant criterion and scaling-window characterization for (P)_s; local 4D finite-group projector counterexample with finite flux atoms; 4D free-Maxwell infinite-atom benchmark; actual SU(2) Wilson remains open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
