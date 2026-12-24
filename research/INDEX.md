@@ -696,6 +696,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_COMPACT_ALLBETA.md](TORON_COMPACT_ALLBETA.md) | Exact all-beta Peter-Weyl comparison on SU(2)^3/SO(3)_Ad with the centre-invariant lift W_c brackets the compact toron transition at 0.0735<beta_c<0.076, strictly below the flat-chart Ritz threshold 0.0882, with exact sectorwise non-failure up to beta=1/6. |
 | [C04_FLUX_TWIST_VERDICT.md](C04_FLUX_TWIST_VERDICT.md) | Independent exact audit re-certifies finite-N flux/twist constants, the 64-vertex Fano cover catalogue, 127-subset and S3/S2 thresholds, and sharp boundary kernels; actual-Wilson principal-box inputs remain open and an inherited matrix-print erratum and sibling check-log discrepancy are flagged. |
 | [FLUX_TWIST_DEPUTY_LEDGER_AUDIT.md](FLUX_TWIST_DEPUTY_LEDGER_AUDIT.md) | Independent governance audit of claim coverage, lane ownership, overlap flags, stale openings, check-log status, and scope hygiene, with all actual-Wilson targets left open. |
+| [STRONG_COUPLING_SHAPE_LP_FACES.md](STRONG_COUPLING_SHAPE_LP_FACES.md) | Exact strong-coupling asymptotics on rectangular tori classify every twist subset as LP-sharp or strictly ceilinged for cubic, S2 (both aspect orderings) and generic Wilson boxes. |
 
 ## Block averaging, operator inequalities, and obstructions
 
