@@ -360,6 +360,7 @@ the historical working archive and are listed here for provenance only.
 | [LAYERED_PHASE_ERRATUM_AND_SEPARATOR_SURVIVAL.md](LAYERED_PHASE_ERRATUM_AND_SEPARATOR_SURVIVAL.md) | Odd-line exterior posterior omitted: exact witness 1/10 > 1/16 = m^4, corrected per-mode ceiling m^2, separator survives at BP_loc(n',1) |
 | [C08_SEPARATOR_CAPACITY_LEDGER.md](C08_SEPARATOR_CAPACITY_LEDGER.md) | BP_loc(n',1) does not imply H2 in the deterministic common-mode layered separator, with exact capacity constants and a correction to the 1-m^4 phase rule |
 | [WEAK_COUPLING_FULL_H2_FLOOR.md](WEAK_COUPLING_FULL_H2_FLOOR.md) | Weak coupling forces lambda_min_perp <= 1/8 at cube side 2 and lifts the full-space H2 A-floor to at least 8 versus 1 at beta=0 |
+| [LAYERED_CLASS_FUNCTION_PHASE_CONSTANTS_AND_PETER_WEYL_AUDIT.md](LAYERED_CLASS_FUNCTION_PHASE_CONSTANTS_AND_PETER_WEYL_AUDIT.md) | Exact latent-posterior factor, valid BP_loc rate 1-m^2 Lambda(g)^2 rho_K for real class functions and SU(2) classes, certified finite-group table, and exact D8 audit of the n'-link response bound. |
 
 ## Block averaging, operator inequalities, and obstructions
 
