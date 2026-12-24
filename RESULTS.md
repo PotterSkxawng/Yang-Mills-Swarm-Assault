@@ -645,6 +645,7 @@ of the Yang-Mills mass gap.
 - **Sharp weighted coherence K_W=2 and refutation of the 1/n' lemma** Weighted coherence constant in the product-Gaussian testbed is exactly 2, refuting the claimed 1.
 - **Sharp fixed-dimension boundary and counterexamples for transfer-matrix trace bootstraps** Exact rational minimal-dimension trace-bootstrap counterexamples sharpen the finite-volume transfer-matrix obstruction.
 - **Alternate-Framework Moonshot Scout: Five Concrete Attacks on 4D SU(2) Wilson** Line-locked alternate-framework scout map and five concrete attacks on actual 4D SU(2) Wilson; actual-Wilson targets remain OPEN.
+- **Finite-Volume Toron Surfaces and Exact Strong-Coupling Jets for 4D SU(2) Wilson** Exact finite-volume toron surfaces and strong-coupling jets for 4D SU(2) Wilson.
 
 ## See also
 
