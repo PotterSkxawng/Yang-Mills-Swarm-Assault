@@ -599,6 +599,7 @@ the historical working archive and are listed here for provenance only.
 | [EXTERNAL_LEAN_4Y_M_AUDIT_W39.md](EXTERNAL_LEAN_4Y_M_AUDIT_W39.md) | Static-clean MIT Lean library at 6cc48089ce (693/693 axioms consistent) with exact rational StarCert replay; mass-gap and box-certificate claims are conditional reductions, README counts stale, kernel replay open. |
 | [EXTERNAL_YATES_DEC2026_LATTICE_DELTA_W39.md](EXTERNAL_YATES_DEC2026_LATTICE_DELTA_W39.md) | Fresh Zenodo/arXiv/literature sweep finds a 403-record unrefereed December 2026 lattice-gauge preprint series and independently checks its 4D SU(2) Wilson constants: log-Sobolev range beta<3/16, two-live-link maximal correlation beta/(1+beta), and a single-plaquette local-minimum obstruction to trace-forced negative curvature. |
 | [Independent_Hand_Proof_Audit_of_a_Certified_SU_3_Lattice_Plaquette_Bou.md](Independent_Hand_Proof_Audit_of_a_Certified_SU_3_Lattice_Plaquette_Bou.md) | Line-by-line audit of the analytic transfer layer behind a certified fixed-beta SU(3) lattice plaquette bound finds no gap or erratum; exact constants rechecked, and a fresh community census rerun flagged as same-party. |
+| [EXTERNAL_MONITOR_CREDIT_CONTINUITY.md](EXTERNAL_MONITOR_CREDIT_CONTINUITY.md) | Fresh primary-source watch with 22 new open-licensed Yates preprints line-locked and a consolidated source credit and licence register |
 
 ## Block averaging, operator inequalities, and obstructions
 
