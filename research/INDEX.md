@@ -732,6 +732,7 @@ the historical working archive and are listed here for provenance only.
 | [Campaign_C25_moonshot_alternate_framework_theorems_and_obstructions.md](Campaign_C25_moonshot_alternate_framework_theorems_and_obstructions.md) | Exact transfer-matrix bootstrap no-go, 2D exact-RG non-closure, loop-moment counterexample, heat-bath gap; 4D Wilson OPEN. |
 | [SHARP_1D_ALLCHAOS_SDPI_EXTREMUM.md](SHARP_1D_ALLCHAOS_SDPI_EXTREMUM.md) | Exact proof of the sharp finite-n all-chaos product-Gaussian compressed-SDPI constant and residual path/cycle lemma closure |
 | [Testbed_reproduction_suite_product_Gaussian_coherence_repair_and_discr.md](Testbed_reproduction_suite_product_Gaussian_coherence_repair_and_discr.md) | 77-check pure-stdlib testbed; independent proof of product-Gaussian coherence C=1; four discrepancy and errata findings |
+| [Finite_Volume_Wrapping_on_the_2_4_SU_2_Wilson_Torus_and_Certified_Char.md](Finite_Volume_Wrapping_on_the_2_4_SU_2_Wilson_Torus_and_Certified_Char.md) | Exact 24-plane wrapping defect at beta^4 on the 2^4 torus, weight-6 surface census, and certified rational Bessel intervals/cutoff table |
 
 ## Existence, renormalization group, and series
 
