@@ -352,6 +352,7 @@ the historical working archive and are listed here for provenance only.
 | [SHARPENED_H1_FINITE_TORUS_CORRIDOR_AND_CONSUMER_THRESHOLD.md](SHARPENED_H1_FINITE_TORUS_CORRIDOR_AND_CONSUMER_THRESHOLD.md) | Exact rational optimization of the SU(2) finite-torus H1 column-sum corridor, certified k=12..16 tables, exact finite-volume and coupling ceilings, and bracketed repaired-consumer threshold vs the Smith rate. |
 | [N2_LEAKAGE_EXACT_CONSTANTS_AND_TESTBEDS.md](N2_LEAKAGE_EXACT_CONSTANTS_AND_TESTBEDS.md) | Certified exact thresholds, fixed-margin phase law, sharp rational attainers, and finite-group/finite-box separators |
 | [COR102_DAG_AND_WILSON_GRAM_REDTEAM.md](COR102_DAG_AND_WILSON_GRAM_REDTEAM.md) | Quantifier repair, sharpness-class separation, constant errata, and OPEN Wilson Gram leaves |
+| [INDEPENDENT_REPLICATION_SDPI_GRAM_REFEREE.md](INDEPENDENT_REPLICATION_SDPI_GRAM_REFEREE.md) | Clean-room exact-arithmetic replication of Gram closure, exact-product optimizers, finite-level optimizer, and Cor. 102 constants; three non-load-bearing errata; actual Wilson inputs remain open |
 
 ## Block averaging, operator inequalities, and obstructions
 
