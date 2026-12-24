@@ -1152,6 +1152,7 @@ the historical working archive and are listed here for provenance only.
 | [SU2_WEIGHTED_CF_SN_NORMS.md](SU2_WEIGHTED_CF_SN_NORMS.md) | Exact weighted Plancherel contraction theorem for SU(2) spin-network norms (C_w=(sum w_alpha^2)^(1/2); constant-1 weights w_d=(pi^2/6-1)^(-1/2)/d) and explicit bounded class function phi=sign(cos theta) with divergent character l1 norm proving (UCA*) does not imply unweighted character-basis (CF)_SN in the SU(2) one-site model class; recoupling signs audited; actual-Wilson (CF)_SN OPEN. |
 | [Balaban_PBG_page_image_audit_sharp_power_sum_ceiling.md](Balaban_PBG_page_image_audit_sharp_power_sum_ceiling.md) | Page-image read of PBG (3.132)/Thms 3.12,3.15 and CMP 98 (15); sharp discrete power-sum ceiling; exact kappa, beta_B, E_pm locks; Lean beta_B patch audit |
 | [UVWING_W39_SCOUT_ATTACKS.md](UVWING_W39_SCOUT_ATTACKS.md) | Scout source verdict and five ranked attacks for the UV-wing (GC*)/(CD-poly-W) fine/fibre witness-or-barrier target, with exact credits and a 36-check exact audit. |
+| [STRICT_POSITIVE_TRACE_BOOTSTRAP.md](STRICT_POSITIVE_TRACE_BOOTSTRAP.md) | All-K strictly positive rational symmetric isospectral transfer-matrix pairs with matching traces through K, different trace at K+1, and different mass gaps; exact 218-check certificate |
 
 ## Existence, renormalization group, and series
 
