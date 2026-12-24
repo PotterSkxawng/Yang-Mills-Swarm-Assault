@@ -527,6 +527,7 @@ the historical working archive and are listed here for provenance only.
 | [PROJECTIVE_FLAT_LEGAL_TORUS_T2_EXCLUSION.md](PROJECTIVE_FLAT_LEGAL_TORUS_T2_EXCLUSION.md) | Exact cohomological classification excludes Wilson action 2 on legal 4D tori throughout the real and complex projective-flat sector, proves sharp floors 12 and 2L^2, and constructs noncentral-link real critical points at action 12. |
 | [REFINED_AREA16_18_ORBITS_AND_CLOSED_SUPPORT_COUNTEREXAMPLE.md](REFINED_AREA16_18_ORBITS_AND_CLOSED_SUPPORT_COUNTEREXAMPLE.md) | Refined area-16/18 orbit audit (2,197 orbits, 122,029 supports) and 128 explicit closed 32-plaquette lattice supports of exact amplitude -2^-31, refuting closed-support positivity |
 | [COST18_CONNECTED_ODD_BETA18_AND_AREA18_AUDIT.md](COST18_CONNECTED_ODD_BETA18_AND_AREA18_AUDIT.md) | Audited the certified area-18 support/orbit/amplitude table (122,029 supports, 2,197 orbits, S18=41081/16384) and completed the connected-odd cost<=18 spin inventory: 397 new cost-18 orbits (20,672 supports), five exact monomial amplitudes, full corrected beta^18=-7963164917/547930452787200, and corrected cumulative Borel leading-log numerator 38,000,400. |
+| [corrected_borel_jet.md](corrected_borel_jet.md) | Exact corrected cost<=16 Borel-Stokes jet with new u^2/u^3 log terms, partial cost<=18 values, and a Sturm-certified nonzero Stokes jump; old complete cost<=18 jet refuted as incomplete. |
 
 ## Block averaging, operator inequalities, and obstructions
 

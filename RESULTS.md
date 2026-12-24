@@ -639,6 +639,7 @@ of the Yang-Mills mass gap.
 - **UV-wing bridge map: exact constants and missing hypotheses for Wall-I/Wall-II and existence consumers** Bridge map from UV-wing Gaussian/bounded-density resampling barriers to Wall-I/Wall-II/existence consumers, with exact constants and every missing Wilson hypothesis; actual Wilson targets remain OPEN.
 - **Pinned clean rerun of UV-wing Gaussian and bounded-density barrier checks** Pinned 16-entry clean rerun of the UV-wing barrier checks passes byte-identically; independent clean-room recheck 42/42; minor quadratic Wick ratio erratum corrected (6/5, not 3/5).
 - **C17 Ledger Officer Audit: Series Baseline Reconciliation and Lane Control** Exact rational reconciliation shows the old boundary-support series and Borel jet are superseded by the connected-odd series; lane audit flags duplicate and stalled repair lanes.
+- **Corrected cost-16 Borel-Stokes jet and missing even-spin sector** Corrected cost<=16 Borel-Stokes jet and partial cost<=18 values after missing even-spin insertions; exact nonzero Stokes jump; 95/95 checks pass.
 
 ## See also
 
