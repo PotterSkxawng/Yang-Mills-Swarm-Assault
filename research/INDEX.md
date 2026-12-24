@@ -1042,6 +1042,7 @@ the historical working archive and are listed here for provenance only.
 | [C08_CLASS_FUNCTION_SEPARATORS_WILSON_TESTBED.md](C08_CLASS_FUNCTION_SEPARATORS_WILSON_TESTBED.md) | Exact finite-group and SU(2)-class testbeds certify E'=0, C_A=infinity for real class functions in deterministic layered separators and rank-1-vs-full temporal transfer at zero vs nonzero temporal plaquette coupling; actual 4D SU(2) Wilson targets remain OPEN. |
 | [C08_OPENING_MAP_AND_TOP_FIVE_ATTACKS.md](C08_OPENING_MAP_AND_TOP_FIVE_ATTACKS.md) | Line-locked opening map and five concrete next attacks for the Wilson H2/H1/BP_loc/gauge-compression/separator programme, with exact credits, kill tests, and the exact missing Wilson input. |
 | [SU2_WEIGHTED_CF_SN_NORMS.md](SU2_WEIGHTED_CF_SN_NORMS.md) | Exact weighted Plancherel contraction theorem for SU(2) spin-network norms (C_w=(sum w_alpha^2)^(1/2); constant-1 weights w_d=(pi^2/6-1)^(-1/2)/d) and explicit bounded class function phi=sign(cos theta) with divergent character l1 norm proving (UCA*) does not imply unweighted character-basis (CF)_SN in the SU(2) one-site model class; recoupling signs audited; actual-Wilson (CF)_SN OPEN. |
+| [Balaban_PBG_page_image_audit_sharp_power_sum_ceiling.md](Balaban_PBG_page_image_audit_sharp_power_sum_ceiling.md) | Page-image read of PBG (3.132)/Thms 3.12,3.15 and CMP 98 (15); sharp discrete power-sum ceiling; exact kappa, beta_B, E_pm locks; Lean beta_B patch audit |
 
 ## Existence, renormalization group, and series
 
