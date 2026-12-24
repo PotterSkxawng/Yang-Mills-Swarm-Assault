@@ -924,6 +924,7 @@ the historical working archive and are listed here for provenance only.
 | [COUPLED_CHANNEL_FIBRE_MARGIN.md](COUPLED_CHANNEL_FIBRE_MARGIN.md) | Exact coupled-channel fibre margin c_* corrects the weighted-coherence/M2 equivalence and separates harmless decoupled hidden modes from fibre-margin blow-up |
 | [CURVATURE_COUPLED_FIBRE_RIGIDITY.md](CURVATURE_COUPLED_FIBRE_RIGIDITY.md) | Flat-sector rigidity and zero-mode exclusion for SU(2) Wilson D-block; sharp hidden-layer obstruction |
 | [FIBRE_MARGIN_SHARP_CONSTANTS_Z2_TESTBED.md](FIBRE_MARGIN_SHARP_CONSTANTS_Z2_TESTBED.md) | Exact-rational certification of (W) vs M2 edge sharpness, the sharp Schur-threshold-vs-fibre-margin bracket, and a rational finite-group block testbed. |
+| [SDPI_GRAM_COR102_DAG_N2.md](SDPI_GRAM_COR102_DAG_N2.md) | Conditional Corollary 102 chain closed with certified acyclic dependency DAG, sharp constants, and exact n^{-2} thresholds; actual Wilson inputs remain open. |
 
 ## Existence, renormalization group, and series
 
