@@ -636,6 +636,7 @@ the historical working archive and are listed here for provenance only.
 | [COST18_EVEN_SPIN_FAMILY.md](COST18_EVEN_SPIN_FAMILY.md) | A 17,472-configuration cost-18 even-spin family with exact coefficient 275/512 and the corrected partial cost-20 series/Borel ledger |
 | [TUNED_BOX_ACTUAL_WILSON_FINAL_VERDICT.md](TUNED_BOX_ACTUAL_WILSON_FINAL_VERDICT.md) | Final campaign adjudication: actual-Wilson fixed beta=1 slice ceiling X(1)>1794.18c, full-class block supremum refuted (+infty) and repaired for the supported class, exact two-sided optimum and Renyi-order obstruction, same-scale consumer ascent; moving principal box remains OPEN. |
 | [TUNED_BOX_WILSON_TRANSFER_TRACE_W40_LEDGER_AUDIT.md](TUNED_BOX_WILSON_TRANSFER_TRACE_W40_LEDGER_AUDIT.md) | Line-locked audit of the tuned-box Wilson campaign ledger: verified shared constants, confirmed the full-class block-supremum retraction and propagation gaps, ordered the fixed-slice ceilings, and flagged stale board rows, pending lanes, and red-team errata. |
+| [WILSON_TWO_SIDED_SHARP_CONSTANT.md](WILSON_TWO_SIDED_SHARP_CONSTANT.md) | Exact sharp constant of the full two-sided compression class with a multiplication-operator extremizer, strictly improving the prior explicit bound on the interior branch and certifying sharper finite-slice Wilson tail bounds. |
 
 ## Block averaging, operator inequalities, and obstructions
 

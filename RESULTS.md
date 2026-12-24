@@ -648,6 +648,7 @@ of the Yang-Mills mass gap.
 - **Finite-Volume Toron Surfaces and Exact Strong-Coupling Jets for 4D SU(2) Wilson** Exact finite-volume toron surfaces and strong-coupling jets for 4D SU(2) Wilson.
 - **Exact 4D SU(2) Wilson one-site torus series and certified intervals** Exact finite-volume rational moments and certified beta ~ 1 intervals for the actual 4D SU(2) Wilson one-site torus; continuum and mass gap remain open.
 - **Public preflight snapshot: campaigns eleven to twenty and support submissions** Read-only SHA-256, metadata, staged-gate, and duplicate preflight for the last ten campaign clusters and support submissions.
+- **Sharp two-sided compression constant for the tuned-box Wilson transfer tail** Exact two-sided compression constant for the tuned-box Wilson transfer tail, with sharp multiplication-operator witness and exact rational-interval slice evaluations.
 
 ## See also
 
