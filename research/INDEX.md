@@ -669,6 +669,7 @@ the historical working archive and are listed here for provenance only.
 | [UVWING_GAUGE_COVARIANCE_CERTIFICATES.md](UVWING_GAUGE_COVARIANCE_CERTIFICATES.md) | Exact rational PSD certificates for the bounded-spectrum Gaussian all-chaos barrier; exact finite-volume 2D Z2 gauge argument with link covariance I yet BP(2,1/2) failure at q=1/8 and zero-temperature lambda_2=0; corruption tests and tables. |
 | [UVWING_NONGAUSSIAN_BARRIER.md](UVWING_NONGAUSSIAN_BARRIER.md) | Exact full-support parity family spectrum, bounded-density product barrier, and coarse/fibre separation |
 | [UVWING_QUADRATIC_WICK_BARRIER.md](UVWING_QUADRATIC_WICK_BARRIER.md) | Exact m/M barrier for degree-2 Gaussian Wick observables, gauge-invariant sharpness toy, and beta=0 plaquette erratum; actual Wilson OPEN |
+| [UVWING_GAUSSIAN_ALLCHAOS_BARRIER.md](UVWING_GAUSSIAN_ALLCHAOS_BARRIER.md) | X2: complete proof that every L2 observable of a bounded-spectrum Gaussian field obeys E_n/Var >= m/M, closing all nonlinear/all-chaos Gaussian GC* witnesses; sharpness, parity counterexample, and W37 replication/errata (59 PASS/0 FAIL). |
 
 ## Existence, renormalization group, and series
 
