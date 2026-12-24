@@ -689,6 +689,7 @@ the historical working archive and are listed here for provenance only.
 | [CLEANROOM_REFEREE_TORON_K238_K420.md](CLEANROOM_REFEREE_TORON_K238_K420.md) | Clean-room rebuild and exact-inertia referee of the K=238 two-sided toron Ritz certificate, adjudication of the K=420 a=11/10 record, and independent certification of the canonical K=420 a=21/20 threshold 0.088182446 and Omega>6.547290; actual 4D Wilson remains open. |
 | [NONZERO_MOMENTUM_CONES_CW_SIGN.md](NONZERO_MOMENTUM_CONES_CW_SIGN.md) | Boundary-case audit of the reduced toron model: nonzero-momentum zero modes of the adjoint fiber operator, non-uniform conical slope at identity holonomy, and exact scaling showing positive cW restores (B°); actual Wilson remains open. |
 | [TORON_CONSUMER_DAG_V2.md](TORON_CONSUMER_DAG_V2.md) | Consumer DAG v2 and exact recomputation from the accepted two-sided K=238 Ritz certificate, with refined thresholds, escape factors, named missing hypotheses and no-edge certificates for the mass-gap, block-averaging and constructive-existence routes. |
+| [WILSON_SCOPE_FIREWALL_TORON_W40.md](WILSON_SCOPE_FIREWALL_TORON_W40.md) | Recertified sharp toron thresholds, consumer contract for Smith E, H2 and the mass gap, and corrected overclaims; all actual 4D Wilson targets remain open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
