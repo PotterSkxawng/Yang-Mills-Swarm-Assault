@@ -317,6 +317,7 @@ the historical working archive and are listed here for provenance only.
 | [Canonical_Coherence_Ledger_Cross_A_Gram_C_1_Testbed_and_Collinear_Boun.md](Canonical_Coherence_Ledger_Cross_A_Gram_C_1_Testbed_and_Collinear_Boun.md) | Independent exact audit of product-Gaussian coherence: Gram and C=1 confirmed, seam orthogonality refuted, n'=2 collinear boundary corrected |
 | [WEIGHTED_COHERENCE_FULL_GRAM.md](WEIGHTED_COHERENCE_FULL_GRAM.md) | Exact cross-A erratum to weighted coherence tables, finite threshold refutation, and sharp K_W=1 conditional on Lemma L |
 | [WILSON_COHERENCE_FAILURE_LEMMA.md](WILSON_COHERENCE_FAILURE_LEMMA.md) | Audits product-Gaussian C=1 chain; proves exact Wilson failure lemma and signed cut-channel conditional bound; actual Wilson open. |
+| [Weighted_coherence_in_the_product_Gaussian_block_average_testbed_full_.md](Weighted_coherence_in_the_product_Gaussian_block_average_testbed_full_.md) | Exact full-Gram weighted coherence corrections, eight-star counterexample to the 1/n' bound, and proved two-sided bound 2 <= K_W <= 12/5. |
 
 ## Block averaging, operator inequalities, and obstructions
 
