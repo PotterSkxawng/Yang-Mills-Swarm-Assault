@@ -1216,6 +1216,7 @@ the historical working archive and are listed here for provenance only.
 | [ABSOLUTE_BUDGET_WEIGHT_GAME_REPAIR.md](ABSOLUTE_BUDGET_WEIGHT_GAME_REPAIR.md) | Repairs the quantifier error in earlier absolute-budget weights: sharp universal bound 1, exact U_2(1)=(101-14sqrt7)/108, and proof U_N(1)<=V^N(1)<=4/(N+4) for the minimax value, with C19 channel/B4 replication. |
 | [C19_order_2_degree_5_quotient_is_power_harmless_discrete_scale_floor_l.md](C19_order_2_degree_5_quotient_is_power_harmless_discrete_scale_floor_l.md) | Corrects the earlier sigma=2 quotient consequence using the exact order-m channel theorem (sigma_Q<=0, harmless O(a^2 log) term), and repairs the earlier floor-loss iff criterion with an exact discrete-scale counterexample. |
 | [Exact_channel_tail_summability_theorem_and_coefficient_growth_truncati.md](Exact_channel_tail_summability_theorem_and_coefficient_growth_truncati.md) | Sharp iff criterion for OPE channel-tail summability, geometric/critical/supercritical phase diagram with certified Erdos-Borwein constant, sharpened uniform tail hypothesis, and erratum to earlier Remark 3.2 general-epsilon bound. |
+| [SHARP_WRAPPING_CUMULANT_NORM_UNIFORM_STEP.md](SHARP_WRAPPING_CUMULANT_NORM_UNIFORM_STEP.md) | Exact-sharp-wrapping-envelope-cumulant-activity-conversion-and-uniform-step-criteria |
 
 ## See also
 
