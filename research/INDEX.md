@@ -716,6 +716,7 @@ the historical working archive and are listed here for provenance only.
 | [CERTIFIED_REPLICATION_ENGINE_COHERENCE_AUDIT.md](CERTIFIED_REPLICATION_ENGINE_COHERENCE_AUDIT.md) | Standalone exact/interval replication suite (80 checks, 0 fail) and exact counterexample to the nested A-seam orthogonality step in the product-Gaussian R_coh <= n'^3 proof |
 | [EXACT_REPLICATION_AUDIT.md](EXACT_REPLICATION_AUDIT.md) | 100/100 exact-rational checks; two certified earlier table errata (7 overstated N_min entries, 7 non-upper displayed ceilings). |
 | [CERTIFIED_REPLICATION_ENGINE_2.md](CERTIFIED_REPLICATION_ENGINE_2.md) | Exact rational + rigorous interval engine; 97 certified checks, earlier M_eff erratum, earlier rounding errata |
+| [Certified_replication_engine_v2_and_independent_W38_constant_series_au.md](Certified_replication_engine_v2_and_independent_W38_constant_series_au.md) | Pure-stdlib interval engine; 120/120 independent checks across W38 constants, series through beta^16, 2D/free-gas benchmarks, and confirmed errata. |
 
 ## Existence, renormalization group, and series
 
