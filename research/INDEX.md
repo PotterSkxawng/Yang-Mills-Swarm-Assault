@@ -754,6 +754,7 @@ the historical working archive and are listed here for provenance only.
 | [SDPI_GRAM_W40_LEDGER_AND_SCOPE_AUDIT.md](SDPI_GRAM_W40_LEDGER_AND_SCOPE_AUDIT.md) | Claim, lane, ledger, and errata audit with exact constant checks, corrected 19-node DAG, and scope separators; all actual-Wilson inputs remain open. |
 | [GENERAL_INPUT_RATE_COR102_THEOREM101_OPTIMIZER.md](GENERAL_INPUT_RATE_COR102_THEOREM101_OPTIMIZER.md) | Exact arbitrary-input-rate optimizers and phase transitions for the Cor. 102 and Theorem 101 propagation formulas, with rational-certified counterexamples to the fixed-1/2-rate scope; Wilson inputs remain open |
 | [SDPI_FINITE_HORIZON_NMINUS2_OPTIMIZER.md](SDPI_FINITE_HORIZON_NMINUS2_OPTIMIZER.md) | Exact finite-horizon n^-2 SDPI product optimizer, certified thresholds k=1..10, sharpened K1=1/16 calibration, and finite-vs-infinite optimizer separation; actual Wilson inputs remain open |
+| [SDPI_QUADRATIC_SINGLET_OBSTRUCTION.md](SDPI_QUADRATIC_SINGLET_OBSTRUCTION.md) | Exact Gaussian lemma shows the straight-path free-Maxwell L^2 SDPI obstruction survives in the gauge-invariant colour-singlet quadratic-chaos sector; actual compact 4D SU(2) Wilson inputs remain open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
