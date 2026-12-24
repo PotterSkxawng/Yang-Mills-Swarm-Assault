@@ -419,6 +419,7 @@ the historical working archive and are listed here for provenance only.
 | [O4C_LOC2_SHARP_CHAIN_AUDIT.md](O4C_LOC2_SHARP_CHAIN_AUDIT.md) | Sharp C5/kernel/torus rates for LOC2*=>O4c and line-level audit locating the first unproved actual-Wilson source clause |
 | [COMPLEX_B_HOLOMORPHY_PRINT_LOCK.md](COMPLEX_B_HOLOMORPHY_PRINT_LOCK.md) | Page-image audit of Balaban RG2 locks printed analyticity in B, records that no explicit complex superscript is printed on B, reconstructs complex-B holomorphy from the printed proof, and absorbs the missing note constant into a'. |
 | [CAUCHY_CHAIN_SHARPENING.md](CAUCHY_CHAIN_SHARPENING.md) | Improved inner-polydisc mixed-derivative ceiling 13/10 and exact six-leg minimal-tree chain count improving the p0=24 lower bound by a factor 720 |
+| [C11_L4_SCALAR_RESIDUAL_AND_SCALE_SECTION.md](C11_L4_SCALAR_RESIDUAL_AND_SCALE_SECTION.md) | Exact scalar two-loop residual erratum, minimal scalar matching lemma, and certified scale-section obstruction |
 
 ## Block averaging, operator inequalities, and obstructions
 
