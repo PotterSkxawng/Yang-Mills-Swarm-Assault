@@ -665,6 +665,7 @@ the historical working archive and are listed here for provenance only.
 | [UNBOUNDED_TIME_PROPAGATION.md](UNBOUNDED_TIME_PROPAGATION.md) | Uniform tightness at one time plus trace convergence on any unbounded time set forces convergence at every larger time for positive trace-class spectra; exact rational sparse-set tables and a floor-correction corollary. |
 | [principal-box-critical-single-time-and-z3-z4-spectra.md](principal-box-critical-single-time-and-z3-z4-spectra.md) | Certified 2D principal-box critical thresholds with opposite finite-N equality-boundary trace signs, plus exact rational Sturm/PSD Z3/Z4 1^3 spectra and thresholds. |
 | [principal_box_2p1d_z2_fibre_os_coarse_action_certificate.md](principal_box_2p1d_z2_fibre_os_coarse_action_certificate.md) | Exact rational 2+1D Z2 computations certify the fibre-OS transfer operator K=T^2 and minimal boundary memory 11 vs naive 4, exact-Q Hankel rank 11, and the fibre-summed constant coarse kernel A1 on the 1^3 torus; actual 4D Wilson stays open. |
+| [PRINCIPAL_BOX_COARSE_OPERATOR_ERRATUM_AND_CTL_AUDIT.md](PRINCIPAL_BOX_COARSE_OPERATOR_ERRATUM_AND_CTL_AUDIT.md) | Exact finite-group certificates refute the naive coarse spatial-link transfer-operator identification used by the principal-box Schatten route in d>=2; fibre/OS repair required, 2D obstructions and thresholds survive with corrected floor factors, actual-Wilson (CTL)_s remains open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
