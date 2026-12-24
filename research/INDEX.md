@@ -460,6 +460,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_OS_INDEPENDENT_REFEREE.md](UV_OS_INDEPENDENT_REFEREE.md) | Clean-room exact referee replication (101/0) and source locks (44/0): all-prefix terminal-h claim refuted, h>=h1 witnesses repaired, step invariance conditional on unit-lattice homogeneity, Lean beta_B inventory corrected to 14/12; actual-Wilson targets remain OPEN. |
 | [UV-OS-source-lock-redteam-audit.md](UV-OS-source-lock-redteam-audit.md) | Refutes the complete 13-site/11-file Lean beta_B lock inventory (correct 14/12 incl. Main10_1.lean:93) and certifies OCR, TeX-statement and DAG layers with 117 boundary-hardened checks. |
 | [UV_OS_CONSUMER_BRIDGE.md](UV_OS_CONSUMER_BRIDGE.md) | Certified consumer bridge from the UV-OS proof graph to Wall-I/Wall-II with exact constants, a missing parameter-feasibility node named, and two exact seed errata corrected. |
+| [E_MASS_GAP_H2_CONSUMER_CONTRACT.md](E_MASS_GAP_H2_CONSUMER_CONTRACT.md) | Exact E-to-gap and H2-to-gap consumer statements with certified constants, a 48-node independence DAG, and correction of an inherited terminal-h overclaim. |
 
 ## Block averaging, operator inequalities, and obstructions
 
