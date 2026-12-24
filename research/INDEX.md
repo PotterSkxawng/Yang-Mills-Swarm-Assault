@@ -699,6 +699,7 @@ the historical working archive and are listed here for provenance only.
 | [BETA18_LEAN_CERT.md](BETA18_LEAN_CERT.md) | Exact rational recomputation and Lean 4 kernel certificates for the complete beta^18 coarse-activity coefficient, Borel ledger, CI gate, and public-doc fidelity flags |
 | [LEAN_SERIES_CERT_W38.md](LEAN_SERIES_CERT_W38.md) | Init-only Lean module computing and certifying the corrected beta^4..beta^16 series table with mixed-spin decomposition, axiom audit, and corruption-tested verification gate. |
 | [W38_SHARP_R9_LEAN_AND_SEAM.md](W38_SHARP_R9_LEAN_AND_SEAM.md) | Kernel-checked sharp /4 margin-scale optimizer and C_B* closure algebra, seam polynomial identities, 37 audited Lean theorems, 60/0 pure-stdlib checks, and old-/16 regime discrepancy |
+| [W38_CERTIFIED_LEAN_SHARP4_PAIR_CI.md](W38_CERTIFIED_LEAN_SHARP4_PAIR_CI.md) | Kernel-checked sharp /4 threshold and pair-certificate algebra; 2214 exact checks; read-only public Lean audit/CI gate |
 
 ## Existence, renormalization group, and series
 
