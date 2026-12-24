@@ -742,6 +742,7 @@ the historical working archive and are listed here for provenance only.
 | [SU2_FIBRE_SECOND_ORDER.md](SU2_FIBRE_SECOND_ORDER.md) | Exact rational perturbation theory gives R(beta_W)=1+2/n'-beta_W^2/(4n'^2)+O(beta_W^3) for the projected single-plaquette mode on every legal finite 4D SU(2) Wilson torus, showing the first-order rigidity is unstable at second order without proving any uniform fibre margin. |
 | [C06_CURVATURE_ROW_SPECTRA.md](C06_CURVATURE_ROW_SPECTRA.md) | Certified PSD, Sturm, interval and kernel certificates for the curvature-coupled row-reduced fibre chain, with exact boundary value n'=2L and the sharp two-coupling pinning threshold q_c=1 vs q_c>1; model-class only, actual Wilson OPEN. |
 | [fibre-schur-weighted-equality-certification.md](fibre-schur-weighted-equality-certification.md) | Exact-rational block-class certification corrects the lower Schur-bracket equality criterion, characterizes equality and strictness of the weighted-coherence bound, and gives sharp pointwise counterexamples where the weighted-coherence threshold fails. |
+| [FIBRE_MARGIN_REDTEAM_W40.md](FIBRE_MARGIN_REDTEAM_W40.md) | Red-team audit confirms hidden-layer, dense RP common-mode, layered, Gaussian, boundary, and quartic ordered-limit results in their true scopes, records the GKS enumeration and stale cubic flags, and keeps actual 4D SU(2) Wilson uniform fibre margin open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
