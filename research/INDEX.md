@@ -401,6 +401,7 @@ the historical working archive and are listed here for provenance only.
 | [CLOSED_SUPPORT_NEGATIVITY.md](CLOSED_SUPPORT_NEGATIVITY.md) | Exhaustive pair-gluing census of 128 negative area-18 Mobius bands yields 176 canonical closed supports; exactly two have exact amplitude -2^-31 at area 32, refuting closed-support positivity for nonmanifold lattice 2-cycles. |
 | [RG_ENDPOINT_COLLAPSE_SHARP_CB1_FRONTIER.md](RG_ENDPOINT_COLLAPSE_SHARP_CB1_FRONTIER.md) | Every K-step approximate-RG telescope collapses to one terminal two-box comparison; exact worst-case frontier gives sharp thresholds eps_c and 1/16781312 with rank-aware multiplicity cutoffs and certified abstract positive-transfer counterexamples. |
 | [CLOSED_SPIN_NETWORK_POSITIVITY_COUNTEREXAMPLE.md](CLOSED_SPIN_NETWORK_POSITIVITY_COUNTEREXAMPLE.md) | A certified 32-plaquette closed lattice-embeddable spin-network support has exact amplitude -2^-31, refuting closed-support positivity; all orientable closed edge-manifold supports have positive amplitude 2^(sum c_v - E). |
+| [Q8_WEIGHTED_CHARACTER_NORM_SHARP.md](Q8_WEIGHTED_CHARACTER_NORM_SHARP.md) | Exact finite-group enumeration on Q8 gives sharp character-norm contraction constants (unweighted 7/4 vs Hilbert-Schmidt 2; equal-weight threshold 4/7 vs 1/2), the mean-zero sharp constant 3/2, and a tighter rational counterexample certificate (a=1, theta*=1/4, eps=1/11) in the finite-group model class. |
 
 ## Block averaging, operator inequalities, and obstructions
 
