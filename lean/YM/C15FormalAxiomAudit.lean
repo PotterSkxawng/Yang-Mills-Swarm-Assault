@@ -1,0 +1,34 @@
+import Init
+import W39_297_Core
+#print axioms YM.W39_297.bridge_threshold
+#print axioms YM.W39_297.bridge_margin
+#print axioms YM.W39_297.p0_inverse
+#print axioms YM.W39_297.p1_inverse
+#print axioms YM.W39_297.p2_inverse
+#print axioms YM.W39_297.p3_inverse
+#print axioms YM.W39_297.p4_resonance
+#print axioms YM.W39_297.p0_forward
+#print axioms YM.W39_297.p1_forward
+#print axioms YM.W39_297.p2_forward
+#print axioms YM.W39_297.p3_forward
+#print axioms YM.W39_297.round_trip
+#print axioms YM.W39_297.two_box_constant
+#print axioms YM.W39_297.two_box_admissible
+#print axioms YM.W39_297.two_box_margin
+#print axioms YM.W39_297.cb1_budget_first
+#print axioms YM.W39_297.cb1_budget_second
+#print axioms YM.W39_297.cb1_budget_positive
+#print axioms YM.W39_297.s_max_one
+#print axioms YM.W39_297.s_max_two
+#print axioms YM.W39_297.s_max_three
+#print axioms YM.W39_297.s_max_four
+#print axioms YM.W39_297.window_gap
+#print axioms YM.W39_297.cyclic_counts
+#print axioms YM.W39_297.constant_family_defect
+#print axioms YM.W39_297.inverse_recursion
+#print axioms YM.W39_297.exp_upper_lt_inv1027
+#print axioms YM.W39_297.exp_lower_gt_inv1028
+#print axioms YM.W39_297.d1027_fail
+#print axioms YM.W39_297.d1028_hold
+#print axioms YM.W39_297.d1026_fail
+#print axioms YM.W39_297.endpoint_derivative_negative
