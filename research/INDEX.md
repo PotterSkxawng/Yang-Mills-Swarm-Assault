@@ -728,6 +728,7 @@ the historical working archive and are listed here for provenance only.
 | [COHERENCE_INDEPENDENT_REFEREE_W40.md](COHERENCE_INDEPENDENT_REFEREE_W40.md) | Fresh exact-arithmetic referee rebuild: 255/255 checks pass; repaired sharp weighted coherence constant K_W*=2 proved in product-Gaussian testbed; diagonal-only proof erratum confirmed; outdated consumer downgrade rejected; torus-boundary and seam arithmetic verified; actual Wilson all-order targets remain open. |
 | [SU2_PRODUCT_LAW_SYMMETRY_OBSTRUCTION.md](SU2_PRODUCT_LAW_SYMMETRY_OBSTRUCTION.md) | Exact Q8-in-SU(2) iid non-Haar product-law witness with R_coh/n'^3=37/29>1 under the ordered block map (x,y)->xy, isolating symmetry/Haar bi-invariance as a separate load-bearing hypothesis; symmetric subclass survives; actual Wilson remains open. |
 | [Corrected_coherence_consumer_DAG_constants_seam_conventions_and_missin.md](Corrected_coherence_consumer_DAG_constants_seam_conventions_and_missin.md) | Consumer DAG v2 from block-average coherence and weighted coherence to the conditional mass-gap chain, with sharp testbed constants, SITE/BASE seam correction, closure-price reconciliation, and a withdrawn fair-bit witness |
+| [coherence-core-formalization.md](coherence-core-formalization.md) | Lean 4 kernel-checked finite product-Gaussian coherence core and exact certificate: corrected 4-star law, 8-star K_W>=2 and Lemma L refutation, n'=2 boundary, V2 arithmetic; actual Wilson remains open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
