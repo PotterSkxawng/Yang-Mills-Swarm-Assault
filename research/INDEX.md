@@ -427,6 +427,7 @@ the historical working archive and are listed here for provenance only.
 | [REPLICATION_C11_X2.md](REPLICATION_C11_X2.md) | Clean-room replication of exact Wick/tree-localization, constant, scheme, obstruction, threshold, plaquette and dependency-graph results (63/63 PASS), with two errata notes and all actual 4D Wilson targets left open. |
 | [TOTAL_CONTRACTION_NEUTRAL_BOUNDARY_COUNTEREXAMPLES.md](TOTAL_CONTRACTION_NEUTRAL_BOUNDARY_COUNTEREXAMPLES.md) | Exact noise-propagation erratum and sharp p=1 threshold; pure-unitary infinite-dimensional neutral cascade with residual divergence; finite-dimensional neutral robustness and hidden quadratic visibility at eigenvalue one; actual-Wilson targets remain open. |
 | [C11_WALL_INTERFACE_BRIDGE.md](C11_WALL_INTERFACE_BRIDGE.md) | Typed 51-node interface DAG, exact constants, conditional principal-box import theorem, and a PSTS separation showing scalar C11 outputs cannot reach the trace wall without independent one-box transfer input. |
+| [SCOPE_BRIDGE_E_H2_MASS_GAP.md](SCOPE_BRIDGE_E_H2_MASS_GAP.md) | C11 outputs have no path to Smith E, mass gap, or H2; E supplies explicit gap floor log(3425/3416)/ell0; spectator separation 15 log2 > 2/137; H2 feasible set; M=20 and kappa_V corrections. |
 
 ## Block averaging, operator inequalities, and obstructions
 
