@@ -643,6 +643,7 @@ the historical working archive and are listed here for provenance only.
 | [SHARP_THREE_FUNCTION_FIXEDBOX_WINDOW.md](SHARP_THREE_FUNCTION_FIXEDBOX_WINDOW.md) | Uses all three Polyakov-loop test functions in the quoted fixed-box gap bound to prove a strictly larger exact obstruction threshold V_T^(3) for the 4D SU(2) Wilson trace, its moment-relaxation sharpness ceiling, and principal-box survival with the sub-principal window left open. |
 | [beta1_symmetry_psd_truncation.md](beta1_symmetry_psd_truncation.md) | Exact symmetry-block reduction and rational tail bounds at beta=1, plus a conditional PSD-index all-time certificate T_cert(1)=10=T_min(1) and reproduction of beta=3/2,2 thresholds. |
 | [BETA1_FIXED_SLICE_CERTIFIED.md](BETA1_FIXED_SLICE_CERTIFIED.md) | Exact rational certificate on the actual untruncated (1,1,1) SU(2) Wilson slice at beta=1: Tr T>=11.8361, lambda_max<=9.5081, so X(1)>0.2190=1794c>1/5 |
+| [TUNED_BOX_CERTIFIED_POST_AF_CROSSOVER.md](TUNED_BOX_CERTIFIED_POST_AF_CROSSOVER.md) | Certified interval/PSD/Sturm and rigorous high-beta Bessel enclosures for the tuned-box criterion q_T - log M_eff >= a_*, with a certified 2D SU(2) finite-size sign flip at N=2237/2238, 16-digit continuum threshold x_B, exact 0+1D threshold, and a 19/19 corruption suite; actual 4D Wilson remains OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
