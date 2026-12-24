@@ -374,6 +374,7 @@ the historical working archive and are listed here for provenance only.
 | [WILSON_CONSUMER_STATEMENTS_AND_BPLOC_CORRECTION.md](WILSON_CONSUMER_STATEMENTS_AND_BPLOC_CORRECTION.md) | Corrects layered BP_loc from 1-m^4 to 1-m^2 and gives consumer-ready E/mass-gap/H2 statements and cuts. |
 | [C08_H2_LEAN_CORE_CERTIFICATE.md](C08_H2_LEAN_CORE_CERTIFICATE.md) | Lean 4 pure-core formalization (14 main audited declarations, standard axioms only) plus an independent 266-check exact-rational certificate for the C08 separator and gauge-compression core |
 | [CLEAN_RERUN_C08_CHECKS_MANIFEST.md](CLEAN_RERUN_C08_CHECKS_MANIFEST.md) | Hash-pinned clean rerun of all C08 seed checks (9/9 jobs, 888 PASS, 0 FAIL, byte-identical logs) plus exact 1/10 > 1/16 counterexample to the layered m^4 phase bound. |
+| [COMPACT_CLASS_FUNCTION_LAYERED_SEPARATOR.md](COMPACT_CLASS_FUNCTION_LAYERED_SEPARATOR.md) | A bounded-density per-line latent-holonomy tilt gives full-support positive-density 4D layered separators for every compact group and continuous real class function, with explicit divergent top split constant C_A and SU(2) character instances. |
 
 ## Block averaging, operator inequalities, and obstructions
 
