@@ -250,6 +250,7 @@ the historical working archive and are listed here for provenance only.
 | [CONSUMER_DAG_TUNED_BOX.md](CONSUMER_DAG_TUNED_BOX.md) | Acyclic consumer map from tuned-box transfer bounds to mass-gap and constructive-existence routes with exact constants and every missing Wilson hypothesis named |
 | [TUNED_BOX_CONSUMER_CONTRACT.md](TUNED_BOX_CONSUMER_CONTRACT.md) | Certified consumer contract for X<=1/8192 => D<=Phi_*(c)<2/137 => E, with explicit missing Wilson hypotheses and errata |
 | [TUNED_BOX_RATIONAL_CORE.md](TUNED_BOX_RATIONAL_CORE.md) | Kernel-checked sharp compression tail, purity sandwich, sparse-character counterexample, and exact tuned-box constant certificates |
+| [C01_CLEAN_RERUN.md](C01_CLEAN_RERUN.md) | Independent manifest-pinned pure-stdlib rerun: 12/12 checks (129 subchecks), 12/12 seed hashes, 12/12 tamper detections, exact dependency record |
 
 ## Block averaging, operator inequalities, and obstructions
 
