@@ -215,6 +215,7 @@ the historical working archive and are listed here for provenance only.
 | [EXACT_SERIES_CERTIFIED.md](EXACT_SERIES_CERTIFIED.md) | Independent area-16 support/spin-network re-evaluation; counterexample to old E_c1 series from even-spin faces with nonzero mod-2 boundary; corrected coefficients and combinatorial checks |
 | [ROUTE_MAP_OPEN_PROBLEMS_STATUS_UPDATE.md](ROUTE_MAP_OPEN_PROBLEMS_STATUS_UPDATE.md) | Wave-wide route-map deltas, conflict adjudications, errata, and integrator-ready public-document updates with 669 exact checks |
 | [COST18_BOREL_JET_AND_MOBIUS_NEGATIVE_SUPPORTS.md](COST18_BOREL_JET_AND_MOBIUS_NEGATIVE_SUPPORTS.md) | Exact cost<=18 Borel jet including u^2 log u and Stokes correction; first lattice-embeddable negative connected E_c1 graph supports at area 18; edge-manifold sign audit. |
+| [FINAL_SYNTHESIS_AND_NEXT_WAVE_LEDGER.md](FINAL_SYNTHESIS_AND_NEXT_WAVE_LEDGER.md) | Consolidated exact results, constants, obstructions, errata, and open-problem targets |
 
 ## Block averaging, operator inequalities, and obstructions
 
