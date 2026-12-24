@@ -457,6 +457,7 @@ the historical working archive and are listed here for provenance only.
 | [STEP_INVARIANCE_SECOND_MOMENT.md](STEP_INVARIANCE_SECOND_MOMENT.md) | Exact 4D rational PSD and rescaling certificates, line-level Smith TeX/Lean audit, and a model-class step-dependence separator for the second-moment constants. |
 | [C13_L3_BAND_LOCKS_CERTIFICATION.md](C13_L3_BAND_LOCKS_CERTIFICATION.md) | Exact L3 certificates: corrected 14-site/12-file Lean lock register, sharp Smith-admissible band criterion with rational witness and R1/R2 erratum, CRE page-image audit, and finite-state plus 4D finite-box defect testbeds; actual Wilson remains open. |
 | [Trajectory_sharp_UV_transfer_red_team_all_pairs_threshold_corrected_nu.md](Trajectory_sharp_UV_transfer_red_team_all_pairs_threshold_corrected_nu.md) | Exact band counterexample refutes the all-pairs terminal-h trajectory threshold; proves sharp replacement D'/(h-rho)<=R1; confirms nu>2, sharp n0, last-window counterexample, and flags the conditional UV-OS frontier. |
+| [UV_OS_INDEPENDENT_REFEREE.md](UV_OS_INDEPENDENT_REFEREE.md) | Clean-room exact referee replication (101/0) and source locks (44/0): all-prefix terminal-h claim refuted, h>=h1 witnesses repaired, step invariance conditional on unit-lattice homogeneity, Lean beta_B inventory corrected to 14/12; actual-Wilson targets remain OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
