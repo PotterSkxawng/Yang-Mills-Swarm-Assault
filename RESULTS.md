@@ -652,6 +652,7 @@ of the Yang-Mills mass gap.
 - **Exact rational 2+1D Z2 certificate: fibre-OS transfer, minimal boundary memory, and exact coarse action A1** Exact rational 2+1D Z2 certificate of the fibre/OS transfer operator, minimal boundary memory (11 vs naive 4), exact-Q Hankel rank, and the fibre-summed coarse action A1 on the 1^3 torus.
 - **Principal-box consumer contract v2: E, mass-gap rate, H2 scope, and Wave-40 overclaim corrections** Consumer contract v2 for principal-box limits to Smith E, mass-gap rate and H2 scope; adds Wave-40 floor/limsup corrections and five overclaim corrections, all actual-Wilson targets OPEN.
 - **Blocked principal-box route: coarse spatial-link obstruction and partition-level repair** Blocked principal-box route: coarse spatial-link transfer operator refuted in d>=2; repaired at partition/fibre level ((ALIM-mod-C)+(U)_ray => ray (CTL)_s); actual 4D SU(2) Wilson remains OPEN.
+- **Toron and principal-box effective potential: campaign spectral verdict and Chief verification audit** Reduced flat-chart K=238 all-beta threshold beta >= 0.0882; separate compact-quotient allowance > 7.79; control-matrix and non-control theorem for (B_tun) and Smith E; actual 4D Wilson OPEN.
 
 ## See also
 
