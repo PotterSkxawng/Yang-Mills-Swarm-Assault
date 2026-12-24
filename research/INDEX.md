@@ -229,6 +229,7 @@ the historical working archive and are listed here for provenance only.
 | [COST20_MIXED_COMPLETENESS.md](COST20_MIXED_COMPLETENESS.md) | Exhaustive cost-20 mixed-spin classification (new families C: 35/216 rho_{1/2}^8 rho_1^6, D: 27/1024 rho_{1/2}^17 rho_{3/2}), exact partial beta^20 decomposition, and conditional Borel t=2 leading-log sign through cost 20. |
 | [FOUR_BLOCK_COMPRESSION_REPAIR.md](FOUR_BLOCK_COMPRESSION_REPAIR.md) | Corrected four-block H2 frontier, exact Z2 Walsh certificates, repaired 4D finite-torus separation |
 | [PRODUCT_GAUSSIAN_ALLCHAOS_KAPPA_BOUND.md](PRODUCT_GAUSSIAN_ALLCHAOS_KAPPA_BOUND.md) | Complete all-chaos proof of the sharp compressed-SDPI constant K=1/2 in the 1D product-Gaussian block model, with exact rational certification and sharpness. |
+| [FOUR_BLOCK_COMPRESSION.md](FOUR_BLOCK_COMPRESSION.md) | Adjudicates C15 compression conflict: four-block theorem, exact 1D/2D ratined certificates (GI_CB=273/257, R_W=273/269), and explicit counterexamples to Q=0,P=I,T_c=0 on A'^perp. |
 
 ## Block averaging, operator inequalities, and obstructions
 
