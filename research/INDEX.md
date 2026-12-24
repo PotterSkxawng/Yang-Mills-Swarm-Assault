@@ -834,6 +834,7 @@ the historical working archive and are listed here for provenance only.
 | [C19_WEIGHTED_I1_OPE_WARD_RECONSTRUCTION.md](C19_WEIGHTED_I1_OPE_WARD_RECONSTRUCTION.md) | C19 campaign synthesis: exact B4 weight-6 channel computation, first-order d_C=6 adjudication (sigma=1 not 0), explicit Lambda^2 word, certified channel/floor/Ward-reconstruction chain |
 | [OPE_WARD_UNIFORMITY_AND_CHANNEL_TAIL.md](OPE_WARD_UNIFORMITY_AND_CHANNEL_TAIL.md) | Fixed-truncation OPE cannot imply uniform IB; explicit kinematic counterexample, repaired uniform tail theorem, and complete m<=2 channel power table. |
 | [SHARP_CONSTANTS_APPENDIX.md](SHARP_CONSTANTS_APPENDIX.md) | Exact log-power channel sums, sharp IB-eta extremal constants, adaptive subtraction fractional-part window, cap-1 subtraction no-go, profile criterion, and B4 character certificate |
+| [B4_QUOTIENT_OBSTRUCTION_DC5.md](B4_QUOTIENT_OBSTRUCTION_DC5.md) | Exact B4 character/Molien computation: Hom_{B4}(Sym^2 R4 x R4, V5/DF)=4, exposing a non-total-derivative degree-5 sector missed by the frame-transport representation of K_j and required in exact d_C<=5 coincident subtraction. |
 
 ## See also
 
