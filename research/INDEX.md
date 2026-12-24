@@ -464,6 +464,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_OS_STEP_INVARIANCE_LEAN_CORE.md](UV_OS_STEP_INVARIANCE_LEAN_CORE.md) | Kernel-checked Lean 4 rational core: step-invariance closure algebra, corrected sharp band necessity, exact W2/Theorem-C/Epm witnesses, and sharpened dyadic-gap constants; actual 4D Wilson remains open. |
 | [UV_OS_BALABAN_SMITH_REPRO.md](UV_OS_BALABAN_SMITH_REPRO.md) | One-command pure-stdlib package: 85 clean-room checks, 20/20 seed suites, 11/11 corruption controls, pinned manifest and exact dependency list; actual 4D Wilson targets remain open. |
 | [reflection-positive-extensive-uv-obstruction.md](reflection-positive-extensive-uv-obstruction.md) | Reflection positivity forces the extensive defect D>=0 but a uniform-E± reflection-positive, translation- and B4-invariant two-sector model has D=15 log 2 > 2/137, so E± plus positivity does not imply the mass-gap seed. |
+| [C14_WEIGHTED_OPE_WARD_VERDICT.md](C14_WEIGHTED_OPE_WARD_VERDICT.md) | Actual first-order weight-6 OPE channel is nonvanishing (dim >=3, repairing the ambient 1373 argument), fixing the full-source margin at sigma=1, kappa<1; positivity-only density floors are obstructed at kappa=infinity; all actual-Wilson inputs remain open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
