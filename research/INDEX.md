@@ -562,6 +562,7 @@ the historical working archive and are listed here for provenance only.
 | [Independent_audit_of_the_alternate_framework_moonshot_seed_certificate.md](Independent_audit_of_the_alternate_framework_moonshot_seed_certificate.md) | Reruns five seed certificates (141/12701/30/24/84 PASS, zero FAIL), recomputes inherited constants including 675/3619, registers two documentary errata and a transfer-matrix lane overlap, and keeps actual 4D SU(2) Wilson open. |
 | [POSITIVE_TRACE_BOOTSTRAP_K3_K4.md](POSITIVE_TRACE_BOOTSTRAP_K3_K4.md) | Exact rational strictly positive symmetric transfer matrices reproduce Thue-Morse traces through K=3 (8x8) and K=4 (16x16), first differing at order K+1 with distinct mass gaps. |
 | [OS_AQFT_route_to_4D_SU_2_Wilson_reduction_to_a_uniform_continuum_estim.md](OS_AQFT_route_to_4D_SU_2_Wilson_reduction_to_a_uniform_continuum_estim.md) | The Osterwalder-Schrader/AQFT route for 4D SU(2) Wilson reduces to one open uniform UV-OS plus physical-mass-gap estimate (UCE); Gaussian, convergent strong-coupling, and single-plaquette exact-RG shortcuts are blocked by exact no-gos, with exact SU(2) character and center-twist identities verified. |
+| [SU2_WILSON_RAW_LINK_GIBBS_GAP_OBSTRUCTION.md](SU2_WILSON_RAW_LINK_GIBBS_GAP_OBSTRUCTION.md) | Exact weak-coupling obstruction to raw-link spectral independence and Gibbs-Poincare proofs: continuous-time heat-bath gap collapses as beta^{-1} at every fixed torus volume. |
 
 ## Block averaging, operator inequalities, and obstructions
 
