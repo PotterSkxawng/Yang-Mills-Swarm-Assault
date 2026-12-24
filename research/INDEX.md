@@ -755,6 +755,7 @@ the historical working archive and are listed here for provenance only.
 | [GENERAL_INPUT_RATE_COR102_THEOREM101_OPTIMIZER.md](GENERAL_INPUT_RATE_COR102_THEOREM101_OPTIMIZER.md) | Exact arbitrary-input-rate optimizers and phase transitions for the Cor. 102 and Theorem 101 propagation formulas, with rational-certified counterexamples to the fixed-1/2-rate scope; Wilson inputs remain open |
 | [SDPI_FINITE_HORIZON_NMINUS2_OPTIMIZER.md](SDPI_FINITE_HORIZON_NMINUS2_OPTIMIZER.md) | Exact finite-horizon n^-2 SDPI product optimizer, certified thresholds k=1..10, sharpened K1=1/16 calibration, and finite-vs-infinite optimizer separation; actual Wilson inputs remain open |
 | [SDPI_QUADRATIC_SINGLET_OBSTRUCTION.md](SDPI_QUADRATIC_SINGLET_OBSTRUCTION.md) | Exact Gaussian lemma shows the straight-path free-Maxwell L^2 SDPI obstruction survives in the gauge-invariant colour-singlet quadratic-chaos sector; actual compact 4D SU(2) Wilson inputs remain open. |
+| [CROSS_LEAKAGE_JOINT_K0K1_COUNTEREXAMPLE.md](CROSS_LEAKAGE_JOINT_K0K1_COUNTEREXAMPLE.md) | Exact rational counterexample shows finite-horizon (K0,K1) budget allocation need not be at a pure endpoint once the optimizer enters the interior-margin branch; Wilson instantiation remains open |
 
 ## Block averaging, operator inequalities, and obstructions
 
