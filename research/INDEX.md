@@ -417,6 +417,7 @@ the historical working archive and are listed here for provenance only.
 | [C11_LEDGER_GOVERNANCE_AUDIT.md](C11_LEDGER_GOVERNANCE_AUDIT.md) | Deterministic ledger reconciliation, stale-registry and overlap flags, and line-locked seed contradiction register for the C11 renormalization chain. |
 | [DET_TAIL_FEEDBACK.md](DET_TAIL_FEEDBACK.md) | Exact rational single- and two-plaquette SU(2) Wilson Gaussian-determinant computations show fluctuation-coordinate dependence and non-additivity of determinant-tail feedback, and a sign-straddling contraction cascade; actual 4D Wilson B_eff remains OPEN. |
 | [O4C_LOC2_SHARP_CHAIN_AUDIT.md](O4C_LOC2_SHARP_CHAIN_AUDIT.md) | Sharp C5/kernel/torus rates for LOC2*=>O4c and line-level audit locating the first unproved actual-Wilson source clause |
+| [COMPLEX_B_HOLOMORPHY_PRINT_LOCK.md](COMPLEX_B_HOLOMORPHY_PRINT_LOCK.md) | Page-image audit of Balaban RG2 locks printed analyticity in B, records that no explicit complex superscript is printed on B, reconstructs complex-B holomorphy from the printed proof, and absorbs the missing note constant into a'. |
 
 ## Block averaging, operator inequalities, and obstructions
 
