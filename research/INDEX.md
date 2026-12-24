@@ -792,6 +792,7 @@ the historical working archive and are listed here for provenance only.
 | [BP_LOC_LAYERED_SEPARATOR.md](BP_LOC_LAYERED_SEPARATOR.md) | PROVED BP_loc(n',1), eps=(n0/L0)^4, for deterministic common-mode compact-group layered pure-link separators (gauge-covariant repair), giving E+FVC+(H1)+RP+rank-one+BP_loc =/=> (H2)_diag with exact E'=0, C_A=infinity; 322-check stdlib certificate |
 | [Nonabelian_layered_separators_and_sharp_commuting_4_tuple_defect.md](Nonabelian_layered_separators_and_sharp_commuting_4_tuple_defect.md) | Proves N4(G)//G/>=21 for all nonabelian finite groups (>=8 all groups) and extends full-support E+FVC+(H1)+RP not=> (H2)_diag layered separators to every finite group |
 | [BRIDGE_REPAIRS_AND_BOUNDARY_CERTIFICATES.md](BRIDGE_REPAIRS_AND_BOUNDARY_CERTIFICATES.md) | C22/C23 exploitation: rank-repaired (H1)+(H2)+BP_loc not=>E separator, certified q in (1027,1028) and cyclic sharp transition, earlier multi-layer erratum, earlier reconciliation, FT-W boundary bound, Lean rational core. |
+| [Uniform_finite_group_commuting_tuple_growth_and_sharp_flat_torus_defec.md](Uniform_finite_group_commuting_tuple_growth_and_sharp_flat_torus_defec.md) | Exact orbit recurrence a_d>=2^(d-1) (equality iff C2), sharp dimension-d flat-torus defect (2^d-1)log(N_d//G/), D4>=45log2, and exact census of 59 groups |
 
 ## Existence, renormalization group, and series
 
