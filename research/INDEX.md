@@ -474,6 +474,7 @@ the historical working archive and are listed here for provenance only.
 | [FINITE_VOLUME_WILSON_BLOCK_DENSITY_CONSTANTS.md](FINITE_VOLUME_WILSON_BLOCK_DENSITY_CONSTANTS.md) | Exact 4D torus plaquette counts sharpen the finite-volume Wilson block-density floor to exp(-12 beta n2(n+1)2) for cubes and exp(-48 beta n4) for arbitrary blocks, preserving the kappa=infinity positivity obstruction. |
 | [C14_B4_WEIGHT6_OPE_SUBTRACTION_CERT.md](C14_B4_WEIGHT6_OPE_SUBTRACTION_CERT.md) | Independent exact certificates for B4 multiplicity 1373, distributional poles 5 and 7, minimal 0,4,5 subtraction, sigma 1 and kappa below 1, with interval, Sturm and corruption tests. |
 | [physical_v6_channel_quotient.md](physical_v6_channel_quotient.md) | Exact connection-evaluation and B4-character certification reduces ambient V6big 780/1373 to physical V6 520/929; first-order m=1 d_C=6 channel survives, sigma=1/kappa<1 unchanged; theta-sign errata and cap-1/non-atom separators. |
+| [REDTEAM_WARD_RECONSTRUCTION_DENSITY_FLOOR.md](REDTEAM_WARD_RECONSTRUCTION_DENSITY_FLOOR.md) | Source-locked audit confirms the conditional Ward/F3/E1/scalar-reconstruction chain, flags one source-statement omission and one over-coupled display, repairs a weighted-norm counterexample quantifier, and certifies new first-order B4 channel multiplicities forcing {0,4,5} subtraction. |
 
 ## Block averaging, operator inequalities, and obstructions
 
