@@ -841,6 +841,7 @@ the historical working archive and are listed here for provenance only.
 | [DEGREE5_SUBTRACTION_AND_TESTBEDS.md](DEGREE5_SUBTRACTION_AND_TESTBEDS.md) | Exact B4 Hom table for V5/DF quotient, exact channel/floor/OS testbeds, endpoint and density-floor audits |
 | [OPE_CHANNEL_B4_SELECTION.md](OPE_CHANNEL_B4_SELECTION.md) | Exact B4 character computation: d_C=0,4,6 residual-frame channels vanish, d_C=5 multiplicity 53; conditional channel margin improves to sigma=0 and weight-loss tolerance kappa<2 |
 | [C19_OPE_WARD_REDTEAM.md](C19_OPE_WARD_REDTEAM.md) | Exact channel/subtraction audit, finite-N endpoint repair, hidden d_C-uniformity counterexample, B4 parity certificate, finite-state floor separation, and Smith chain statement corrections |
+| [I1_OPE_WARD_REDTEAM.md](I1_OPE_WARD_REDTEAM.md) | Independent exact replication (20,249 checks): sparse-channel bottleneck, endpoint log-window theorem, errata, and conditional scalar reconstruction DAG; actual Wilson inputs OPEN. |
 
 ## See also
 
