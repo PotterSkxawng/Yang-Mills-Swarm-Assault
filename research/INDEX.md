@@ -839,6 +839,7 @@ the historical working archive and are listed here for provenance only.
 | [COINCIDENT_SUBTRACTION_DISTRIBUTIONAL.md](COINCIDENT_SUBTRACTION_DISTRIBUTIONAL.md) | Exact homogeneous-distribution finite parts/residues for d_C=0,4,5,6,7, pole classification, sharpened d_C<=5 subtraction, 1301 exact checks and DAG audit. |
 | [C19_OPE_CHANNEL_CERTIFICATE.md](C19_OPE_CHANNEL_CERTIFICATE.md) | Exact stdlib certification of dictionary-aware d_C<=5 subtraction, damped log-endpoint window, all-channel aggregate constants, B4 parity and C19 chain; actual Wilson inputs OPEN |
 | [DEGREE5_SUBTRACTION_AND_TESTBEDS.md](DEGREE5_SUBTRACTION_AND_TESTBEDS.md) | Exact B4 Hom table for V5/DF quotient, exact channel/floor/OS testbeds, endpoint and density-floor audits |
+| [OPE_CHANNEL_B4_SELECTION.md](OPE_CHANNEL_B4_SELECTION.md) | Exact B4 character computation: d_C=0,4,6 residual-frame channels vanish, d_C=5 multiplicity 53; conditional channel margin improves to sigma=0 and weight-loss tolerance kappa<2 |
 
 ## See also
 
