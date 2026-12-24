@@ -439,6 +439,7 @@ the historical working archive and are listed here for provenance only.
 | [C12_L2_SHARP_MOVING_CFN.md](C12_L2_SHARP_MOVING_CFN.md) | Exact residual identity yields a sharp moving-CFN constant matched to 30 digits, minimal B-uniqueness with sharp constant-u counterexample, and exact minimax and averaged constants for saturated transients; all Wilson targets remain open. |
 | [Scalar_reduction_for_moving_CFN_Dini_modulus_ceiling_and_dyadic_forcin.md](Scalar_reduction_for_moving_CFN_Dini_modulus_ceiling_and_dyadic_forcin.md) | Dini-modulus scalar reduction, sharp continuous/non-uniform counterexamples, and exact dyadic forcing criterion |
 | [Multi_scale_moving_CFN_weighted_forcing_and_the_sharp_O_u_1_log_M_u_fr.md](Multi_scale_moving_CFN_weighted_forcing_and_the_sharp_O_u_1_log_M_u_fr.md) | Leading/forcing primitives and weighted forcing absorbed into one fixed-coefficient moving CFN coordinate with explicit constants; sharp O(u^-1 log^M u) frontiers. |
+| [Sharp_moving_coboundary_constants_and_certified_rational_enclosures_fo.md](Sharp_moving_coboundary_constants_and_certified_rational_enclosures_fo.md) | Exact rational certificates sharpen the scalar moving-coboundary constant, exhaustively enumerate finite periodic tests, and bracket the L10/E1 threshold constants; the actual Wilson hypothesis remains open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
