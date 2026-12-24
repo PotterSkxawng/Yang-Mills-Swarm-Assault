@@ -722,6 +722,7 @@ the historical working archive and are listed here for provenance only.
 | [Certified_replication_engine_v2_and_independent_W38_constant_series_au.md](Certified_replication_engine_v2_and_independent_W38_constant_series_au.md) | Pure-stdlib interval engine; 120/120 independent checks across W38 constants, series through beta^16, 2D/free-gas benchmarks, and confirmed errata. |
 | [CERTIFIED_REPLICATION_AND_REDTEAM_AUDIT.md](CERTIFIED_REPLICATION_AND_REDTEAM_AUDIT.md) | Independent pure-stdlib exact/interval replication of 10 W38 reports (96 PASS/0 FAIL/6 display-rounding errata), statement-fidelity scan of 372 reports |
 | [Certified_rational_interval_replication_engine_and_mass_gap_and_block_.md](Certified_rational_interval_replication_engine_and_mass_gap_and_block_.md) | Independent 80-check certified replication suite, exact dyadic E->B° certificate, block-averaging route tower constants, and consumer bridges |
+| [Certified_computation_replication_engine_and_Lean_kernel_audit.md](Certified_computation_replication_engine_and_Lean_kernel_audit.md) | Independent exact replication (100 PASS/0 FAIL), 23-theorem kernel-checked rational core, and public/W38 Lean axiom/sorry audit |
 
 ## Existence, renormalization group, and series
 
