@@ -387,6 +387,7 @@ the historical working archive and are listed here for provenance only.
 | [LOCAL_POSITIVITY_STURM_CERTIFICATES.md](LOCAL_POSITIVITY_STURM_CERTIFICATES.md) | Exact Sturm and rational interval certificates: seven local hard-core thresholds all below 2.2, corrected parity-profile ceiling bracketed to [0.600203,0.600212], tail-rate and zero-tail frontiers sharpened, 13/13 corruption tests rejected. |
 | [EXACT_F12_14_16_18_MULTISHEET_CAPS.md](EXACT_F12_14_16_18_MULTISHEET_CAPS.md) | Exact finite enumeration of F=12/14/16/18 multi-sheet caps and new two/three-doubled sectors, sharp same-link-profile weight-gap counterexample, cube and Z2 scope testbeds; no actual-Wilson claim. |
 | [C09_REDTEAM_SUPPORT_COUNT_ERRATUM.md](C09_REDTEAM_SUPPORT_COUNT_ERRATUM.md) | Exact enumeration refutes the 6*5^{n-1} connected plaquette support count (105 vs 30 at n=2), forcing a proof-gap correction while numerical link/cap/tail constants survive. |
+| [C09_REDTEAM_REPLICATION.md](C09_REDTEAM_REPLICATION.md) | Clean-room replication PASS for finite polymer/sheet arithmetic and graph data; one display erratum; actual Wilson OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
