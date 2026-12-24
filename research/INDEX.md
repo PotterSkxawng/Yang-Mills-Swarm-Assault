@@ -479,6 +479,7 @@ the historical working archive and are listed here for provenance only.
 | [C14_L5_WEIGHTED_MINIMAX_BOUNDARIES.md](C14_L5_WEIGHTED_MINIMAX_BOUNDARIES.md) | Exact counterexamples and sharp repairs: sequence floor-loss criterion, centered L1 degenerate atom, all-C minimax boundary, non-measurable atom average vs max, and scale-adaptive floor profiles. |
 | [C14_CONSUMER_DAG_BRIDGE.md](C14_CONSUMER_DAG_BRIDGE.md) | Accepted C14/C19 weighted-OPE, subtraction, Ward/F3 and reconstruction results attach to the global consumer graph only at I2 as a sufficient four-root refinement; Wall-I (E) and Wall-II (H2_diag, Def-44, Z/AC) are untouched, with exact constants and cut sets. |
 | [E_MASS_GAP_H2_WILSON_SCOPE_CARD.md](E_MASS_GAP_H2_WILSON_SCOPE_CARD.md) | Scope-locked consumer card and exact constants for the E-seed, mass-gap routes (E and Wall-II H2/BP), and H2 compression, with eleven errata and 475 exact checks. |
+| [F1_CORE_FORMALIZATION_CERTIFICATE.md](F1_CORE_FORMALIZATION_CERTIFICATE.md) | Self-contained Lean core for channel/subtraction thresholds, adaptive cutoff, cap-1 lower bound, WPD floor, plaquette-count arithmetic; exact 384-element B4 weight-6 certificate |
 
 ## Block averaging, operator inequalities, and obstructions
 
