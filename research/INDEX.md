@@ -853,6 +853,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_KP_POLYMER_RESPONSE_AND_UPT_BRIDGE.md](W38_KP_POLYMER_RESPONSE_AND_UPT_BRIDGE.md) | Uniform KP polymer response theorem, explicit (UPT)=>(R0)=>E constants, exact curved-log norms, and density-norm counterexample |
 | [W38_DILATION_TWO_WEIGHT_TOWER_BRIDGE.md](W38_DILATION_TWO_WEIGHT_TOWER_BRIDGE.md) | Exact two-weight inverse K(v,w) with log-loss norm zeta(alpha)/16, tower single-step collapse, integer-side sharp exponent towers and p=0 separation, and a two-box seed theorem for E |
 | [DILATION_DEFECT_GLOBAL_INVERSE_AND_ANALYTIC_TOWER.md](DILATION_DEFECT_GLOBAL_INVERSE_AND_ANALYTIC_TOWER.md) | Global inverse-weight classification, proof of the zeta(alpha+1)/q^4 norm, all-real-p endpoint towers, and an analytic unique-phase tower with sharp p=1 threshold; bridge constants and an earlier-wave erratum; all actual-Wilson targets remain OPEN. |
+| [DILATION_DEFECT_WEIGHTS_TOWERS_CB0.md](DILATION_DEFECT_WEIGHTS_TOWERS_CB0.md) | E1 C20: exact cross-weight norms for all alpha,beta; sharp two-state (R_4^D) constant 11.32491; uniform-lag tower table and J+g(16) erratum; weight transfer thresholds; finite-box CB0 separation; 566 PASS checks |
 
 ## See also
 
