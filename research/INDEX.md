@@ -477,6 +477,7 @@ the historical working archive and are listed here for provenance only.
 | [REDTEAM_WARD_RECONSTRUCTION_DENSITY_FLOOR.md](REDTEAM_WARD_RECONSTRUCTION_DENSITY_FLOOR.md) | Source-locked audit confirms the conditional Ward/F3/E1/scalar-reconstruction chain, flags one source-statement omission and one over-coupled display, repairs a weighted-norm counterexample quantifier, and certifies new first-order B4 channel multiplicities forcing {0,4,5} subtraction. |
 | [Independent_Referee_Weighted_OPE_Finite_Core_Errata_and_Physical_Weigh.md](Independent_Referee_Weighted_OPE_Finite_Core_Errata_and_Physical_Weigh.md) | Fresh 90-check replication confirms the finite B4/channel/weighted-norm/minimax/DAG core; records display and Jensen-sign errata; confirms the physical first-order d_C=6 channel survives with rigorous upper bound 1048 and contested exact value 889; actual Wilson inputs remain open. |
 | [C14_L5_WEIGHTED_MINIMAX_BOUNDARIES.md](C14_L5_WEIGHTED_MINIMAX_BOUNDARIES.md) | Exact counterexamples and sharp repairs: sequence floor-loss criterion, centered L1 degenerate atom, all-C minimax boundary, non-measurable atom average vs max, and scale-adaptive floor profiles. |
+| [C14_CONSUMER_DAG_BRIDGE.md](C14_CONSUMER_DAG_BRIDGE.md) | Accepted C14/C19 weighted-OPE, subtraction, Ward/F3 and reconstruction results attach to the global consumer graph only at I2 as a sufficient four-root refinement; Wall-I (E) and Wall-II (H2_diag, Def-44, Z/AC) are untouched, with exact constants and cut sets. |
 
 ## Block averaging, operator inequalities, and obstructions
 

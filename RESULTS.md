@@ -635,6 +635,7 @@ of the Yang-Mills mass gap.
 - **Balaban PBG page-image audit and sharp B4 power-sum ceiling** Page-image audit of remaining Balaban PBG/CMP98 inputs; sharp discrete power-sum ceiling; exact kappa/beta_B/E_pm locks; Lean beta_B patch audit.
 - **Step invariance of Balaban-Smith second-moment constants: exact 4D certificates and source frontier** Exact finite 4D certificates and a line-level frontier delimit step invariance of the Balaban-Smith second-moment constants.
 - **Exact finite-volume block counts and sharpened Wilson density floor** Exact touching-link/plaquette counts for an n^4 block sharpen the finite-volume Wilson density floor constant from 768 to 24 beta n^4 (exact 6 beta n^2(n+1)^2); kappa=infinity obstruction persists; actual Wilson floor OPEN.
+- **C14 consumer-DAG bridge: weighted OPE/subtraction results mapped to Wall-I, Wall-II, and constructive existence** C14 consumer bridge: accepted OPE/floor/subtraction results attach only at node I2; Wall-I and Wall-II cut sets unchanged, exact constants and cut sets certified (192/0).
 
 ## See also
 
