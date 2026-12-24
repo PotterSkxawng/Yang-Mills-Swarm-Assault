@@ -599,6 +599,7 @@ of the Yang-Mills mass gap.
 - **C19 independent reproducibility package, minimax correction, and audit** Independent C19 verifier 219/0; corrected prior absolute-budget quantifier; minor errata to prior reports; Wilson (I1)/(I2)/E OPEN.
 - **Uniform Polymer Response, Rigorous UPT Bridge, Exact Curved-Log Constants** Uniform KP polymer response theorem closes the wrapping-polymer Lipschitz step in (UPT)=>(R0)=>E with explicit constants; exact curved-log inverse constants and a density-norm counterexample certified by 966 checks.
 - **All-exponent log-loss norms, curved-log phase boundary, and tower audit** Proved exact all-exponent p=4 log-loss cross-weight norm zeta(beta)/16 for beta>=alpha+1 and curved-log phase boundary a=1, certified rational intervals, identified a V3 tower erratum, and ran 423 exact checks with 10 corruption tests.
+- **All-chaos Gaussian resampling-Poincare barrier for UV-wing GC*** PROVED sharp all-chaos Gaussian barrier E_n(f)/Var(f)>=m/M (mI<=C<=MI), closing the earlier all-chaos Gaussian open item; actual 4D Wilson (GC*)/(CD-poly-W) remains OPEN.
 
 ## See also
 
