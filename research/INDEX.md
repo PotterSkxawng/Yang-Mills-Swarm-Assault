@@ -466,6 +466,7 @@ the historical working archive and are listed here for provenance only.
 | [reflection-positive-extensive-uv-obstruction.md](reflection-positive-extensive-uv-obstruction.md) | Reflection positivity forces the extensive defect D>=0 but a uniform-E± reflection-positive, translation- and B4-invariant two-sector model has D=15 log 2 > 2/137, so E± plus positivity does not imply the mass-gap seed. |
 | [C14_WEIGHTED_OPE_WARD_VERDICT.md](C14_WEIGHTED_OPE_WARD_VERDICT.md) | Actual first-order weight-6 OPE channel is nonvanishing (dim >=3, repairing the ambient 1373 argument), fixing the full-source margin at sigma=1, kappa<1; positivity-only density floors are obstructed at kappa=infinity; all actual-Wilson inputs remain open. |
 | [C14_LEDGER_ERRATA_AUDIT.md](C14_LEDGER_ERRATA_AUDIT.md) | Line-locked ledger audit: finite-volume density constant factor-2 correction and extremal-log maximizer missing 1/log L correction, plus cross-seed constant certification. |
+| [Physical_weight_6_dictionary_quotient_and_first_order_d_C_6_B4_channel.md](Physical_weight_6_dictionary_quotient_and_first_order_d_C_6_B4_channel.md) | Physical weight-6 dictionary has dimension 500 and an 889-dimensional B4-equivariant first-order residual-frame channel survives; the ambient multiplicity 1373 is corrected to 889. |
 
 ## Block averaging, operator inequalities, and obstructions
 
