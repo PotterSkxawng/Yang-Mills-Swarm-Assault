@@ -497,6 +497,7 @@ the historical working archive and are listed here for provenance only.
 | [C15_TWO_WALL_CONSUMER_DAG.md](C15_TWO_WALL_CONSUMER_DAG.md) | Exact consumer hypergraph for the dilation-defect and positive-tower results, a two-box adjacent-step bridge to the fixed-box seed, and a source-line erratum. |
 | [C15_FORMAL_CORE_AND_STATEMENT_AUDIT.md](C15_FORMAL_CORE_AND_STATEMENT_AUDIT.md) | Kernel-checked 32-theorem rational core, 60 certified exact brackets, and line-locked statement-fidelity corrections for the C15 dilation-defect, tower, two-box, and 1027/1028 seed results. |
 | [REPRODUCIBILITY_C15_CLEAN_RERUN.md](REPRODUCIBILITY_C15_CLEAN_RERUN.md) | Pinned one-command clean-room rerun reproduces 1416/1416 exact checks across six seed suites deterministically and flags one stale seed log. |
+| [C15_ATTACK_SURFACE_W39.md](C15_ATTACK_SURFACE_W39.md) | Scout map of five concrete open attack targets with exact credits, constants, and overlap guards for the dilation-defect, UPT, CB0/CB1, and positive-tower program; actual 4D SU(2) Wilson remains OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
