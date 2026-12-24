@@ -4,7 +4,7 @@ The `lean/` directory contains Lean 4 source files for deterministic cores, inte
 counterexamples connected to the reports. This guide explains scope, checking, axioms, and
 the module map.
 
-The workspace currently contains 169 Lean source files across 71 module groups.
+The workspace currently contains 171 Lean source files across 72 module groups.
 
 ## Scope
 

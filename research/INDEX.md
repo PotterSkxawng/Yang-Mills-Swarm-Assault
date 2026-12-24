@@ -748,6 +748,7 @@ the historical working archive and are listed here for provenance only.
 | [Chief_Referee_C09_C12_adjudicated_ledger_errata_and_exact_checks.md](Chief_Referee_C09_C12_adjudicated_ledger_errata_and_exact_checks.md) | Triage of C09-C12: exact series/Borel closure, product-Gaussian C=1 proof gap and corrected tables, fibre-margin counterexamples, SDPI errata, and 64 independent checks |
 | [CHIEF_REFEREE_C13_C17.md](CHIEF_REFEREE_C13_C17.md) | Triage of campaigns C13-C17: exact model-class verdicts, Lemmas/erratum corrections, and OPEN actual-Wilson status |
 | [Chief_referee_C23_C25_and_coherence_adjudication_pair_certificate_repa.md](Chief_referee_C23_C25_and_coherence_adjudication_pair_certificate_repa.md) | Product-Gaussian C=1 proved via pair-certificate repair; corrected finite pair and weighted tables; global claim/label/inbox audit; C23-C25 triage |
+| [Certified_Lean_4_sharp_SDPIGram_closure_and_dyadic_tower_bounds.md](Certified_Lean_4_sharp_SDPIGram_closure_and_dyadic_tower_bounds.md) | Kernel-checked scalar sharp W38 Gram closure, sharpness, and rational dyadic product bounds (46 theorems, standard axioms only) |
 
 ## Existence, renormalization group, and series
 
