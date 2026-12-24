@@ -287,6 +287,7 @@ the historical working archive and are listed here for provenance only.
 | [REDTEAM_TORON_K210_ACTUAL_WILSON_RELEVANCE.md](REDTEAM_TORON_K210_ACTUAL_WILSON_RELEVANCE.md) | Independent audit confirms K=210/K=238 Ritz certificates, sharpens exact thresholds, and corrects quantifiers in the toron-threshold bridge to actual Wilson. |
 | [TORON_RITZ_REDTEAM_W39.md](TORON_RITZ_REDTEAM_W39.md) | Clean-room replication passes every exact K=210/K=238 Ritz and 1027/1028 boundary check; two bookkeeping errata; actual Wilson remains open. |
 | [TORON_BOUNDARY_OBSTRUCTIONS.md](TORON_BOUNDARY_OBSTRUCTIONS.md) | Exact conical obstruction, lift/periodicity counterexample, counterterm coupling rescaling, and odd invariant sector in the reduced constant-mode torus model |
+| [Consumer_DAG_for_toron_and_principal_box_effective_potential_results.md](Consumer_DAG_for_toron_and_principal_box_effective_potential_results.md) | Non-circular consumer DAG and exact rational recomputation mapping toron results to Wall-I, Wall-II and constructive-existence consumers with every missing hypothesis named |
 
 ## Block averaging, operator inequalities, and obstructions
 
