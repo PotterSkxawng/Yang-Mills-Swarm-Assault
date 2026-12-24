@@ -277,6 +277,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_LEDGER_AUDIT.md](TORON_LEDGER_AUDIT.md) | Independent audit of lane ownership, claim overlaps, table integrity, and exact seed-constant reconciliation; actual Wilson targets remain OPEN. |
 | [ANISOTROPIC_VNZ_SHAPE_THRESHOLDS.md](ANISOTROPIC_VNZ_SHAPE_THRESHOLDS.md) | Anisotropic V_nz corner law, exact sign thresholds, thin/prolate landscape, and certified constant-mode shape threshold |
 | [TORON_TWO_SIDED_SHAPE_THRESHOLDS.md](TORON_TWO_SIDED_SHAPE_THRESHOLDS.md) | Analytic thin and prolate asymptotics and certified interval brackets for the one-loop toron shape threshold, a prolate aspect erratum, and an exact anisotropic electric-flux competition criterion with shape-window transitions |
+| [EXACT_K238_TORON_RITZ_INTERVALS_ALL_BETA.md](EXACT_K238_TORON_RITZ_INTERVALS_ALL_BETA.md) | Two-sided rational inertia brackets for all 238 Ritz eigenvalues, all-beta threshold bracket [0.08815,0.08820], certified failure beta >= 0.0882 |
 
 ## Block averaging, operator inequalities, and obstructions
 
