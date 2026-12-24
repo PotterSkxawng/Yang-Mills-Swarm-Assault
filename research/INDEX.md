@@ -225,6 +225,7 @@ the historical working archive and are listed here for provenance only.
 | [K210_TORON_RITZ_CERT.md](K210_TORON_RITZ_CERT.md) | Exact rational K=210 constant-mode toron certificate: lambda_1<4.804967, B/delta>680.71, Omega_allow>6.523, (B-degree) fails for beta>=0.0883 in local-chart model |
 | [NONABELIAN_FINITE_GROUP_PRINCIPAL_BOX_CTL.md](NONABELIAN_FINITE_GROUP_PRINCIPAL_BOX_CTL.md) | Proved finite-group principal-box CTL theorem for faithful-character Wilson weights, exact S3/Q8/A4 atom tables and rational intervals, non-faithful Z2xZ2 counterexample |
 | [K210_toron_ritz.md](K210_toron_ritz.md) | Exact rational block-decomposed K=210 Ritz certificates: B(1)/delta>680.3155, Omega_allow>6.5225, local-chart (B^circ) fails for all beta>=0.0883. |
+| [BLOCK_SPIN_OBSTRUCTION_REPAIR.md](BLOCK_SPIN_OBSTRUCTION_REPAIR.md) | Exact Z2 all-L dimension obstruction d>=2, exact 32/8 minimal trace dimension, d=1 transfer realization, and adjudication of naive spatial-link block-spin spectrum claims |
 
 ## Block averaging, operator inequalities, and obstructions
 
