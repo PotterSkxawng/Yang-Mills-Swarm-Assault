@@ -549,6 +549,7 @@ the historical working archive and are listed here for provenance only.
 | [CERTIFIED_ENGINE_CROSS_AUDIT.md](CERTIFIED_ENGINE_CROSS_AUDIT.md) | Clean-room exact-arithmetic audit of prior-wave certified engines: 105 PASS / 0 FAIL, certified reconciliation table, 1671-node PCI replay, 4 corruption controls, new all-n aligned coherence formulas, and one bracket-precision erratum. |
 | [TORON_ESCAPE_WINDOW_CERT.md](TORON_ESCAPE_WINDOW_CERT.md) | Exact rational K=238 Ritz thresholds, conditional escape-window relocation (beta_eff<0.25494), compact-quotient failure extension to beta>=0.08839, and the sharp 1027/1028 flat-layer boundary with corruption tests. |
 | [Exact_low_dimensional_degree_optimal_and_finite_group_testbeds_for_pro.md](Exact_low_dimensional_degree_optimal_and_finite_group_testbeds_for_pro.md) | Exact testbeds show weighted coherence is dimension-critical at 4D, degree-1 star8 maximizes the weighted ratio, uniform finite groups have zero cut projections, and stale 4-star/K_W=1 citations are audited. |
+| [SCALAR_REDUCTION_REDTEAM_AUDIT.md](SCALAR_REDUCTION_REDTEAM_AUDIT.md) | Adversarial audit of the O4c/L10/CFN scalar-reduction chain: finite-depth estimator A_L erratum, composition maximum logging erratum, two quantifier/uniformity clarifications, and 76/76 independent survival checks. |
 
 ## Block averaging, operator inequalities, and obstructions
 
