@@ -683,6 +683,7 @@ the historical working archive and are listed here for provenance only.
 | [PRINCIPAL_LIFT_CENTRE_CLUSTER_OBSTRUCTION.md](PRINCIPAL_LIFT_CENTRE_CLUSTER_OBSTRUCTION.md) | Principal lift unique on the dense stratum avoiding -I but cannot extend across centre strata: exact cluster intervals, oscillation 3*pi^4, and separation from the bounded compact lift W_c; reduced holonomy model only, actual Wilson OPEN. |
 | [TORON_THRESHOLD_CONTROL_MATRIX_2.md](TORON_THRESHOLD_CONTROL_MATRIX_2.md) | Exact control matrix, sharpened K=238 thresholds, escape-window constants, non-control countermodels, and the minimal missing escape-window lemma for the toron threshold's relation to (B°), (B_tun), and Smith E; actual 4D Wilson remains open. |
 | [TORON_K420_CANONICAL.md](TORON_K420_CANONICAL.md) | Exact rational two-sided K=420 Ritz brackets, beta=1 trace bounds, all-beta threshold brackets (a=21/20 failure beta>=0.08819), certified sector table, and standalone exact-matrix certificates. |
+| [VNZ_HESSIAN_CONCAVITY.md](VNZ_HESSIAN_CONCAVITY.md) | Rigorous interval Hessian certificate plus Ewald cusp-cancellation identity proves V_nz<0 on the punctured fundamental Voronoi cube and exact Weyl-cell range [-3.374903941761,0]. |
 
 ## Block averaging, operator inequalities, and obstructions
 
