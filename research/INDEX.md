@@ -442,6 +442,7 @@ the historical working archive and are listed here for provenance only.
 | [Sharp_moving_coboundary_constants_and_certified_rational_enclosures_fo.md](Sharp_moving_coboundary_constants_and_certified_rational_enclosures_fo.md) | Exact rational certificates sharpen the scalar moving-coboundary constant, exhaustively enumerate finite periodic tests, and bracket the L10/E1 threshold constants; the actual Wilson hypothesis remains open. |
 | [L10_MOVING_CFN_CERTIFIED_BUNDLE.md](L10_MOVING_CFN_CERTIFIED_BUNDLE.md) | Machine-checkable polynomial, orthant, interval and corruption certificates for the moving-CFN residual identity, C_v dominance, B uniqueness and saturated B_eff transient bounds. |
 | [Exact_testbeds_for_the_scalar_reduction_uniformity_is_load_bearing_alt.md](Exact_testbeds_for_the_scalar_reduction_uniformity_is_load_bearing_alt.md) | Exact rational testbeds verify the scalar reduction; model-class counterexamples show uniform contraction and Lipschitz bounds are necessary; rate/forcing frontiers certified. |
+| [MOVING_CFN_WEIGHTED_FORCING_REDTEAM_AUDIT.md](MOVING_CFN_WEIGHTED_FORCING_REDTEAM_AUDIT.md) | Red-team audit: exact identities and weighted thresholds survive with explicit repairs; scalar-criterion quantifier counterexample; actual Wilson step-homogeneity remains open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
