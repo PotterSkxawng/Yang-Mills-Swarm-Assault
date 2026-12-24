@@ -859,6 +859,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_DILATION_BILATERAL_AND_SURJECTIVITY_CERT.md](W38_DILATION_BILATERAL_AND_SURJECTIVITY_CERT.md) | E3 certified computation: refutes K=infinity=>not surjective (w=32^j), proves exact one-sided and bilateral inverse-weight classification, and certifies endpoint/tower constants with 436 exact checks. |
 | [C20_DILATION_DEFECT_REDTEAM.md](C20_DILATION_DEFECT_REDTEAM.md) | Exact inverse-weight/log-loss norm zeta(b)/16 (counterexample to 1/[16(b-1)]), orbit-rescaling tower non-uniformity, single log tower defeating all R_b, and bridge/threshold audits |
 | [C20_DILATION_DEFECT_REFEREE.md](C20_DILATION_DEFECT_REFEREE.md) | Independent replication and red-team of C20: exact two-parameter log-weight norm zeta(b)/16, earlier errata, critical-tower repairs, positive-tower saturation, and bridge constants |
+| [CB1_THERMAL_TRACE_MARGIN.md](CB1_THERMAL_TRACE_MARGIN.md) | Red-team theorem: sharp positive-transfer B<->M conversion, CB1 X-budget fails for epsilon_*<log(1+(e^{1/8192}-1)^2), with exact counterexample and repaired CB1 hypothesis |
 
 ## See also
 
