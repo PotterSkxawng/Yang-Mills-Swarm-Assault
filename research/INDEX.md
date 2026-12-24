@@ -736,6 +736,7 @@ the historical working archive and are listed here for provenance only.
 | [Testbed_reproduction_suite_product_Gaussian_coherence_repair_and_discr.md](Testbed_reproduction_suite_product_Gaussian_coherence_repair_and_discr.md) | 77-check pure-stdlib testbed; independent proof of product-Gaussian coherence C=1; four discrepancy and errata findings |
 | [Finite_Volume_Wrapping_on_the_2_4_SU_2_Wilson_Torus_and_Certified_Char.md](Finite_Volume_Wrapping_on_the_2_4_SU_2_Wilson_Torus_and_Certified_Char.md) | Exact 24-plane wrapping defect at beta^4 on the 2^4 torus, weight-6 surface census, and certified rational Bessel intervals/cutoff table |
 | [PRODUCT_GAUSSIAN_COHERENCE_REDTEAM.md](PRODUCT_GAUSSIAN_COHERENCE_REDTEAM.md) | Red-team audit: A-seam orthogonality counterexample (1/8) invalidates the W37 C=1 proof; exact cross-A Gram tests find no R_coh>n'^3; C* open in [1,2]. |
+| [C25_B1_STRICTPOS_PERron_WALL_BRIDGES.md](C25_B1_STRICTPOS_PERron_WALL_BRIDGES.md) | Exact primitive positive 5x5 Perron-1 transfer pair with equal traces n=1..3 and distinct gaps; K=3 Thue-Morse positive 8x8 pair; explicit C25 to mass-gap and block-averaging routes consumer chains and missing short-tail lemma. |
 
 ## Existence, renormalization group, and series
 
