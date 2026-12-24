@@ -550,6 +550,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_ESCAPE_WINDOW_CERT.md](TORON_ESCAPE_WINDOW_CERT.md) | Exact rational K=238 Ritz thresholds, conditional escape-window relocation (beta_eff<0.25494), compact-quotient failure extension to beta>=0.08839, and the sharp 1027/1028 flat-layer boundary with corruption tests. |
 | [Exact_low_dimensional_degree_optimal_and_finite_group_testbeds_for_pro.md](Exact_low_dimensional_degree_optimal_and_finite_group_testbeds_for_pro.md) | Exact testbeds show weighted coherence is dimension-critical at 4D, degree-1 star8 maximizes the weighted ratio, uniform finite groups have zero cut projections, and stale 4-star/K_W=1 citations are audited. |
 | [SCALAR_REDUCTION_REDTEAM_AUDIT.md](SCALAR_REDUCTION_REDTEAM_AUDIT.md) | Adversarial audit of the O4c/L10/CFN scalar-reduction chain: finite-depth estimator A_L erratum, composition maximum logging erratum, two quantifier/uniformity clarifications, and 76/76 independent survival checks. |
+| [INDEPENDENT_REPLICATION_W39.md](INDEPENDENT_REPLICATION_W39.md) | Clean-room replication passes coherence, phase-boundary, Ritz and flat-support claims; finds a false layered BP_loc phase-selection lemma and a frontier-formula erratum. |
 
 ## Block averaging, operator inequalities, and obstructions
 
