@@ -833,6 +833,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_OS_B4_COUNTEREXAMPLE_STATE_MAP.md](UV_OS_B4_COUNTEREXAMPLE_STATE_MAP.md) | Full-B4 E1-independence counterexample, exact certificates, UV-OS existence state map; no 4D Wilson closure. |
 | [C19_WEIGHTED_I1_OPE_WARD_RECONSTRUCTION.md](C19_WEIGHTED_I1_OPE_WARD_RECONSTRUCTION.md) | C19 campaign synthesis: exact B4 weight-6 channel computation, first-order d_C=6 adjudication (sigma=1 not 0), explicit Lambda^2 word, certified channel/floor/Ward-reconstruction chain |
 | [OPE_WARD_UNIFORMITY_AND_CHANNEL_TAIL.md](OPE_WARD_UNIFORMITY_AND_CHANNEL_TAIL.md) | Fixed-truncation OPE cannot imply uniform IB; explicit kinematic counterexample, repaired uniform tail theorem, and complete m<=2 channel power table. |
+| [SHARP_CONSTANTS_APPENDIX.md](SHARP_CONSTANTS_APPENDIX.md) | Exact log-power channel sums, sharp IB-eta extremal constants, adaptive subtraction fractional-part window, cap-1 subtraction no-go, profile criterion, and B4 character certificate |
 
 ## See also
 
