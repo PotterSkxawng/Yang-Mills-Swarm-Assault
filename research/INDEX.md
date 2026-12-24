@@ -359,6 +359,7 @@ the historical working archive and are listed here for provenance only.
 | [EXACT_PRODUCT_SDP_THRESHOLDS_LEAN_CORE.md](EXACT_PRODUCT_SDP_THRESHOLDS_LEAN_CORE.md) | Exact brackets for SDPI boundary thresholds, Cor. 102 rational constants, Schur counterexamples, and axiom/statement-fidelity audit |
 | [LAYERED_PHASE_ERRATUM_AND_SEPARATOR_SURVIVAL.md](LAYERED_PHASE_ERRATUM_AND_SEPARATOR_SURVIVAL.md) | Odd-line exterior posterior omitted: exact witness 1/10 > 1/16 = m^4, corrected per-mode ceiling m^2, separator survives at BP_loc(n',1) |
 | [C08_SEPARATOR_CAPACITY_LEDGER.md](C08_SEPARATOR_CAPACITY_LEDGER.md) | BP_loc(n',1) does not imply H2 in the deterministic common-mode layered separator, with exact capacity constants and a correction to the 1-m^4 phase rule |
+| [WEAK_COUPLING_FULL_H2_FLOOR.md](WEAK_COUPLING_FULL_H2_FLOOR.md) | Weak coupling forces lambda_min_perp <= 1/8 at cube side 2 and lifts the full-space H2 A-floor to at least 8 versus 1 at beta=0 |
 
 ## Block averaging, operator inequalities, and obstructions
 
