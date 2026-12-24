@@ -650,6 +650,7 @@ the historical working archive and are listed here for provenance only.
 | [SHARP_TWO_SIDED_TAIL_OPTIMUM.md](SHARP_TWO_SIDED_TAIL_OPTIMUM.md) | Exact sharp optimum C(s,mu) of the two-sided compression tail bound, strict domination of inherited two-sided and positivity-shift bounds with rational witnesses, and certified sharper finite Wilson-slice ceiling. |
 | [CONSUMER_DAG_V2_TUNED_BOX_WILSON.md](CONSUMER_DAG_V2_TUNED_BOX_WILSON.md) | Acyclic 64-node consumer graph mapping accepted tuned-box Wilson results to Wall-I/Wall-II/existence chains with exact constants and explicit missing hypotheses |
 | [TUNED_BOX_CONSUMER_CARD_V2_AND_BLOCK_CLASS_CORRECTION.md](TUNED_BOX_CONSUMER_CARD_V2_AND_BLOCK_CLASS_CORRECTION.md) | Consumer-ready statements/constants for X<=c=>D<=Phi_*(c)<2/137=>E and mass-gap rate schedule, explicit missing Wilson hypotheses, and counterexample to the claimed exact block-class supremum |
+| [Machine_checked_rational_core_for_tuned_box_transfer_trace_thresholds_.md](Machine_checked_rational_core_for_tuned_box_transfer_trace_thresholds_.md) | Lean 4 Init-only rational core: two-sided compression improvement over sharp norm-only tail, 48/5 sharpness witness, sharp fixed-box threshold algebra, consumer exponent/dilation certificates |
 
 ## Block averaging, operator inequalities, and obstructions
 
