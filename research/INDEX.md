@@ -488,6 +488,7 @@ the historical working archive and are listed here for provenance only.
 | [SHARP_TWO_STATE_TOWER_CONSTANTS.md](SHARP_TWO_STATE_TOWER_CONSTANTS.md) | Exact sharp constants R_p*, D_p* for two-state coexistence towers at all p in [0,4], proved unimodality, certified rational brackets, and correction of a trailing-digit error |
 | [Uniform_polymer_tail_bridge_diagonal_E_corrected_coefficient_and_R0_in.md](Uniform_polymer_tail_bridge_diagonal_E_corrected_coefficient_and_R0_in.md) | Oracle split of repaired UPT => E vs UPT => R0, corrected direct finite-size coefficient 16(1+e^-aM/4)<=32, exact response supremum, explicit cutoff, and abstract independence counterexamples. |
 | [Sharp_quotient_inversion_phase_ray_kernel_classification_and_multi_ray.md](Sharp_quotient_inversion_phase_ray_kernel_classification_and_multi_ray.md) | Exact quotient-inverse norm in the surjective non-injective weighted-ray branch, full-class phase kernel and uniform surjectivity, and the multi-ray tower dichotomy |
+| [COEXISTENCE_TOWER_WEIGHT_CRITERION.md](COEXISTENCE_TOWER_WEIGHT_CRITERION.md) | An orbit-constant admissible weight uniformizes the positive coexistence tower claimed to defeat every admissible weight; exact weight criterion, sharp constants, and weight-adapted positive-tower theorem. |
 
 ## Block averaging, operator inequalities, and obstructions
 
