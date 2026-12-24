@@ -546,6 +546,7 @@ the historical working archive and are listed here for provenance only.
 | [WILSON_PHASE_STAIRCASE_AND_RITZ_NOGO.md](WILSON_PHASE_STAIRCASE_AND_RITZ_NOGO.md) | Exact phase staircase and nonabelian boundary, SU(2)-subgroup and flat-support obstructions, refined K=210/238 Ritz thresholds, and a no-go for promoting them to an actual 4D SU(2) Wilson obstruction. |
 | [Weighted_Coherence_Counterexample_8_Edge_Star_Forces_K_W_2_and_Refutes.md](Weighted_Coherence_Counterexample_8_Edge_Star_Forces_K_W_2_and_Refutes.md) | Exact 8-edge vertex-star computation in the product-Gaussian coherence testbed refutes weighted-coherence Lemma L and K_W=1, proves K_W>=2, and corrects overlapping-star tables by restoring omitted cross-A Gram terms. |
 | [O4C_L10_CFN_M20_REDUCTION.md](O4C_L10_CFN_M20_REDUCTION.md) | Carries M=20 through the O4c-to-L10 moving-CFN scalar reduction, proves the exact scalar forcing frontier and observable finite-depth estimator, repairs two counterexample errata, and isolates the minimal residual for actual Wilson. |
+| [CERTIFIED_ENGINE_CROSS_AUDIT.md](CERTIFIED_ENGINE_CROSS_AUDIT.md) | Clean-room exact-arithmetic audit of prior-wave certified engines: 105 PASS / 0 FAIL, certified reconciliation table, 1671-node PCI replay, 4 corruption controls, new all-n aligned coherence formulas, and one bracket-precision erratum. |
 
 ## Block averaging, operator inequalities, and obstructions
 
