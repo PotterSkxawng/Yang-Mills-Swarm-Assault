@@ -302,6 +302,7 @@ the historical working archive and are listed here for provenance only.
 | [ACTUAL_WILSON_FLUX_TWIST_LP_FACES.md](ACTUAL_WILSON_FLUX_TWIST_LP_FACES.md) | Cubic K=3/2 is asymptotically attained by actual finite (1,1,1) Wilson boxes; all other spanning twist subsets stay strictly below their LP constants in the strong-coupling limit. |
 | [PARTIAL_TWIST_IDENTIFIABILITY_NEUTRAL_COLLAPSE.md](PARTIAL_TWIST_IDENTIFIABILITY_NEUTRAL_COLLAPSE.md) | Exact identifiability and order certification for partial twist data, neutral-spectral collapse to a scalar z bound, exact twist-budget criterion, ambiguity diameters, and sharp non-box witnesses |
 | [EXACT_4D_Z2_TWIST.md](EXACT_4D_Z2_TWIST.md) | Certified rational 4D Z2 twisted-ratio and neutral-trace tables; exact S2 counterexample to the cubic one-axial twist threshold; symmetry-protected versus thermal switching. |
+| [BETA1_SLICE_SECTOR_GAP_CERTIFICATE.md](BETA1_SLICE_SECTOR_GAP_CERTIFICATE.md) | Exact rational-interval certificate for beta=1 sector gaps and strict weight-1 < weight-2 < neutral < weight-3 ordering on the truncated 4D SU(2) Wilson 1^3 slice, with PSD/Sturm witnesses and corruption tests |
 
 ## Block averaging, operator inequalities, and obstructions
 

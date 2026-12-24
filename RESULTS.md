@@ -618,6 +618,7 @@ of the Yang-Mills mass gap.
 - **Certified K=420 full-invariant toron Ritz intervals and all-beta exclusion** Certified K=420 full SO(3)-invariant toron Ritz spectrum with exact rational inertia intervals; B/delta=696.136142, Omega_allow>6.5455, reduced-model all-beta exclusion for beta>=0.0882060.
 - **Certified global sign of the toron one-loop potential on the Voronoi cube** Certified interval proof that the reduced one-loop toron potential V_nz is nonpositive on the fundamental Voronoi cube, equality only at the origin; exact chart-gluing checks; compact-quotient transfer remains conditional.
 - **Multi-defect twist frontier and fractional Fano cover catalogue for flux/twist traces** Exact multi-defect sharp frontier for flux/twist sector traces: complete 64-vertex fractional Fano cover catalogue in 4 orbits, cubic and rectangular shape slices, boundary sharpness witnesses, and non-uniform gain.
+- **Certified beta=1 sector-gap brackets and flux/neutral ordering on the truncated Wilson 1^3 slice** Exact rational-interval certificate: beta=1 sector gaps and strict flux/neutral level ordering on the truncated 4D SU(2) Wilson 1^3 slice (PROVED-CONDITIONAL on stored entries; quadrature OPEN).
 
 ## See also
 
