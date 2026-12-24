@@ -560,6 +560,7 @@ the historical working archive and are listed here for provenance only.
 | [FLAT_SUPPORT_RIGIDITY.md](FLAT_SUPPORT_RIGIDITY.md) | Finite-volume rigidity: the tuned 1027/1028 flat-layer phase boundary cannot lift to the actual Wilson measure; SU(2) finite-beta Wilson has zero flat mass and finite-group Wilson is forced to the full flat sector with defect at least 45 log 2. |
 | [YM_ALTERNATE_FRAMEWORKS_MOONSHOT_VERDICT.md](YM_ALTERNATE_FRAMEWORKS_MOONSHOT_VERDICT.md) | Checked obstruction map and sharp benchmark theorems across transfer-matrix, RG, loop-moment, dynamics, coherence, and loop-gas routes; actual 4D SU(2) Wilson remains open. |
 | [Independent_audit_of_the_alternate_framework_moonshot_seed_certificate.md](Independent_audit_of_the_alternate_framework_moonshot_seed_certificate.md) | Reruns five seed certificates (141/12701/30/24/84 PASS, zero FAIL), recomputes inherited constants including 675/3619, registers two documentary errata and a transfer-matrix lane overlap, and keeps actual 4D SU(2) Wilson open. |
+| [POSITIVE_TRACE_BOOTSTRAP_K3_K4.md](POSITIVE_TRACE_BOOTSTRAP_K3_K4.md) | Exact rational strictly positive symmetric transfer matrices reproduce Thue-Morse traces through K=3 (8x8) and K=4 (16x16), first differing at order K+1 with distinct mass gaps. |
 
 ## Block averaging, operator inequalities, and obstructions
 
