@@ -484,6 +484,7 @@ the historical working archive and are listed here for provenance only.
 | [WILSON_OPE_ATTACK_LIST.md](WILSON_OPE_ATTACK_LIST.md) | Scout attack list with exact credits, independently verified B4/OPE constants, and external no-discharge map |
 | [Actual_weight_6_dictionary_and_the_first_order_dimension_6_channel.md](Actual_weight_6_dictionary_and_the_first_order_dimension_6_channel.md) | Exact B4 resolution of the actual 500-dimensional weight-6 dictionary: Hom(Sym^m R4 x R4 x V4, V6) = (0,889,0,4413,0); m=1 d_C=6 channel survives at multiplicity 889 (36+473+380), correcting ambient 1373. |
 | [C15_DEPUTY_LANE_AUDIT.md](C15_DEPUTY_LANE_AUDIT.md) | Live lane-control census, ledger-owner conflict, unowned C15-L6 lane, sibling E-cutoff contradiction, and exact seed-errata checks |
+| [ALL_SUBEXPONENTIAL_WEIGHT_SMITH_OBSTRUCTION.md](ALL_SUBEXPONENTIAL_WEIGHT_SMITH_OBSTRUCTION.md) | Smith Prop. 4.32 constant grows as exp(32 E_* S^4), obstructing both p<4 and log-defect b>1 bounds on growing boxes under every subexponential weight; sharp K(w) weight ceiling and superexponential boundary. |
 
 ## Block averaging, operator inequalities, and obstructions
 
