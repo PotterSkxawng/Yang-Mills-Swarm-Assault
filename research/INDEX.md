@@ -758,6 +758,7 @@ the historical working archive and are listed here for provenance only.
 | [CROSS_LEAKAGE_JOINT_K0K1_COUNTEREXAMPLE.md](CROSS_LEAKAGE_JOINT_K0K1_COUNTEREXAMPLE.md) | Exact rational counterexample shows finite-horizon (K0,K1) budget allocation need not be at a pure endpoint once the optimizer enters the interior-margin branch; Wilson instantiation remains open |
 | [SDPI_NMINUS2_FINITE_HORIZON_GAP_LAWS.md](SDPI_NMINUS2_FINITE_HORIZON_GAP_LAWS.md) | Exact Theta(4^-k) finite-horizon boundary-threshold and optimizer gaps with exact constants, and exact 2^-k vs 4^-k finite-horizon rate-gap laws; 115/115 exact rational checks. |
 | [COR102_DAG_AND_ARBITRARY_VARPI_OPTIMIZER.md](COR102_DAG_AND_ARBITRARY_VARPI_OPTIMIZER.md) | Corrected non-circular Corollary 102 DAG and exact closed-form optimizer for every coarse BP accuracy, sharpening the conditional SDPI Gram rate bracket; actual Wilson inputs remain open |
+| [FINITE_HORIZON_NMINUS2_SDPI_GRAM_OPTIMIZER.md](FINITE_HORIZON_NMINUS2_SDPI_GRAM_OPTIMIZER.md) | Exact finite-horizon n^{-2} SDPI Gram optimizer, certified threshold brackets and closed forms, benchmark constants, and Wilson trial-budget arithmetic; actual Wilson inputs remain open |
 
 ## Block averaging, operator inequalities, and obstructions
 
