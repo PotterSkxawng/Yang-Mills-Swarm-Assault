@@ -764,6 +764,7 @@ the historical working archive and are listed here for provenance only.
 | [Pre_integration_public_audit_sanitizer_gaps_metadata_helpers_and_queue.md](Pre_integration_public_audit_sanitizer_gaps_metadata_helpers_and_queue.md) | Static audit of 208 latest candidates: 133 fail a hard pre-public check; bare repository phrase, metadata, helpers, leak patterns, and duplicate-queue collisions |
 | [W38_consumer_graph_minimal_proof_frontiers_and_coherence_repair.md](W38_consumer_graph_minimal_proof_frontiers_and_coherence_repair.md) | Certified 126-node acyclic consumer DAG, 15 minimal Clay proof frontiers, and independent product-Gaussian C=1 repair check |
 | [Coherence_Fibre_Cavalry_Audit_Product_Gaussian_C_1_Gap_Exact_Gram_Tabl.md](Coherence_Fibre_Cavalry_Audit_Product_Gaussian_C_1_Gap_Exact_Gram_Tabl.md) | Audit of sign-Gram C=1 gap, corrected Gram tables, weighted coherence 4-star, fibre-margin blocks and dense-RP/seam counterexamples with exact repairs |
+| [SHARP_TAIL_WEYL_GAP_CEILINGS.md](SHARP_TAIL_WEYL_GAP_CEILINGS.md) | Certified sharp-tail gap ceilings r<4/9, beta_cert(N) to N=12, and crossover cutoff drops |
 
 ## Existence, renormalization group, and series
 
