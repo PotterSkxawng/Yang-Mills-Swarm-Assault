@@ -330,6 +330,7 @@ the historical working archive and are listed here for provenance only.
 | [PRODUCT_GAUSSIAN_COHERENCE_CLEAN_ROOM_RERUN.md](PRODUCT_GAUSSIAN_COHERENCE_CLEAN_ROOM_RERUN.md) | Isolated replay of 17 pinned coherence checks (18,333 PASS, 0 FAIL) plus a 77-check independent exact re-derivation confirms the sharp constants and the n-prime=2 saturation boundary. |
 | [COHERENCE_RIGIDITY_COMMON_MODE_GAUSSIAN.md](COHERENCE_RIGIDITY_COMMON_MODE_GAUSSIAN.md) | Exact rank-one Gaussian phase diagram: any nonzero coarse-fibre cross covariance yields Theta(n'^4) coherence while zero cross covariance yields zero; product coherence is discontinuous and requires exact common-mode elimination |
 | [FIBRE_MARGIN_CHIEF_SYNTHESIS.md](FIBRE_MARGIN_CHIEF_SYNTHESIS.md) | Chief synthesis: certified (W)<->M2 sharp constants, non-Wilson hidden-mode/common-mode obstructions, and the actual-Wilson missing-estimate DAG. |
+| [FIBRE_MARGIN_LEDGER_AUDIT.md](FIBRE_MARGIN_LEDGER_AUDIT.md) | Ledger audit of fibre margin alpha_D, D-block spectrum, and weighted M2: certified seed errata, lane-overlap map, and exact missing-estimate DAG for actual 4D SU(2) Wilson |
 
 ## Block averaging, operator inequalities, and obstructions
 
