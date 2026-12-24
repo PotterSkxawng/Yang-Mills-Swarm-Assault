@@ -710,6 +710,7 @@ the historical working archive and are listed here for provenance only.
 | [LEAN_CI_GATE_AND_TOWER_ALL.md](LEAN_CI_GATE_AND_TOWER_ALL.md) | Kernel-checked all-K dyadic Gram tower closure; exact code-level sorry/axiom audit, 11-module offline kernel build, and 45 broken doc paths + 1 unresolved import caught by new CI gate |
 | [CERTIFIED_REPLICATION_AUDIT.md](CERTIFIED_REPLICATION_AUDIT.md) | Pure-stdlib exact rational/interval/Sturm/Bessel/series engine; independent 62-check audit plus K=84 rational Ritz re-certification; one non-material C12 notation erratum; all actual Wilson targets OPEN. |
 | [CERTIFIED_REPLICATION_ENGINE.md](CERTIFIED_REPLICATION_ENGINE.md) | Certified dyadic-rational interval engine with proved soundness; 138/138 independent replication checks, exact series/Borel ledger, and C24 errata audit. |
+| [W38_394_CERTIFIED_REPLICATION_ENGINE.md](W38_394_CERTIFIED_REPLICATION_ENGINE.md) | Pure-stdlib exact/interval engine; 114-check independent audit of flagship W38 constants, series, thresholds, and 2D calibrations with two display-rounding errata |
 
 ## Existence, renormalization group, and series
 
