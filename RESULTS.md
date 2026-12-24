@@ -629,6 +629,7 @@ of the Yang-Mills mass gap.
 - **Weighted SU(2) spin-network norms and the sign(cos theta) obstruction to unweighted (CF)_SN** Weighted Plancherel contraction theorem for SU(2) spin-network norms and explicit sign(cos theta) counterexample to unweighted character-basis (CF)_SN; 52/52 exact checks; actual-Wilson (CF)_SN OPEN.
 - **Sharp moving-coboundary constants and certified rational enclosures for literal L10/E1** Exact rational certificates sharpen the scalar moving-coboundary constant and bracket L10/E1 threshold constants; actual Wilson (SI+) remains open.
 - **Certified symbolic and interval bundle for the moving-CFN residual identity, sharpened C_v, B uniqueness, and saturated transients** Moving-CFN certified symbolic and interval bundle with corruption controls and independent checks.
+- **C12 Consumer Interface: Exact Constants, Cut-Set, and Averaged-Bound Erratum** An interface contract maps accepted L10/E1/CFN results only to the constructive-existence shooting interface, names every missing hypothesis, and corrects the averaged-bound constant by a missing polylog factor.
 
 ## See also
 
