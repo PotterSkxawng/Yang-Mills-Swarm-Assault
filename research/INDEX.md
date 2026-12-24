@@ -506,6 +506,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_WING_OPERATOR_REDUCTION_AND_WILSON_BOUNDARY.md](UV_WING_OPERATOR_REDUCTION_AND_WILSON_BOUNDARY.md) | Exact operator identity lambda_n=(L^4/n^4)(1-//Pbar_n//) and rate form of the UV-wing witness, Gaussian infimum attained on linear statistics, actual-Wilson finite-beta positivity and flat-limit semicontinuity, quantitative failure of the density gate, precise open witness lemma |
 | [CD_LAMBDA_THRESHOLD_AND_CLASS_COUNTEREXAMPLES.md](CD_LAMBDA_THRESHOLD_AND_CLASS_COUNTEREXAMPLES.md) | Quantitative CD-to-resampling-Poincare threshold for the finite-range Wilson class, with exact Gaussian and gauge-invariant bounded-density counterexamples showing uniform resampling-Poincare constants do not imply covariance decay outside that class. |
 | [CONDITIONAL_DENSITY_CURIE_WEISS_COUNTEREXAMPLE.md](CONDITIONAL_DENSITY_CURIE_WEISS_COUNTEREXAMPLE.md) | Curie-Weiss and smooth rotor laws with N-independent one-site conditional density bounds but resampling-Poincare constant O(1/N) |
+| [E4_COARSE_FINE_OBSTRUCTION.md](E4_COARSE_FINE_OBSTRUCTION.md) | A translation-invariant finite Z2 link model with uniform product coarse block law and exterior-determining fine support has E'=0 while averaged winding loops have positive variance, isolating the missing non-degeneracy lemma for 4D SU(2) Wilson. |
 
 ## Block averaging, operator inequalities, and obstructions
 
