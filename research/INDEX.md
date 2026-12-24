@@ -1271,6 +1271,7 @@ the historical working archive and are listed here for provenance only.
 | [C11_FORMAL_CORE.md](C11_FORMAL_CORE.md) | Machine-checked Wick census (23/463/271, 9+6, row-sum 15/30), p0=24 witness, symbolic scheme covariance B'=B and C'=C+B*c0-A*c1, total-contraction core, affine-tail straddle, and certified constants; actual-Wilson analytic roots remain open. |
 | [C12_CONSUMER_INTERFACE.md](C12_CONSUMER_INTERFACE.md) | Interface contract from L10/E1/CFN results to the constructive-existence shooting interface, with no edges to the mass-gap or block-averaging routes, a complete open-root cut-set, and a corrected averaged-bound constant. |
 | [L10_MOVING_CFN_REMAINDER_FRONTIER.md](L10_MOVING_CFN_REMAINDER_FRONTIER.md) | Moving-CFN coarse window depends only on accumulated intrinsic residual: sharp alpha>1 coarse vs alpha>=2 pointwise frontier, explicit Fatou constants, and model-class counterexamples |
+| [CONSTRUCTIVE_CONTINUUM_LEDGER_AUDIT.md](CONSTRUCTIVE_CONTINUUM_LEDGER_AUDIT.md) | Live ledger audit: 20/20 slots validly claimed, 8/8 ledger items covered, 18/20 reports at snapshot, zero hard scope overclaims, one overlap pair and four multi-claimant items flagged with reproducible pure-stdlib checks. |
 
 ## See also
 
