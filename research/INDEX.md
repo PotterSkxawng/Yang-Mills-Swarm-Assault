@@ -292,6 +292,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_K210_RATIONAL_CORE.md](TORON_K210_RATIONAL_CORE.md) | Lean-kernel-checked rational bounds and exact Sylvester inertia certificates for the K=210 degree-4 torus Ritz obstruction |
 | [TORON_K210_CLEAN_RERUN.md](TORON_K210_CLEAN_RERUN.md) | Clean-room stdlib-only rerun reproduces exact K=210/K=238 toron Ritz certificates, all-beta table, odd-sector erratum, and 1027/1028 boundary; manifest and dependency list included. |
 | [TORON_PRINCIPAL_BOX_SCOUT_AND_CONSTANT_REGISTER.md](TORON_PRINCIPAL_BOX_SCOUT_AND_CONSTANT_REGISTER.md) | External-source verdict, reconciled constants, errata, new K=210 anisotropic brackets, five attacks |
+| [TORON_COMPACT_CENTRE_FLUX.md](TORON_COMPACT_CENTRE_FLUX.md) | Exact centre action and counterexamples for the flat-chart toron potential, canonical bounded compact lift, certified Peter-Weyl sector traces, and compact-quotient failure with added-potential allowance >7.79 exceeding the flat-chart Ritz 6.528 |
 
 ## Block averaging, operator inequalities, and obstructions
 
