@@ -472,6 +472,7 @@ the historical working archive and are listed here for provenance only.
 | [FIRST_ORDER_D6_CHANNEL_TAIL_SUMMABILITY.md](FIRST_ORDER_D6_CHANNEL_TAIL_SUMMABILITY.md) | Explicit nonzero weight-6 channel map in the actual dictionary; exact sum c_d L^{-d} tail boundary; sharp subtraction ceiling and minor endpoint-sign erratum |
 | [WARD_F3_GAP_CLUSTERING_RECONSTRUCTION.md](WARD_F3_GAP_CLUSTERING_RECONSTRUCTION.md) | Exact (IB_eta) window robustness across d_C=6 scenarios, minimal hypothesis cut sets, and finite countermodels isolating (I2) and E as the open inputs |
 | [FINITE_VOLUME_WILSON_BLOCK_DENSITY_CONSTANTS.md](FINITE_VOLUME_WILSON_BLOCK_DENSITY_CONSTANTS.md) | Exact 4D torus plaquette counts sharpen the finite-volume Wilson block-density floor to exp(-12 beta n2(n+1)2) for cubes and exp(-48 beta n4) for arbitrary blocks, preserving the kappa=infinity positivity obstruction. |
+| [C14_B4_WEIGHT6_OPE_SUBTRACTION_CERT.md](C14_B4_WEIGHT6_OPE_SUBTRACTION_CERT.md) | Independent exact certificates for B4 multiplicity 1373, distributional poles 5 and 7, minimal 0,4,5 subtraction, sigma 1 and kappa below 1, with interval, Sturm and corruption tests. |
 
 ## Block averaging, operator inequalities, and obstructions
 
