@@ -315,6 +315,7 @@ the historical working archive and are listed here for provenance only.
 | [TIME_RESOLVED_FLUX_SECTOR_GAPS.md](TIME_RESOLVED_FLUX_SECTOR_GAPS.md) | Sector traces as Euclidean-time Hausdorff moments give a sharp finite-time gap window, single-snapshot no-go, and a reflection-positive thermal switching witness |
 | [Weighted_coherence_W_Lemma_L_counterexample_K_W_2_and_Wilson_obstructi.md](Weighted_coherence_W_Lemma_L_counterexample_K_W_2_and_Wilson_obstructi.md) | Exact full-Gram weighted coherence: 4-star erratum, 8-star refutes Lemma L and K_W=1, proves K_W>=2, fixes n-prime=2 boundary, isolates Wilson non-lift |
 | [Canonical_Coherence_Ledger_Cross_A_Gram_C_1_Testbed_and_Collinear_Boun.md](Canonical_Coherence_Ledger_Cross_A_Gram_C_1_Testbed_and_Collinear_Boun.md) | Independent exact audit of product-Gaussian coherence: Gram and C=1 confirmed, seam orthogonality refuted, n'=2 collinear boundary corrected |
+| [WEIGHTED_COHERENCE_FULL_GRAM.md](WEIGHTED_COHERENCE_FULL_GRAM.md) | Exact cross-A erratum to weighted coherence tables, finite threshold refutation, and sharp K_W=1 conditional on Lemma L |
 
 ## Block averaging, operator inequalities, and obstructions
 
