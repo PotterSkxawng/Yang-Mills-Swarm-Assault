@@ -271,6 +271,7 @@ the historical working archive and are listed here for provenance only.
 | [C02_B2_CONSUMER_CONTRACT.md](C02_B2_CONSUMER_CONTRACT.md) | Certified consumer theorem cards and constants for E/mass gap/H2 scope, plus nine overclaim corrections |
 | [principal_core_formalization.md](principal_core_formalization.md) | Lean 4 rational core plus axiom and statement-fidelity audit for the principal-box limit cluster |
 | [PRINCIPAL_BOX_CLEAN_RERUN.md](PRINCIPAL_BOX_CLEAN_RERUN.md) | One-command pure-stdlib clean rerun reproduces four principal-box seed check suites and 32 independent clean-room checks with pinned hashes, dependency list, and negative controls; actual 4D Wilson targets remain open. |
+| [PRINCIPAL_BOX_SCOUT_CONFLICTS_ATTACKS.md](PRINCIPAL_BOX_SCOUT_CONFLICTS_ATTACKS.md) | Adjudicates all-L coarse-operator and even-L equivariance conflicts, fixes the 2D threshold mislabel, and gives five concrete credited attacks for the principal-box limit. |
 
 ## Block averaging, operator inequalities, and obstructions
 
