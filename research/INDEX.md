@@ -692,6 +692,7 @@ the historical working archive and are listed here for provenance only.
 | [WILSON_SCOPE_FIREWALL_TORON_W40.md](WILSON_SCOPE_FIREWALL_TORON_W40.md) | Recertified sharp toron thresholds, consumer contract for Smith E, H2 and the mass gap, and corrected overclaims; all actual 4D Wilson targets remain open. |
 | [TORON_K238_LEAN_CERT.md](TORON_K238_LEAN_CERT.md) | LEAN 4 Init-only kernel-checked rational core and independent machine-checkable inertia/Taylor certificate for the K=238 constant-mode toron Ritz intervals, two-sided all-beta threshold, Omega allowance, and statement-fidelity audit. |
 | [toron_clean_rerun_manifest.md](toron_clean_rerun_manifest.md) | Runnable pure-stdlib clean-tree manifest reproduces ten key campaign checks and independently re-verifies all 238-state Ritz brackets and threshold constants (10/10 entries, 2/2 corruption tests rejected; model-only, actual Wilson open). |
+| [TORON_PRINCIPAL_BOX_OPENINGS_W40.md](TORON_PRINCIPAL_BOX_OPENINGS_W40.md) | Line-locked refresh of the toron/principal-box campaign: exact replay of the accepted K=238 Ritz certificate sharpens thresholds, compact-quotient traces are independently reproduced, stale consumer constants are corrected, external sources supply no toron theorem, and five concrete attacks are ranked with credits. |
 
 ## Block averaging, operator inequalities, and obstructions
 
