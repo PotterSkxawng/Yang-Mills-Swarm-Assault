@@ -794,6 +794,7 @@ the historical working archive and are listed here for provenance only.
 | [BRIDGE_REPAIRS_AND_BOUNDARY_CERTIFICATES.md](BRIDGE_REPAIRS_AND_BOUNDARY_CERTIFICATES.md) | C22/C23 exploitation: rank-repaired (H1)+(H2)+BP_loc not=>E separator, certified q in (1027,1028) and cyclic sharp transition, earlier multi-layer erratum, earlier reconciliation, FT-W boundary bound, Lean rational core. |
 | [Uniform_finite_group_commuting_tuple_growth_and_sharp_flat_torus_defec.md](Uniform_finite_group_commuting_tuple_growth_and_sharp_flat_torus_defec.md) | Exact orbit recurrence a_d>=2^(d-1) (equality iff C2), sharp dimension-d flat-torus defect (2^d-1)log(N_d//G/), D4>=45log2, and exact census of 59 groups |
 | [SHARP_FINITE_GROUP_ORBIT_BOUNDS_AND_BP_LOC_REPAIR.md](SHARP_FINITE_GROUP_ORBIT_BOUNDS_AND_BP_LOC_REPAIR.md) | Independent proof of kappa2>=8/kappa3>=21 at S3, new gap kappa3>=30 off S3, repaired nonabelian BP_loc, layered-tower compatibility counterexample, and 225 exact checks. |
+| [PRODUCT_GAUSSIAN_ALLOCHAOS_KAPPA_EXTREMUM.md](PRODUCT_GAUSSIAN_ALLOCHAOS_KAPPA_EXTREMUM.md) | Proof of the earlier Lemma L residual gap: sharp all-chaos kappa bound 1/[8(n+1)^2-1] with unique adjacent-pair extremizer and exact rational certificates |
 
 ## Existence, renormalization group, and series
 
