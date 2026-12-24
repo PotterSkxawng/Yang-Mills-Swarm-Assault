@@ -631,6 +631,7 @@ the historical working archive and are listed here for provenance only.
 | [CERTIFIED_CONSTANTS_RECONCILIATION.md](CERTIFIED_CONSTANTS_RECONCILIATION.md) | Independent audit confirms scheme/kappa/toron-Ritz constants, corrects two n=80 truncation tables, resolves K=210 671.58 vs 680.32 as trial widths a=6/5 vs a=1; model-only, actual Wilson open. |
 | [CROSS_CAMPAIGN_OBSTRUCTION_MAP.md](CROSS_CAMPAIGN_OBSTRUCTION_MAP.md) | Exact 1/8192-vs-1/8194 bridge break, coherence-fibre circularity audit, and minimal campaign-level cuts with all actual-Wilson targets open |
 | [BP_LOC_SIGN_CHARACTER_REPAIR.md](BP_LOC_SIGN_CHARACTER_REPAIR.md) | Crossing-mode audit repairs the layered BP_loc rate to 1-m^2 tanh^2(K_s atanh m), just above 3/4 at legal geometry |
+| [CONSUMER_ASCENT_THRESHOLDS.md](CONSUMER_ASCENT_THRESHOLDS.md) | Exact threshold hierarchy R_*=5.17079056 < R_vol < R_c=14.32547591 < R_lin; least floor-safe integer ratios 15 (X<=c) and 6 (D<=2/137); stale required-threshold clause corrected |
 
 ## Block averaging, operator inequalities, and obstructions
 
