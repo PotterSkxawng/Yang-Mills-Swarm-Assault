@@ -622,6 +622,7 @@ of the Yang-Mills mass gap.
 - **Product-law coherence beyond Gaussianity and non-abelian character-chaos scope** A single-edge contraction bound lifts the sharp C=1 coherence theorem to every symmetric iid two-half product law; product-Haar SU(2)/group-product character chaos is exactly degenerate, non-abelian coupled testbeds are certified, and actual Wilson remains open.
 - **Non-Gaussian and SU(2) coherence boundary cases** Boundary counterexamples R_coh/n'^3=2 for correlated halves and asymmetric coarse maps; product-Haar SU(2) character leakage vanishes; leading Wilson R^(1)/n'^3 <= 1/2 and R^(2)/n'^3 in [5/6,1).
 - **Sharp constants and acyclic dependency certificate for the SDPI-to-Corollary 102 chain** Exact rational certificates and an acyclic proof-carrying dependency DAG for the SDPI-to-Corollary 102 propagation chain, with the minimal open Wilson Gram package isolated.
+- **Boundary red team of coarse (H1) and diagonal-limit regularity** Coarse (H1) splits into diagonal (supplied by the restricted-range Cor. 166) versus strictly stronger all-tori; bounded-Z regularity is redundant under log|Z_k|=o(L_k a_k); nontriviality and the Def. 44 diagonal limit remain independent open inputs.
 
 ## See also
 

@@ -353,6 +353,7 @@ the historical working archive and are listed here for provenance only.
 | [N2_LEAKAGE_EXACT_CONSTANTS_AND_TESTBEDS.md](N2_LEAKAGE_EXACT_CONSTANTS_AND_TESTBEDS.md) | Certified exact thresholds, fixed-margin phase law, sharp rational attainers, and finite-group/finite-box separators |
 | [COR102_DAG_AND_WILSON_GRAM_REDTEAM.md](COR102_DAG_AND_WILSON_GRAM_REDTEAM.md) | Quantifier repair, sharpness-class separation, constant errata, and OPEN Wilson Gram leaves |
 | [INDEPENDENT_REPLICATION_SDPI_GRAM_REFEREE.md](INDEPENDENT_REPLICATION_SDPI_GRAM_REFEREE.md) | Clean-room exact-arithmetic replication of Gram closure, exact-product optimizers, finite-level optimizer, and Cor. 102 constants; three non-load-bearing errata; actual Wilson inputs remain open |
+| [COARSE_H1_DIAGONAL_LIMIT_REDTEAM.md](COARSE_H1_DIAGONAL_LIMIT_REDTEAM.md) | Diagonal vs all-tori (H1) quantifier split, exact collective-mode and trivial-limit boundary counterexamples, and removal of bounded renormalization regularity from the Cor. 102 diagonal consumer theorem. |
 
 ## Block averaging, operator inequalities, and obstructions
 
