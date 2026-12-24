@@ -684,6 +684,7 @@ the historical working archive and are listed here for provenance only.
 | [NONABELIAN_BPLOC_FLAT_SECTORS_BUDGETS.md](NONABELIAN_BPLOC_FLAT_SECTORS_BUDGETS.md) | Closes nonabelian BP_loc for finite-group flat refinements, proves N_G=/G/F_3, and certifies nonabelian sector trace budgets |
 | [NONABELIAN_BPLOC_OPTIMIZED_SEPARATORS.md](NONABELIAN_BPLOC_OPTIMIZED_SEPARATORS.md) | Proves nonabelian flat-refinement BP_loc; exact rho*(G) optimization; sharpened layered finite-group separators; 101 certified checks |
 | [Red_team_restricted_finite_group_separators_dihedral_sharpness_and_tra.md](Red_team_restricted_finite_group_separators_dihedral_sharpness_and_tra.md) | Exact restricted-Omega flat-refinement theorem with dihedral near-threshold transition; correction to FT-W** trace threshold and endpoint maximizer regime; bridge-ledger audit. |
+| [NONABELIAN_BPLOC_LAYERED_TRACE_X2.md](NONABELIAN_BPLOC_LAYERED_TRACE_X2.md) | X2 red-team: PROVED nonabelian BP_loc, complete layered classification, universal c4 bound, and counterexample to a global max trace threshold |
 
 ## Existence, renormalization group, and series
 
