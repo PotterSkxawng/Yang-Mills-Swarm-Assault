@@ -272,6 +272,7 @@ the historical working archive and are listed here for provenance only.
 | [principal_core_formalization.md](principal_core_formalization.md) | Lean 4 rational core plus axiom and statement-fidelity audit for the principal-box limit cluster |
 | [PRINCIPAL_BOX_CLEAN_RERUN.md](PRINCIPAL_BOX_CLEAN_RERUN.md) | One-command pure-stdlib clean rerun reproduces four principal-box seed check suites and 32 independent clean-room checks with pinned hashes, dependency list, and negative controls; actual 4D Wilson targets remain open. |
 | [PRINCIPAL_BOX_SCOUT_CONFLICTS_ATTACKS.md](PRINCIPAL_BOX_SCOUT_CONFLICTS_ATTACKS.md) | Adjudicates all-L coarse-operator and even-L equivariance conflicts, fixes the 2D threshold mislabel, and gives five concrete credited attacks for the principal-box limit. |
+| [REFLECTION_POSITIVE_ALL_RAY_OBSTRUCTION.md](REFLECTION_POSITIVE_ALL_RAY_OBSTRUCTION.md) | Finite positive spectra with sum below one have strictly positive PSD reflection-positive transfer realizations; an explicit rational prime/composite family satisfies all-ray convergence, uniform tightness and uniform Schatten bounds yet fails full principal-box trace convergence. |
 
 ## Block averaging, operator inequalities, and obstructions
 
