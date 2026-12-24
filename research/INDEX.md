@@ -413,6 +413,7 @@ the historical working archive and are listed here for provenance only.
 | [independent_rerun_c10.md](independent_rerun_c10.md) | Pure-stdlib independent rerun certifies constructive-RG and spin-network constants, sharp Q8 norms, Mobius amplitudes, and landed campaign certificates; actual Wilson remains open |
 | [Constructive_RG_spin_network_positivity_and_terminal_landing_five_conc.md](Constructive_RG_spin_network_positivity_and_terminal_landing_five_conc.md) | Source-locked top-five attack list for constructive RG and spin-network positivity: 2D blocking nonclosure, terminal two-plaquette reference, all-spin adjacent seams, adjoint log-8 sector, and StarDecimation audit |
 | [CLOSED_NEGATIVE_RP2_SPIN_NETWORK.md](CLOSED_NEGATIVE_RP2_SPIN_NETWORK.md) | Explicit closed cubical RP² in Z⁴ has exact all-fundamental SU(2) amplitude -2^-23 (three independent exact evaluators), refuting closed-support positivity; magnitude law /Amp/=2^(C-E) proved for closed edge-manifold square supports. |
+| [C11_CHAIN_VERDICT_O4C_BEFF.md](C11_CHAIN_VERDICT_O4C_BEFF.md) | Adjudicated existence-side renormalization chain: sharp conditional O4c/LOC2 rates, scalar residual (M), model straddles, Hilbert-tail obstructions and typed bridge gates; actual-Wilson targets remain open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
