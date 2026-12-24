@@ -589,6 +589,7 @@ of the Yang-Mills mass gap.
 - **Certified Wick/LOC2 arithmetic and proved coupled neutral-forcing cascade asymptotic** Proved the coupled neutral-forcing D_N asymptotic (theta g/(2 A^2))(log N)^2+O(log N loglog N), certified 463 exact Wick monomials, and interval-certified coupled shooting.
 - **Periodic non-centered moving-CFN: orbit-average B, exact counterexamples, and local SU(2) plaquette cascade audits** Exact periodic-orbit moving-coboundary theorem (orbit-average B_orb), abstract/local SU(2) counterexamples to centered period-mean inference, exact rational audit 46 PASS/0 FAIL, O4c torus polynomial erratum l^24->l^30; actual Wilson remains OPEN.
 - **Campaign C17: normalization-free moving-coboundary CFN, exact scalar classification, sharp asymptotic (SI+), and transient/Abel audits for literal L10** C17 synthesis: moving-CFN normalization erratum and repair; exact scalar classification (centered partial sums bounded); sharp asymptotic (SI+) log budget 32; optimal Abel 2M bound; saturated B_eff=B_L transient model; actual Wilson L10/(E1)/(SI+)/B_eff OPEN; 126/126 checks PASS.
+- **Certified C17 tube pinch, Lyapunov PSD certificate, and CFN scheme-shift law** Certified CFN tube pinch, Jordan Lyapunov PSD certificate, and I2 scheme-shift adjudication (actual Wilson OPEN).
 
 ## See also
 
