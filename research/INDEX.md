@@ -687,6 +687,7 @@ the historical working archive and are listed here for provenance only.
 | [NONABELIAN_BPLOC_LAYERED_TRACE_X2.md](NONABELIAN_BPLOC_LAYERED_TRACE_X2.md) | X2 red-team: PROVED nonabelian BP_loc, complete layered classification, universal c4 bound, and counterexample to a global max trace threshold |
 | [WALL_BRIDGE_BP_LOC_AUDIT.md](WALL_BRIDGE_BP_LOC_AUDIT.md) | Nonabelian BP_loc proved for flat-refinement finite-group separators; single-class controls; local hidden-mode orthogonality; finite-n leading-constant counterexample |
 | [WALL_BRIDGES_NONABELIAN_BPLOC_LAYERED.md](WALL_BRIDGES_NONABELIAN_BPLOC_LAYERED.md) | Complete proof of nonabelian finite-group BP_loc with rate (n0/L0)^4, restricted holonomy-orbit defect classification, and full-support nonabelian forward separator. |
+| [NONABELIAN_FULL_SUPPORT_SEPARATOR.md](NONABELIAN_FULL_SUPPORT_SEPARATOR.md) | Full-support layered counterexample to E+FVC+(H1)+RP => (H2)_diag for every finite group, including Q8, S3, 2T, with exact density, variance, and split constants. |
 
 ## Existence, renormalization group, and series
 
