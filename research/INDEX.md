@@ -1293,6 +1293,7 @@ the historical working archive and are listed here for provenance only.
 | [RELAXATION_SEPARATORS_UV_STABILITY.md](RELAXATION_SEPARATORS_UV_STABILITY.md) | Exact history-class theorems separating band, per-step interval, one-sided band, and extensive-only relaxations of the UV-stability transfer. |
 | [SMITH_LEMMA_10_75_OPTIMAL_CONSTANT.md](SMITH_LEMMA_10_75_OPTIMAL_CONSTANT.md) | Exact rational minimum C_opt = 68.1822091741... of the four-step scalar envelope in Smith Lemma 10.75; dyadic defect-doubling constant improves 68.18384 to 68.18221 and the conditional gap-rate coefficient from 0.0046 to 0.00465, with a compact rational certificate. |
 | [UV_OS_BALABAN_SMITH_SCOUT_ATTACK_MAP.md](UV_OS_BALABAN_SMITH_SCOUT_ATTACK_MAP.md) | Scout map of newest UV-OS/Balaban-Smith openings with five concrete credited attacks, an external no-transfer ledger, and exact audit checks. |
+| [FINITE_VOLUME_WILSON_DENSITY_SHARP.md](FINITE_VOLUME_WILSON_DENSITY_SHARP.md) | Exact plaquette count 6n^2(n+1)^2 sharpens the finite-volume SU(2) Wilson conditional-density floor to exp(-6 beta n^2(n+1)^2) >= exp(-24 beta n^4), correcting the n'=1 sharpness claim while kappa=infinity persists. |
 
 ## See also
 

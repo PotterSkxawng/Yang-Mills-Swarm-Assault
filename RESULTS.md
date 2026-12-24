@@ -634,6 +634,7 @@ of the Yang-Mills mass gap.
 - **Exact optimal constant in Smith's dyadic defect-doubling lemma** Exact rational minimum C_opt = 68.1822091741044... of the Smith Lemma 10.75 four-step scalar envelope; certified gap-rate coefficient > 0.00465 (was 0.0046).
 - **Balaban PBG page-image audit and sharp B4 power-sum ceiling** Page-image audit of remaining Balaban PBG/CMP98 inputs; sharp discrete power-sum ceiling; exact kappa/beta_B/E_pm locks; Lean beta_B patch audit.
 - **Step invariance of Balaban-Smith second-moment constants: exact 4D certificates and source frontier** Exact finite 4D certificates and a line-level frontier delimit step invariance of the Balaban-Smith second-moment constants.
+- **Exact finite-volume block counts and sharpened Wilson density floor** Exact touching-link/plaquette counts for an n^4 block sharpen the finite-volume Wilson density floor constant from 768 to 24 beta n^4 (exact 6 beta n^2(n+1)^2); kappa=infinity obstruction persists; actual Wilson floor OPEN.
 
 ## See also
 
