@@ -657,6 +657,7 @@ of the Yang-Mills mass gap.
 - **Principal-stratum lift and centre-stratum cluster obstruction for lift-derived toron determinants** Principal-stratum lift uniqueness, exact centre-stratum cluster sets ([0,3 pi^4] all-central), and sharp oscillation 3 pi^4 obstruct continuous lift-derived Ad-invariant determinants; W_c lies outside the principal cluster set.
 - **Kernel-Checked Rational Core and Independent Certificate for the K=238 Toron Ritz Threshold** Kernel-checked Lean rational core and independent inertia/Taylor certificate for the K=238 toron Ritz intervals and all-beta threshold at a=21/20 and a=1, with one rounding erratum repaired.
 - **Four-torus FVC weighted slack allocation: exact sector-split theorem, measurement-budget frontier, and neutral-purity allowances** Exact four-torus FVC weighted slack-allocation frontier with certified constants and neutral-purity rank-r allowances; actual-Wilson inputs remain open.
+- **Exact 4D Z2 anisotropic twisted-ratio table, cubic-threshold obstruction, and crossing certificates** Exact 4D Z2 anisotropic twisted-ratio table: cubic single-axial threshold fails on S2 box (46 exact witnesses), sharp crossing and sector-ordering certificates.
 
 ## See also
 
