@@ -1004,6 +1004,7 @@ the historical working archive and are listed here for provenance only.
 | [MOVING_CFN_CAUCHY_MIN.md](MOVING_CFN_CAUCHY_MIN.md) | Exact non-autonomous affine-quadratic CFN criterion, tolerance counterexample, and Cauchy-min endpoint/axis theorem with 29 exact checks |
 | [BIDISC_CAUCHY_MIN_BRACKET.md](BIDISC_CAUCHY_MIN_BRACKET.md) | Certified 1.0109<C<1.3 bracket for the uniform D_{R/2} mixed-derivative constant, retracting the 4/(3R) sharpness claim. |
 | [AFFINE_QUADRATIC_JORDAN_BEFF.md](AFFINE_QUADRATIC_JORDAN_BEFF.md) | Exact bounded-observable criterion, nonvanishing character lemma, closed Jordan formula, and 143 exact checks; actual 4D Wilson remains OPEN. |
+| [CORRECTED_AFFINE_QUADRATIC_HARMONIC_LOG_CFN.md](CORRECTED_AFFINE_QUADRATIC_HARMONIC_LOG_CFN.md) | Exact factor-A erratum and repair for the affine-quadratic B_eff/harmonic-log theorem, with explicit remainder bounds, certified all-L model-M2 straddle, and C16-C17 normalization dictionary. |
 
 ## See also
 
