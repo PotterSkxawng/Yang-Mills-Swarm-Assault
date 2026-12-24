@@ -914,6 +914,7 @@ the historical working archive and are listed here for provenance only.
 | [Coherence_and_weighted_coherence_status_exact_correction_and_five_atta.md](Coherence_and_weighted_coherence_status_exact_correction_and_five_atta.md) | Line-locked coherence status map corrected weighted 4-star values and five concrete attacks |
 | [COUPLED_CHANNEL_FIBRE_MARGIN.md](COUPLED_CHANNEL_FIBRE_MARGIN.md) | Exact coupled-channel fibre margin c_* corrects the weighted-coherence/M2 equivalence and separates harmless decoupled hidden modes from fibre-margin blow-up |
 | [CURVATURE_COUPLED_FIBRE_RIGIDITY.md](CURVATURE_COUPLED_FIBRE_RIGIDITY.md) | Flat-sector rigidity and zero-mode exclusion for SU(2) Wilson D-block; sharp hidden-layer obstruction |
+| [FIBRE_MARGIN_SHARP_CONSTANTS_Z2_TESTBED.md](FIBRE_MARGIN_SHARP_CONSTANTS_Z2_TESTBED.md) | Exact-rational certification of (W) vs M2 edge sharpness, the sharp Schur-threshold-vs-fibre-margin bracket, and a rational finite-group block testbed. |
 
 ## Existence, renormalization group, and series
 
