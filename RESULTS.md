@@ -646,6 +646,7 @@ of the Yang-Mills mass gap.
 - **Sharp fixed-dimension boundary and counterexamples for transfer-matrix trace bootstraps** Exact rational minimal-dimension trace-bootstrap counterexamples sharpen the finite-volume transfer-matrix obstruction.
 - **Alternate-Framework Moonshot Scout: Five Concrete Attacks on 4D SU(2) Wilson** Line-locked alternate-framework scout map and five concrete attacks on actual 4D SU(2) Wilson; actual-Wilson targets remain OPEN.
 - **Finite-Volume Toron Surfaces and Exact Strong-Coupling Jets for 4D SU(2) Wilson** Exact finite-volume toron surfaces and strong-coupling jets for 4D SU(2) Wilson.
+- **Exact 4D SU(2) Wilson one-site torus series and certified intervals** Exact finite-volume rational moments and certified beta ~ 1 intervals for the actual 4D SU(2) Wilson one-site torus; continuum and mass gap remain open.
 
 ## See also
 
