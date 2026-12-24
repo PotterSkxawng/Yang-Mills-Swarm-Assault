@@ -487,6 +487,7 @@ the historical working archive and are listed here for provenance only.
 | [ALL_SUBEXPONENTIAL_WEIGHT_SMITH_OBSTRUCTION.md](ALL_SUBEXPONENTIAL_WEIGHT_SMITH_OBSTRUCTION.md) | Smith Prop. 4.32 constant grows as exp(32 E_* S^4), obstructing both p<4 and log-defect b>1 bounds on growing boxes under every subexponential weight; sharp K(w) weight ceiling and superexponential boundary. |
 | [SHARP_TWO_STATE_TOWER_CONSTANTS.md](SHARP_TWO_STATE_TOWER_CONSTANTS.md) | Exact sharp constants R_p*, D_p* for two-state coexistence towers at all p in [0,4], proved unimodality, certified rational brackets, and correction of a trailing-digit error |
 | [Uniform_polymer_tail_bridge_diagonal_E_corrected_coefficient_and_R0_in.md](Uniform_polymer_tail_bridge_diagonal_E_corrected_coefficient_and_R0_in.md) | Oracle split of repaired UPT => E vs UPT => R0, corrected direct finite-size coefficient 16(1+e^-aM/4)<=32, exact response supremum, explicit cutoff, and abstract independence counterexamples. |
+| [Sharp_quotient_inversion_phase_ray_kernel_classification_and_multi_ray.md](Sharp_quotient_inversion_phase_ray_kernel_classification_and_multi_ray.md) | Exact quotient-inverse norm in the surjective non-injective weighted-ray branch, full-class phase kernel and uniform surjectivity, and the multi-ray tower dichotomy |
 
 ## Block averaging, operator inequalities, and obstructions
 
