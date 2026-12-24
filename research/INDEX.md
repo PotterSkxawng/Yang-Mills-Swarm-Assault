@@ -254,6 +254,7 @@ the historical working archive and are listed here for provenance only.
 | [TUNED_BOX_ATTACK_TARGETS.md](TUNED_BOX_ATTACK_TARGETS.md) | Exact-credit source map, top-five attack list, constants, and scope corrections for the 4D SU(2) Wilson tuned-box transfer trace |
 | [D_SU2_TUNED_BOX_AND_POTTS.md](D_SU2_TUNED_BOX_AND_POTTS.md) | Exact rational-interval tuned-box transfer trace curve for 2+1D SU(2) single-plaquette Wilson theory and a local Potts-chain benchmark |
 | [PRINCIPAL_BOX_FLOOR_AND_VERDICT.md](PRINCIPAL_BOX_FLOOR_AND_VERDICT.md) | Exact floor-compatibility and defect theorems, a scale-equicontinuity propagation theorem with sharp floor-scale jump counterexample, and a scope-locked verdict on the principal-box limit campaign. |
+| [PRINCIPAL_BOX_LANE_LEDGER_AUDIT.md](PRINCIPAL_BOX_LANE_LEDGER_AUDIT.md) | Live reconciliation of 20 principal-box campaign roles with line-locked seed verdicts, errata register, and lane concentration flags; no actual-Wilson target closed. |
 
 ## Block averaging, operator inequalities, and obstructions
 
