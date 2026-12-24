@@ -289,6 +289,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_BOUNDARY_OBSTRUCTIONS.md](TORON_BOUNDARY_OBSTRUCTIONS.md) | Exact conical obstruction, lift/periodicity counterexample, counterterm coupling rescaling, and odd invariant sector in the reduced constant-mode torus model |
 | [Consumer_DAG_for_toron_and_principal_box_effective_potential_results.md](Consumer_DAG_for_toron_and_principal_box_effective_potential_results.md) | Non-circular consumer DAG and exact rational recomputation mapping toron results to Wall-I, Wall-II and constructive-existence consumers with every missing hypothesis named |
 | [TORON_CONSUMER_SCOPE_BRIDGE.md](TORON_CONSUMER_SCOPE_BRIDGE.md) | Exact rational consumer constants and scope-guarded implications for (B°), (B_tun), E, (H2), and the mass gap |
+| [TORON_K210_RATIONAL_CORE.md](TORON_K210_RATIONAL_CORE.md) | Lean-kernel-checked rational bounds and exact Sylvester inertia certificates for the K=210 degree-4 torus Ritz obstruction |
 
 ## Block averaging, operator inequalities, and obstructions
 
