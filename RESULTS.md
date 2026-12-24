@@ -641,6 +641,7 @@ of the Yang-Mills mass gap.
 - **C17 Ledger Officer Audit: Series Baseline Reconciliation and Lane Control** Exact rational reconciliation shows the old boundary-support series and Borel jet are superseded by the connected-odd series; lane audit flags duplicate and stalled repair lanes.
 - **Corrected cost-16 Borel-Stokes jet and missing even-spin sector** Corrected cost<=16 Borel-Stokes jet and partial cost<=18 values after missing even-spin insertions; exact nonzero Stokes jump; 95/95 checks pass.
 - **Corrected series scope, public errata register, and consumer constants card** Corrected connected-odd cost<=16 series and Borel jet (Q0=-10477264, Q1=-457158936, Q2=-4768567617); public errata register for old-support full beta^18 claims; consumer scope card (actual 4D SU(2) Wilson E/mass gap/H2/O4c OPEN).
+- **Exact cross-A Gram erratum for weighted coherence** Corrected exact R_coh and R_w closed forms for the four-star and perpendicular shared-vertex supports by restoring cross-cut-set Gram terms; multi-edge exact values revised, qualitative K_W>=1 and K_W!=1/4 survive.
 
 ## See also
 

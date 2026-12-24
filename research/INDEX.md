@@ -540,6 +540,7 @@ the historical working archive and are listed here for provenance only.
 | [corrected_borel_stokes_even_spin.md](corrected_borel_stokes_even_spin.md) | Exact recomputation corrects the strong-coupling Borel-Stokes and H2 constants after the missing even-spin sector while t=2 non-cancellation survives. |
 | [K238_TORON_ALL_COUPLING_AND_1027_BOUNDARY.md](K238_TORON_ALL_COUPLING_AND_1027_BOUNDARY.md) | Exact rational certificates give K=238 Omega_allow(1)>6.528, all-beta failure beta>=8839/100000, added-potential thresholds, and the exact 1027/1028 restricted-flat boundary; reduced model only, actual Wilson OPEN. |
 | [C18_LEDGER_LANE_AUDIT.md](C18_LEDGER_LANE_AUDIT.md) | Final lane census of the exploitation campaign: owner-rotation adjudication adopted, weighted-coherence and Ritz lanes converged, jump in report intake to 20/20, and unpatched estimator/frontier errata plus stale citations flagged. |
+| [EXACT_CROSS_A_GRAM_WEIGHTED_COHERENCE.md](EXACT_CROSS_A_GRAM_WEIGHTED_COHERENCE.md) | Exact Gram audit corrects multi-edge weighted-coherence formulas in the product-Gaussian testbed; sharp lower-bound and 1/4-refutation conclusions survive. |
 
 ## Block averaging, operator inequalities, and obstructions
 
