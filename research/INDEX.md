@@ -469,6 +469,7 @@ the historical working archive and are listed here for provenance only.
 | [Physical_weight_6_dictionary_quotient_and_first_order_d_C_6_B4_channel.md](Physical_weight_6_dictionary_quotient_and_first_order_d_C_6_B4_channel.md) | Physical weight-6 dictionary has dimension 500 and an 889-dimensional B4-equivariant first-order residual-frame channel survives; the ambient multiplicity 1373 is corrected to 889. |
 | [WEIGHTED_I1_OPERATOR_FLOOR.md](WEIGHTED_I1_OPERATOR_FLOOR.md) | Sharp large-field admissibility exponent 7A0/4, exact varpi gap, and a multiscale accumulation obstruction isolating the failing floor lemma. |
 | [Weight_6_B4_multiplicity_correction_and_exact_d_C_5_subtraction.md](Weight_6_B4_multiplicity_correction_and_exact_d_C_5_subtraction.md) | Ambient 1373 is an overcount; actual first-order multiplicity lies in [1,1048], and exact d_C<=5 subtraction requires the full 142-dimensional space including the 36-dimensional quotient |
+| [FIRST_ORDER_D6_CHANNEL_TAIL_SUMMABILITY.md](FIRST_ORDER_D6_CHANNEL_TAIL_SUMMABILITY.md) | Explicit nonzero weight-6 channel map in the actual dictionary; exact sum c_d L^{-d} tail boundary; sharp subtraction ceiling and minor endpoint-sign erratum |
 
 ## Block averaging, operator inequalities, and obstructions
 
