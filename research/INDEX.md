@@ -409,6 +409,7 @@ the historical working archive and are listed here for provenance only.
 | [WEIGHTED_CHARACTER_CONTRACTION_THRESHOLDS.md](WEIGHTED_CHARACTER_CONTRACTION_THRESHOLDS.md) | Exact finite-group formula for the sharp weighted character-norm constant (Q8 7/8 normalized, 7/4 unweighted; not 1 or 3/2), exact log factor Omega=1.002833881 and sharp same-budget criterion Omega*C<=1, exact Q8 one-hot counterexample to the Sigma w^2<=1 claim, and SU(2) l2 weight thresholds; finite-model scope, actual Wilson open. |
 | [wall-interface-cutset.md](wall-interface-cutset.md) | A 79-node, 19-rule interface graph with 126 passing exact checks maps accepted constructive-RG and spin-network results onto the crossover, block-averaging, and Smith-existence consumer routes; every actual-Wilson target remains blocked by named open hypotheses. |
 | [CONSUMER_BRIDGE.md](CONSUMER_BRIDGE.md) | Actual-Wilson scope audit: exact E/mass-gap/H2 theorem cards, certified 50-node consumer DAG (68 PASS), and line-locked errata; all actual-Wilson targets remain open. |
+| [FINITE_GROUP_NORM_WRAPPING_TERMINAL_CORE.md](FINITE_GROUP_NORM_WRAPPING_TERMINAL_CORE.md) | Init-only Lean formalization plus independent exact certificate for the Q8 character-norm obstruction, weighted contraction, sharp 17-vs-32 wrapping lemma, and terminal-landing envelope algebra. |
 
 ## Block averaging, operator inequalities, and obstructions
 
