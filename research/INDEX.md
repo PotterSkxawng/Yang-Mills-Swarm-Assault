@@ -307,6 +307,7 @@ the historical working archive and are listed here for provenance only.
 | [ADVERSARIAL_TWIST_RATIO_AUDIT.md](ADVERSARIAL_TWIST_RATIO_AUDIT.md) | Finite-N twisted-ratio LP thresholds survive; two errata corrected; 64-vertex multi-defect cover catalogue; actual-Wilson values remain open |
 | [FLUX_TWIST_INDEPENDENT_REFEREE.md](FLUX_TWIST_INDEPENDENT_REFEREE.md) | Exact replication and adversarial audit of flux/twist budgets, shape thresholds, partial-twist blindness, anisotropic switching, and 2+1D Z2 tables, with five errata and locked scope verdicts |
 | [ANISOTROPIC_SWITCHING_BOUNDARY_AUDIT.md](ANISOTROPIC_SWITCHING_BOUNDARY_AUDIT.md) | Exact limits, free-rotor boundary phase diagram and erratum, Bernstein 2D Z2 dominance certificates, and actual-Wilson no-switching margin. |
+| [FLUX_TWIST_CONSUMER_BRIDGE.md](FLUX_TWIST_CONSUMER_BRIDGE.md) | Exact consumer DAG and calibrated thresholds from finite-volume flux/twist sector algebra to Wall-I, Wall-II, and the constructive-existence route, with missing Wilson inputs named |
 
 ## Block averaging, operator inequalities, and obstructions
 
