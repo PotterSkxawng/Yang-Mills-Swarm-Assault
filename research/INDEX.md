@@ -384,6 +384,7 @@ the historical working archive and are listed here for provenance only.
 | [multisheet-cap-amplitude-anomaly.md](multisheet-cap-amplitude-anomaly.md) | Exact state-table and Euler-characteristic classification explains the F=18 cap anomaly, proves it first occurs at F=18, and computes the complete F=18 two-doubled-plaquette cap sector (540 pairs). |
 | [POLYMER_REPRESENTATION_VERDICT.md](POLYMER_REPRESENTATION_VERDICT.md) | Exact SU(2) seam-tensor signs obstruct positive local loop-gas/FK representations, local criteria stop below crossover, profile-only weights fail, and the surviving sheet gas needs vector-valued seam weights and a degree-aware all-order tail. |
 | [SEAM_LINK_TABLE_AND_DOUBLE_DOUBLED_SHELLS.md](SEAM_LINK_TABLE_AND_DOUBLE_DOUBLED_SHELLS.md) | Certified exact degree-3/4/6 seam link weights and complete F=16/18 double-doubled seam-shell census (636 positive configurations missing from cap censuses); refutes quoted 3.1e-8 seam bound; all-order tail open. |
+| [LOCAL_POSITIVITY_STURM_CERTIFICATES.md](LOCAL_POSITIVITY_STURM_CERTIFICATES.md) | Exact Sturm and rational interval certificates: seven local hard-core thresholds all below 2.2, corrected parity-profile ceiling bracketed to [0.600203,0.600212], tail-rate and zero-tail frontiers sharpened, 13/13 corruption tests rejected. |
 
 ## Block averaging, operator inequalities, and obstructions
 
