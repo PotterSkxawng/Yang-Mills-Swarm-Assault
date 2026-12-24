@@ -576,6 +576,7 @@ the historical working archive and are listed here for provenance only.
 | [MOONSHOT_FINITE_ALGEBRAIC_CORE.md](MOONSHOT_FINITE_ALGEBRAIC_CORE.md) | Lean 4 kernel-checked finite core: Thue-Morse trace-only transfer-matrix counterexample with positive rational 4x4 pair, single-plaquette loop-moment W_6 counterexample, and degree-4 RG mismatch -1/24; 4D Wilson remains open. |
 | [C19_CLEAN_RERUN_BUNDLE.md](C19_CLEAN_RERUN_BUNDLE.md) | Manifest-pinned clean rerun of ten exact alternate-framework Yang-Mills certificates: 13,553 PASS / 0 FAIL, tamper-tested and deterministic, actual 4D Wilson scope guarded. |
 | [ALTERNATE_FRAMEWORK_MOONSHOT_SCOUT.md](ALTERNATE_FRAMEWORK_MOONSHOT_SCOUT.md) | Line-locked scout map and five concrete alternate-framework attacks on actual 4D SU(2) Wilson with exact credits and kill criteria |
+| [SU2_WILSON_SEAM_LOOP_GAS_NOGO_AND_MULTISEAM_AMPLITUDE_ERRATUM.md](SU2_WILSON_SEAM_LOOP_GAS_NOGO_AND_MULTISEAM_AMPLITUDE_ERRATUM.md) | Two independent exact evaluations of the 4D SU(2) Wilson seam tensor yield pairing coefficients (1/3,1/3,-1/6,-1/6), negative 2-strand loop weight -2, and 6j=-1/3, ruling out positive local FK/loop-gas representations at every coupling; exact Z^4 multi-seam amplitudes correct a prior pairing-activity formula (true n=16 meeting sum 3840 vs 44800/9; tricube Amp=1/4096 vs 29/110592) while all tested exact amplitudes remain positive; global connected-support positivity and actual 4D Wilson mass gap remain OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
