@@ -295,6 +295,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_COMPACT_CENTRE_FLUX.md](TORON_COMPACT_CENTRE_FLUX.md) | Exact centre action and counterexamples for the flat-chart toron potential, canonical bounded compact lift, certified Peter-Weyl sector traces, and compact-quotient failure with added-potential allowance >7.79 exceeding the flat-chart Ritz 6.528 |
 | [multidefect_twist_frontier.md](multidefect_twist_frontier.md) | Exact multi-defect sharp twisted-ratio frontier with a 64-vertex fractional Fano cover catalogue, shape-saturated slices, and sharp positive-kernel witnesses |
 | [FLUX_TWIST_LEDGER_AUDIT.md](FLUX_TWIST_LEDGER_AUDIT.md) | Independent ledger reconciliation: seed constants and LP tables re-certified, four errata logged, lane conflicts flagged, and ledger items locked to exact labels and next tests |
+| [PARTIAL_TWIST_IDENTIFIABILITY.md](PARTIAL_TWIST_IDENTIFIABILITY.md) | Exact partial-twist identifiability dichotomy with six-twist erratum, heterogeneous twist-budget LP, neutral trace invariance, and positive-kernel order-blindness witnesses |
 
 ## Block averaging, operator inequalities, and obstructions
 
