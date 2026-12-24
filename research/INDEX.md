@@ -717,6 +717,7 @@ the historical working archive and are listed here for provenance only.
 | [C05_sharp_weighted_coherence_constant_2_and_erratum.md](C05_sharp_weighted_coherence_constant_2_and_erratum.md) | Adjudicates the vs weighted-constant conflict: corrects the diagonal-only numerator and old 4-star values, proves K_W*=2 in the product-Gaussian testbed via a repaired L-chain, and keeps all actual-Wilson coherence targets OPEN. |
 | [Coherence_Ledger_Audit_Repaired_Weighted_Constant_Consumer_Contradicti.md](Coherence_Ledger_Audit_Repaired_Weighted_Constant_Consumer_Contradicti.md) | Independent ledger-officer audit confirms repaired K_W=2 and diagonal numerator erratum, flags stale consumer downgrade, reconciles lane ownership and inherited errata |
 | [WEIGHTED_PRODUCT_LAW_COHERENCE.md](WEIGHTED_PRODUCT_LAW_COHERENCE.md) | Sharp weighted coherence constant 8 mu(1-mu) for symmetric iid two-half product laws; exact model table, erratum, asymmetric witness; Wilson open. |
+| [FULL_GRAM_WEIGHTED_COHERENCE_W40.md](FULL_GRAM_WEIGHTED_COHERENCE_W40.md) | Exact full-cross-A Gram audit resolves weighted coherence K_W=2 versus a weaker 12/5 bound in the 4D product-Gaussian testbed, corrects diagonal-only finite-n tables, and certifies star8 extremality in the 6560-configuration star universe. |
 
 ## Block averaging, operator inequalities, and obstructions
 
