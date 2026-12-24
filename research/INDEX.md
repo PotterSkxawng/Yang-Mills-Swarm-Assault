@@ -593,6 +593,7 @@ the historical working archive and are listed here for provenance only.
 | [C20_CONSUMER_DAG_OPEN_FRONTIER.md](C20_CONSUMER_DAG_OPEN_FRONTIER.md) | Certified consumer DAG over the accepted corpus: 28 open leaves, minimum proof frontier size four, 20 killed shortcut routes; actual 4D SU(2) Wilson remains open. |
 | [CONSUMER_CONTRACT_YM_E_MASSGAP_H2.md](CONSUMER_CONTRACT_YM_E_MASSGAP_H2.md) | Machine-checked scope-typed theorem statements and exact constants for the Yang-Mills E, H2 and mass-gap consumer interfaces, with inherited overclaims corrected and all actual 4D SU(2) Wilson targets marked OPEN. |
 | [HOSTILE_PHOENIX_FINITE_CORE.md](HOSTILE_PHOENIX_FINITE_CORE.md) | Certified finite rational core: positive 4x4 trace-bootstrap counterexample, Thue-Morse power sums, loop-moment counterexample, 2D RG mismatch, C20 thresholds; Lean 50 theorems audited; actual 4D SU(2) Wilson remains OPEN. |
+| [C20_CLEAN_RERUN.md](C20_CLEAN_RERUN.md) | Hash-pinned isolated twice-run tamper-tested reproduction of four C20 check suites: 1277/1277 PASS, zero non-stdlib dependencies. |
 
 ## Block averaging, operator inequalities, and obstructions
 
