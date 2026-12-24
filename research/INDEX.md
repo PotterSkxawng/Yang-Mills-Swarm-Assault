@@ -327,6 +327,7 @@ the historical working archive and are listed here for provenance only.
 | [NONGAUSSIAN_SU2_COHERENCE_BOUNDARIES.md](NONGAUSSIAN_SU2_COHERENCE_BOUNDARIES.md) | Correlated-halves and asymmetric-map counterexamples at 2 n'^3, product-Haar SU(2) character degeneracy, and leading Wilson character-channel bounds |
 | [Coherence_to_M2_consumer_bridge_exact_constants_and_missing_Wilson_inp.md](Coherence_to_M2_consumer_bridge_exact_constants_and_missing_Wilson_inp.md) | Conditional DAG from coherence/weighted/seam constants to SDPI Gram closure and mass-gap bounds, with every actual-Wilson hypothesis named |
 | [SIG_PACK_exact_certificate_and_Lean_core_for_sharp_product_Gaussian_co.md](SIG_PACK_exact_certificate_and_Lean_core_for_sharp_product_Gaussian_co.md) | Kernel-checked rational core and 9829-check exact certificate for R_coh <= n'^3 (C=1), Gram identity, saturation, and weighted 4-star coherence refuting K_W=1/4. |
+| [PRODUCT_GAUSSIAN_COHERENCE_CLEAN_ROOM_RERUN.md](PRODUCT_GAUSSIAN_COHERENCE_CLEAN_ROOM_RERUN.md) | Isolated replay of 17 pinned coherence checks (18,333 PASS, 0 FAIL) plus a 77-check independent exact re-derivation confirms the sharp constants and the n-prime=2 saturation boundary. |
 
 ## Block averaging, operator inequalities, and obstructions
 
