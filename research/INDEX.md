@@ -634,6 +634,7 @@ the historical working archive and are listed here for provenance only.
 | [CONSUMER_ASCENT_THRESHOLDS.md](CONSUMER_ASCENT_THRESHOLDS.md) | Exact threshold hierarchy R_*=5.17079056 < R_vol < R_c=14.32547591 < R_lin; least floor-safe integer ratios 15 (X<=c) and 6 (D<=2/137); stale required-threshold clause corrected |
 | [ACTUAL_WEIGHT6_OPE_CHANNEL_B4_SO4.md](ACTUAL_WEIGHT6_OPE_CHANNEL_B4_SO4.md) | Actual weight-six dictionary resolves the 1373/1048/889 conflict and fixes sigma=1 kappa<1 |
 | [COST18_EVEN_SPIN_FAMILY.md](COST18_EVEN_SPIN_FAMILY.md) | A 17,472-configuration cost-18 even-spin family with exact coefficient 275/512 and the corrected partial cost-20 series/Borel ledger |
+| [TUNED_BOX_ACTUAL_WILSON_FINAL_VERDICT.md](TUNED_BOX_ACTUAL_WILSON_FINAL_VERDICT.md) | Final campaign adjudication: actual-Wilson fixed beta=1 slice ceiling X(1)>1794.18c, full-class block supremum refuted (+infty) and repaired for the supported class, exact two-sided optimum and Renyi-order obstruction, same-scale consumer ascent; moving principal box remains OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
