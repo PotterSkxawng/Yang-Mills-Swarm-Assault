@@ -631,6 +631,7 @@ of the Yang-Mills mass gap.
 - **Certified symbolic and interval bundle for the moving-CFN residual identity, sharpened C_v, B uniqueness, and saturated transients** Moving-CFN certified symbolic and interval bundle with corruption controls and independent checks.
 - **C12 Consumer Interface: Exact Constants, Cut-Set, and Averaged-Bound Erratum** An interface contract maps accepted L10/E1/CFN results only to the constructive-existence shooting interface, names every missing hypothesis, and corrects the averaged-bound constant by a missing polylog factor.
 - **Independent clean rerun of the C17/C12 computational core** C12 F2 clean-rerun package: 430/430 suite checks replayed bit-identically and 74 independent checks pass; actual 4D Wilson claims unchanged and open.
+- **Exact optimal constant in Smith's dyadic defect-doubling lemma** Exact rational minimum C_opt = 68.1822091741044... of the Smith Lemma 10.75 four-step scalar envelope; certified gap-rate coefficient > 0.00465 (was 0.0046).
 
 ## See also
 
