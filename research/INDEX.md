@@ -415,6 +415,7 @@ the historical working archive and are listed here for provenance only.
 | [CLOSED_NEGATIVE_RP2_SPIN_NETWORK.md](CLOSED_NEGATIVE_RP2_SPIN_NETWORK.md) | Explicit closed cubical RP² in Z⁴ has exact all-fundamental SU(2) amplitude -2^-23 (three independent exact evaluators), refuting closed-support positivity; magnitude law /Amp/=2^(C-E) proved for closed edge-manifold square supports. |
 | [C11_CHAIN_VERDICT_O4C_BEFF.md](C11_CHAIN_VERDICT_O4C_BEFF.md) | Adjudicated existence-side renormalization chain: sharp conditional O4c/LOC2 rates, scalar residual (M), model straddles, Hilbert-tail obstructions and typed bridge gates; actual-Wilson targets remain open. |
 | [C11_LEDGER_GOVERNANCE_AUDIT.md](C11_LEDGER_GOVERNANCE_AUDIT.md) | Deterministic ledger reconciliation, stale-registry and overlap flags, and line-locked seed contradiction register for the C11 renormalization chain. |
+| [DET_TAIL_FEEDBACK.md](DET_TAIL_FEEDBACK.md) | Exact rational single- and two-plaquette SU(2) Wilson Gaussian-determinant computations show fluctuation-coordinate dependence and non-additivity of determinant-tail feedback, and a sign-straddling contraction cascade; actual 4D Wilson B_eff remains OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
