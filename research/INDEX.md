@@ -1176,6 +1176,7 @@ the historical working archive and are listed here for provenance only.
 | [Balaban_PBG_page_image_audit_sharp_power_sum_ceiling.md](Balaban_PBG_page_image_audit_sharp_power_sum_ceiling.md) | Page-image read of PBG (3.132)/Thms 3.12,3.15 and CMP 98 (15); sharp discrete power-sum ceiling; exact kappa, beta_B, E_pm locks; Lean beta_B patch audit |
 | [UVWING_W39_SCOUT_ATTACKS.md](UVWING_W39_SCOUT_ATTACKS.md) | Scout source verdict and five ranked attacks for the UV-wing (GC*)/(CD-poly-W) fine/fibre witness-or-barrier target, with exact credits and a 36-check exact audit. |
 | [STRICT_POSITIVE_TRACE_BOOTSTRAP.md](STRICT_POSITIVE_TRACE_BOOTSTRAP.md) | All-K strictly positive rational symmetric isospectral transfer-matrix pairs with matching traces through K, different trace at K+1, and different mass gaps; exact 218-check certificate |
+| [4D_SU2_WILSON_BAKRY_EMERY_CEILING.md](4D_SU2_WILSON_BAKRY_EMERY_CEILING.md) | Exact linkwise curvature threshold beta=1/3, CD failure for beta>1/3, and global CD holds for beta<1/15 on actual finite-volume 4D SU(2) Wilson theory. |
 
 ## Existence, renormalization group, and series
 
