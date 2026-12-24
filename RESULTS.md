@@ -602,6 +602,7 @@ of the Yang-Mills mass gap.
 - **All-chaos Gaussian resampling-Poincare barrier for UV-wing GC*** PROVED sharp all-chaos Gaussian barrier E_n(f)/Var(f)>=m/M (mI<=C<=MI), closing the earlier all-chaos Gaussian open item; actual 4D Wilson (GC*)/(CD-poly-W) remains OPEN.
 - **Bounded-spectrum Gaussian all-chaos resampling-Poincare barrier for UV-wing GC*** Gaussian all-chaos barrier PROVED; (GC*_1)/(CD-poly-W) remain OPEN for actual 4D SU(2) Wilson.
 - **C23 synthesis: clean-room Lean verification gate, kernel audit of 40 candidate cores, and statement-fidelity errata** C23 Lean synthesis: 40 W38 candidate cores clean-room compiled (1,695 declarations auto-audited; only earlier native_decide flagged), 11-module public Mathlib-free closure certified, public-doc/import errata and coherence-conflict adjudication recorded.
+- **Lean sign-Gram coherence core, Wilson V2, RP counterexample, and public-tree kernel CI** Kernel-checked Lean core for the abstract sign-Gram coherence bound, Hermite sharpness ratio, Wilson V2 channel, and RP common-mode counterexample, plus an independent public-tree kernel/axiom CI audit.
 
 ## See also
 

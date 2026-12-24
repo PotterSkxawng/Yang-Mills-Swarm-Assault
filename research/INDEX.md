@@ -693,6 +693,7 @@ the historical working archive and are listed here for provenance only.
 | [WALL_BRIDGES_NONFLAT_FINITE_GROUP_OBSTRUCTION.md](WALL_BRIDGES_NONFLAT_FINITE_GROUP_OBSTRUCTION.md) | Exact nonabelian non-flat multi-orbit constrained pure-link separator with H1, H2(1,1,1), full BP and BP_loc all holding yet D=15 log(/G///Z/)>2/137; state map for Campaign C22. |
 | [W38_C23_LEAN_SYNTHESIS.md](W38_C23_LEAN_SYNTHESIS.md) | Clean-room recompile and automatic #print axioms audit of 40 W38 Lean cores (1,695 declarations), public Lean tree certification, coherence-conflict adjudication, and doc/import errata. |
 | [SHARP_GRAM_LEAN.md](SHARP_GRAM_LEAN.md) | 39 kernel-checked Lean theorems: sharp scalar Gram closure, 4x optimizer threshold, exact 77/60 extremizer, and dyadic tower summability |
+| [LEAN_COHERENCE_CORE.md](LEAN_COHERENCE_CORE.md) | Kernel-checked Lean rational core (34 theorems, standard axioms only), 1491-constant public core axiom audit, and certified statement-fidelity errata. |
 
 ## Existence, renormalization group, and series
 

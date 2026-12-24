@@ -1,0 +1,36 @@
+import YM.W38_377.CoherenceCore
+
+#print axioms YM.W38_377.rat_pow_two
+#print axioms YM.W38_377.rat_div_pos
+#print axioms YM.W38_377.rat_div_nonneg
+#print axioms YM.W38_377.sumN_nonneg
+#print axioms YM.W38_377.sumN_le_sumN
+#print axioms YM.W38_377.sq_le_mul_of_bounds
+#print axioms YM.W38_377.mul_sumN
+#print axioms YM.W38_377.sumSq_le_mul_sumN
+#print axioms YM.W38_377.sumSq_le_sq_sumN
+#print axioms YM.W38_377.signGram_coherence_le
+#print axioms YM.W38_377.signGram_block_bound
+#print axioms YM.W38_377.pow2_pos
+#print axioms YM.W38_377.pow2_ge_one
+#print axioms YM.W38_377.pow2_ge_two
+#print axioms YM.W38_377.hermRatio_two
+#print axioms YM.W38_377.hermRatio_eq
+#print axioms YM.W38_377.hermRatio_lt_one
+#print axioms YM.W38_377.hermRatio_lt_succ
+#print axioms YM.W38_377.rat_pow_three
+#print axioms YM.W38_377.wilsonR2_deficit
+#print axioms YM.W38_377.wilsonR2_lt_cube
+#print axioms YM.W38_377.wilsonR2_ratio
+#print axioms YM.W38_377.wilsonR2_example_4
+#print axioms YM.W38_377.wilsonR2_ratio_example_4
+#print axioms YM.W38_377.rat_div_div_cancel
+#print axioms YM.W38_377.rat_mul_div_mul_cancel
+#print axioms YM.W38_377.rat_mul_div
+#print axioms YM.W38_377.rp_coherence_eq
+#print axioms YM.W38_377.rp_example_720_47
+#print axioms YM.W38_377.wilsonR2_example_16
+#print axioms YM.W38_377.wilsonR2_ratio_example_16
+#print axioms YM.W38_377.rp_4d_n4_exact
+#print axioms YM.W38_377.rp_4d_n4_gt20
+#print axioms YM.W38_377.hermRatio_chain
