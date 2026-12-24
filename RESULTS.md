@@ -664,6 +664,7 @@ of the Yang-Mills mass gap.
 - **SU(2) near-flat rigidity, almost-flat noncommuting obstruction, and continuous curvature-localization no-go** Near-flat SU(2) rigidity on a fixed torus, an explicit almost-flat noncommuting obstruction to per-plaquette curvature pinning, and a no-go for exact-flat-lift tube localization in the continuous setting.
 - **Sharp effective-range fibre margin and sharp Schur ceiling for (W)<->M2** Exact block-class effective-range fibre margin and sharp Schur ceiling with rational certificate.
 - **Independent replication and referee note: fibre-margin block algebra, small-torus spectra, and exact 2D Z2 gauge erratum** Independent replication of the fibre-margin block algebra, Gaussian/Haar and small-torus spectra, layered-separator checks and consumer constants passes 221 exact checks; corrects the 2D Z2 gauge benchmark to P(+)=387/514, P(-)=127/514, E=130/257 (GKS bounds survive); actual Wilson targets remain OPEN.
+- **Campaign C07 final verdict: SDPI Gram finite-horizon n^-2 optimizer, corrected 19-node Cor. 102 DAG, genuine finite SDPI separators, and Wilson obstruction ledger** Campaign verdict certifies the finite-horizon n^{-2} SDPI Gram optimizer and Theta(4^{-k}) convergence laws, a corrected 19-node non-circular Corollary 102 DAG with exact arbitrary-rate optimizer, genuine finite SDPI separators for intermediate laws, and keeps all actual Wilson inputs open.
 
 ## See also
 
