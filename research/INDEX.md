@@ -1005,6 +1005,7 @@ the historical working archive and are listed here for provenance only.
 | [BIDISC_CAUCHY_MIN_BRACKET.md](BIDISC_CAUCHY_MIN_BRACKET.md) | Certified 1.0109<C<1.3 bracket for the uniform D_{R/2} mixed-derivative constant, retracting the 4/(3R) sharpness claim. |
 | [AFFINE_QUADRATIC_JORDAN_BEFF.md](AFFINE_QUADRATIC_JORDAN_BEFF.md) | Exact bounded-observable criterion, nonvanishing character lemma, closed Jordan formula, and 143 exact checks; actual 4D Wilson remains OPEN. |
 | [CORRECTED_AFFINE_QUADRATIC_HARMONIC_LOG_CFN.md](CORRECTED_AFFINE_QUADRATIC_HARMONIC_LOG_CFN.md) | Exact factor-A erratum and repair for the affine-quadratic B_eff/harmonic-log theorem, with explicit remainder bounds, certified all-L model-M2 straddle, and C16-C17 normalization dictionary. |
+| [ABSOLUTE_BUDGET_WEIGHT_GAME_REPAIR.md](ABSOLUTE_BUDGET_WEIGHT_GAME_REPAIR.md) | Repairs the quantifier error in earlier absolute-budget weights: sharp universal bound 1, exact U_2(1)=(101-14sqrt7)/108, and proof U_N(1)<=V^N(1)<=4/(N+4) for the minimax value, with C19 channel/B4 replication. |
 
 ## See also
 
