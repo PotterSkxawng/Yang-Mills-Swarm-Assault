@@ -202,6 +202,7 @@ the historical working archive and are listed here for provenance only.
 | [Certified_rational_interval_replication_engine_and_W38_constant_audit.md](Certified_rational_interval_replication_engine_and_W38_constant_audit.md) | Independent pure-stdlib exact/interval replication of W38/W37 constants, series, counterexamples, and operator certificates (222 PASS / 0 FAIL) |
 | [CERTIFIED_REPLICATION_ENGINE_AUDIT.md](CERTIFIED_REPLICATION_ENGINE_AUDIT.md) | Exact rational/interval engine, 47-check replication audit (47 PASS/0 FAIL), sharp finite-n optimizer certificate, and minor C13 erratum. |
 | [Certified_exact_and_proof_carrying_interval_replication_engine.md](Certified_exact_and_proof_carrying_interval_replication_engine.md) | Pure-stdlib exact-rational plus proof-carrying interval engine with standalone exact-Fraction verifier; replicates key exact constants/series and certifies interval bounds and 2D torus root brackets. |
+| [Certified_replication_engine_independent_K_84_Ritz_certificate_interva.md](Certified_replication_engine_independent_K_84_Ritz_certificate_interva.md) | Pure-stdlib exact/interval engine independently reproduces earlier constants, K=84 rational certificate, 2D SU(2) roots, and clip-extension erratum; 70/0 audit. |
 
 ## Block averaging, operator inequalities, and obstructions
 
