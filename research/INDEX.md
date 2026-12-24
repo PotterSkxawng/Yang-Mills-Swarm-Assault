@@ -688,6 +688,7 @@ the historical working archive and are listed here for provenance only.
 | [WALL_BRIDGE_BP_LOC_AUDIT.md](WALL_BRIDGE_BP_LOC_AUDIT.md) | Nonabelian BP_loc proved for flat-refinement finite-group separators; single-class controls; local hidden-mode orthogonality; finite-n leading-constant counterexample |
 | [WALL_BRIDGES_NONABELIAN_BPLOC_LAYERED.md](WALL_BRIDGES_NONABELIAN_BPLOC_LAYERED.md) | Complete proof of nonabelian finite-group BP_loc with rate (n0/L0)^4, restricted holonomy-orbit defect classification, and full-support nonabelian forward separator. |
 | [NONABELIAN_FULL_SUPPORT_SEPARATOR.md](NONABELIAN_FULL_SUPPORT_SEPARATOR.md) | Full-support layered counterexample to E+FVC+(H1)+RP => (H2)_diag for every finite group, including Q8, S3, 2T, with exact density, variance, and split constants. |
+| [C22_FORMALIZATION_CERTIFICATES.md](C22_FORMALIZATION_CERTIFICATES.md) | Kernel-checked Lean rational core + 20-group census + exact big-int FT-W counterexample certificates + optimizer erratum + public Lean statement-fidelity audit |
 
 ## Existence, renormalization group, and series
 
