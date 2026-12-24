@@ -403,6 +403,7 @@ the historical working archive and are listed here for provenance only.
 | [CLOSED_SPIN_NETWORK_POSITIVITY_COUNTEREXAMPLE.md](CLOSED_SPIN_NETWORK_POSITIVITY_COUNTEREXAMPLE.md) | A certified 32-plaquette closed lattice-embeddable spin-network support has exact amplitude -2^-31, refuting closed-support positivity; all orientable closed edge-manifold supports have positive amplitude 2^(sum c_v - E). |
 | [Q8_WEIGHTED_CHARACTER_NORM_SHARP.md](Q8_WEIGHTED_CHARACTER_NORM_SHARP.md) | Exact finite-group enumeration on Q8 gives sharp character-norm contraction constants (unweighted 7/4 vs Hilbert-Schmidt 2; equal-weight threshold 4/7 vs 1/2), the mean-zero sharp constant 3/2, and a tighter rational counterexample certificate (a=1, theta*=1/4, eps=1/11) in the finite-group model class. |
 | [TERMINAL_LANDING_CB1_CERTIFIED.md](TERMINAL_LANDING_CB1_CERTIFIED.md) | Rank-aware (CB1) feasibility region with corrigendum; certified 2D SU(2) model counterexample to X<1/8192 => psi<=1/4097; exact all-n 2D strip nonclosure and multi-loop couplings. |
+| [WRAPPING_ENVELOPE_UNIFORM_STEP_SU2_TRUNCATION.md](WRAPPING_ENVELOPE_UNIFORM_STEP_SU2_TRUNCATION.md) | Exact sharp 16(1+u) wrapping envelope, 17-vs-32 threshold repair, dyadic depth-uniform step control, depth-dependent KP budgets, and SU(2) class-function weight/truncation constants (96 exact checks). |
 
 ## Block averaging, operator inequalities, and obstructions
 
