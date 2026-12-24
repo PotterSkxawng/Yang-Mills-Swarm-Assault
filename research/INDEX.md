@@ -849,6 +849,7 @@ the historical working archive and are listed here for provenance only.
 | [C19_REPRO_MINIMAX_AUDIT.md](C19_REPRO_MINIMAX_AUDIT.md) | Pure-stdlib independent verifier (219 PASS/0 FAIL): channel sigma=7-min(w,d-kappa), d_C<=5 subtraction, B4 Hom table, fresh-tree density floor/martingale, Ward/F3 DAG; exact minimax correction and minor errata to prior reports; Wilson inputs OPEN. |
 | [W38_C19_SCOUT_CONTACT_WARD.md](W38_C19_SCOUT_CONTACT_WARD.md) | Exact 10-dim frame contact space, 3-dim canonical orbit, 7-dim noncanonical gap; certified C19 channel/subtraction constants and top attacks |
 | [C20_DILATION_TOWERS_UPT.md](C20_DILATION_TOWERS_UPT.md) | Exact envelope inversion theorem, sharp p=4 one-log amplification, positive tower with vanishing defect ratio and constant residual, log summability threshold b>1, and counterexample to (R_0)=>E. |
+| [LOG_LOSS_TOWER_UNIFORMIZATION.md](LOG_LOSS_TOWER_UNIFORMIZATION.md) | Exact cross-weight theorem for all alpha,beta; sharp tower uniformization; adjacent-step constructive path to E; sharp coexistence towers |
 
 ## See also
 
