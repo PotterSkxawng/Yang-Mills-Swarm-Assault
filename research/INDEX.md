@@ -757,6 +757,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_reproducibility_audit_check_script_index_sandbox_replay_and_defect.md](W38_reproducibility_audit_check_script_index_sandbox_replay_and_defect.md) | W38 slot audit: 1,438 Python files indexed; 364 eligible check scripts sandbox-replayed (257 PASS, 82 TIMEOUT, 19 FAIL_EXIT, 3 FAIL_TOKENS, 3 SKIPPED); 2 syntax errors, 8 third-party files, 151 check scripts lacking companion logs, 23 empty logs, 13 traceback logs and 40 missing report references exposed. |
 | [SESSION_LEDGER_QUEUE_AUDIT.md](SESSION_LEDGER_QUEUE_AUDIT.md) | Certified snapshot audit of session log, index, report coverage, and queue starvation |
 | [QUEUE_OPS_CENSUS.md](QUEUE_OPS_CENSUS.md) | Timestamped census of slot completion, duplicate uploads, malformed packages, queue starvation bound, and bookkeeping liveness. |
+| [QUEUE_AUDIT.md](QUEUE_AUDIT.md) | Certified queue snapshot, FIFO starvation proof, orphan and duplicate load, gate preflight, and apply deadlock |
 
 ## Existence, renormalization group, and series
 
