@@ -381,6 +381,7 @@ the historical working archive and are listed here for provenance only.
 | [F18_TWO_DOUBLED_SHELL.md](F18_TWO_DOUBLED_SHELL.md) | Exact census of the complete F=18 two-doubled-plaquette shell (540 cap pairs, three exact weight classes, aggregate 889904/9) with certified negligible endpoint bounds and no change to strong-coupling profile feasibility margins. |
 | [MULTISHEET_SEAM_ENTROPY_TAIL.md](MULTISHEET_SEAM_ENTROPY_TAIL.md) | Sharpened embedded multi-sheet constant, certified single-sheet seam entropy tail, F=12 entropy-start obstruction, and uniform k>=2 seam-sector bound |
 | [LOCAL_POSITIVITY_CEILING_NOGO.md](LOCAL_POSITIVITY_CEILING_NOGO.md) | Exact 78-neighbour cube-graph local ladder all fails at beta=2.2; zero-tail finite-low profile ceilings certified <=1.08344 |
+| [multisheet-cap-amplitude-anomaly.md](multisheet-cap-amplitude-anomaly.md) | Exact state-table and Euler-characteristic classification explains the F=18 cap anomaly, proves it first occurs at F=18, and computes the complete F=18 two-doubled-plaquette cap sector (540 pairs). |
 
 ## Block averaging, operator inequalities, and obstructions
 
