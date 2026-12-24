@@ -569,6 +569,7 @@ the historical working archive and are listed here for provenance only.
 | [SINGLE_PLAQUETTE_HEATBATH_CERT.md](SINGLE_PLAQUETTE_HEATBATH_CERT.md) | Exact one-plaquette Gibbs resampling theorem, corrected convolution random-walk interpretation, high-precision rational gap brackets with corruption-tested certificate |
 | [Finite_group_2D_lattice_testbed_for_Schwinger_Dyson_IBP_loop_moment_tr.md](Finite_group_2D_lattice_testbed_for_Schwinger_Dyson_IBP_loop_moment_tr.md) | Exact 2D Z2 lattice gauge computation: the full IBP hierarchy determines all loop expectations, while finite-length truncated loop+IBP bootstraps admit explicit positive spurious measures. |
 | [YANG_MILLS_MODEL_CLASS_OBSTRUCTIONS_AUDIT.md](YANG_MILLS_MODEL_CLASS_OBSTRUCTIONS_AUDIT.md) | Independent exact audit confirms exact-RG and constructive-route model-class obstructions, corrects a character-rank sum and seam-tensor index pairing, and flags a live certificate failure; actual 4D SU(2) Wilson remains open. |
+| [Independent_referee_audit_of_alternate_framework_moonshot_results.md](Independent_referee_audit_of_alternate_framework_moonshot_results.md) | From-scratch replication of 15 certificates (13963 checks) and 199 independent exact checks with 0 failures, eight precision errata; actual 4D Wilson mass gap remains open |
 
 ## Block averaging, operator inequalities, and obstructions
 
