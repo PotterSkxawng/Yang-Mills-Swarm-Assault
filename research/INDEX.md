@@ -656,6 +656,7 @@ the historical working archive and are listed here for provenance only.
 | [SHARPENED_PST_ASCENT_CONSUMER_BOUND.md](SHARPENED_PST_ASCENT_CONSUMER_BOUND.md) | Convex-elongation 27 plus time-convexity gives X<5.33e-4<x_* from X<=1/8192, dropping the consumer ascent ratio from 5.17 to 1 and improving decay/gap constants 3.5x |
 | [Principal_box_limit_campaign_verdict_trace_limit_propagation_fibre_OS_.md](Principal_box_limit_campaign_verdict_trace_limit_propagation_fibre_OS_.md) | Final principal-box campaign verdict: actual 4D SU(2) Wilson limits remain OPEN; time-set propagation, shortest-chain repair, fibre/OS blocked operator and memory ceilings, Schatten-route erratum and regularity hierarchy, floor sharpening, and conditional consumer bridge v2 are settled with independently certified constants. |
 | [PRINCIPAL_BOX_LEDGER_LANE_AUDIT.md](PRINCIPAL_BOX_LEDGER_LANE_AUDIT.md) | Live reconciliation of the twenty principal-box campaign roles with line-locked verdicts for all eight ledger targets, eight in-wave errata, and residual bookkeeping flags, without closing any actual-Wilson target. |
+| [PRINCIPAL_BOX_TIME_SET_DETERMINATION_2.md](PRINCIPAL_BOX_TIME_SET_DETERMINATION_2.md) | Uniform exponential tightness plus convergence on any unbounded or positive-accumulation time set forces the full trace limit for finite-multiplicity positive spectra, while an explicit Gamma-density pair shows sparse Blaschke-convergent time sets fail in the weighted finite-measure class. |
 
 ## Block averaging, operator inequalities, and obstructions
 
