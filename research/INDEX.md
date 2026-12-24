@@ -525,6 +525,7 @@ the historical working archive and are listed here for provenance only.
 | [beta18_missing_even_spin_cost18.md](beta18_missing_even_spin_cost18.md) | Exact cost-10 counterexample, exhaustive cost-18 missing even-spin enumeration (20,528 configs, 393 orbits), and four of five exact monomial amplitudes |
 | [borel_stokes_jet18_erratum.md](borel_stokes_jet18_erratum.md) | Independent exact cost-18 Borel jet reproduction plus corrected-partial jet from missing even-spin monomials; remaining cost-18 input isolated |
 | [PROJECTIVE_FLAT_LEGAL_TORUS_T2_EXCLUSION.md](PROJECTIVE_FLAT_LEGAL_TORUS_T2_EXCLUSION.md) | Exact cohomological classification excludes Wilson action 2 on legal 4D tori throughout the real and complex projective-flat sector, proves sharp floors 12 and 2L^2, and constructs noncentral-link real critical points at action 12. |
+| [REFINED_AREA16_18_ORBITS_AND_CLOSED_SUPPORT_COUNTEREXAMPLE.md](REFINED_AREA16_18_ORBITS_AND_CLOSED_SUPPORT_COUNTEREXAMPLE.md) | Refined area-16/18 orbit audit (2,197 orbits, 122,029 supports) and 128 explicit closed 32-plaquette lattice supports of exact amplitude -2^-31, refuting closed-support positivity |
 
 ## Block averaging, operator inequalities, and obstructions
 
