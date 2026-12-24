@@ -399,6 +399,7 @@ the historical working archive and are listed here for provenance only.
 | [CONSTRUCTIVE_RG_LEDGER_AUDIT.md](CONSTRUCTIVE_RG_LEDGER_AUDIT.md) | Ledger-officer reconciliation of 20 lanes, 37 exact seed checks, errata and overlap register; closed-support positivity refuted at area 30/32, actual-Wilson targets remain open. |
 | [ANNULAR_2D_SU2_STRIP_MULTILOOP.md](ANNULAR_2D_SU2_STRIP_MULTILOOP.md) | Exact annular-strip decimation formula, positivity, and obstruction to additive single-boundary closure, with exact two-loop coefficients and S3/Q8 brute-force checks; 2D model class only |
 | [CLOSED_SUPPORT_NEGATIVITY.md](CLOSED_SUPPORT_NEGATIVITY.md) | Exhaustive pair-gluing census of 128 negative area-18 Mobius bands yields 176 canonical closed supports; exactly two have exact amplitude -2^-31 at area 32, refuting closed-support positivity for nonmanifold lattice 2-cycles. |
+| [RG_ENDPOINT_COLLAPSE_SHARP_CB1_FRONTIER.md](RG_ENDPOINT_COLLAPSE_SHARP_CB1_FRONTIER.md) | Every K-step approximate-RG telescope collapses to one terminal two-box comparison; exact worst-case frontier gives sharp thresholds eps_c and 1/16781312 with rank-aware multiplicity cutoffs and certified abstract positive-transfer counterexamples. |
 
 ## Block averaging, operator inequalities, and obstructions
 
