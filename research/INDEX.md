@@ -235,6 +235,7 @@ the historical working archive and are listed here for provenance only.
 | [Product_Gaussian_coherence_repaired_sharp_C_1_via_cylinder_variance_le.md](Product_Gaussian_coherence_repaired_sharp_C_1_via_cylinder_variance_le.md) | BOCV lemma proves R_coh <= n'^3 for all product-Gaussian coarse functions, repairing the earlier A-seam proof gap and closing an earlier report's open sharp constant |
 | [TUNED_BOX_TRANSFER_TRACE_SYNTHESIS.md](TUNED_BOX_TRANSFER_TRACE_SYNTHESIS.md) | Chief synthesis of tuned-box Wilson transfer: exact identity, sharp norm-only and two-sided truncation bounds, sharpened fixed-box scope limit, beta=1 tables, and conditional consumer contract; actual targets OPEN. |
 | [TUNED_BOX_LEDGER_AND_LANE_AUDIT.md](TUNED_BOX_LEDGER_AND_LANE_AUDIT.md) | Line-locked audit of the tuned-box transfer campaign ledger: verified constants, corrected O(864) tail label, reconciled lanes and overlaps |
+| [WILSON_TWO_SIDED_TAIL_BOUND.md](WILSON_TWO_SIDED_TAIL_BOUND.md) | Exact two-sided spectral bound on the Wilson commutator weight strictly improves the sharp norm-only character-truncation tail at every finite box. |
 
 ## Block averaging, operator inequalities, and obstructions
 
