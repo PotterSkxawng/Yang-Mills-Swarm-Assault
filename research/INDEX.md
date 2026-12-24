@@ -852,6 +852,7 @@ the historical working archive and are listed here for provenance only.
 | [LOG_LOSS_TOWER_UNIFORMIZATION.md](LOG_LOSS_TOWER_UNIFORMIZATION.md) | Exact cross-weight theorem for all alpha,beta; sharp tower uniformization; adjacent-step constructive path to E; sharp coexistence towers |
 | [W38_KP_POLYMER_RESPONSE_AND_UPT_BRIDGE.md](W38_KP_POLYMER_RESPONSE_AND_UPT_BRIDGE.md) | Uniform KP polymer response theorem, explicit (UPT)=>(R0)=>E constants, exact curved-log norms, and density-norm counterexample |
 | [W38_DILATION_TWO_WEIGHT_TOWER_BRIDGE.md](W38_DILATION_TWO_WEIGHT_TOWER_BRIDGE.md) | Exact two-weight inverse K(v,w) with log-loss norm zeta(alpha)/16, tower single-step collapse, integer-side sharp exponent towers and p=0 separation, and a two-box seed theorem for E |
+| [DILATION_DEFECT_GLOBAL_INVERSE_AND_ANALYTIC_TOWER.md](DILATION_DEFECT_GLOBAL_INVERSE_AND_ANALYTIC_TOWER.md) | Global inverse-weight classification, proof of the zeta(alpha+1)/q^4 norm, all-real-p endpoint towers, and an analytic unique-phase tower with sharp p=1 threshold; bridge constants and an earlier-wave erratum; all actual-Wilson targets remain OPEN. |
 
 ## See also
 
