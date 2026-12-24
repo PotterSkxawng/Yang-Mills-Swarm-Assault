@@ -712,6 +712,7 @@ the historical working archive and are listed here for provenance only.
 | [CERTIFIED_REPLICATION_ENGINE.md](CERTIFIED_REPLICATION_ENGINE.md) | Certified dyadic-rational interval engine with proved soundness; 138/138 independent replication checks, exact series/Borel ledger, and C24 errata audit. |
 | [W38_394_CERTIFIED_REPLICATION_ENGINE.md](W38_394_CERTIFIED_REPLICATION_ENGINE.md) | Pure-stdlib exact/interval engine; 114-check independent audit of flagship W38 constants, series, thresholds, and 2D calibrations with two display-rounding errata |
 | [EDGE_CENSUS_ENDPOINT_AUDIT.md](EDGE_CENSUS_ENDPOINT_AUDIT.md) | Independent exact enumeration resolves the embedded-support count dispute and audits the parity-profile endpoint certificate |
+| [W38_CERTIFIED_REPLICATION_AND_PS.md](W38_CERTIFIED_REPLICATION_AND_PS.md) | Pure-stdlib certified interval/exact replication suite; Lemma PS proved, closing product-Gaussian sharp coherence C_*=1 |
 
 ## Existence, renormalization group, and series
 
