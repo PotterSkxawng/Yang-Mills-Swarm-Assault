@@ -390,6 +390,7 @@ the historical working archive and are listed here for provenance only.
 | [C09_REDTEAM_REPLICATION.md](C09_REDTEAM_REPLICATION.md) | Clean-room replication PASS for finite polymer/sheet arithmetic and graph data; one display erratum; actual Wilson OPEN. |
 | [C09_L5_THRESHOLD_CROSSOVER_BOUNDARY_AUDIT.md](C09_L5_THRESHOLD_CROSSOVER_BOUNDARY_AUDIT.md) | Exact boundary audit of the strong-coupling threshold-to-crossover and Wilson tuning comparison: certified margins, corrected coupling normalization, c=0.05 boundary counterexample, and corrected-count profile robustness. |
 | [C09_WALLS_CONSUMER_BRIDGE.md](C09_WALLS_CONSUMER_BRIDGE.md) | Consumer DAG and corrected exact fixed-coupling profile certificate; names every missing wall hypothesis and proves no strong-coupling result closes actual-Wilson mass-gap/block-averaging routes or existence. |
+| [C09_BRIDGE_CONSUMER_B2.md](C09_BRIDGE_CONSUMER_B2.md) | Corrected fixed-coupling lattice-gap certificate (margin 8.289342e-6, T0=11608), E-portal and H2/Borel boxes, and seven line-locked overclaim corrections; actual-Wilson E, mass gap, and H2 remain OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
