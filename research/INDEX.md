@@ -230,6 +230,7 @@ the historical working archive and are listed here for provenance only.
 | [FOUR_BLOCK_COMPRESSION_REPAIR.md](FOUR_BLOCK_COMPRESSION_REPAIR.md) | Corrected four-block H2 frontier, exact Z2 Walsh certificates, repaired 4D finite-torus separation |
 | [PRODUCT_GAUSSIAN_ALLCHAOS_KAPPA_BOUND.md](PRODUCT_GAUSSIAN_ALLCHAOS_KAPPA_BOUND.md) | Complete all-chaos proof of the sharp compressed-SDPI constant K=1/2 in the 1D product-Gaussian block model, with exact rational certification and sharpness. |
 | [FOUR_BLOCK_COMPRESSION.md](FOUR_BLOCK_COMPRESSION.md) | Adjudicates C15 compression conflict: four-block theorem, exact 1D/2D ratined certificates (GI_CB=273/257, R_W=273/269), and explicit counterexamples to Q=0,P=I,T_c=0 on A'^perp. |
+| [Sharp_product_Gaussian_coherence_constant_C_1_via_a_cylinder_event_var.md](Sharp_product_Gaussian_coherence_constant_C_1_via_a_cylinder_event_var.md) | Proof of the cylinder-event variance inequality and the sharp product-Gaussian coherence bound R_coh <= n'^3 with exact constant 1 |
 
 ## Block averaging, operator inequalities, and obstructions
 
