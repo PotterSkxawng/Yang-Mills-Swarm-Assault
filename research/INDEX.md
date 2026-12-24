@@ -501,6 +501,7 @@ the historical working archive and are listed here for provenance only.
 | [DILATION_DEFECT_BLOCK_FACTOR_TOWERS.md](DILATION_DEFECT_BLOCK_FACTOR_TOWERS.md) | Simultaneous p=4 defect saving for any finite set of block factors still permits a non-vanishing residual ratio; an unbounded set of block factors forces every canonical residual to vanish |
 | [UV_WING_FINE_FIBRE_VERDICT.md](UV_WING_FINE_FIBRE_VERDICT.md) | Actual Wilson UV-wing covariance targets remain open; Gaussian and bounded-density barriers hold on all chaos and fail outside their classes. |
 | [UVWING_LEDGER_AUDIT_W39.md](UVWING_LEDGER_AUDIT_W39.md) | Independent audit of UV-wing barrier campaign records: lane ownership corrected, check counts reconciled, exact-arithmetic check harness defects diagnosed and repaired, all actual-Wilson targets open |
+| [TWO_SPIKE_BOUNDED_DENSITY_BARRIER.md](TWO_SPIKE_BOUNDED_DENSITY_BARRIER.md) | A sparse two-spike density with fixed positive lower bound and unbounded upper density drives the single-site resampling-Poincare ratio to zero, proving both density bounds are individually essential. |
 
 ## Block averaging, operator inequalities, and obstructions
 
