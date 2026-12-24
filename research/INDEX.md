@@ -602,6 +602,7 @@ the historical working archive and are listed here for provenance only.
 | [EXTERNAL_MONITOR_CREDIT_CONTINUITY.md](EXTERNAL_MONITOR_CREDIT_CONTINUITY.md) | Fresh primary-source watch with 22 new open-licensed Yates preprints line-locked and a consolidated source credit and licence register |
 | [EXTERNAL_SOURCE_PROVENANCE_AUDIT.md](EXTERNAL_SOURCE_PROVENANCE_AUDIT.md) | Primary-source provenance, line locks, and licence/credit boundaries for six external Yang-Mills source families. |
 | [CROSS_WAVE_OPENING_CARDS.md](CROSS_WAVE_OPENING_CARDS.md) | Independent exact rechecks of cross-wave constants, one conservative remainder-bound erratum, and exploitation routing for 4D SU(2) Wilson openings |
+| [CHIEF_REFEREE_VERDICTS_C01_C04.md](CHIEF_REFEREE_VERDICTS_C01_C04.md) | Verdict cards, certified constants, and cross-report errata for the four actual-Wilson support campaigns, with all continuum Wilson targets kept open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
