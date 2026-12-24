@@ -431,6 +431,7 @@ the historical working archive and are listed here for provenance only.
 | [C11_CLEAN_RERUN_MANIFEST.md](C11_CLEAN_RERUN_MANIFEST.md) | Hash-pinned stdlib manifest reruns 7 Campaign C11 check scripts (270 PASS/0 FAIL) from frozen inputs with byte-identical outputs and full corruption detection; exposes silent 2-check skip without pinned sources and exit-0-on-FAIL in 3 scripts. |
 | [SCOUT_C11_ATTACKS.md](SCOUT_C11_ATTACKS.md) | Exact rational straddle of B_eff across B_L(13) in a pinned Gaussian-determinant/local-Wilson model plus five concrete credited attacks on the O4c/LOC2/B_eff chain |
 | [PINNED_GAUSSIAN_DETERMINANT_BEFF_2.md](PINNED_GAUSSIAN_DETERMINANT_BEFF_2.md) | Exact rational computation of the pinned Gaussian-determinant contribution to the two-loop coefficient shows regulator-dependent sign, accidental cancellation, and an exact cascade exclusion B_eff(lambda)>B_L for all contraction factors in [0,1). |
+| [Literal_L10_scalar_moving_coboundary_reduction_and_separators.md](Literal_L10_scalar_moving_coboundary_reduction_and_separators.md) | Exact scalar reduction, sharp constants, errata, separators, and acyclic DAG; actual 4D Wilson inputs remain open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
