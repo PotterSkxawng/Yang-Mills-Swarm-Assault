@@ -801,6 +801,7 @@ the historical working archive and are listed here for provenance only.
 | [SHARP_FINITE_GROUP_ORBIT_BOUNDS_AND_BP_LOC_REPAIR.md](SHARP_FINITE_GROUP_ORBIT_BOUNDS_AND_BP_LOC_REPAIR.md) | Independent proof of kappa2>=8/kappa3>=21 at S3, new gap kappa3>=30 off S3, repaired nonabelian BP_loc, layered-tower compatibility counterexample, and 225 exact checks. |
 | [PRODUCT_GAUSSIAN_ALLOCHAOS_KAPPA_EXTREMUM.md](PRODUCT_GAUSSIAN_ALLOCHAOS_KAPPA_EXTREMUM.md) | Proof of the earlier Lemma L residual gap: sharp all-chaos kappa bound 1/[8(n+1)^2-1] with unique adjacent-pair extremizer and exact rational certificates |
 | [FOUR_BLOCK_GAUGE_COMPRESSION_WFLOOR.md](FOUR_BLOCK_GAUGE_COMPRESSION_WFLOOR.md) | Exact four-block correction of full-space H2, positive-beta 2D Z2 W-floor rational witnesses, and 1D comparison |
+| [Sharp_product_Gaussian_coherence_constant_C_1_complete_proof_and_certi.md](Sharp_product_Gaussian_coherence_constant_C_1_complete_proof_and_certi.md) | PROVED C*=1 for all-chaos product-Gaussian coherence; closes residual proof gap; certifies erratum witness |
 
 ## Existence, renormalization group, and series
 
