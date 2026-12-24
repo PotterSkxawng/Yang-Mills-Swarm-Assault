@@ -812,6 +812,7 @@ the historical working archive and are listed here for provenance only.
 | [L10_CFN_CONSUMER_BRIDGE.md](L10_CFN_CONSUMER_BRIDGE.md) | Corrected moving-CFN theorem, exact weighted-drift and dyadic-lag containment criteria, strict heterogeneity hierarchy witnesses, certified 67-check log, and mass-gap and block-averaging route consumer DAG orthogonality. |
 | [L10_CONSUMER_BRIDGE.md](L10_CONSUMER_BRIDGE.md) | B2 bridge/consumer: exact moving-coboundary CFN equivalence, weighted-summability containment with explicit P, sharp log-log separation hierarchy, canonical C17 contract and 37-node acyclic DAG; actual Wilson OPEN. |
 | [L10_CFN_LEAN_CORE.md](L10_CFN_LEAN_CORE.md) | Lean 4 + exact Fraction certificate for the C17 L10/CFN/SI+ rational core |
+| [CERTIFIED_RERUN_CFN_THRESHOLDS.md](CERTIFIED_RERUN_CFN_THRESHOLDS.md) | Pure-stdlib rational-interval certification of constants and T1/T5/pinch/alpha=1/2 absorption thresholds (z=64 log(1+z), log10 u*=165.208917197...), independent 56-check exact-algebra replication, and 16-script C17 reproducibility audit (1068 PASS / 0 FAIL) |
 
 ## See also
 
