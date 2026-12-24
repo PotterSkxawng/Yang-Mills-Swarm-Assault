@@ -483,6 +483,7 @@ the historical working archive and are listed here for provenance only.
 | [C14_INDEPENDENT_RERUN_PACKAGE.md](C14_INDEPENDENT_RERUN_PACKAGE.md) | Clean one-command rerun certifies the C14 finite/kinematic core with 347 exact checks and zero failures, including the 1373-dimensional first-order weight-6 channel, the {0,4,5} subtraction lattice, weighted floor criteria and Ward/reconstruction DAG. |
 | [WILSON_OPE_ATTACK_LIST.md](WILSON_OPE_ATTACK_LIST.md) | Scout attack list with exact credits, independently verified B4/OPE constants, and external no-discharge map |
 | [Actual_weight_6_dictionary_and_the_first_order_dimension_6_channel.md](Actual_weight_6_dictionary_and_the_first_order_dimension_6_channel.md) | Exact B4 resolution of the actual 500-dimensional weight-6 dictionary: Hom(Sym^m R4 x R4 x V4, V6) = (0,889,0,4413,0); m=1 d_C=6 channel survives at multiplicity 889 (36+473+380), correcting ambient 1373. |
+| [C15_DEPUTY_LANE_AUDIT.md](C15_DEPUTY_LANE_AUDIT.md) | Live lane-control census, ledger-owner conflict, unowned C15-L6 lane, sibling E-cutoff contradiction, and exact seed-errata checks |
 
 ## Block averaging, operator inequalities, and obstructions
 
