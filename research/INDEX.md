@@ -830,6 +830,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_OS_CONSUMER_CONTRACT.md](UV_OS_CONSUMER_CONTRACT.md) | Consumer-ready theorem statements, exact constant/DAG certificates, and cross-slot adjudication for Campaign C18 |
 | [W38_C18_LEAN_RATIONAL_CORE.md](W38_C18_LEAN_RATIONAL_CORE.md) | Lean core for the Balaban B4 beta_B locks, exact rational certificate with R2 erratum, (0.1) scope counterexample, and Smith snapshot sorry/axiom/import audit |
 | [C18_REPRO_PACKAGE.md](C18_REPRO_PACKAGE.md) | Independent rerun of C18 OCR/TeX/Lean locks, exact algebra, rational-interval budget, and sibling certificate suites |
+| [UV_OS_B4_COUNTEREXAMPLE_STATE_MAP.md](UV_OS_B4_COUNTEREXAMPLE_STATE_MAP.md) | Full-B4 E1-independence counterexample, exact certificates, UV-OS existence state map; no 4D Wilson closure. |
 
 ## See also
 
