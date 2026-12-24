@@ -340,6 +340,7 @@ the historical working archive and are listed here for provenance only.
 | [fibre-margin-adversarial-audit.md](fibre-margin-adversarial-audit.md) | Scope and errata for hidden-layer, reflection-positive common-mode and layered counterexamples; actual Wilson uniform fibre margin remains open. |
 | [FIBRE_MARGIN_INDEPENDENT_REPLICATION.md](FIBRE_MARGIN_INDEPENDENT_REPLICATION.md) | From-scratch replication: 180 exact checks pass, 4 errata confirmed, actual-Wilson items remain open |
 | [SMALL_TORUS_DBLOCK_REDTEAM.md](SMALL_TORUS_DBLOCK_REDTEAM.md) | Universal wrap boundary, exact 2D Z2 ordered-phase rational spectrum, 4D Gaussian sub-1 fibre mode, and SU(2) truncation positivity obstruction. |
+| [FIBRE_MARGIN_CONSUMER_DAG.md](FIBRE_MARGIN_CONSUMER_DAG.md) | Three-way classification of fibre margin alpha_D, exact consumer DAG constants, and missing-hypothesis register for Wall-II/Wall-I/existence |
 
 ## Block averaging, operator inequalities, and obstructions
 
