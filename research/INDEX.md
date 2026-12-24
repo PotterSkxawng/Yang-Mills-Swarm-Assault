@@ -609,6 +609,7 @@ the historical working archive and are listed here for provenance only.
 | [CROSS_CAMPAIGN_REFEREE_AUDIT.md](CROSS_CAMPAIGN_REFEREE_AUDIT.md) | Cross-campaign audit reconciles corrected C17 series and Borel constants, verifies statement fidelity with all actual-Wilson targets open, and issues line-locked errata plus public-submission fixes. |
 | [WALL_CLUSTER_COORDINATION.md](WALL_CLUSTER_COORDINATION.md) | Reproducible census of eight wall-cluster campaigns: all actual-Wilson bottlenecks remain open; flags stale ledger owners, unstaffed decisions, overlap clusters, and cross-campaign hand-offs. |
 | [EXPLOITATION_MOONSHOT_PRIORITY_CARDS.md](EXPLOITATION_MOONSHOT_PRIORITY_CARDS.md) | Coordination audit of the exploitation/moonshot cluster with 12 ranked priority cards, lane-integrity flags, and 19/19 verified source anchors |
+| [CAMPAIGN_LANE_CONTROL_COMPLIANCE_AUDIT.md](CAMPAIGN_LANE_CONTROL_COMPLIANCE_AUDIT.md) | Snapshot compliance audit of directive, ledger, and dossier freshness across 20 live research campaigns; flags one stale dossier and one orphaned ledger lane. |
 
 ## Block averaging, operator inequalities, and obstructions
 
