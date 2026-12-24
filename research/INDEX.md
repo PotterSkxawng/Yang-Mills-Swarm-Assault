@@ -732,6 +732,7 @@ the historical working archive and are listed here for provenance only.
 | [C05_CLEANROOM_RERUN.md](C05_CLEANROOM_RERUN.md) | Independent pinned clean-room replay of 15 coherence/weighted checks (58,846 assertions, 0 failures), two deterministic clean-room verifiers (125 checks), and 8 negative controls; confirms corrected 4-star values, 8-star sharp weighted family, n'=2 boundary; actual 4D SU(2) Wilson coherence remains open. |
 | [Actual_Wilson_coherence_openings_fixed_star_correction_and_five_concre.md](Actual_Wilson_coherence_openings_fixed_star_correction_and_five_concre.md) | Line-locked opening map, certified correction to a 4-star weighted-coherence comparison, and five credited attacks for actual-Wilson character-chaos, weighted, seam and intermediate-law coherence |
 | [LOCAL_GAUSSIAN_COHERENCE_DICHOTOMY.md](LOCAL_GAUSSIAN_COHERENCE_DICHOTOMY.md) | Local finite-range 4D Gaussian block laws give Theta(n'^3) diagonal coherence and Theta(1) weighted coherence uniformly in torus size, while nonlocal rank-one covariance gives Theta(n'^4); any nonzero local coarse-fibre cross mode is discontinuous at the common-mode-free endpoint. |
+| [fibre-margin-w40-chief-synthesis.md](fibre-margin-w40-chief-synthesis.md) | Sharp effective-range fibre margin and Schur ceiling, effective-margin consumer DAG, quartic SU(2) flat-limit D-block spectrum, ordered-phase cap/feasibility, and errata; actual Wilson weak-coupling uniform fibre margin remains open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
