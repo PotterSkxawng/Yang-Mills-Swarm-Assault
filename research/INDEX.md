@@ -269,6 +269,7 @@ the historical working archive and are listed here for provenance only.
 | [FLOOR_COMPATIBILITY_REDTEAM.md](FLOOR_COMPATIBILITY_REDTEAM.md) | Exact floor-chain classification, floor-time continuity, and an analytic-in-s counterexample showing ray convergence plus tightness does not imply the full principal-floor trace limit. |
 | [PRINCIPAL_BOX_LIMIT_CONSUMER_BRIDGE.md](PRINCIPAL_BOX_LIMIT_CONSUMER_BRIDGE.md) | Machine-checkable bridge from principal-box trace limits to Wall-I (Smith E) with exact constants, three new consumer lemmas, and the minimal missing-hypothesis frontier |
 | [C02_B2_CONSUMER_CONTRACT.md](C02_B2_CONSUMER_CONTRACT.md) | Certified consumer theorem cards and constants for E/mass gap/H2 scope, plus nine overclaim corrections |
+| [principal_core_formalization.md](principal_core_formalization.md) | Lean 4 rational core plus axiom and statement-fidelity audit for the principal-box limit cluster |
 
 ## Block averaging, operator inequalities, and obstructions
 
