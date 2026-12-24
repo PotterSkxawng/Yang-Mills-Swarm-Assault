@@ -220,6 +220,7 @@ the historical working archive and are listed here for provenance only.
 | [coherence_full_gram.md](coherence_full_gram.md) | Corrects W37 full-Gram coherence table entries, proves orthogonal B-subset decomposition, shows per-B route fails at n'=6, and keeps product-Gaussian C=1 all-chaos proof OPEN in [1,2]. |
 | [SHARP_PRODUCT_GAUSSIAN_COHERENCE_C1.md](SHARP_PRODUCT_GAUSSIAN_COHERENCE_C1.md) | Proves R_coh(g)<=n'^3 for all mean-zero coarse g in the product-Gaussian straight-path testbed, C*=1, replacing the invalid A-seam sign-Gram step; actual Wilson remains open. |
 | [Product_Gaussian_coherence_C_1_proved_via_signed_tag_frequency.md](Product_Gaussian_coherence_C_1_proved_via_signed_tag_frequency.md) | Exact all-chaos proof R_coh <= n'^3 with sharp constant 1, plus certified checks and cross-A audit |
+| [Product_Gaussian_coherence_vertex_reduction_and_exact_two_path_closure.md](Product_Gaussian_coherence_vertex_reduction_and_exact_two_path_closure.md) | Concavity vertex reduction, exact /S/≤2 closure of R_coh≤n'^3, and certified 4-edge <1 check |
 
 ## Block averaging, operator inequalities, and obstructions
 
