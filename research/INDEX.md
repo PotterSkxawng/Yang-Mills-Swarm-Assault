@@ -284,6 +284,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_K420_CERTIFIED.md](TORON_K420_CERTIFIED.md) | Exact rational K=420 even+odd degree-4 Ritz interval certificate, B/delta=696.136142, Omega_allow>6.5455, all-beta failure beta>=0.0882060 |
 | [V_NZ_GLOBAL_SIGN_CERTIFICATE.md](V_NZ_GLOBAL_SIGN_CERTIFICATE.md) | Exact interval certificate proves V_nz <= 0 on the fundamental Voronoi cube, with boundary-chart gluing checks and compact-transfer audit |
 | [EXTENSION_ALGEBRA_AND_LIFT_TESTBEDS.md](EXTENSION_ALGEBRA_AND_LIFT_TESTBEDS.md) | Invariant-ring kernel (e2,e3), rational non-spectral witness, L=4 lattice and finite-group lift testbeds, explicit minimal-oscillation non-unique extensions |
+| [REDTEAM_TORON_K210_ACTUAL_WILSON_RELEVANCE.md](REDTEAM_TORON_K210_ACTUAL_WILSON_RELEVANCE.md) | Independent audit confirms K=210/K=238 Ritz certificates, sharpens exact thresholds, and corrects quantifiers in the toron-threshold bridge to actual Wilson. |
 
 ## Block averaging, operator inequalities, and obstructions
 
