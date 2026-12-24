@@ -372,6 +372,7 @@ the historical working archive and are listed here for provenance only.
 | [XAVG_BL_BOUNDARY_AUDIT.md](XAVG_BL_BOUNDARY_AUDIT.md) | Exact errata, corner-island strict C_sec bound, (LD)/(X_avg) without (SC) counterexample, extended linear-hidden certificates, and multi-wall Fourier non-amplification; actual Wilson OPEN. |
 | [BRIDGE_CONSUMER_DAG_WALLS_EXISTENCE.md](BRIDGE_CONSUMER_DAG_WALLS_EXISTENCE.md) | Exact consumer DAG: seven missing-input gap bundles, unique existence pack, constant audit, separator-blocked shortcuts. |
 | [WILSON_CONSUMER_STATEMENTS_AND_BPLOC_CORRECTION.md](WILSON_CONSUMER_STATEMENTS_AND_BPLOC_CORRECTION.md) | Corrects layered BP_loc from 1-m^4 to 1-m^2 and gives consumer-ready E/mass-gap/H2 statements and cuts. |
+| [C08_H2_LEAN_CORE_CERTIFICATE.md](C08_H2_LEAN_CORE_CERTIFICATE.md) | Lean 4 pure-core formalization (14 main audited declarations, standard axioms only) plus an independent 266-check exact-rational certificate for the C08 separator and gauge-compression core |
 
 ## Block averaging, operator inequalities, and obstructions
 
