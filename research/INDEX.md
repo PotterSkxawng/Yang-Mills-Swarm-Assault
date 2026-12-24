@@ -451,6 +451,7 @@ the historical working archive and are listed here for provenance only.
 | [L10_SI_SOURCE_VERDICT_AND_ATTACK_MAP.md](L10_SI_SOURCE_VERDICT_AND_ATTACK_MAP.md) | Smith prints only the one-loop lock b_k=A_L conditional on full-state autonomy; two-loop c_2,k is not printed, so autonomy line-check cannot close (SI+); five ranked concrete attacks with exact credits. |
 | [UV_OS_BALABAN_SMITH_SYNTHESIS.md](UV_OS_BALABAN_SMITH_SYNTHESIS.md) | Campaign C13 final verdict: band/trajectory algebra, relaxation no-go, exact optimal dyadic constant, step-invariance obstruction, Lean/source lock errata, and open actual-Wilson frontier |
 | [TRAJECTORY_SHARP_UV_OS_CHAIN.md](TRAJECTORY_SHARP_UV_OS_CHAIN.md) | Corrected sharp trajectory UV-transfer threshold and certified shortest OS-core chain |
+| [step-invariance-obstruction-balaban-smith.md](step-invariance-obstruction-balaban-smith.md) | Line-level audit and a block-spin counterexample show rescaling invariance does not imply step invariance of Balaban-Smith Gaussian-factor constants; conditional increment positivity rests on an unproved, generally false identification. |
 
 ## Block averaging, operator inequalities, and obstructions
 
