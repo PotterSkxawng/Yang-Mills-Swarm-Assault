@@ -197,6 +197,7 @@ the historical working archive and are listed here for provenance only.
 | [C21_UV_WING_ALL_CHAOS_GAUSSIAN_BARRIER.md](C21_UV_WING_ALL_CHAOS_GAUSSIAN_BARRIER.md) | Proved all-chaos bounded-spectrum Gaussian barrier E_n(f)>= (m/M)Var(f), sharp constant, parity/degenerate boundary counterexamples; actual Wilson remains OPEN. |
 | [FIBRE_BARRIER.md](FIBRE_BARRIER.md) | Proves E_n(f) >= (a/b) Var(f) for bounded-density non-Gaussian measures; certifies a pure-holonomy-fibre witness violating BP(2,1/2) in 2D Z2 gauge |
 | [W38_353_ALL_CHAOS_GAUSSIAN_BARRIER.md](W38_353_ALL_CHAOS_GAUSSIAN_BARRIER.md) | Exact all-chaos Gaussian BP reduction, m/M lower bound with sharpness, and non-Gaussian random-environment counterexample |
+| [LEAN_REDTEAM.md](LEAN_REDTEAM.md) | Adversarial C23 red-team: 356/356 Init-only public theorems standard-axiom kernel-checked; 88/356 in-tree axiom coverage; open-elab CI gate bypass proves False with zero findings; W37_377 /16 vs sharp /4, DeltaPerp sSup, doc/path errata, external-replay snapshot |
 
 ## Block averaging, operator inequalities, and obstructions
 
