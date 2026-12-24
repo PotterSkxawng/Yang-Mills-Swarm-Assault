@@ -243,6 +243,7 @@ the historical working archive and are listed here for provenance only.
 | [SYMMETRY_REDUCED_WILSON_TRUNCATION.md](SYMMETRY_REDUCED_WILSON_TRUNCATION.md) | Centre and axis-permutation block decomposition, sectorwise sharp truncation bounds certified at beta = 1, and the certified-entry obstruction |
 | [EXACT_RATIONAL_CEILINGS_BETA1.md](EXACT_RATIONAL_CEILINGS_BETA1.md) | Exact rational sharp norm-tail table, block-class no-go ceiling above 1/8192, extended dimension and sector truncation certificates at beta=1 |
 | [TUNED_BOX_SPECTRAL_PURITY_FEASIBLE_REGION.md](TUNED_BOX_SPECTRAL_PURITY_FEASIBLE_REGION.md) | Exact M_eff interval from purity and rank, rational opposite-status witnesses, PSD/Sturm certificates, and certified finite-box tuned-trace signs in exact 2D and 0+1D Wilson testbeds. |
+| [testbed_certification_af_window.md](testbed_certification_af_window.md) | Exact certification of fixed-box window vacuity along asymptotic freedom and 2D tuned-box separators; principal tuned box survives, actual 4D target open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
