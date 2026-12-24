@@ -654,6 +654,7 @@ the historical working archive and are listed here for provenance only.
 | [C01_MANIFEST_RERUN.md](C01_MANIFEST_RERUN.md) | Independent pure-stdlib hash-pinned rerun of 14 load-bearing tuned-box Wilson computation groups (172 subchecks) with tamper detection, exact dependency record, and one documentation erratum. |
 | [TUNED_BOX_WILSON_TRANSFER_TRACE_W40_SCOUT.md](TUNED_BOX_WILSON_TRANSFER_TRACE_W40_SCOUT.md) | Delta map of newest fixed-slice threshold certificates (T_cert=16/27), strict Wilson non-attainment and sector/positivity ceilings, external SU(3) hand-proof audit, and five falsifiable residual attacks for the 4D SU(2) Wilson tuned-box transfer trace; all actual-Wilson targets remain open. |
 | [SHARPENED_PST_ASCENT_CONSUMER_BOUND.md](SHARPENED_PST_ASCENT_CONSUMER_BOUND.md) | Convex-elongation 27 plus time-convexity gives X<5.33e-4<x_* from X<=1/8192, dropping the consumer ascent ratio from 5.17 to 1 and improving decay/gap constants 3.5x |
+| [Principal_box_limit_campaign_verdict_trace_limit_propagation_fibre_OS_.md](Principal_box_limit_campaign_verdict_trace_limit_propagation_fibre_OS_.md) | Final principal-box campaign verdict: actual 4D SU(2) Wilson limits remain OPEN; time-set propagation, shortest-chain repair, fibre/OS blocked operator and memory ceilings, Schatten-route erratum and regularity hierarchy, floor sharpening, and conditional consumer bridge v2 are settled with independently certified constants. |
 
 ## Block averaging, operator inequalities, and obstructions
 
