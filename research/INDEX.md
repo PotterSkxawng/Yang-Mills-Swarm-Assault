@@ -436,6 +436,7 @@ the historical working archive and are listed here for provenance only.
 | [L10_MOVING_COBOUNDARY_TOLERANCE_DICHOTOMY.md](L10_MOVING_COBOUNDARY_TOLERANCE_DICHOTOMY.md) | Any vanishing defect tolerance forces the scalar bounded-partial-sum criterion and unique coefficient B for moving CFN coboundaries; constant tolerance absorbs every bounded drift and breaks uniqueness, with exact sharpness witnesses. |
 | [Tube_Sharp_Moving_CFN_Constant_C_v_Certified_Thresholds_and_Unimodalit.md](Tube_Sharp_Moving_CFN_Constant_C_v_Certified_Thresholds_and_Unimodalit.md) | Tube-adaptive sharp moving-CFN constant C_v^tube (eliminating 16/9*2^M), strict dominance and asymptotic sharpness, certified log10 U_* margin roots dropping ~6.3 decades, and a unimodality domain-gap erratum with explicit abstract counterexample |
 | [L10_STEP_HOMOGENEITY_COLLAPSE_AUTONOMY_FL1.md](L10_STEP_HOMOGENEITY_COLLAPSE_AUTONOMY_FL1.md) | Literal (SI+)_as^32 collapses to exact (SI+) for coupling-independent coefficients; full-state autonomy is sufficient but not printed in the source; exact scalar countermodels show Smith's printed bounds do not imply actual-Wilson step-homogeneity, naming the precise failing lemma. |
+| [C12_L2_SHARP_MOVING_CFN.md](C12_L2_SHARP_MOVING_CFN.md) | Exact residual identity yields a sharp moving-CFN constant matched to 30 digits, minimal B-uniqueness with sharp constant-u counterexample, and exact minimax and averaged constants for saturated transients; all Wilson targets remain open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
