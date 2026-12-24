@@ -689,6 +689,7 @@ the historical working archive and are listed here for provenance only.
 | [WALL_BRIDGES_NONABELIAN_BPLOC_LAYERED.md](WALL_BRIDGES_NONABELIAN_BPLOC_LAYERED.md) | Complete proof of nonabelian finite-group BP_loc with rate (n0/L0)^4, restricted holonomy-orbit defect classification, and full-support nonabelian forward separator. |
 | [NONABELIAN_FULL_SUPPORT_SEPARATOR.md](NONABELIAN_FULL_SUPPORT_SEPARATOR.md) | Full-support layered counterexample to E+FVC+(H1)+RP => (H2)_diag for every finite group, including Q8, S3, 2T, with exact density, variance, and split constants. |
 | [C22_FORMALIZATION_CERTIFICATES.md](C22_FORMALIZATION_CERTIFICATES.md) | Kernel-checked Lean rational core + 20-group census + exact big-int FT-W counterexample certificates + optimizer erratum + public Lean statement-fidelity audit |
+| [W38_C22_NONABELIAN_REPRO.md](W38_C22_NONABELIAN_REPRO.md) | Independent 187-check C22 reproduction; nonabelian BP_loc proof closure; full-support forward separators for all finite groups; SC-W/Gamma errata |
 
 ## Existence, renormalization group, and series
 
