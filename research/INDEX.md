@@ -680,6 +680,7 @@ the historical working archive and are listed here for provenance only.
 | [LAYERED_BP_LOC_CLASS_OPT.md](LAYERED_BP_LOC_CLASS_OPT.md) | Proves BP_loc(n_k, varpi) for the full-support latent-line forward separator for every finite group (varpi=1-m^2 v >= 3/4), sharpens the split-failure constant to (9/64) rho*(G) L0/n0 with exact rho* LP values, and closes the nonabelian BP_loc audit gap. |
 | [NONABELIAN_LAYERED_SEPARATORS_WALL_BRIDGE_CHAIN.md](NONABELIAN_LAYERED_SEPARATORS_WALL_BRIDGE_CHAIN.md) | Exact N_G>=8/G/ sharp defect, extraspecial central-extension counts, nonabelian forward separator, and exact SC-W* bridge constants |
 | [NONABELIAN_BPLOC_SHARP_DEFECTS_LAYERED_SEPARATORS.md](NONABELIAN_BPLOC_SHARP_DEFECTS_LAYERED_SEPARATORS.md) | Completes nonabelian BP_loc proof for flat-refinement pure-link laws, proves sharp N4>=8/G/ (all finite) and >=21/G/ (nonabelian, equality S3), gives exact layered holonomy-sector defect D=15 log(M_S//G/) with certified tables, and audits earlier constants (one Gamma_inf log-series erratum); actual Wilson remains OPEN. |
+| [NONABELIAN_LAYERED_SEPARATORS.md](NONABELIAN_LAYERED_SEPARATORS.md) | Exact optimal class-function threshold, nonabelian BP_loc proof closure, and certified finite-group defect table for wall separators |
 
 ## Existence, renormalization group, and series
 
