@@ -241,6 +241,7 @@ the historical working archive and are listed here for provenance only.
 | [TUNED_ENTROPIC_OBSTRUCTION.md](TUNED_ENTROPIC_OBSTRUCTION.md) | Exact entropic duality for q_T - log M_eff >= a_*, sharp boundary non-liftability, harmonic-profile obstruction, and exact missing inputs for principal-box Wilson transfer |
 | [SHARP_FIXEDBOX_WINDOW_AF.md](SHARP_FIXEDBOX_WINDOW_AF.md) | Exact threshold V_T replaces 3/32 in the quoted fixed-box obstruction; exact AF window and principal-tuning survival |
 | [SYMMETRY_REDUCED_WILSON_TRUNCATION.md](SYMMETRY_REDUCED_WILSON_TRUNCATION.md) | Centre and axis-permutation block decomposition, sectorwise sharp truncation bounds certified at beta = 1, and the certified-entry obstruction |
+| [EXACT_RATIONAL_CEILINGS_BETA1.md](EXACT_RATIONAL_CEILINGS_BETA1.md) | Exact rational sharp norm-tail table, block-class no-go ceiling above 1/8192, extended dimension and sector truncation certificates at beta=1 |
 
 ## Block averaging, operator inequalities, and obstructions
 
