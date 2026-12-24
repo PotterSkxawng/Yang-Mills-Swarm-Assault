@@ -999,6 +999,7 @@ the historical working archive and are listed here for provenance only.
 | [External_research_synthesis_and_certified_audit_for_W38_W39.md](External_research_synthesis_and_certified_audit_for_W38_W39.md) | Primary-source ledger, GF(2) torus cocycle theorem, and replays of external certificates; no 4D SU(2) Wilson gap input |
 | [SEAM_DISCOUNTED_CLUSTER_TAIL.md](SEAM_DISCOUNTED_CLUSTER_TAIL.md) | Refined unfolded-component tail with seam/excess discount; exact Fraction certificate at beta_W=14/25 |
 | [SPINNET_AREA18_POSITIVITY.md](SPINNET_AREA18_POSITIVITY.md) | Exhaustive exact positivity of 20,135 cube-boundary spin-network supports through area 18; adjacent-seam proof repair and C07 census reconciliation |
+| [Q8_NONABELIAN_CF_COUNTEREXAMPLE.md](Q8_NONABELIAN_CF_COUNTEREXAMPLE.md) | Exact Q8 subset SU(2) class-function counterexample showing (UCA*) does not imply unweighted (CF)_SN, with rational certificates and weighted character-norm contraction theorem |
 
 ## See also
 
