@@ -565,6 +565,7 @@ the historical working archive and are listed here for provenance only.
 | [SU2_WILSON_RAW_LINK_GIBBS_GAP_OBSTRUCTION.md](SU2_WILSON_RAW_LINK_GIBBS_GAP_OBSTRUCTION.md) | Exact weak-coupling obstruction to raw-link spectral independence and Gibbs-Poincare proofs: continuous-time heat-bath gap collapses as beta^{-1} at every fixed torus volume. |
 | [LOOP_EQUATION_MOMENT_CEILING_SU2.md](LOOP_EQUATION_MOMENT_CEILING_SU2.md) | Exact single-plaquette SU(2) loop-equation results: all-order Prouhet moment counterexamples, full IBP hierarchy determinacy, sharp truncation interval W_6 in [-1,5/3] with attained endpoints, and a 4D structural obstruction; 108 exact checks pass. |
 | [TENSORNET_CUT_RANK_OBSTRUCTION.md](TENSORNET_CUT_RANK_OBSTRUCTION.md) | Finite bond dimension D cannot match the first N+1 character levels of the one-step blocked 4D SU(2) Wilson marginal unless D >= (N+1)(N+2)(2N+3)/6; exact all-order closure needs infinite cut rank. |
+| [SU2_TORUS_SPIN_NETWORK_POSITIVITY_AND_EXACT_RG.md](SU2_TORUS_SPIN_NETWORK_POSITIVITY_AND_EXACT_RG.md) | Certified 2764/2764 positive spin-network boundary amplitudes on the 2^4 torus for up to three 3-cells and degree-40 2D exact-RG mismatch coefficients |
 
 ## Block averaging, operator inequalities, and obstructions
 
