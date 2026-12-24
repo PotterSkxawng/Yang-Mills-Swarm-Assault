@@ -708,6 +708,7 @@ the historical working archive and are listed here for provenance only.
 | [TWIST_RATIO_AUDIT.md](TWIST_RATIO_AUDIT.md) | Independent exact audit confirms the finite-N twisted-ratio algebra, threshold ladder and cubic principal-box reduction; issues explicit repaired errata on a capped dual identity, misprinted cubic slice matrix, sharpness-proof gap and two leading-report defects; actual Wilson inputs remain open. |
 | [REFEREE_FLUX_TWIST_REPLICATION_W40.md](REFEREE_FLUX_TWIST_REPLICATION_W40.md) | Clean-room replication confirms the 64-vertex Fano cover frontier, all-subset and cubic/rectangular thresholds, sharp kernels, FVC constants and spectator-blindness algebra; records one S3 matrix misprint and one failed sibling check log (2496/3) with root-cause diagnosis; actual 4D SU(2) Wilson inputs remain open. |
 | [STRICTLY_POSITIVE_CONVOLUTION_SWITCHING_WITNESS.md](STRICTLY_POSITIVE_CONVOLUTION_SWITCHING_WITNESS.md) | A strictly positive symmetric 16-state convolution kernel with full Z2^3 centre symmetry and equal rank-2 sectors shows genuine thermal switching between nonzero flux sectors while zero flux always dominates; rank-1 kernels provably cannot switch. |
+| [FLUX_TWIST_MULTIDEFECT_BRIDGE.md](FLUX_TWIST_MULTIDEFECT_BRIDGE.md) | Sharp multi-defect 64-vertex twist-to-trace bridge, exact four-torus FVC weighted-slack functional and calibrated allocations, strict multi-defect witness, and consumer DAG with every missing Wilson input named. |
 
 ## Block averaging, operator inequalities, and obstructions
 
