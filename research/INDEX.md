@@ -662,6 +662,7 @@ the historical working archive and are listed here for provenance only.
 | [principal-box-p-s-hankel-variational-4d-benchmarks.md](principal-box-p-s-hankel-variational-4d-benchmarks.md) | Exact Hankel determinant criterion and scaling-window characterization for (P)_s; local 4D finite-group projector counterexample with finite flux atoms; 4D free-Maxwell infinite-atom benchmark; actual SU(2) Wilson remains open. |
 | [FIBRE_OS_TRANSFER_MEMORY_CEILING.md](FIBRE_OS_TRANSFER_MEMORY_CEILING.md) | The exact blocked transfer operator is the L-th power of the fine transfer operator on the fine boundary fibre; for finite abelian gauge in spatial dimension at least two no smaller coarse spatial-link operator can reproduce blocked torus traces, with sharp memory lower bounds and an exact 2+1D Z2 minimal-dimension certificate. |
 | [PRINCIPAL_BOX_REGULARITY_SCHATTEN_HIERARCHY.md](PRINCIPAL_BOX_REGULARITY_SCHATTEN_HIERARCHY.md) | Uniform C^m kernel bounds on a D-torus imply Schatten-p bounds for p>D/m; sharp finite-order gauge-action families have exact threshold 1/(m+1); the repaired fibre/OS route keeps (U)_ray as the minimal open Wilson tail lemma. |
+| [UNBOUNDED_TIME_PROPAGATION.md](UNBOUNDED_TIME_PROPAGATION.md) | Uniform tightness at one time plus trace convergence on any unbounded time set forces convergence at every larger time for positive trace-class spectra; exact rational sparse-set tables and a floor-correction corollary. |
 
 ## Block averaging, operator inequalities, and obstructions
 
