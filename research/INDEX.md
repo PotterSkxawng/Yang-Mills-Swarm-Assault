@@ -207,6 +207,7 @@ the historical working archive and are listed here for provenance only.
 | [Sharp_product_Gaussian_coherence_C_1_via_m_occurrence_variance_lemma.md](Sharp_product_Gaussian_coherence_C_1_via_m_occurrence_variance_lemma.md) | Exact proof of product-Gaussian coherence R_coh<=n'^3 (sharp C=1) with 84 exact checks and C25 synthesis |
 | [SU2_STRIP_RG_DECIMATION.md](SU2_STRIP_RG_DECIMATION.md) | Exact character-convolution decimation of n-plaquette SU(2) Wilson strips; all n>=2 generate nonzero higher-spin couplings with exact leading coefficient D_n. |
 | [MOMENT_BOOTSTRAP_OBSTRUCTION.md](MOMENT_BOOTSTRAP_OBSTRUCTION.md) | Certified finite-moment no-go, PTE spectra for K<=6, truncated moment-cone minors, and 2D SU(2) interval benchmarks |
+| [Independent_Referee_Replication_Coherence_C_1_SDPI_Constants_Compressi.md](Independent_Referee_Replication_Coherence_C_1_SDPI_Constants_Compressi.md) | Independent proof/certification of repaired product-Gaussian C=1 coherence, sharp SDPI algebra, and compression ceiling |
 
 ## Block averaging, operator inequalities, and obstructions
 
