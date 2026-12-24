@@ -685,6 +685,7 @@ the historical working archive and are listed here for provenance only.
 | [NONABELIAN_BPLOC_OPTIMIZED_SEPARATORS.md](NONABELIAN_BPLOC_OPTIMIZED_SEPARATORS.md) | Proves nonabelian flat-refinement BP_loc; exact rho*(G) optimization; sharpened layered finite-group separators; 101 certified checks |
 | [Red_team_restricted_finite_group_separators_dihedral_sharpness_and_tra.md](Red_team_restricted_finite_group_separators_dihedral_sharpness_and_tra.md) | Exact restricted-Omega flat-refinement theorem with dihedral near-threshold transition; correction to FT-W** trace threshold and endpoint maximizer regime; bridge-ledger audit. |
 | [NONABELIAN_BPLOC_LAYERED_TRACE_X2.md](NONABELIAN_BPLOC_LAYERED_TRACE_X2.md) | X2 red-team: PROVED nonabelian BP_loc, complete layered classification, universal c4 bound, and counterexample to a global max trace threshold |
+| [WALL_BRIDGE_BP_LOC_AUDIT.md](WALL_BRIDGE_BP_LOC_AUDIT.md) | Nonabelian BP_loc proved for flat-refinement finite-group separators; single-class controls; local hidden-mode orthogonality; finite-n leading-constant counterexample |
 
 ## Existence, renormalization group, and series
 
