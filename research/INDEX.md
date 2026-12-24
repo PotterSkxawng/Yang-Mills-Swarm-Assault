@@ -363,6 +363,7 @@ the historical working archive and are listed here for provenance only.
 | [LAYERED_CLASS_FUNCTION_PHASE_CONSTANTS_AND_PETER_WEYL_AUDIT.md](LAYERED_CLASS_FUNCTION_PHASE_CONSTANTS_AND_PETER_WEYL_AUDIT.md) | Exact latent-posterior factor, valid BP_loc rate 1-m^2 Lambda(g)^2 rho_K for real class functions and SU(2) classes, certified finite-group table, and exact D8 audit of the n'-link response bound. |
 | [ACTUAL_WILSON_H2_FOUR_BLOCK_SMALL_BETA.md](ACTUAL_WILSON_H2_FOUR_BLOCK_SMALL_BETA.md) | Corrected four-block full-space reduction, finite-torus small-coupling actual Wilson H2 theorem, and exact failing tower lemma |
 | [WILSON_ZERO_COUPLING_SHARP_H1_BPLOC_MARGINS.md](WILSON_ZERO_COUPLING_SHARP_H1_BPLOC_MARGINS.md) | Sharp BP and BP_loc constants equal (1+1/n)^2 on every torus at beta_W=0, giving the exact all-tori H1 endpoint; positive coupling remains open with an exact route obstruction. |
+| [LAYERED_CLASS_FUNCTION_SEPARATORS_SU2.md](LAYERED_CLASS_FUNCTION_SEPARATORS_SU2.md) | Corrected latent-posterior phase rule, Peter-Weyl BP_loc rate, general real-class forward separator, and finite-beta plaquette property excluding actual Wilson |
 
 ## Block averaging, operator inequalities, and obstructions
 
