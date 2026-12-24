@@ -259,6 +259,7 @@ the historical working archive and are listed here for provenance only.
 | [PRINCIPAL_BOX_SHARP_ASYMPTOTICS.md](PRINCIPAL_BOX_SHARP_ASYMPTOTICS.md) | Exact second-order constants, sharp convergence orders, and atom-counting separators for the solvable 2D Z_q, U(1), and SU(2) principal-box limits. |
 | [PRINCIPAL_BOX_CTL_SHORTEST_CHAIN.md](PRINCIPAL_BOX_CTL_SHORTEST_CHAIN.md) | Exact (CTL)=(I)+(U) splitting, 4-sector cubic and Walsh twist dictionary, sharp t_U=p_0 rational obstruction, and sectorwise-vs-total trace counterexample |
 | [PRINCIPAL_BOX_P_NO_ESCAPE.md](PRINCIPAL_BOX_P_NO_ESCAPE.md) | Exact atom dichotomy under trace convergence, a 2D positive-gauge no-partial-escape theorem, finite-time and tensor-product obstructions, and the missing 4D density-of-states input for (P)_s. |
+| [RG_LIM_2D_EXACT_COARSE_ACTIONS.md](RG_LIM_2D_EXACT_COARSE_ACTIONS.md) | Exact block-spin weight powering classifies ray RG-LIM in 2D Wilson gauge and gives a positive-density squarefree cutoff obstruction. |
 
 ## Block averaging, operator inequalities, and obstructions
 
