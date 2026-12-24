@@ -376,6 +376,7 @@ the historical working archive and are listed here for provenance only.
 | [CLEAN_RERUN_C08_CHECKS_MANIFEST.md](CLEAN_RERUN_C08_CHECKS_MANIFEST.md) | Hash-pinned clean rerun of all C08 seed checks (9/9 jobs, 888 PASS, 0 FAIL, byte-identical logs) plus exact 1/10 > 1/16 counterexample to the layered m^4 phase bound. |
 | [COMPACT_CLASS_FUNCTION_LAYERED_SEPARATOR.md](COMPACT_CLASS_FUNCTION_LAYERED_SEPARATOR.md) | A bounded-density per-line latent-holonomy tilt gives full-support positive-density 4D layered separators for every compact group and continuous real class function, with explicit divergent top split constant C_A and SU(2) character instances. |
 | [C09_STRONG_COUPLING_VERDICT.md](C09_STRONG_COUPLING_VERDICT.md) | Campaign verdict: positive local loop-gas/FK representation killed, local criteria capped below crossover, seam factorization obstruction and profile-only counterexample proved, F=14/16/18 caps and F=18 two-doubled sector enumerated, corrected conditional certificate margin 1.00931e-6 after omitted n=11 term (0.600203 crossing withdrawn), A20/Borel ledger closed at finite order, support-count bound refuted, actual-Wilson tail and targets OPEN. |
+| [STRONG_COUPLING_CAMPAIGN_LEDGER_AUDIT.md](STRONG_COUPLING_CAMPAIGN_LEDGER_AUDIT.md) | Independent ledger audit of a 20-lane strong-coupling polymer positivity campaign: reports, overlaps, failing logs, and adjudicated errata. |
 
 ## Block averaging, operator inequalities, and obstructions
 
