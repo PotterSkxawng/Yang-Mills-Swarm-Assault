@@ -606,6 +606,7 @@ the historical working archive and are listed here for provenance only.
 | [CHIEF_REFEREE_C05_C08.md](CHIEF_REFEREE_C05_C08.md) | Referee verdict cards, errata, and independent exact replication for campaigns C05-C08 |
 | [CHIEF_REFEREE_C09_C12.md](CHIEF_REFEREE_C09_C12.md) | Referee verdict cards, errata, and independent exact replication for campaigns C09-C12 |
 | [CHIEF_REFEREE_C13_C16.md](CHIEF_REFEREE_C13_C16.md) | Independent referee audit confirms campaign verdicts and exact constants while isolating and repairing seed errata: C13 trajectory-sharp witness, C14 physical first-order multiplicity 889 and margin sigma=1/kappa<1, C15 exact 1027/1028 boundary and K(w)=1/8 counterexample, C16 model barriers/counterexamples; actual Wilson targets remain open. |
+| [CROSS_CAMPAIGN_REFEREE_AUDIT.md](CROSS_CAMPAIGN_REFEREE_AUDIT.md) | Cross-campaign audit reconciles corrected C17 series and Borel constants, verifies statement fidelity with all actual-Wilson targets open, and issues line-locked errata plus public-submission fixes. |
 
 ## Block averaging, operator inequalities, and obstructions
 
