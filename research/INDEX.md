@@ -842,6 +842,7 @@ the historical working archive and are listed here for provenance only.
 | [OPE_CHANNEL_B4_SELECTION.md](OPE_CHANNEL_B4_SELECTION.md) | Exact B4 character computation: d_C=0,4,6 residual-frame channels vanish, d_C=5 multiplicity 53; conditional channel margin improves to sigma=0 and weight-loss tolerance kappa<2 |
 | [C19_OPE_WARD_REDTEAM.md](C19_OPE_WARD_REDTEAM.md) | Exact channel/subtraction audit, finite-N endpoint repair, hidden d_C-uniformity counterexample, B4 parity certificate, finite-state floor separation, and Smith chain statement corrections |
 | [I1_OPE_WARD_REDTEAM.md](I1_OPE_WARD_REDTEAM.md) | Independent exact replication (20,249 checks): sparse-channel bottleneck, endpoint log-window theorem, errata, and conditional scalar reconstruction DAG; actual Wilson inputs OPEN. |
+| [WEIGHTED_LQ_LP_AND_SUBTRACTION_ERROR_REDTEAM.md](WEIGHTED_LQ_LP_AND_SUBTRACTION_ERROR_REDTEAM.md) | Exact weighted conditional-expectation theorem (q vs p atom-floor phase transition), two-parameter subtraction-error exponent, lower-mixing counterexample, and C19 boundary audit; 12362 PASS/0 FAIL. |
 
 ## See also
 
