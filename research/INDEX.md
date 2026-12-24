@@ -828,6 +828,7 @@ the historical working archive and are listed here for provenance only.
 | [BAND_ENVELOPE_LEAN_AUDIT.md](BAND_ENVELOPE_LEAN_AUDIT.md) | Sharp band-system comparison criterion, counterexample to universal g_*2, and exact 14-occurrence Lean print-lock register correcting the prior campaign undercounts |
 | [SHARP_UV_TRANSFER_AND_CONSUMER_CERTIFICATE.md](SHARP_UV_TRANSFER_AND_CONSUMER_CERTIFICATE.md) | Proved sharp comparison threshold and beta_B order repair, Lean B4/Hyp vacuousness lock, exact dyadic constants and minimal open-premise cuts, and scalar-E1 vs all-field E1 counterexample |
 | [UV_OS_CONSUMER_CONTRACT.md](UV_OS_CONSUMER_CONTRACT.md) | Consumer-ready theorem statements, exact constant/DAG certificates, and cross-slot adjudication for Campaign C18 |
+| [W38_C18_LEAN_RATIONAL_CORE.md](W38_C18_LEAN_RATIONAL_CORE.md) | Lean core for the Balaban B4 beta_B locks, exact rational certificate with R2 erratum, (0.1) scope counterexample, and Smith snapshot sorry/axiom/import audit |
 
 ## See also
 
