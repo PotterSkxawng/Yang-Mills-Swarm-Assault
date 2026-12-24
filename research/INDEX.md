@@ -379,6 +379,7 @@ the historical working archive and are listed here for provenance only.
 | [STRONG_COUPLING_CAMPAIGN_LEDGER_AUDIT.md](STRONG_COUPLING_CAMPAIGN_LEDGER_AUDIT.md) | Independent ledger audit of a 20-lane strong-coupling polymer positivity campaign: reports, overlaps, failing logs, and adjudicated errata. |
 | [SEAM_LINK_MATCHING_AND_CAP_COUNTEREXAMPLE.md](SEAM_LINK_MATCHING_AND_CAP_COUNTEREXAMPLE.md) | Exact seam-link matching formulas, unbounded failure of degree-2-normalized factorization at degree-3 seams, and an explicit profile-degenerate cap pair with weights 3 vs 260/27. |
 | [F18_TWO_DOUBLED_SHELL.md](F18_TWO_DOUBLED_SHELL.md) | Exact census of the complete F=18 two-doubled-plaquette shell (540 cap pairs, three exact weight classes, aggregate 889904/9) with certified negligible endpoint bounds and no change to strong-coupling profile feasibility margins. |
+| [MULTISHEET_SEAM_ENTROPY_TAIL.md](MULTISHEET_SEAM_ENTROPY_TAIL.md) | Sharpened embedded multi-sheet constant, certified single-sheet seam entropy tail, F=12 entropy-start obstruction, and uniform k>=2 seam-sector bound |
 
 ## Block averaging, operator inequalities, and obstructions
 
