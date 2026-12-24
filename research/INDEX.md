@@ -336,6 +336,7 @@ the historical working archive and are listed here for provenance only.
 | [FIBRE_SCHUR_THRESHOLD_AND_SHARP_CONSTANTS.md](FIBRE_SCHUR_THRESHOLD_AND_SHARP_CONSTANTS.md) | Exact block-operator comparison of fibre margin and Schur/SDPI threshold, sharp admissible counterexample, repaired W-M2 sharpness, and consumer implication. |
 | [FIBRE_MARGIN_COUNTEREXAMPLE_SCOPE.md](FIBRE_MARGIN_COUNTEREXAMPLE_SCOPE.md) | Exact first-chaos solution and scope classification for hidden-layer, local-product and dense reflection-positive common-mode counterexamples |
 | [Z4D_ORDERED_PHASE_AND_SU2_TRUNCATION.md](Z4D_ORDERED_PHASE_AND_SU2_TRUNCATION.md) | Exact rational 4D 2^4 Ising witness R=3.64e-12 at x=1/256; SU(2) product-Haar count corrected and zero first-order beta_W drift |
+| [curvature_coupled_certified_bounds.md](curvature_coupled_certified_bounds.md) | Exact transfer-matrix formula, PSD/LDL certificates and sharp q_c=1 hidden-mode threshold for the curvature-coupled row-holonomy chain |
 
 ## Block averaging, operator inequalities, and obstructions
 
