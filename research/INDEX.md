@@ -433,6 +433,7 @@ the historical working archive and are listed here for provenance only.
 | [PINNED_GAUSSIAN_DETERMINANT_BEFF_2.md](PINNED_GAUSSIAN_DETERMINANT_BEFF_2.md) | Exact rational computation of the pinned Gaussian-determinant contribution to the two-loop coefficient shows regulator-dependent sign, accidental cancellation, and an exact cascade exclusion B_eff(lambda)>B_L for all contraction factors in [0,1). |
 | [Literal_L10_scalar_moving_coboundary_reduction_and_separators.md](Literal_L10_scalar_moving_coboundary_reduction_and_separators.md) | Exact scalar reduction, sharp constants, errata, separators, and acyclic DAG; actual 4D Wilson inputs remain open. |
 | [C12_LEDGER_AUDIT.md](C12_LEDGER_AUDIT.md) | Line-locked audit resolving a seeded lane-ownership conflict, mapping active claims and overlaps, and pinning conflicting inherited constants for the L10/E1/SI+ campaign. |
+| [L10_MOVING_COBOUNDARY_TOLERANCE_DICHOTOMY.md](L10_MOVING_COBOUNDARY_TOLERANCE_DICHOTOMY.md) | Any vanishing defect tolerance forces the scalar bounded-partial-sum criterion and unique coefficient B for moving CFN coboundaries; constant tolerance absorbs every bounded drift and breaks uniqueness, with exact sharpness witnesses. |
 
 ## Block averaging, operator inequalities, and obstructions
 
