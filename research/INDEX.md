@@ -201,6 +201,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_LEAN_VERIFICATION_CI.md](W38_LEAN_VERIFICATION_CI.md) | Adversarial Lean/Axiom CI gate with public-tree policy audit, kernel-replayed W38 cores, public-doc errata, external static replay, and kernel-checked boundary counterexamples |
 | [Certified_rational_interval_replication_engine_and_W38_constant_audit.md](Certified_rational_interval_replication_engine_and_W38_constant_audit.md) | Independent pure-stdlib exact/interval replication of W38/W37 constants, series, counterexamples, and operator certificates (222 PASS / 0 FAIL) |
 | [CERTIFIED_REPLICATION_ENGINE_AUDIT.md](CERTIFIED_REPLICATION_ENGINE_AUDIT.md) | Exact rational/interval engine, 47-check replication audit (47 PASS/0 FAIL), sharp finite-n optimizer certificate, and minor C13 erratum. |
+| [Certified_exact_and_proof_carrying_interval_replication_engine.md](Certified_exact_and_proof_carrying_interval_replication_engine.md) | Pure-stdlib exact-rational plus proof-carrying interval engine with standalone exact-Fraction verifier; replicates key exact constants/series and certifies interval bounds and 2D torus root brackets. |
 
 ## Block averaging, operator inequalities, and obstructions
 
