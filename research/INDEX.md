@@ -1272,6 +1272,7 @@ the historical working archive and are listed here for provenance only.
 | [C12_CONSUMER_INTERFACE.md](C12_CONSUMER_INTERFACE.md) | Interface contract from L10/E1/CFN results to the constructive-existence shooting interface, with no edges to the mass-gap or block-averaging routes, a complete open-root cut-set, and a corrected averaged-bound constant. |
 | [L10_MOVING_CFN_REMAINDER_FRONTIER.md](L10_MOVING_CFN_REMAINDER_FRONTIER.md) | Moving-CFN coarse window depends only on accumulated intrinsic residual: sharp alpha>1 coarse vs alpha>=2 pointwise frontier, explicit Fatou constants, and model-class counterexamples |
 | [CONSTRUCTIVE_CONTINUUM_LEDGER_AUDIT.md](CONSTRUCTIVE_CONTINUUM_LEDGER_AUDIT.md) | Live ledger audit: 20/20 slots validly claimed, 8/8 ledger items covered, 18/20 reports at snapshot, zero hard scope overclaims, one overlap pair and four multi-claimant items flagged with reproducible pure-stdlib checks. |
+| [RELAXATION_SEPARATORS_UV_STABILITY.md](RELAXATION_SEPARATORS_UV_STABILITY.md) | Exact history-class theorems separating band, per-step interval, one-sided band, and extensive-only relaxations of the UV-stability transfer. |
 
 ## See also
 
