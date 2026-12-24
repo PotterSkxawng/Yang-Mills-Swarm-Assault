@@ -535,6 +535,7 @@ the historical working archive and are listed here for provenance only.
 | [consumer_dag_borel_legal_torus.md](consumer_dag_borel_legal_torus.md) | Finite series Borel and legal-torus results leave actual-Wilson targets behind named open hypotheses. Only termwise t=2 obstruction and conditional tail survive. |
 | [EXACT_SERIES_SCOPE_ERRATA_AND_CONSUMER_CARD.md](EXACT_SERIES_SCOPE_ERRATA_AND_CONSUMER_CARD.md) | Boundary-support-only beta^16/beta^18/cost<=18 constants are superseded by the even-spin counterexample; corrected cost<=16 series and Borel jet, public errata and CSV audit, and the consumer scope card for E, mass gap, H2 and O4c. |
 | [CORRECTED_PARTIAL_SERIES_LEAN_CERT.md](CORRECTED_PARTIAL_SERIES_LEAN_CERT.md) | Lean 4 kernel certificate for the corrected-partial series through beta^18 and cost<=16 Borel jet, with a statement-fidelity erratum for the legacy beta^18 module |
+| [EXACT_SERIES_BOREL_RERUN.md](EXACT_SERIES_BOREL_RERUN.md) | Hash-pinned pure-stdlib clean rerun reproducing the campaign exact series, Borel-Stokes jet, cost-20 mixed-family and combinatorial constants with 60/60 checks and flagging a beta^18 baseline-scope subtlety. |
 
 ## Block averaging, operator inequalities, and obstructions
 
