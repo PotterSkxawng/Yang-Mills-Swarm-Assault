@@ -300,6 +300,7 @@ the historical working archive and are listed here for provenance only.
 | [CUBIC_PRINCIPAL_TWIST_RATIOS.md](CUBIC_PRINCIPAL_TWIST_RATIOS.md) | Exact cubic principal-box reduction of twisted ratios and neutral trace, a same-full-spectrum obstruction forcing sector-resolved convergence, and a corrected fixed-z sharpness kernel. |
 | [FLUX_VACUUM_ORDERING_OBSTRUCTION.md](FLUX_VACUUM_ORDERING_OBSTRUCTION.md) | Strict finite-N zero-flux ground-state ordering; cubic weight-gap order counterexamples; exact beta_eff=1 min-max route obstruction |
 | [ACTUAL_WILSON_FLUX_TWIST_LP_FACES.md](ACTUAL_WILSON_FLUX_TWIST_LP_FACES.md) | Cubic K=3/2 is asymptotically attained by actual finite (1,1,1) Wilson boxes; all other spanning twist subsets stay strictly below their LP constants in the strong-coupling limit. |
+| [PARTIAL_TWIST_IDENTIFIABILITY_NEUTRAL_COLLAPSE.md](PARTIAL_TWIST_IDENTIFIABILITY_NEUTRAL_COLLAPSE.md) | Exact identifiability and order certification for partial twist data, neutral-spectral collapse to a scalar z bound, exact twist-budget criterion, ambiguity diameters, and sharp non-box witnesses |
 
 ## Block averaging, operator inequalities, and obstructions
 
