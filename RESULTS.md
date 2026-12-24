@@ -661,6 +661,7 @@ of the Yang-Mills mass gap.
 - **Shape-resolved LP thresholds on actual finite Wilson boxes: strong-coupling attainment and slackness** Actual finite-box strong-coupling shape-resolved LP attainment classified: cubic {1,2,4} K=3/2 and S2 short-pair {1,2,5,6}/{1,2,4,5,6} K=1 sharp; all other spanning sets strictly slack; cubic single-axial transplant refuted on (1,1,2); checks 51 PASS / 0 FAIL.
 - **Lean rational core and exact 127-subset certificate for Z_2^3 flux/twist budgets** Certified Lean rational core and exact 127-subset flux/twist budget certificates.
 - **Clean-room rerun package for C04 flux/twist FVC weighted slack allocation and finite-N algebra** Clean-room reproducibility package certifies C04-L6 finite-N weighted slack allocation and five pinned C04 seed computation logs; actual Wilson inputs remain open.
+- **SU(2) near-flat rigidity, almost-flat noncommuting obstruction, and continuous curvature-localization no-go** Near-flat SU(2) rigidity on a fixed torus, an explicit almost-flat noncommuting obstruction to per-plaquette curvature pinning, and a no-go for exact-flat-lift tube localization in the continuous setting.
 
 ## See also
 
