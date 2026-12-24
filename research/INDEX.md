@@ -743,6 +743,7 @@ the historical working archive and are listed here for provenance only.
 | [C25_F2_Independent_Reproducibility_Package_and_Certified_Computations.md](C25_F2_Independent_Reproducibility_Package_and_Certified_Computations.md) | Independent stdlib rerun (60 PASS/0 FAIL), 13/14 C25 claim replays, manifest/dependency audit, finite-coupling 2D RG certificate, and product-Gaussian C=1 repair audit. |
 | [MOONSHOT_FRAMEWORK_MAP_AND_MOMENT_BOOTSTRAP_NOGO.md](MOONSHOT_FRAMEWORK_MAP_AND_MOMENT_BOOTSTRAP_NOGO.md) | State map of alternate 4D SU(2) YM frameworks, three concrete attacks, and exact all-K transfer-matrix moment-matching counterexample |
 | [CHIEF_REFEREE_C01_C04_TRIAGE.md](CHIEF_REFEREE_C01_C04_TRIAGE.md) | Certified triage of C01-C04 with parity/K=112 corrections, rho_N=3 erratum, earlier coarse-transfer counterexample, earlier blind LP correction, and cross-checks (59 PASS/0 FAIL). |
+| [W38_C05_C08_Chief_Referee_Triage_Certified_Errata_Replication_and_Regi.md](W38_C05_C08_Chief_Referee_Triage_Certified_Errata_Replication_and_Regi.md) | Triage of campaigns C05-C08 with independent 26-check certification, C07 0.600203 endpoint erratum, C08 KP-budget/basis repairs, and integrator correction ledger |
 
 ## Existence, renormalization group, and series
 
