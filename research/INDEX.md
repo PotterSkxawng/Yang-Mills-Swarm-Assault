@@ -434,6 +434,7 @@ the historical working archive and are listed here for provenance only.
 | [Literal_L10_scalar_moving_coboundary_reduction_and_separators.md](Literal_L10_scalar_moving_coboundary_reduction_and_separators.md) | Exact scalar reduction, sharp constants, errata, separators, and acyclic DAG; actual 4D Wilson inputs remain open. |
 | [C12_LEDGER_AUDIT.md](C12_LEDGER_AUDIT.md) | Line-locked audit resolving a seeded lane-ownership conflict, mapping active claims and overlaps, and pinning conflicting inherited constants for the L10/E1/SI+ campaign. |
 | [L10_MOVING_COBOUNDARY_TOLERANCE_DICHOTOMY.md](L10_MOVING_COBOUNDARY_TOLERANCE_DICHOTOMY.md) | Any vanishing defect tolerance forces the scalar bounded-partial-sum criterion and unique coefficient B for moving CFN coboundaries; constant tolerance absorbs every bounded drift and breaks uniqueness, with exact sharpness witnesses. |
+| [Tube_Sharp_Moving_CFN_Constant_C_v_Certified_Thresholds_and_Unimodalit.md](Tube_Sharp_Moving_CFN_Constant_C_v_Certified_Thresholds_and_Unimodalit.md) | Tube-adaptive sharp moving-CFN constant C_v^tube (eliminating 16/9*2^M), strict dominance and asymptotic sharpness, certified log10 U_* margin roots dropping ~6.3 decades, and a unimodality domain-gap erratum with explicit abstract counterexample |
 
 ## Block averaging, operator inequalities, and obstructions
 
