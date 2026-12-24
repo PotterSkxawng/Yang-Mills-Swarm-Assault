@@ -667,6 +667,7 @@ the historical working archive and are listed here for provenance only.
 | [BOUNDED_DENSITY_BARRIER.md](BOUNDED_DENSITY_BARRIER.md) | New PROVED all-observable barrier λ_n ≥ essinf w/esssup w for bounded-density tilts of product measures; parity-tilt sharpness; C21 shortest chain; Wilson remains OPEN |
 | [UV_WING_GAUSSIAN_ALL_CHAOS_BARRIER.md](UV_WING_GAUSSIAN_ALL_CHAOS_BARRIER.md) | Sharp E_n(f)/Var(f)>=m/M barrier for all L2 functions of centered Gaussian fields with bounded covariance spectrum |
 | [UVWING_GAUGE_COVARIANCE_CERTIFICATES.md](UVWING_GAUGE_COVARIANCE_CERTIFICATES.md) | Exact rational PSD certificates for the bounded-spectrum Gaussian all-chaos barrier; exact finite-volume 2D Z2 gauge argument with link covariance I yet BP(2,1/2) failure at q=1/8 and zero-temperature lambda_2=0; corruption tests and tables. |
+| [UVWING_NONGAUSSIAN_BARRIER.md](UVWING_NONGAUSSIAN_BARRIER.md) | Exact full-support parity family spectrum, bounded-density product barrier, and coarse/fibre separation |
 
 ## Existence, renormalization group, and series
 
