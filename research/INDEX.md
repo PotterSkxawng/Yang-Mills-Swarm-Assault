@@ -511,6 +511,7 @@ the historical working archive and are listed here for provenance only.
 | [UVWING_C16L2_CERTIFIED_CLASS_NOGO.md](UVWING_C16L2_CERTIFIED_CLASS_NOGO.md) | Uniformly Poincare-coercive classes cannot satisfy UV-wing covariance lower bounds, and Gaussian Maxwell forces SVG-W exponent gamma <= 6; exact certificates and corruption tests. |
 | [BOUNDED_DENSITY_RESAMPLING_FINITE_TESTBEDS.md](BOUNDED_DENSITY_RESAMPLING_FINITE_TESTBEDS.md) | Exact finite testbeds certify the bounded-density all-chaos resampling-Poincare barrier, give exact lambda_1=1-eps on a 2-bit parity tilt (a/b not sharp), check a finite-group Z2 gauge sector, and certify the smooth parity+Gaussian covariance counterexample; actual 4D SU(2) Wilson remains open. |
 | [UVWING_REDTEAM_W39.md](UVWING_REDTEAM_W39.md) | Red-team audit of UV-wing barriers: Gaussian all-chaos and bounded-density barriers confirmed, smooth non-Gaussian counterexample repaired to a bounded test, winding-loop/coset/random-walk constants replicated, and SPIN/character and coarse-local wording errata recorded. |
+| [UVWING_X2_REFEREE_BARRIERS_AND_ERRATA.md](UVWING_X2_REFEREE_BARRIERS_AND_ERRATA.md) | X2 replication: 114/114 exact checks pass; two scope errata corrected; actual Wilson open |
 
 ## Block averaging, operator inequalities, and obstructions
 
