@@ -681,6 +681,7 @@ the historical working archive and are listed here for provenance only.
 | [NONABELIAN_LAYERED_SEPARATORS_WALL_BRIDGE_CHAIN.md](NONABELIAN_LAYERED_SEPARATORS_WALL_BRIDGE_CHAIN.md) | Exact N_G>=8/G/ sharp defect, extraspecial central-extension counts, nonabelian forward separator, and exact SC-W* bridge constants |
 | [NONABELIAN_BPLOC_SHARP_DEFECTS_LAYERED_SEPARATORS.md](NONABELIAN_BPLOC_SHARP_DEFECTS_LAYERED_SEPARATORS.md) | Completes nonabelian BP_loc proof for flat-refinement pure-link laws, proves sharp N4>=8/G/ (all finite) and >=21/G/ (nonabelian, equality S3), gives exact layered holonomy-sector defect D=15 log(M_S//G/) with certified tables, and audits earlier constants (one Gamma_inf log-series erratum); actual Wilson remains OPEN. |
 | [NONABELIAN_LAYERED_SEPARATORS.md](NONABELIAN_LAYERED_SEPARATORS.md) | Exact optimal class-function threshold, nonabelian BP_loc proof closure, and certified finite-group defect table for wall separators |
+| [NONABELIAN_BPLOC_FLAT_SECTORS_BUDGETS.md](NONABELIAN_BPLOC_FLAT_SECTORS_BUDGETS.md) | Closes nonabelian BP_loc for finite-group flat refinements, proves N_G=/G/F_3, and certifies nonabelian sector trace budgets |
 
 ## Existence, renormalization group, and series
 
