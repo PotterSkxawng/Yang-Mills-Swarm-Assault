@@ -718,6 +718,7 @@ the historical working archive and are listed here for provenance only.
 | [Coherence_Ledger_Audit_Repaired_Weighted_Constant_Consumer_Contradicti.md](Coherence_Ledger_Audit_Repaired_Weighted_Constant_Consumer_Contradicti.md) | Independent ledger-officer audit confirms repaired K_W=2 and diagonal numerator erratum, flags stale consumer downgrade, reconciles lane ownership and inherited errata |
 | [WEIGHTED_PRODUCT_LAW_COHERENCE.md](WEIGHTED_PRODUCT_LAW_COHERENCE.md) | Sharp weighted coherence constant 8 mu(1-mu) for symmetric iid two-half product laws; exact model table, erratum, asymmetric witness; Wilson open. |
 | [FULL_GRAM_WEIGHTED_COHERENCE_W40.md](FULL_GRAM_WEIGHTED_COHERENCE_W40.md) | Exact full-cross-A Gram audit resolves weighted coherence K_W=2 versus a weaker 12/5 bound in the 4D product-Gaussian testbed, corrects diagonal-only finite-n tables, and certifies star8 extremality in the 6560-configuration star universe. |
+| [First_order_actual_Wilson_coherence_bound_from_plaquette_spin_1_2_chan.md](First_order_actual_Wilson_coherence_bound_from_plaquette_spin_1_2_chan.md) | At first order in the Wilson coupling on actual 4D SU(2) lattice gauge theory, all-g block-average coherence is bounded by 3 n'^2 (BASE) or 5 n'^2 (SITE), proving the coherence target at leading order via orthogonal four-path spin-1/2 plaquette channels; finite-beta all orders remains open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
