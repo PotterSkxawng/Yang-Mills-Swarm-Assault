@@ -517,6 +517,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_WING_B2_SCOPE_AND_E_MASSGAP_H2_CONSUMER_CARD.md](UV_WING_B2_SCOPE_AND_E_MASSGAP_H2_CONSUMER_CARD.md) | Scope audit and errata for the UV-wing resampling barriers, with certified exact consumer statements and constants for Smith E, the conditional mass-gap chain, and the (H2) endpoint; actual Wilson remains open. |
 | [C16_RATIONAL_LEAN_CORE_2.md](C16_RATIONAL_LEAN_CORE_2.md) | Self-contained Lean 4 rational core and exact stdlib certificate for sharpness ratios, finite parity boundary, tilted-parity PSD, and smooth-mixture arithmetic; actual Wilson targets remain open. |
 | [UVWING_CLEAN_RERUN_MANIFEST.md](UVWING_CLEAN_RERUN_MANIFEST.md) | Hash-pinned 16-entry rerun (all byte-identical), clean-room exact recheck 42/42, and one non-load-bearing erratum (6/5 not 3/5); model/testbed scope only, actual Wilson OPEN. |
+| [SMOOTH_HIDDEN_MODE_COUNTEREXAMPLES.md](SMOOTH_HIDDEN_MODE_COUNTEREXAMPLES.md) | Smooth scalar-covariance measures with arbitrary fixed-order independence give resampling-Poincare ratio -> 0 for every cube side; gauge-invariant parity separator; Wilson targets remain open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
