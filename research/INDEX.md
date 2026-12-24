@@ -455,6 +455,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_TRANSFER_THREE_CLASS_PHASE_DIAGRAM.md](UV_TRANSFER_THREE_CLASS_PHASE_DIAGRAM.md) | Exact sharp thresholds, critical exponent nu=2, n0 criterion, and SU(2) Wilson instantiation for three admissible trajectory classes |
 | [DYADIC_DOUBLING_EXACT_OPTIMUM.md](DYADIC_DOUBLING_EXACT_OPTIMUM.md) | Exact rational optimum at seed 2/137, sharp self-consistent seed threshold bracket, and improved certified gap rate 29/6250 |
 | [STEP_INVARIANCE_SECOND_MOMENT.md](STEP_INVARIANCE_SECOND_MOMENT.md) | Exact 4D rational PSD and rescaling certificates, line-level Smith TeX/Lean audit, and a model-class step-dependence separator for the second-moment constants. |
+| [C13_L3_BAND_LOCKS_CERTIFICATION.md](C13_L3_BAND_LOCKS_CERTIFICATION.md) | Exact L3 certificates: corrected 14-site/12-file Lean lock register, sharp Smith-admissible band criterion with rational witness and R1/R2 erratum, CRE page-image audit, and finite-state plus 4D finite-box defect testbeds; actual Wilson remains open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
