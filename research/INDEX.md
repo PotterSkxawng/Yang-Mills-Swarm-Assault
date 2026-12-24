@@ -500,6 +500,7 @@ the historical working archive and are listed here for provenance only.
 | [C15_ATTACK_SURFACE_W39.md](C15_ATTACK_SURFACE_W39.md) | Scout map of five concrete open attack targets with exact credits, constants, and overlap guards for the dilation-defect, UPT, CB0/CB1, and positive-tower program; actual 4D SU(2) Wilson remains OPEN. |
 | [DILATION_DEFECT_BLOCK_FACTOR_TOWERS.md](DILATION_DEFECT_BLOCK_FACTOR_TOWERS.md) | Simultaneous p=4 defect saving for any finite set of block factors still permits a non-vanishing residual ratio; an unbounded set of block factors forces every canonical residual to vanish |
 | [UV_WING_FINE_FIBRE_VERDICT.md](UV_WING_FINE_FIBRE_VERDICT.md) | Actual Wilson UV-wing covariance targets remain open; Gaussian and bounded-density barriers hold on all chaos and fail outside their classes. |
+| [UVWING_LEDGER_AUDIT_W39.md](UVWING_LEDGER_AUDIT_W39.md) | Independent audit of UV-wing barrier campaign records: lane ownership corrected, check counts reconciled, exact-arithmetic check harness defects diagnosed and repaired, all actual-Wilson targets open |
 
 ## Block averaging, operator inequalities, and obstructions
 
