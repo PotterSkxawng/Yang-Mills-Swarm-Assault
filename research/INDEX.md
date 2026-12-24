@@ -713,6 +713,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_394_CERTIFIED_REPLICATION_ENGINE.md](W38_394_CERTIFIED_REPLICATION_ENGINE.md) | Pure-stdlib exact/interval engine; 114-check independent audit of flagship W38 constants, series, thresholds, and 2D calibrations with two display-rounding errata |
 | [EDGE_CENSUS_ENDPOINT_AUDIT.md](EDGE_CENSUS_ENDPOINT_AUDIT.md) | Independent exact enumeration resolves the embedded-support count dispute and audits the parity-profile endpoint certificate |
 | [W38_CERTIFIED_REPLICATION_AND_PS.md](W38_CERTIFIED_REPLICATION_AND_PS.md) | Pure-stdlib certified interval/exact replication suite; Lemma PS proved, closing product-Gaussian sharp coherence C_*=1 |
+| [CERTIFIED_REPLICATION_ENGINE_COHERENCE_AUDIT.md](CERTIFIED_REPLICATION_ENGINE_COHERENCE_AUDIT.md) | Standalone exact/interval replication suite (80 checks, 0 fail) and exact counterexample to the nested A-seam orthogonality step in the product-Gaussian R_coh <= n'^3 proof |
 
 ## Existence, renormalization group, and series
 
