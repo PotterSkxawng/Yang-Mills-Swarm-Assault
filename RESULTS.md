@@ -596,6 +596,7 @@ of the Yang-Mills mass gap.
 - **L10 consumer bridge: moving-coboundary CFN, sharp heterogeneity hierarchy, and acyclic DAG** : moving-coboundary iff fixed-B CFN with sharpened C_v; weighted window h-PM<=u_N<=h, P=exp(B/(U*h)+B/A^2); alpha=2 weighted-bounded but no moving coboundary, alpha=1/2 pointwise but exit; 40/0 checks; C17 consumer DAG acyclic; actual Wilson L10 OPEN.
 - **Certified constant certificates for the Smith/Balaban UV-transfer and one-loop chain** Certified UV-transfer feasible region, defect/twist constants and Bessel heat-kernel bounds (48 PASS/0 FAIL); no actual-Wilson closure.
 - **C19 certified OPE channel subtraction, damped endpoint window, aggregate bound, B4 parity and dependency DAG** 28256 exact builder checks + 43931 independent verifier checks pass, 22/22 corruption mutations rejected; finite algebra PROVED, Wilson chain PROVED-CONDITIONAL, actual Wilson OPEN.
+- **C19 independent reproducibility package, minimax correction, and audit** Independent C19 verifier 219/0; corrected prior absolute-budget quantifier; minor errata to prior reports; Wilson (I1)/(I2)/E OPEN.
 
 ## See also
 

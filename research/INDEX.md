@@ -846,6 +846,7 @@ the historical working archive and are listed here for provenance only.
 | [C19_CONSUMER_BRIDGE.md](C19_CONSUMER_BRIDGE.md) | Exact Lp/centered weighted conditional-expectation constants, tower floor criterion, general kappa_*<1 survival iff theorem, exact channel subtraction constants, consumer DAG, and free-QFT counterexamples; 24,241 exact checks. |
 | [CONSUMER_DAG_SCALE_ADAPTIVE_FLOOR.md](CONSUMER_DAG_SCALE_ADAPTIVE_FLOOR.md) | Acyclic consumer DAG, exact constants, tower-martingale floor loss, and sharp scale-adaptive channel-floor criterion (106 exact checks) |
 | [C19_FINITE_CORE_CERTIFICATE.md](C19_FINITE_CORE_CERTIFICATE.md) | Lean 4 core (50 theorems, standard axioms) plus exact rational certificate (5178 PASS/0 FAIL) for C19 channel power, subtraction and finite-state floor/martingale lemmas. |
+| [C19_REPRO_MINIMAX_AUDIT.md](C19_REPRO_MINIMAX_AUDIT.md) | Pure-stdlib independent verifier (219 PASS/0 FAIL): channel sigma=7-min(w,d-kappa), d_C<=5 subtraction, B4 Hom table, fresh-tree density floor/martingale, Ward/F3 DAG; exact minimax correction and minor errata to prior reports; Wilson inputs OPEN. |
 
 ## See also
 
