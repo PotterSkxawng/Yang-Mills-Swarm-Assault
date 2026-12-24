@@ -232,6 +232,7 @@ the historical working archive and are listed here for provenance only.
 | [FOUR_BLOCK_COMPRESSION.md](FOUR_BLOCK_COMPRESSION.md) | Adjudicates C15 compression conflict: four-block theorem, exact 1D/2D ratined certificates (GI_CB=273/257, R_W=273/269), and explicit counterexamples to Q=0,P=I,T_c=0 on A'^perp. |
 | [Sharp_product_Gaussian_coherence_constant_C_1_via_a_cylinder_event_var.md](Sharp_product_Gaussian_coherence_constant_C_1_via_a_cylinder_event_var.md) | Proof of the cylinder-event variance inequality and the sharp product-Gaussian coherence bound R_coh <= n'^3 with exact constant 1 |
 | [SHARP_PRODUCT_GAUSSIAN_COHERENCE.md](SHARP_PRODUCT_GAUSSIAN_COHERENCE.md) | Complete proof that R_coh<=n'^{d-1} (d=4: n'^3) in the product-Gaussian straight-path testbed via per-(T,tau) Cauchy-Schwarz; closes the W38 C10 open gap SIG-PACK/PS and proves C*=1 |
+| [Product_Gaussian_coherence_repaired_sharp_C_1_via_cylinder_variance_le.md](Product_Gaussian_coherence_repaired_sharp_C_1_via_cylinder_variance_le.md) | BOCV lemma proves R_coh <= n'^3 for all product-Gaussian coarse functions, repairing the earlier A-seam proof gap and closing an earlier report's open sharp constant |
 
 ## Block averaging, operator inequalities, and obstructions
 
