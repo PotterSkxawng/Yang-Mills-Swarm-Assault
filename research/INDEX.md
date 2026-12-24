@@ -529,6 +529,7 @@ the historical working archive and are listed here for provenance only.
 | [COST18_CONNECTED_ODD_BETA18_AND_AREA18_AUDIT.md](COST18_CONNECTED_ODD_BETA18_AND_AREA18_AUDIT.md) | Audited the certified area-18 support/orbit/amplitude table (122,029 supports, 2,197 orbits, S18=41081/16384) and completed the connected-odd cost<=18 spin inventory: 397 new cost-18 orbits (20,672 supports), five exact monomial amplitudes, full corrected beta^18=-7963164917/547930452787200, and corrected cumulative Borel leading-log numerator 38,000,400. |
 | [corrected_borel_jet.md](corrected_borel_jet.md) | Exact corrected cost<=16 Borel-Stokes jet with new u^2/u^3 log terms, partial cost<=18 values, and a Sturm-certified nonzero Stokes jump; old complete cost<=18 jet refuted as incomplete. |
 | [LEGAL_TORUS_FINITE_TESTBEDS.md](LEGAL_TORUS_FINITE_TESTBEDS.md) | Exact Q8/2T 2D L=2 censuses, all-square-L complexified 2D U(1) lift exclusion, and legal L=8 central-cocycle minimum-weight certificate: several candidate action-2 mechanisms excluded; general noncentral real and nonabelian complex legal-torus membership remains open. |
+| [BETA18_MOBIUS_REDTEAM_AUDIT.md](BETA18_MOBIUS_REDTEAM_AUDIT.md) | Area-16/18 orbit tables and four area-18 Mobius -1/262144 amplitudes survive; explicit cost-18 mixed spin-network witness (amplitude 1/24576) refutes complete beta-18/no-cost-18-mixed claims, corrected partial beta-18 -3455397773/136982613196800 |
 
 ## Block averaging, operator inequalities, and obstructions
 
