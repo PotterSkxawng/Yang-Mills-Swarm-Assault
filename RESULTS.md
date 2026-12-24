@@ -607,6 +607,7 @@ of the Yang-Mills mass gap.
 - **Exact rational replication audit and earlier table errata** 100/100 exact-rational checks pass; earlier N_min table has 7/50 overstated entries and 7/12 displayed upper ceilings are below certified endpoints.
 - **Certified exact and proof-carrying interval replication engine** Exact + proof-carrying interval replication engine (69/69 verifier PASS): certifies key constants, beta^16 series, seam/coherence identities, R9 bounds, and 2D SU(2) torus D2/D3 threshold brackets.
 - **All-N 0F3 cumulant nonvanishing and exact-RG single-plaquette closure no-go** proved mu_n != 0 for all n for C(z)=0F3(;2,2,2;z), upgrading the fixed-N single-plaquette exponential closure obstruction from N<=29 to all finite N.
+- **Finite-moment transfer bootstrap ambiguity and exact single-plaquette SU(2) Wilson Schmidt spectrum** Finite-moment transfer bootstraps cannot certify positive gap (explicit rational counterexample); exact SU(2) Wilson single-plaquette Schmidt spectrum gives rank lower bounds D>=78/136/202 at beta=2.2 for L2 accuracy 1e-2/1e-3/1e-4
 
 ## See also
 

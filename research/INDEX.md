@@ -208,6 +208,7 @@ the historical working archive and are listed here for provenance only.
 | [SU2_STRIP_RG_DECIMATION.md](SU2_STRIP_RG_DECIMATION.md) | Exact character-convolution decimation of n-plaquette SU(2) Wilson strips; all n>=2 generate nonzero higher-spin couplings with exact leading coefficient D_n. |
 | [MOMENT_BOOTSTRAP_OBSTRUCTION.md](MOMENT_BOOTSTRAP_OBSTRUCTION.md) | Certified finite-moment no-go, PTE spectra for K<=6, truncated moment-cone minors, and 2D SU(2) interval benchmarks |
 | [Independent_Referee_Replication_Coherence_C_1_SDPI_Constants_Compressi.md](Independent_Referee_Replication_Coherence_C_1_SDPI_Constants_Compressi.md) | Independent proof/certification of repaired product-Gaussian C=1 coherence, sharp SDPI algebra, and compression ceiling |
+| [MOONSHOT_MOMENT_TENSOR_OBSTRUCTIONS.md](MOONSHOT_MOMENT_TENSOR_OBSTRUCTIONS.md) | Exact rational reflection-positive transfer counterexample for finite-moment gap bootstraps; exact SU(2) Wilson plaquette Schmidt spectrum and certified finite-rank lower bounds (D>=78,136,202 at beta=2.2) |
 
 ## Block averaging, operator inequalities, and obstructions
 
