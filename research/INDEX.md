@@ -504,6 +504,7 @@ the historical working archive and are listed here for provenance only.
 | [TWO_SPIKE_BOUNDED_DENSITY_BARRIER.md](TWO_SPIKE_BOUNDED_DENSITY_BARRIER.md) | A sparse two-spike density with fixed positive lower bound and unbounded upper density drives the single-site resampling-Poincare ratio to zero, proving both density bounds are individually essential. |
 | [TILTED_PARITY_RP_SPECTRUM.md](TILTED_PARITY_RP_SPECTRUM.md) | Exact tilted-parity spectrum shows the bounded-density barrier constant a/b is approached only near uniform density, and an exact 3-site density gives lambda_1=71/1152 < a=2/25, refuting the naive lambda_1>=a sharpening. |
 | [UV_WING_OPERATOR_REDUCTION_AND_WILSON_BOUNDARY.md](UV_WING_OPERATOR_REDUCTION_AND_WILSON_BOUNDARY.md) | Exact operator identity lambda_n=(L^4/n^4)(1-//Pbar_n//) and rate form of the UV-wing witness, Gaussian infimum attained on linear statistics, actual-Wilson finite-beta positivity and flat-limit semicontinuity, quantitative failure of the density gate, precise open witness lemma |
+| [CD_LAMBDA_THRESHOLD_AND_CLASS_COUNTEREXAMPLES.md](CD_LAMBDA_THRESHOLD_AND_CLASS_COUNTEREXAMPLES.md) | Quantitative CD-to-resampling-Poincare threshold for the finite-range Wilson class, with exact Gaussian and gauge-invariant bounded-density counterexamples showing uniform resampling-Poincare constants do not imply covariance decay outside that class. |
 
 ## Block averaging, operator inequalities, and obstructions
 
