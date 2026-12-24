@@ -861,6 +861,7 @@ the historical working archive and are listed here for provenance only.
 | [C20_DILATION_DEFECT_REFEREE.md](C20_DILATION_DEFECT_REFEREE.md) | Independent replication and red-team of C20: exact two-parameter log-weight norm zeta(b)/16, earlier errata, critical-tower repairs, positive-tower saturation, and bridge constants |
 | [CB1_THERMAL_TRACE_MARGIN.md](CB1_THERMAL_TRACE_MARGIN.md) | Red-team theorem: sharp positive-transfer B<->M conversion, CB1 X-budget fails for epsilon_*<log(1+(e^{1/8192}-1)^2), with exact counterexample and repaired CB1 hypothesis |
 | [DILATION_DEFECT_CONSUMER_BRIDGES.md](DILATION_DEFECT_CONSUMER_BRIDGES.md) | Bridge/consumer compilation for C20: weighted operator classification, all-box propagation and quantitative seed E, critical-box summability with sharp absolute-log tower, and Wall-I/II non-edge audit |
+| [W38_DILATION_DEFECT_CONSUMER_BRIDGE.md](W38_DILATION_DEFECT_CONSUMER_BRIDGE.md) | Positive-class completeness of K(w)<inf, moving-peak tower non-uniformity, restricted-(UPT) quantifier separations, and certified acyclic consumer DAG |
 
 ## See also
 
