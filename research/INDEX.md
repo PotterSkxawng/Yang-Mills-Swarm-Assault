@@ -953,6 +953,7 @@ the historical working archive and are listed here for provenance only.
 | [EXACT_RG_ALL_N_F03_CLOSURE.md](EXACT_RG_ALL_N_F03_CLOSURE.md) | Exact theorem: all cumulants mu_n of 0F3(;2,2,2;z) are nonzero and alternate; kills every finite-N single-plaquette exponential closure in exact RG; certified rational proof. |
 | [EXTERNAL_LEAN_REPO_AUDIT.md](EXTERNAL_LEAN_REPO_AUDIT.md) | Pinned external Lean/repo audit (static checks, Balaban hash match, erratum, in-window arhancanli conditional Lean + SO(3) plateau) |
 | [Independent_Audit_and_Replay_of_the_Yi_Yu_SU_3_Plaquette_Certificate_P.md](Independent_Audit_and_Replay_of_the_Yi_Yu_SU_3_Plaquette_Certificate_P.md) | Final non-conditional replay: 244/244 audit checks, scans 6/6, selfchecks 12/12, verify.py 10/10 (6 cubic + 2 baseline + 2 skew) PASS; only six conditional verify jobs (4-6.5 h each) not re-run. |
+| [External_Watch_4_Fresh_Delta_Licence_Ledger_SO_3_Count_Replay.md](External_Watch_4_Fresh_Delta_Licence_Ledger_SO_3_Count_Replay.md) | Primary-source watch 10:40-11:32Z, credit/licence ledger, and independent stdlib replay of the d-torus Z2 topological count. |
 
 ## See also
 
