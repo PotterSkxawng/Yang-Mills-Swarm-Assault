@@ -268,6 +268,7 @@ the historical working archive and are listed here for provenance only.
 | [PRINCIPAL_BOX_X2_REPLICATION_REFEREE.md](PRINCIPAL_BOX_X2_REPLICATION_REFEREE.md) | From-scratch independent replication confirms the principal-box seed theorem chain (1115/0 checks, DAG audit 60/0), records two new errata (U(1) critical endpoint; generalized-Z Blaschke condition) and one numerical refinement, and keeps actual 4D Wilson targets open. |
 | [FLOOR_COMPATIBILITY_REDTEAM.md](FLOOR_COMPATIBILITY_REDTEAM.md) | Exact floor-chain classification, floor-time continuity, and an analytic-in-s counterexample showing ray convergence plus tightness does not imply the full principal-floor trace limit. |
 | [PRINCIPAL_BOX_LIMIT_CONSUMER_BRIDGE.md](PRINCIPAL_BOX_LIMIT_CONSUMER_BRIDGE.md) | Machine-checkable bridge from principal-box trace limits to Wall-I (Smith E) with exact constants, three new consumer lemmas, and the minimal missing-hypothesis frontier |
+| [C02_B2_CONSUMER_CONTRACT.md](C02_B2_CONSUMER_CONTRACT.md) | Certified consumer theorem cards and constants for E/mass gap/H2 scope, plus nine overclaim corrections |
 
 ## Block averaging, operator inequalities, and obstructions
 
