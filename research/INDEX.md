@@ -807,6 +807,7 @@ the historical working archive and are listed here for provenance only.
 | [L10_SI_QUANTIFIER_CFN_CERTIFICATION.md](L10_SI_QUANTIFIER_CFN_CERTIFICATION.md) | Quantifier collapse theorem for uniform asymptotic (SI+), exact moving-coboundary iff and offset classification, transient/saturated counterexamples, and certified pure-stdlib testbed (56 PASS, 0 FAIL); actual Wilson L10 remains OPEN. |
 | [critical_log_heterogeneity_cfn.md](critical_log_heterogeneity_cfn.md) | Exact critical exponent alpha=1 limit 1/A for log-heterogeneous CFN drift, geometric transient minimax C/2 and sharp averaged bounds, plus moving-CFN normalization/uniqueness/quantifier audits (model-class PROVED/certified; actual Wilson OPEN). |
 | [L10_CFN_REDTEAM.md](L10_CFN_REDTEAM.md) | X1 red-team: repaired moving-coboundary CFN definition and uniqueness; quantifier collapse of fixed-functional asymptotic (SI+); explicit C_e factor erratum in a prior report; sharp scalar sequence classification and exact checks (86 PASS). |
+| [C17_X2_independent_replication_and_verdict_card_for_L10_E1_SI_CFN.md](C17_X2_independent_replication_and_verdict_card_for_L10_E1_SI_CFN.md) | Independent 83-check replication; new sign errata in earlier CFN identities, uniqueness/alternating-F adjudications, barrier table erratum; all actual Wilson inputs remain OPEN |
 
 ## See also
 
