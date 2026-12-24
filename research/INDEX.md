@@ -475,6 +475,7 @@ the historical working archive and are listed here for provenance only.
 | [C14_B4_WEIGHT6_OPE_SUBTRACTION_CERT.md](C14_B4_WEIGHT6_OPE_SUBTRACTION_CERT.md) | Independent exact certificates for B4 multiplicity 1373, distributional poles 5 and 7, minimal 0,4,5 subtraction, sigma 1 and kappa below 1, with interval, Sturm and corruption tests. |
 | [physical_v6_channel_quotient.md](physical_v6_channel_quotient.md) | Exact connection-evaluation and B4-character certification reduces ambient V6big 780/1373 to physical V6 520/929; first-order m=1 d_C=6 channel survives, sigma=1/kappa<1 unchanged; theta-sign errata and cap-1/non-atom separators. |
 | [REDTEAM_WARD_RECONSTRUCTION_DENSITY_FLOOR.md](REDTEAM_WARD_RECONSTRUCTION_DENSITY_FLOOR.md) | Source-locked audit confirms the conditional Ward/F3/E1/scalar-reconstruction chain, flags one source-statement omission and one over-coupled display, repairs a weighted-norm counterexample quantifier, and certifies new first-order B4 channel multiplicities forcing {0,4,5} subtraction. |
+| [Independent_Referee_Weighted_OPE_Finite_Core_Errata_and_Physical_Weigh.md](Independent_Referee_Weighted_OPE_Finite_Core_Errata_and_Physical_Weigh.md) | Fresh 90-check replication confirms the finite B4/channel/weighted-norm/minimax/DAG core; records display and Jensen-sign errata; confirms the physical first-order d_C=6 channel survives with rigorous upper bound 1048 and contested exact value 889; actual Wilson inputs remain open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
