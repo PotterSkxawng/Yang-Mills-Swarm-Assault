@@ -641,6 +641,7 @@ the historical working archive and are listed here for provenance only.
 | [actual_wilson_beta1_two_sided_ceiling.md](actual_wilson_beta1_two_sided_ceiling.md) | Exact rational proof that on the actual 4D SU(2) Wilson (1,1,1) slice at beta=1, every transfer operator in the two-sided positivity class (in particular the actual Wilson operator) satisfies X_1 > 23/8192, with sharp class constant and corrected pinning-chain audit. |
 | [RENYI_ORDER_OBSTRUCTION_TUNED_WILSON.md](RENYI_ORDER_OBSTRUCTION_TUNED_WILSON.md) | The tuned-box criterion q_T-log M_eff >= a_* is the alpha->infinity limit of Renyi-order certificates; every finite order is strictly lossy and no fixed finite order can certify post-AF-like sequences even with uniform strict margin, while strict-margin spectral convergence gives a quantified finite-order certificate. Actual 4D SU(2) Wilson remains OPEN. |
 | [SHARP_THREE_FUNCTION_FIXEDBOX_WINDOW.md](SHARP_THREE_FUNCTION_FIXEDBOX_WINDOW.md) | Uses all three Polyakov-loop test functions in the quoted fixed-box gap bound to prove a strictly larger exact obstruction threshold V_T^(3) for the 4D SU(2) Wilson trace, its moment-relaxation sharpness ceiling, and principal-box survival with the sub-principal window left open. |
+| [beta1_symmetry_psd_truncation.md](beta1_symmetry_psd_truncation.md) | Exact symmetry-block reduction and rational tail bounds at beta=1, plus a conditional PSD-index all-time certificate T_cert(1)=10=T_min(1) and reproduction of beta=3/2,2 thresholds. |
 
 ## Block averaging, operator inequalities, and obstructions
 
