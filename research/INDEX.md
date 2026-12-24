@@ -462,6 +462,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_OS_CONSUMER_BRIDGE.md](UV_OS_CONSUMER_BRIDGE.md) | Certified consumer bridge from the UV-OS proof graph to Wall-I/Wall-II with exact constants, a missing parameter-feasibility node named, and two exact seed errata corrected. |
 | [E_MASS_GAP_H2_CONSUMER_CONTRACT.md](E_MASS_GAP_H2_CONSUMER_CONTRACT.md) | Exact E-to-gap and H2-to-gap consumer statements with certified constants, a 48-node independence DAG, and correction of an inherited terminal-h overclaim. |
 | [UV_OS_STEP_INVARIANCE_LEAN_CORE.md](UV_OS_STEP_INVARIANCE_LEAN_CORE.md) | Kernel-checked Lean 4 rational core: step-invariance closure algebra, corrected sharp band necessity, exact W2/Theorem-C/Epm witnesses, and sharpened dyadic-gap constants; actual 4D Wilson remains open. |
+| [UV_OS_BALABAN_SMITH_REPRO.md](UV_OS_BALABAN_SMITH_REPRO.md) | One-command pure-stdlib package: 85 clean-room checks, 20/20 seed suites, 11/11 corruption controls, pinned manifest and exact dependency list; actual 4D Wilson targets remain open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
