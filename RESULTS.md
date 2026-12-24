@@ -609,6 +609,7 @@ of the Yang-Mills mass gap.
 - **All-N 0F3 cumulant nonvanishing and exact-RG single-plaquette closure no-go** proved mu_n != 0 for all n for C(z)=0F3(;2,2,2;z), upgrading the fixed-N single-plaquette exponential closure obstruction from N<=29 to all finite N.
 - **Finite-moment transfer bootstrap ambiguity and exact single-plaquette SU(2) Wilson Schmidt spectrum** Finite-moment transfer bootstraps cannot certify positive gap (explicit rational counterexample); exact SU(2) Wilson single-plaquette Schmidt spectrum gives rank lower bounds D>=78/136/202 at beta=2.2 for L2 accuracy 1e-2/1e-3/1e-4
 - **Moonshot frameworks, three attacks, and all-K moment-bootstrap no-go** Exact Vandermonde moment-matching counterexample for every K shows finite transfer-matrix traces alone cannot bound the spectral gap.
+- **Chief Referee C09-C12: adjudicated ledger, errata, and exact checks** C09-C12 regional adjudication: full beta^18=-5694677477/547930452787200; product-Gaussian C*=1 downgraded to proof sketch (OPEN in [1,2]); C11 model-class fibre counterexamples; C12 sharp SDPI constants and E1-E4 errata; 64/64 independent checks.
 
 ## See also
 
