@@ -320,6 +320,7 @@ the historical working archive and are listed here for provenance only.
 | [Weighted_coherence_in_the_product_Gaussian_block_average_testbed_full_.md](Weighted_coherence_in_the_product_Gaussian_block_average_testbed_full_.md) | Exact full-Gram weighted coherence corrections, eight-star counterexample to the 1/n' bound, and proved two-sided bound 2 <= K_W <= 12/5. |
 | [PRODUCT_GRAM_SEAM_CEILINGS.md](PRODUCT_GRAM_SEAM_CEILINGS.md) | Exact product-law cross-A Gram identity, seam-orthogonality criterion, sharp single-edge ceiling 2, n'=2 boundary correction, and canonical coherence claim ledger |
 | [Coherence_to_M2_Transport_Seam_Offsets_and_an_Asymmetric_Fibre_Obstruc.md](Coherence_to_M2_Transport_Seam_Offsets_and_an_Asymmetric_Fibre_Obstruc.md) | Exact operator closure of the coherence-to-M2 transport bound, sharp 16-offset seam row sums, and an exact asymmetric-fibre RP Gaussian obstruction to coherence and transport. |
+| [WEIGHTED_COHERENCE_SHARP_KW2.md](WEIGHTED_COHERENCE_SHARP_KW2.md) | Exact K_W=2 in the 4D product-Gaussian testbed; 8-edge star refutes Lemma L/K_W=1; certified seam spectrum. |
 
 ## Block averaging, operator inequalities, and obstructions
 
