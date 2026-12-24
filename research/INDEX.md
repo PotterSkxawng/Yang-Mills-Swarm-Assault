@@ -342,6 +342,7 @@ the historical working archive and are listed here for provenance only.
 | [SMALL_TORUS_DBLOCK_REDTEAM.md](SMALL_TORUS_DBLOCK_REDTEAM.md) | Universal wrap boundary, exact 2D Z2 ordered-phase rational spectrum, 4D Gaussian sub-1 fibre mode, and SU(2) truncation positivity obstruction. |
 | [FIBRE_MARGIN_CONSUMER_DAG.md](FIBRE_MARGIN_CONSUMER_DAG.md) | Three-way classification of fibre margin alpha_D, exact consumer DAG constants, and missing-hypothesis register for Wall-II/Wall-I/existence |
 | [FIBRE_MARGIN_CONSUMER_BRIDGE.md](FIBRE_MARGIN_CONSUMER_BRIDGE.md) | Decides the fibre-margin bridge question: sufficient conditional, conservative not necessary, exact q-criterion; consumer-ready H2/E/mass-gap cards, sharpened feasibility budget, and certified erratum corrections |
+| [FIBRE_MARGIN_RATIONAL_CORE.md](FIBRE_MARGIN_RATIONAL_CORE.md) | Machine-checked rational core of the fibre-margin sandwich, scalar families, tower/count arithmetic and product-Gaussian finite spectra, with independent exact certificate (112 PASS) |
 
 ## Block averaging, operator inequalities, and obstructions
 
