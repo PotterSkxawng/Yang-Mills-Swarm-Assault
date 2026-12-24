@@ -349,6 +349,7 @@ the historical working archive and are listed here for provenance only.
 | [SDPI_GRAM_THRESHOLD_AND_PROPAGATION_AUDIT.md](SDPI_GRAM_THRESHOLD_AND_PROPAGATION_AUDIT.md) | Claim, lane, and ledger audit with threshold and propagation disambiguation, exact inherited-constant checks, scope separators, and a varpi0=1/2 quantifier repair; all Wilson inputs remain open. |
 | [LEVEL_DEPENDENT_THEOREM101_SPLIT_OPTIMUM.md](LEVEL_DEPENDENT_THEOREM101_SPLIT_OPTIMUM.md) | Exact recurrence for the level-dependent Theorem 101 optimum, with certified benchmark improvement over Cor. 102 and constant-margin rates |
 | [FINITE_LEVEL_SDPI_PRODUCT_OPTIMIZER.md](FINITE_LEVEL_SDPI_PRODUCT_OPTIMIZER.md) | Exact finite-horizon optimizer, thresholds, three-norm cross-leakage frontier, and conditional Wilson constants; actual Wilson inputs remain open |
+| [SHARPENED_H1_FINITE_TORUS_CORRIDOR_AND_CONSUMER_THRESHOLD.md](SHARPENED_H1_FINITE_TORUS_CORRIDOR_AND_CONSUMER_THRESHOLD.md) | Exact rational optimization of the SU(2) finite-torus H1 column-sum corridor, certified k=12..16 tables, exact finite-volume and coupling ceilings, and bracketed repaired-consumer threshold vs the Smith rate. |
 
 ## Block averaging, operator inequalities, and obstructions
 
