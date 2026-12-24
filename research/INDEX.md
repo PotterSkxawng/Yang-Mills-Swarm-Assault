@@ -362,6 +362,7 @@ the historical working archive and are listed here for provenance only.
 | [WEAK_COUPLING_FULL_H2_FLOOR.md](WEAK_COUPLING_FULL_H2_FLOOR.md) | Weak coupling forces lambda_min_perp <= 1/8 at cube side 2 and lifts the full-space H2 A-floor to at least 8 versus 1 at beta=0 |
 | [LAYERED_CLASS_FUNCTION_PHASE_CONSTANTS_AND_PETER_WEYL_AUDIT.md](LAYERED_CLASS_FUNCTION_PHASE_CONSTANTS_AND_PETER_WEYL_AUDIT.md) | Exact latent-posterior factor, valid BP_loc rate 1-m^2 Lambda(g)^2 rho_K for real class functions and SU(2) classes, certified finite-group table, and exact D8 audit of the n'-link response bound. |
 | [ACTUAL_WILSON_H2_FOUR_BLOCK_SMALL_BETA.md](ACTUAL_WILSON_H2_FOUR_BLOCK_SMALL_BETA.md) | Corrected four-block full-space reduction, finite-torus small-coupling actual Wilson H2 theorem, and exact failing tower lemma |
+| [WILSON_ZERO_COUPLING_SHARP_H1_BPLOC_MARGINS.md](WILSON_ZERO_COUPLING_SHARP_H1_BPLOC_MARGINS.md) | Sharp BP and BP_loc constants equal (1+1/n)^2 on every torus at beta_W=0, giving the exact all-tori H1 endpoint; positive coupling remains open with an exact route obstruction. |
 
 ## Block averaging, operator inequalities, and obstructions
 
