@@ -620,6 +620,7 @@ of the Yang-Mills mass gap.
 - **Multi-defect twist frontier and fractional Fano cover catalogue for flux/twist traces** Exact multi-defect sharp frontier for flux/twist sector traces: complete 64-vertex fractional Fano cover catalogue in 4 orbits, cubic and rectangular shape slices, boundary sharpness witnesses, and non-uniform gain.
 - **Certified beta=1 sector-gap brackets and flux/neutral ordering on the truncated Wilson 1^3 slice** Exact rational-interval certificate: beta=1 sector gaps and strict flux/neutral level ordering on the truncated 4D SU(2) Wilson 1^3 slice (PROVED-CONDITIONAL on stored entries; quadrature OPEN).
 - **Product-law coherence beyond Gaussianity and non-abelian character-chaos scope** A single-edge contraction bound lifts the sharp C=1 coherence theorem to every symmetric iid two-half product law; product-Haar SU(2)/group-product character chaos is exactly degenerate, non-abelian coupled testbeds are certified, and actual Wilson remains open.
+- **Non-Gaussian and SU(2) coherence boundary cases** Boundary counterexamples R_coh/n'^3=2 for correlated halves and asymmetric coarse maps; product-Haar SU(2) character leakage vanishes; leading Wilson R^(1)/n'^3 <= 1/2 and R^(2)/n'^3 in [5/6,1).
 
 ## See also
 

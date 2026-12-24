@@ -324,6 +324,7 @@ the historical working archive and are listed here for provenance only.
 | [PRODUCT_GAUSSIAN_COHERENCE_GRAM_SATURATION.md](PRODUCT_GAUSSIAN_COHERENCE_GRAM_SATURATION.md) | Exact certification of the cross-A Gram zero pattern and sign-block spectrum, plus a proved saturation characterization and wrapping-torus boundary for sharp product-Gaussian coherence C=1. |
 | [Coherence_to_M2_transport_and_base_in_cube_seam_offset_audit.md](Coherence_to_M2_transport_and_base_in_cube_seam_offset_audit.md) | Conditional transport audit, BASE seam row sum 96n'^3 vs SITE 64n'^3, and non-lift of product-Gaussian C=1 to Wilson |
 | [Independent_Replication_of_Sharp_Product_Gaussian_Coherence_Weighted_L.md](Independent_Replication_of_Sharp_Product_Gaussian_Coherence_Weighted_L.md) | Clean-room replication of C=1 coherence, 8-star K_W>=2, n'=2 and 4-star errata, cross-A gap in claimed K_W<=2, and actual-Wilson scope |
+| [NONGAUSSIAN_SU2_COHERENCE_BOUNDARIES.md](NONGAUSSIAN_SU2_COHERENCE_BOUNDARIES.md) | Correlated-halves and asymmetric-map counterexamples at 2 n'^3, product-Haar SU(2) character degeneracy, and leading Wilson character-channel bounds |
 
 ## Block averaging, operator inequalities, and obstructions
 
