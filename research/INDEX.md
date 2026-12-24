@@ -755,6 +755,7 @@ the historical working archive and are listed here for provenance only.
 | [CERTIFIED_AUDITS.md](CERTIFIED_AUDITS.md) | Independent exact Fraction audits: corrected product-Gaussian Gram table and exhaustive k=3 signed-packing vertices; exact 1x1 odd parity erratum (15/2 vs 9) in an earlier report; fibre, Gram-optimizer and truncation certificates |
 | [CERTIFIED_REPLICATION.md](CERTIFIED_REPLICATION.md) | Pure-stdlib 271-check replication of W38 model testbeds/counterexamples, with new erratum: unit-plaquette gauge-invariant eigenvalue is 1+2/n', not (1+1/n')^2. |
 | [W38_reproducibility_audit_check_script_index_sandbox_replay_and_defect.md](W38_reproducibility_audit_check_script_index_sandbox_replay_and_defect.md) | W38 slot audit: 1,438 Python files indexed; 364 eligible check scripts sandbox-replayed (257 PASS, 82 TIMEOUT, 19 FAIL_EXIT, 3 FAIL_TOKENS, 3 SKIPPED); 2 syntax errors, 8 third-party files, 151 check scripts lacking companion logs, 23 empty logs, 13 traceback logs and 40 missing report references exposed. |
+| [SESSION_LEDGER_QUEUE_AUDIT.md](SESSION_LEDGER_QUEUE_AUDIT.md) | Certified snapshot audit of session log, index, report coverage, and queue starvation |
 
 ## Existence, renormalization group, and series
 
