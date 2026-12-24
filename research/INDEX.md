@@ -685,6 +685,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_K420_CANONICAL.md](TORON_K420_CANONICAL.md) | Exact rational two-sided K=420 Ritz brackets, beta=1 trace bounds, all-beta threshold brackets (a=21/20 failure beta>=0.08819), certified sector table, and standalone exact-matrix certificates. |
 | [VNZ_HESSIAN_CONCAVITY.md](VNZ_HESSIAN_CONCAVITY.md) | Rigorous interval Hessian certificate plus Ewald cusp-cancellation identity proves V_nz<0 on the punctured fundamental Voronoi cube and exact Weyl-cell range [-3.374903941761,0]. |
 | [FINITE_BOX_HOLONOMY_DETERMINANTS.md](FINITE_BOX_HOLONOMY_DETERMINANTS.md) | Exact L=2,4 group-link lattice determinants and full finite-torus flat-chart lift ratios show relative-orientation dependence, box- and mass-dependent lift detection, individual inversion symmetry, and finite-group individual-class signature excess, with no actual-Wilson claim. |
+| [Adversarial_audit_of_the_K_238_toron_Ritz_certificate_and_toron_thresh.md](Adversarial_audit_of_the_K_238_toron_Ritz_certificate_and_toron_thresh.md) | Exact independent audit confirms the reduced-model K=238 Ritz constants and the conditional Toron control matrix, records explicit rounding, wording and Family-B countermodel errata, verifies the sharpened thresholds 0.0882/0.254, and leaves actual 4D Wilson targets open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
