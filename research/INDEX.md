@@ -262,6 +262,7 @@ the historical working archive and are listed here for provenance only.
 | [RG_LIM_2D_EXACT_COARSE_ACTIONS.md](RG_LIM_2D_EXACT_COARSE_ACTIONS.md) | Exact block-spin weight powering classifies ray RG-LIM in 2D Wilson gauge and gives a positive-density squarefree cutoff obstruction. |
 | [PRINCIPAL_BOX_SCHATTEN_ANALYTIC_BOUNDS.md](PRINCIPAL_BOX_SCHATTEN_ANALYTIC_BOUNDS.md) | Exact SCH_p-ray tightness identity, proved uniform analytic-kernel Schatten bounds, and sharp C^r obstruction on the fixed coarse torus |
 | [FLOOR_COMPATIBLE_PRINCIPAL_SEQUENCES.md](FLOOR_COMPATIBLE_PRINCIPAL_SEQUENCES.md) | Exact floor-compatibility census, cumulative-defect obstruction, and sharp floor-correction continuity results for principal floor boxes |
+| [PRINCIPAL_BOX_CERTIFIED_BENCHMARKS.md](PRINCIPAL_BOX_CERTIFIED_BENCHMARKS.md) | Machine-checked interval certificates for 2D SU(2)/U(1) principal-box thresholds, spectra, and atom counts; exact rational finite-group Sturm/PSD certificate; finite-window indistinguishability obstruction for (P)_s |
 
 ## Block averaging, operator inequalities, and obstructions
 
