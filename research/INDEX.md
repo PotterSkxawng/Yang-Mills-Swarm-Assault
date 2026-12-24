@@ -734,6 +734,7 @@ the historical working archive and are listed here for provenance only.
 | [LOCAL_GAUSSIAN_COHERENCE_DICHOTOMY.md](LOCAL_GAUSSIAN_COHERENCE_DICHOTOMY.md) | Local finite-range 4D Gaussian block laws give Theta(n'^3) diagonal coherence and Theta(1) weighted coherence uniformly in torus size, while nonlocal rank-one covariance gives Theta(n'^4); any nonzero local coarse-fibre cross mode is discontinuous at the common-mode-free endpoint. |
 | [fibre-margin-w40-chief-synthesis.md](fibre-margin-w40-chief-synthesis.md) | Sharp effective-range fibre margin and Schur ceiling, effective-margin consumer DAG, quartic SU(2) flat-limit D-block spectrum, ordered-phase cap/feasibility, and errata; actual Wilson weak-coupling uniform fibre margin remains open. |
 | [FIBRE_MARGIN_W40_LEDGER_AUDIT.md](FIBRE_MARGIN_W40_LEDGER_AUDIT.md) | Exact audit adjudicating 2D Z2 expectation values, varpi decimal, quartic SU(2) ordered-phase constant (1-1/n')^4 superseding cubic, effective-margin (W)=>M2 criterion, Lean gap, and updated open missing-estimate DAG |
+| [FLAT_LIMIT_SU2_DBLOCK_SPECTRUM_CORRECTION.md](FLAT_LIMIT_SU2_DBLOCK_SPECTRUM_CORRECTION.md) | Corrects the 4D SU(2) Wilson flat-limit full-space D-block minimum from (1-1/n')^3 to exact (1-1/n')^4 with one-vertex holonomy-conjugation minimizers and infimum 1/16; removes the cubic single-link claim for SU(2), confirms the Z2 branch, and strengthens the ordered-phase a0 lower edge to (2n0/(2n0-1))^4. |
 
 ## Block averaging, operator inequalities, and obstructions
 
