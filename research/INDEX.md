@@ -714,6 +714,7 @@ the historical working archive and are listed here for provenance only.
 | [C04_FVC_WEIGHTED_SLACK_CLEANROOM_RERUN.md](C04_FVC_WEIGHTED_SLACK_CLEANROOM_RERUN.md) | Independent 56-check clean-room certification of the four-torus FVC weighted slack allocation, 127-subset LP constants, shape tables, 47,089-profile optima, certified roots, neutral purity, sharp kernels, and five byte-identical pinned seed reruns with corruption controls. |
 | [FLUX_TWIST_OPENINGS.md](FLUX_TWIST_OPENINGS.md) | Scout map of newest flux/twist openings and top-five concrete residual attacks with exact credits and checks |
 | [TWISTED_RATIO_FULL_TIME_IDENTIFIABILITY.md](TWISTED_RATIO_FULL_TIME_IDENTIFIABILITY.md) | The complete infinite twisted-ratio table determines every flux-sector gap exactly, yet is blind to a trivial-centre spectator: twists alone give only X_T >= -log p_0(T), no upper bound on X_T, and no positive lower bound on the total spectral gap. |
+| [C05_sharp_weighted_coherence_constant_2_and_erratum.md](C05_sharp_weighted_coherence_constant_2_and_erratum.md) | Adjudicates the vs weighted-constant conflict: corrects the diagonal-only numerator and old 4-star values, proves K_W*=2 in the product-Gaussian testbed via a repaired L-chain, and keeps all actual-Wilson coherence targets OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
