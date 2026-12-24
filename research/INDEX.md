@@ -421,6 +421,7 @@ the historical working archive and are listed here for provenance only.
 | [CAUCHY_CHAIN_SHARPENING.md](CAUCHY_CHAIN_SHARPENING.md) | Improved inner-polydisc mixed-derivative ceiling 13/10 and exact six-leg minimal-tree chain count improving the p0=24 lower bound by a factor 720 |
 | [C11_L4_SCALAR_RESIDUAL_AND_SCALE_SECTION.md](C11_L4_SCALAR_RESIDUAL_AND_SCALE_SECTION.md) | Exact scalar two-loop residual erratum, minimal scalar matching lemma, and certified scale-section obstruction |
 | [SHARP_UNIFORM_BACKGROUND_O4C_RATES.md](SHARP_UNIFORM_BACKGROUND_O4C_RATES.md) | Exact spanning-tree/leg counting doubles the LOC2*->O4c kernel decay-rate ceiling from delta0/2 to delta0 and raises the finite-torus comparison ceiling to min(kappa0,delta0/4), with certified constants, c0 histogram, and sharp rate frontiers. |
+| [PINNED_GAUSSIAN_DETERMINANT_BEFF.md](PINNED_GAUSSIAN_DETERMINANT_BEFF.md) | Exact rational pinned one-plaquette SU(2) Wilson Gaussian-determinant cascade gives B_eff^pin=5511863/18874368 with PSD/interval certificates and a local-data obstruction; actual 4D Balaban B_eff remains OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
