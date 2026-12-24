@@ -459,6 +459,7 @@ the historical working archive and are listed here for provenance only.
 | [Trajectory_sharp_UV_transfer_red_team_all_pairs_threshold_corrected_nu.md](Trajectory_sharp_UV_transfer_red_team_all_pairs_threshold_corrected_nu.md) | Exact band counterexample refutes the all-pairs terminal-h trajectory threshold; proves sharp replacement D'/(h-rho)<=R1; confirms nu>2, sharp n0, last-window counterexample, and flags the conditional UV-OS frontier. |
 | [UV_OS_INDEPENDENT_REFEREE.md](UV_OS_INDEPENDENT_REFEREE.md) | Clean-room exact referee replication (101/0) and source locks (44/0): all-prefix terminal-h claim refuted, h>=h1 witnesses repaired, step invariance conditional on unit-lattice homogeneity, Lean beta_B inventory corrected to 14/12; actual-Wilson targets remain OPEN. |
 | [UV-OS-source-lock-redteam-audit.md](UV-OS-source-lock-redteam-audit.md) | Refutes the complete 13-site/11-file Lean beta_B lock inventory (correct 14/12 incl. Main10_1.lean:93) and certifies OCR, TeX-statement and DAG layers with 117 boundary-hardened checks. |
+| [UV_OS_CONSUMER_BRIDGE.md](UV_OS_CONSUMER_BRIDGE.md) | Certified consumer bridge from the UV-OS proof graph to Wall-I/Wall-II with exact constants, a missing parameter-feasibility node named, and two exact seed errata corrected. |
 
 ## Block averaging, operator inequalities, and obstructions
 
