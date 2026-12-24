@@ -673,6 +673,7 @@ the historical working archive and are listed here for provenance only.
 | [PRINCIPAL_BOX_FINITE_CORE.md](PRINCIPAL_BOX_FINITE_CORE.md) | Self-contained Lean 4 rational core for sector block traces, tightness/PTE, variable-block floor chains, eventual-exactness L-smooth theorem with erratum witness, rational constants, and conditional 2D threshold separation; actual 4D Wilson limits remain open. |
 | [PRINCIPAL_BOX_CLEAN_RERUN_W40.md](PRINCIPAL_BOX_CLEAN_RERUN_W40.md) | One-command pure-stdlib clean rerun reproduces 48 constant, floor-arithmetic, 2D-benchmark, finite-group and bridge-DAG checks with pinned manifest, deterministic output and negative controls. |
 | [PRINCIPAL_BOX_W40_OPENING_MAP.md](PRINCIPAL_BOX_W40_OPENING_MAP.md) | Source-locked W40 opening map for the principal-box limit campaign, updating the post-W39 ledger verdict and listing five concrete non-duplicated attacks with exact credits, constants, and kill tests; actual 4D SU(2) Wilson targets remain OPEN. |
+| [PRINCIPAL_BOX_BLOCKED_ROUTE_OBSTRUCTION_AND_REPAIR.md](PRINCIPAL_BOX_BLOCKED_ROUTE_OBSTRUCTION_AND_REPAIR.md) | The blocked principal-box route cannot run on the coarse spatial-link transfer operator (exact finite-group dimension/recurrence obstruction); at the correct partition/fibre level uniform coarse-action convergence gives all integer-time blocked traces, leaving uniform tightness as the exact tail input. |
 
 ## Block averaging, operator inequalities, and obstructions
 
