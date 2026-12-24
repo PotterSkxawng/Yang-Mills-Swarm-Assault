@@ -928,6 +928,7 @@ the historical working archive and are listed here for provenance only.
 | [FIBRE_MARGIN_SHARP_CONSTANTS_Z2_TESTBED.md](FIBRE_MARGIN_SHARP_CONSTANTS_Z2_TESTBED.md) | Exact-rational certification of (W) vs M2 edge sharpness, the sharp Schur-threshold-vs-fibre-margin bracket, and a rational finite-group block testbed. |
 | [SDPI_GRAM_COR102_DAG_N2.md](SDPI_GRAM_COR102_DAG_N2.md) | Conditional Corollary 102 chain closed with certified acyclic dependency DAG, sharp constants, and exact n^{-2} thresholds; actual Wilson inputs remain open. |
 | [N2_SDPI_GRAM_OPTIMIZER_AND_FRONTIER.md](N2_SDPI_GRAM_OPTIMIZER_AND_FRONTIER.md) | Exact finite-product optimizer and rational-certified thresholds on the n-2 SDPI Gram branch plus the constrained frontier. |
+| [C07_L1_SDPI_GRAM_CHAIN_AND_REFINED_RATES.md](C07_L1_SDPI_GRAM_CHAIN_AND_REFINED_RATES.md) | Complete C07-L1 proof chain with input independence, exact beta_W=0 window, precise open intermediate-rung lemma, and refined 0.11663 conditional rate |
 
 ## Existence, renormalization group, and series
 
