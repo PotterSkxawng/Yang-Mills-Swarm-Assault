@@ -761,6 +761,7 @@ the historical working archive and are listed here for provenance only.
 | [FINITE_HORIZON_NMINUS2_SDPI_GRAM_OPTIMIZER.md](FINITE_HORIZON_NMINUS2_SDPI_GRAM_OPTIMIZER.md) | Exact finite-horizon n^{-2} SDPI Gram optimizer, certified threshold brackets and closed forms, benchmark constants, and Wilson trial-budget arithmetic; actual Wilson inputs remain open |
 | [SDPI_FINITE_LEVEL_OPTIMIZER_CERTIFICATES.md](SDPI_FINITE_LEVEL_OPTIMIZER_CERTIFICATES.md) | Sturm/interval certificates for the finite-level SDPI product optimizer, sharp 2^{-k} convergence laws with exact constants, and a k=2 linear-slice counterexample; Wilson instantiation remains open |
 | [Certified_n_2_SDPI_boundary_budgets_sharpened_product_asymptotics_proo.md](Certified_n_2_SDPI_boundary_budgets_sharpened_product_asymptotics_proo.md) | Exact certified boundary thresholds and target budgets for the n^{-2} SDPI branch, second-order product asymptotics, a repaired strict-dominance proof, and exact Z/4 finite-group testbeds with explicit scope separators and no actual-Wilson overclaim. |
+| [COR102_ARBITRARY_RATE_AND_N2_REDTEAM.md](COR102_ARBITRARY_RATE_AND_N2_REDTEAM.md) | Independent audit confirms the arbitrary-coarse-rate Corollary 102 optimizer, records exact constant/quantifier/DAG errata, refutes finite-horizon sharpness outside varpi0=1/2, and keeps Wilson inputs open |
 
 ## Block averaging, operator inequalities, and obstructions
 
