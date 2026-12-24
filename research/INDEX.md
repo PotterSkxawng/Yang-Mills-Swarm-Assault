@@ -698,6 +698,7 @@ the historical working archive and are listed here for provenance only.
 | [FLUX_TWIST_DEPUTY_LEDGER_AUDIT.md](FLUX_TWIST_DEPUTY_LEDGER_AUDIT.md) | Independent governance audit of claim coverage, lane ownership, overlap flags, stale openings, check-log status, and scope hygiene, with all actual-Wilson targets left open. |
 | [STRONG_COUPLING_SHAPE_LP_FACES.md](STRONG_COUPLING_SHAPE_LP_FACES.md) | Exact strong-coupling asymptotics on rectangular tori classify every twist subset as LP-sharp or strictly ceilinged for cubic, S2 (both aspect orderings) and generic Wilson boxes. |
 | [FVC_FOUR_TORUS_SLACK_ALLOCATION_2.md](FVC_FOUR_TORUS_SLACK_ALLOCATION_2.md) | Exact finite-volume solution of the four-torus FVC weighted slack-allocation problem: sector-split neutral-purity theorem, sharp shape-saturated twist-package costs, certified root constants, complete total-measurement-budget frontier, rank-r purity allowances, and corrected prism identity; actual 4D SU(2) Wilson inputs remain open. |
+| [PRINCIPAL_TWIST_STRICT_MARGIN.md](PRINCIPAL_TWIST_STRICT_MARGIN.md) | Exact cubic principal-box reduction at q=2^34/63^8 with explicit constants; obstruction refuting uniform single-rectangle equivalence; 143-check audit. |
 
 ## Block averaging, operator inequalities, and obstructions
 
