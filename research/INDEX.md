@@ -445,6 +445,7 @@ the historical working archive and are listed here for provenance only.
 | [MOVING_CFN_WEIGHTED_FORCING_REDTEAM_AUDIT.md](MOVING_CFN_WEIGHTED_FORCING_REDTEAM_AUDIT.md) | Red-team audit: exact identities and weighted thresholds survive with explicit repairs; scalar-criterion quantifier counterexample; actual Wilson step-homogeneity remains open. |
 | [C12_MOVING_CFN_HOSTILE_REFEREE.md](C12_MOVING_CFN_HOSTILE_REFEREE.md) | Independent replication confirms moving-CFN, scalar-reduction, Abel and saturated-transient claims, refutes one tube-uniform necessity clause with an explicit orbit counterexample, and records proof/check errata; actual Wilson targets remain open. |
 | [L10_E1_BOUNDARY_ERRATA_AND_MINIMAL_LEMMA_SCOPE.md](L10_E1_BOUNDARY_ERRATA_AND_MINIMAL_LEMMA_SCOPE.md) | Red-team boundary audit finds two correction-level errata on the L10/E1 forcing frontier, pins minimal-lemma clause scope with an exact harmonic counterexample, and confirms normalization, sign, and constant hazards. |
+| [L10_E_MASSGAP_H2_CONSUMER_CONTRACT.md](L10_E_MASSGAP_H2_CONSUMER_CONTRACT.md) | Typed dependency DAG and exact constants for the L10/(E1)/(SI+) conditional chain feeding the E interface; zero-edge boundary for mass gap and H2; five overclaim and stale-source corrections |
 
 ## Block averaging, operator inequalities, and obstructions
 
