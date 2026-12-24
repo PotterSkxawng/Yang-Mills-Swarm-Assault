@@ -673,6 +673,7 @@ the historical working archive and are listed here for provenance only.
 | [UVWING_GAUSSIAN_ALLCHAOS_BARRIER.md](UVWING_GAUSSIAN_ALLCHAOS_BARRIER.md) | X2: complete proof that every L2 observable of a bounded-spectrum Gaussian field obeys E_n/Var >= m/M, closing all nonlinear/all-chaos Gaussian GC* witnesses; sharpness, parity counterexample, and W37 replication/errata (59 PASS/0 FAIL). |
 | [UVWING_GAUSSIAN_REDTEAM_X3.md](UVWING_GAUSSIAN_REDTEAM_X3.md) | Red-team audit of earlier Gaussian barrier: bounded-density extension beyond Gaussianity, exact two-site all-chaos optimum, mesoscopic sharpness, and smooth full-support thin-shell counterexample with covariance I |
 | [C21_LEAN_CORE_AND_CERTIFICATES.md](C21_LEAN_CORE_AND_CERTIFICATES.md) | Machine-checked 2-tensor resampling-Poincare core, exact rational certificates, and axiom audit for the C21 Gaussian barrier. |
+| [C21_independent_rerun_package_and_certified_clean_room_checks.md](C21_independent_rerun_package_and_certified_clean_room_checks.md) | F2 clean-room 45-PASS exact PSD certificates, 14-script C21 manifest rerun ALL PASS, and artifact audit flags |
 
 ## Existence, renormalization group, and series
 
