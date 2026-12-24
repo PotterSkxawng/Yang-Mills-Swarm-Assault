@@ -878,6 +878,7 @@ the historical working archive and are listed here for provenance only.
 | [C20_DILATION_CORE.md](C20_DILATION_CORE.md) | Lean 4 rational core (18 theorems, standard axioms), 980-check exact rational certificate, and exact w_j=32^j counterexample repairing the weighted dilation-defect criterion |
 | [C20_REPRODUCIBILITY.md](C20_REPRODUCIBILITY.md) | Independent stdlib rerun (853 PASS/0 FAIL) of dilation-defect weights, p=4 log-loss, endpoint/coexistence towers, and UPT/R0 separations; proves zeta(b)/16 norm for all b>1, flags earlier sign erratum, sharpens two-state tower defect constant. |
 | [DILATION_WEIGHT_HIERARCHY_TOWERS.md](DILATION_WEIGHT_HIERARCHY_TOWERS.md) | Exact two-weight inverse norm, complete log/iterated-log endpoint cone, and positivity-preserving tower saturation for the dilation defect |
+| [UVWING_B2_CONSUMER_BARRIERS.md](UVWING_B2_CONSUMER_BARRIERS.md) | Consumer-ready non-Gaussian resampling-Poincare barrier, exact Rademacher-mixture counterexample, and existence/UV/OPE DAG constants |
 
 ## See also
 
