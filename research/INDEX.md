@@ -358,6 +358,7 @@ the historical working archive and are listed here for provenance only.
 | [SDPI_CONSUMER_CONTRACT_E_H2_MASS_GAP.md](SDPI_CONSUMER_CONTRACT_E_H2_MASS_GAP.md) | Consumer-ready H2/mass-gap theorem cards and exact constants from the sharp SDPI Gram chain, with E separation, non-circular DAG, and nine certified errata. |
 | [EXACT_PRODUCT_SDP_THRESHOLDS_LEAN_CORE.md](EXACT_PRODUCT_SDP_THRESHOLDS_LEAN_CORE.md) | Exact brackets for SDPI boundary thresholds, Cor. 102 rational constants, Schur counterexamples, and axiom/statement-fidelity audit |
 | [LAYERED_PHASE_ERRATUM_AND_SEPARATOR_SURVIVAL.md](LAYERED_PHASE_ERRATUM_AND_SEPARATOR_SURVIVAL.md) | Odd-line exterior posterior omitted: exact witness 1/10 > 1/16 = m^4, corrected per-mode ceiling m^2, separator survives at BP_loc(n',1) |
+| [C08_SEPARATOR_CAPACITY_LEDGER.md](C08_SEPARATOR_CAPACITY_LEDGER.md) | BP_loc(n',1) does not imply H2 in the deterministic common-mode layered separator, with exact capacity constants and a correction to the 1-m^4 phase rule |
 
 ## Block averaging, operator inequalities, and obstructions
 
