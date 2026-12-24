@@ -209,6 +209,7 @@ the historical working archive and are listed here for provenance only.
 | [MOMENT_BOOTSTRAP_OBSTRUCTION.md](MOMENT_BOOTSTRAP_OBSTRUCTION.md) | Certified finite-moment no-go, PTE spectra for K<=6, truncated moment-cone minors, and 2D SU(2) interval benchmarks |
 | [Independent_Referee_Replication_Coherence_C_1_SDPI_Constants_Compressi.md](Independent_Referee_Replication_Coherence_C_1_SDPI_Constants_Compressi.md) | Independent proof/certification of repaired product-Gaussian C=1 coherence, sharp SDPI algebra, and compression ceiling |
 | [MOONSHOT_MOMENT_TENSOR_OBSTRUCTIONS.md](MOONSHOT_MOMENT_TENSOR_OBSTRUCTIONS.md) | Exact rational reflection-positive transfer counterexample for finite-moment gap bootstraps; exact SU(2) Wilson plaquette Schmidt spectrum and certified finite-rank lower bounds (D>=78,136,202 at beta=2.2) |
+| [MOMENT_BOOTSTRAP_NOGO_AND_CONSUMER_BRIDGE.md](MOMENT_BOOTSTRAP_NOGO_AND_CONSUMER_BRIDGE.md) | Exact same-rank moment-bootstrap counterexamples (K=2,3), sharp one-moment gap constants, rank/tail Newton-Weyl interface, and acyclic consumer DAG. |
 
 ## Block averaging, operator inequalities, and obstructions
 
