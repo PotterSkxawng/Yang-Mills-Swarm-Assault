@@ -759,6 +759,7 @@ the historical working archive and are listed here for provenance only.
 | [SDPI_NMINUS2_FINITE_HORIZON_GAP_LAWS.md](SDPI_NMINUS2_FINITE_HORIZON_GAP_LAWS.md) | Exact Theta(4^-k) finite-horizon boundary-threshold and optimizer gaps with exact constants, and exact 2^-k vs 4^-k finite-horizon rate-gap laws; 115/115 exact rational checks. |
 | [COR102_DAG_AND_ARBITRARY_VARPI_OPTIMIZER.md](COR102_DAG_AND_ARBITRARY_VARPI_OPTIMIZER.md) | Corrected non-circular Corollary 102 DAG and exact closed-form optimizer for every coarse BP accuracy, sharpening the conditional SDPI Gram rate bracket; actual Wilson inputs remain open |
 | [FINITE_HORIZON_NMINUS2_SDPI_GRAM_OPTIMIZER.md](FINITE_HORIZON_NMINUS2_SDPI_GRAM_OPTIMIZER.md) | Exact finite-horizon n^{-2} SDPI Gram optimizer, certified threshold brackets and closed forms, benchmark constants, and Wilson trial-budget arithmetic; actual Wilson inputs remain open |
+| [SDPI_FINITE_LEVEL_OPTIMIZER_CERTIFICATES.md](SDPI_FINITE_LEVEL_OPTIMIZER_CERTIFICATES.md) | Sturm/interval certificates for the finite-level SDPI product optimizer, sharp 2^{-k} convergence laws with exact constants, and a k=2 linear-slice counterexample; Wilson instantiation remains open |
 
 ## Block averaging, operator inequalities, and obstructions
 
