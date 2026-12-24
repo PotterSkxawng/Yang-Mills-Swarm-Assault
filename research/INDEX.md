@@ -838,6 +838,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_WEIGHTED_I1_OPE_WARD_CHAIN.md](W38_WEIGHTED_I1_OPE_WARD_CHAIN.md) | Exact weighted conditional-expectation norm dictionary, finite-volume Wilson block density bound and kappa=inf obstruction, exact OPE channel threshold and IB-eta endpoint theorem, subtraction lattice, and shortest conditional Ward/F3/Wightman/mass-gap chain. |
 | [COINCIDENT_SUBTRACTION_DISTRIBUTIONAL.md](COINCIDENT_SUBTRACTION_DISTRIBUTIONAL.md) | Exact homogeneous-distribution finite parts/residues for d_C=0,4,5,6,7, pole classification, sharpened d_C<=5 subtraction, 1301 exact checks and DAG audit. |
 | [C19_OPE_CHANNEL_CERTIFICATE.md](C19_OPE_CHANNEL_CERTIFICATE.md) | Exact stdlib certification of dictionary-aware d_C<=5 subtraction, damped log-endpoint window, all-channel aggregate constants, B4 parity and C19 chain; actual Wilson inputs OPEN |
+| [DEGREE5_SUBTRACTION_AND_TESTBEDS.md](DEGREE5_SUBTRACTION_AND_TESTBEDS.md) | Exact B4 Hom table for V5/DF quotient, exact channel/floor/OS testbeds, endpoint and density-floor audits |
 
 ## See also
 
