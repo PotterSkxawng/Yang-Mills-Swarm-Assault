@@ -761,6 +761,7 @@ the historical working archive and are listed here for provenance only.
 | [QUEUE_AUDIT.md](QUEUE_AUDIT.md) | Certified queue snapshot, FIFO starvation proof, orphan and duplicate load, gate preflight, and apply deadlock |
 | [Operations_audit_disk_hotspot_publication_tree_cache_incident_and_subm.md](Operations_audit_disk_hotspot_publication_tree_cache_incident_and_subm.md) | Resource and safety audit: 5.8 GB runaway log, transient publication-tree build cache, and certified submission-path traversal plus row-injection counterexamples |
 | [W38_Errata_Register_and_Primary_Verification.md](W38_Errata_Register_and_Primary_Verification.md) | W38 corrections to coherence Gram, product-measure Lemma D, polymer n=11 census, Dobrushin threshold, gauge compression, constant-flux actions; 86 exact checks |
+| [Pre_integration_public_audit_sanitizer_gaps_metadata_helpers_and_queue.md](Pre_integration_public_audit_sanitizer_gaps_metadata_helpers_and_queue.md) | Static audit of 208 latest candidates: 133 fail a hard pre-public check; bare repository phrase, metadata, helpers, leak patterns, and duplicate-queue collisions |
 
 ## Existence, renormalization group, and series
 
