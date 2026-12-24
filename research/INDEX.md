@@ -556,6 +556,7 @@ the historical working archive and are listed here for provenance only.
 | [CONSUMER_CONTRACT_E_MASS_GAP_H2.md](CONSUMER_CONTRACT_E_MASS_GAP_H2.md) | Scope-enforced consumer-ready statements and certified constants for Smith E, the E-conditional mass gap consequence and (H2), with a 18-entry overclaim register; all actual 4D SU(2) Wilson targets remain OPEN. |
 | [COHERENCE_C1_LEAN_CORE.md](COHERENCE_C1_LEAN_CORE.md) | Standalone Lean 4 machine check of the exact rational core behind the repaired C=1 product-Gaussian coherence bound, with axiom audit and exact arithmetic fidelity checks |
 | [WILSON_CLEAN_RERUN_23_SUITES.md](WILSON_CLEAN_RERUN_23_SUITES.md) | Hash-pinned manifest and clean isolated rerun of 23 exact computation suites: 23/23 pass, 12/12 harness self-tests, dependency and artifact-drift findings documented; Wilson inputs remain open. |
+| [TOP_FIVE_ATTACK_PACKAGES.md](TOP_FIVE_ATTACK_PACKAGES.md) | Scout and external mapping of hot recent openings into five falsifiable attack packages with exact credits, live W39 corrections, and kill tests |
 
 ## Block averaging, operator inequalities, and obstructions
 
