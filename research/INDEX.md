@@ -261,6 +261,7 @@ the historical working archive and are listed here for provenance only.
 | [PRINCIPAL_BOX_P_NO_ESCAPE.md](PRINCIPAL_BOX_P_NO_ESCAPE.md) | Exact atom dichotomy under trace convergence, a 2D positive-gauge no-partial-escape theorem, finite-time and tensor-product obstructions, and the missing 4D density-of-states input for (P)_s. |
 | [RG_LIM_2D_EXACT_COARSE_ACTIONS.md](RG_LIM_2D_EXACT_COARSE_ACTIONS.md) | Exact block-spin weight powering classifies ray RG-LIM in 2D Wilson gauge and gives a positive-density squarefree cutoff obstruction. |
 | [PRINCIPAL_BOX_SCHATTEN_ANALYTIC_BOUNDS.md](PRINCIPAL_BOX_SCHATTEN_ANALYTIC_BOUNDS.md) | Exact SCH_p-ray tightness identity, proved uniform analytic-kernel Schatten bounds, and sharp C^r obstruction on the fixed coarse torus |
+| [FLOOR_COMPATIBLE_PRINCIPAL_SEQUENCES.md](FLOOR_COMPATIBLE_PRINCIPAL_SEQUENCES.md) | Exact floor-compatibility census, cumulative-defect obstruction, and sharp floor-correction continuity results for principal floor boxes |
 
 ## Block averaging, operator inequalities, and obstructions
 
