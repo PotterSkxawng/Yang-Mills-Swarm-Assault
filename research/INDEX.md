@@ -826,6 +826,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_OS_REDTEAM.md](UV_OS_REDTEAM.md) | Exact sharp band comparison theorem, counterexample to a claimed g_*-sharpening, and UV-OS source-lock audit |
 | [UV_OS_REDTEAM_VERDICT.md](UV_OS_REDTEAM_VERDICT.md) | Independent source-page check corrects CRE (2.9) to (L+1), proves beta_B=0 Hyp collapse and vacuity of Lean trajectory_v/extensive_balaban under 0<=beta_B, and replicates UV-transfer algebra exactly. |
 | [BAND_ENVELOPE_LEAN_AUDIT.md](BAND_ENVELOPE_LEAN_AUDIT.md) | Sharp band-system comparison criterion, counterexample to universal g_*2, and exact 14-occurrence Lean print-lock register correcting the prior campaign undercounts |
+| [SHARP_UV_TRANSFER_AND_CONSUMER_CERTIFICATE.md](SHARP_UV_TRANSFER_AND_CONSUMER_CERTIFICATE.md) | Proved sharp comparison threshold and beta_B order repair, Lean B4/Hyp vacuousness lock, exact dyadic constants and minimal open-premise cuts, and scalar-E1 vs all-field E1 counterexample |
 
 ## See also
 
