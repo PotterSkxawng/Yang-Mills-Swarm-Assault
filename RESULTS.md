@@ -626,6 +626,7 @@ of the Yang-Mills mass gap.
 - **Exact layered class-function phase constants and single-link convolution norm** Exact phase-selection constants for layered nonabelian separators: latent-posterior factor replaces m^4 by m^2 Lambda(g)^2 rho_K(g,m); valid BP_loc rate for arbitrary real class functions and SU(2) classes; certified finite/compact table; exact D8 counterexample to the n'-link response parameter beta_{n'}.
 - **C08-L3 real class-function and SU(2) class separator testbeds with finite-box isotropic Wilson avoiding witness** Exact finite-group/SU(2)-class testbeds certify class-function layered separators (E'=0, C_A=infinity) and finite-box isotropic-Wilson rank/correlation dichotomy; actual 4D SU(2) Wilson remains OPEN.
 - **Annular 2D SU(2) Wilson strip decimation generates genuine two-loop couplings** Exact 2D SU(2) annular strip decimation yields W_L(A,B)=sum c_k^L/(k+1)^L chi_k(A)chi_k(B), positive, not additive single-boundary separable; leading two-loop coupling -x^L/2^L; actual 4D Wilson remains open.
+- **Weighted SU(2) spin-network norms and the sign(cos theta) obstruction to unweighted (CF)_SN** Weighted Plancherel contraction theorem for SU(2) spin-network norms and explicit sign(cos theta) counterexample to unweighted character-basis (CF)_SN; 52/52 exact checks; actual-Wilson (CF)_SN OPEN.
 
 ## See also
 
