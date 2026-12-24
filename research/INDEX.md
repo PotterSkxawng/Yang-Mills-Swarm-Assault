@@ -851,6 +851,7 @@ the historical working archive and are listed here for provenance only.
 | [C20_DILATION_TOWERS_UPT.md](C20_DILATION_TOWERS_UPT.md) | Exact envelope inversion theorem, sharp p=4 one-log amplification, positive tower with vanishing defect ratio and constant residual, log summability threshold b>1, and counterexample to (R_0)=>E. |
 | [LOG_LOSS_TOWER_UNIFORMIZATION.md](LOG_LOSS_TOWER_UNIFORMIZATION.md) | Exact cross-weight theorem for all alpha,beta; sharp tower uniformization; adjacent-step constructive path to E; sharp coexistence towers |
 | [W38_KP_POLYMER_RESPONSE_AND_UPT_BRIDGE.md](W38_KP_POLYMER_RESPONSE_AND_UPT_BRIDGE.md) | Uniform KP polymer response theorem, explicit (UPT)=>(R0)=>E constants, exact curved-log norms, and density-norm counterexample |
+| [W38_DILATION_TWO_WEIGHT_TOWER_BRIDGE.md](W38_DILATION_TWO_WEIGHT_TOWER_BRIDGE.md) | Exact two-weight inverse K(v,w) with log-loss norm zeta(alpha)/16, tower single-step collapse, integer-side sharp exponent towers and p=0 separation, and a two-box seed theorem for E |
 
 ## See also
 
