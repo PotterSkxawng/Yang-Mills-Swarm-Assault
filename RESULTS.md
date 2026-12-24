@@ -624,6 +624,7 @@ of the Yang-Mills mass gap.
 - **Sharp constants and acyclic dependency certificate for the SDPI-to-Corollary 102 chain** Exact rational certificates and an acyclic proof-carrying dependency DAG for the SDPI-to-Corollary 102 propagation chain, with the minimal open Wilson Gram package isolated.
 - **Boundary red team of coarse (H1) and diagonal-limit regularity** Coarse (H1) splits into diagonal (supplied by the restricted-range Cor. 166) versus strictly stronger all-tori; bounded-Z regularity is redundant under log|Z_k|=o(L_k a_k); nontriviality and the Def. 44 diagonal limit remain independent open inputs.
 - **Exact layered class-function phase constants and single-link convolution norm** Exact phase-selection constants for layered nonabelian separators: latent-posterior factor replaces m^4 by m^2 Lambda(g)^2 rho_K(g,m); valid BP_loc rate for arbitrary real class functions and SU(2) classes; certified finite/compact table; exact D8 counterexample to the n'-link response parameter beta_{n'}.
+- **C08-L3 real class-function and SU(2) class separator testbeds with finite-box isotropic Wilson avoiding witness** Exact finite-group/SU(2)-class testbeds certify class-function layered separators (E'=0, C_A=infinity) and finite-box isotropic-Wilson rank/correlation dichotomy; actual 4D SU(2) Wilson remains OPEN.
 
 ## See also
 
