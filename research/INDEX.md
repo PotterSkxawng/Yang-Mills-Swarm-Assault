@@ -823,6 +823,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_OS_CONSTANT_CERTIFICATES.md](UV_OS_CONSTANT_CERTIFICATES.md) | Exact-rational/interval certification of UV-transfer feasible region, defect/twist constants, and Bessel heat-kernel data (48 PASS / 0 FAIL) |
 | [C18_UV_OS_TESTBED.md](C18_UV_OS_TESTBED.md) | Exact finite-group/Gaussian testbed, 42 PASS/0 FAIL, plus two exact band-admissible counterexamples showing both Smith Prop 4.30 comparisons can fail at beta_B=0 |
 | [SMITH_DOUBLING_SHARPENED.md](SMITH_DOUBLING_SHARPENED.md) | Exact rational certificate replaces Smith C*=1708/25 by 68.18384, improving the E-driven uniform OS gap rate by >1.75x |
+| [UV_OS_REDTEAM.md](UV_OS_REDTEAM.md) | Exact sharp band comparison theorem, counterexample to a claimed g_*-sharpening, and UV-OS source-lock audit |
 
 ## See also
 
