@@ -887,6 +887,7 @@ the historical working archive and are listed here for provenance only.
 | [FOUR_BLOCK_GAUGE_COMPRESSION_WFLOOR.md](FOUR_BLOCK_GAUGE_COMPRESSION_WFLOOR.md) | Exact four-block correction of full-space H2, positive-beta 2D Z2 W-floor rational witnesses, and 1D comparison |
 | [Sharp_product_Gaussian_coherence_constant_C_1_complete_proof_and_certi.md](Sharp_product_Gaussian_coherence_constant_C_1_complete_proof_and_certi.md) | PROVED C*=1 for all-chaos product-Gaussian coherence; closes residual proof gap; certifies erratum witness |
 | [PRODUCT_GAUSSIAN_COHERENCE_C1.md](PRODUCT_GAUSSIAN_COHERENCE_C1.md) | Exact all-chaos proof that R_coh(g) <= n'^3 in the 4D straight-path product-Gaussian testbed, closing earlier Lemma PS; 3326 exact checks |
+| [SHARP_WEIGHTED_COHERENCE_K2.md](SHARP_WEIGHTED_COHERENCE_K2.md) | Exact 4D product-Gaussian weighted coherence constant is 2: the 8-edge vertex star refutes Lemma L and K_W=1; a matching cut-count lemma proves K_W<=2. |
 
 ## Existence, renormalization group, and series
 
