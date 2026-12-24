@@ -613,6 +613,7 @@ the historical working archive and are listed here for provenance only.
 | [CERTIFIED_COMPUTATION_AUDIT_C01_C05.md](CERTIFIED_COMPUTATION_AUDIT_C01_C05.md) | Independent pass/fail audit with corrected constants and explicit errata for principal-box interval certificates, constant-mode Ritz traces, and weighted-coherence 4-star values |
 | [CERTIFIED_COMPUTATION_AUDIT_C06_C10.md](CERTIFIED_COMPUTATION_AUDIT_C06_C10.md) | Clean-room rerun of 257 C06-C10 exact checks; one anchor-count refutation and minor errata |
 | [C11_C15_CERTIFIED_COMPUTATION_AUDIT.md](C11_C15_CERTIFIED_COMPUTATION_AUDIT.md) | Independent clean-room rerun of C11-C15 certified computations with pass/fail table and nine localized errata |
+| [C20_ALTERNATE_FRAMEWORK_FINITE_CORE_AUDIT.md](C20_ALTERNATE_FRAMEWORK_FINITE_CORE_AUDIT.md) | Independent clean-room recomputation and deterministic replay of model-class finite cores; one documentation erratum, no scope promotion |
 
 ## Block averaging, operator inequalities, and obstructions
 
