@@ -542,6 +542,7 @@ the historical working archive and are listed here for provenance only.
 | [C18_LEDGER_LANE_AUDIT.md](C18_LEDGER_LANE_AUDIT.md) | Final lane census of the exploitation campaign: owner-rotation adjudication adopted, weighted-coherence and Ritz lanes converged, jump in report intake to 20/20, and unpatched estimator/frontier errata plus stale citations flagged. |
 | [EXACT_CROSS_A_GRAM_WEIGHTED_COHERENCE.md](EXACT_CROSS_A_GRAM_WEIGHTED_COHERENCE.md) | Exact Gram audit corrects multi-edge weighted-coherence formulas in the product-Gaussian testbed; sharp lower-bound and 1/4-refutation conclusions survive. |
 | [CERTIFIED_K238_A1_TORON_RITZ.md](CERTIFIED_K238_A1_TORON_RITZ.md) | Exact certification at Gaussian parameter a=1 gives Omega_allow(238,1)>6.54 and all-beta (B0) failure for beta>=22053/250000 in the reduced constant-mode toron model. |
+| [SHARP_WEIGHTED_COHERENCE_KW2.md](SHARP_WEIGHTED_COHERENCE_KW2.md) | Exact 8-star family refutes Lemma L and gives R_w -> 2; cut-interior inequality proves R_w <= 2n'/(n'+3) < 2, so the product-Gaussian weighted-coherence constant is K_W=2 sharp. |
 
 ## Block averaging, operator inequalities, and obstructions
 
