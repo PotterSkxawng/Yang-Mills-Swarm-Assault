@@ -637,6 +637,7 @@ of the Yang-Mills mass gap.
 - **Exact finite-volume block counts and sharpened Wilson density floor** Exact touching-link/plaquette counts for an n^4 block sharpen the finite-volume Wilson density floor constant from 768 to 24 beta n^4 (exact 6 beta n^2(n+1)^2); kappa=infinity obstruction persists; actual Wilson floor OPEN.
 - **C14 consumer-DAG bridge: weighted OPE/subtraction results mapped to Wall-I, Wall-II, and constructive existence** C14 consumer bridge: accepted OPE/floor/subtraction results attach only at node I2; Wall-I and Wall-II cut sets unchanged, exact constants and cut sets certified (192/0).
 - **UV-wing bridge map: exact constants and missing hypotheses for Wall-I/Wall-II and existence consumers** Bridge map from UV-wing Gaussian/bounded-density resampling barriers to Wall-I/Wall-II/existence consumers, with exact constants and every missing Wilson hypothesis; actual Wilson targets remain OPEN.
+- **Pinned clean rerun of UV-wing Gaussian and bounded-density barrier checks** Pinned 16-entry clean rerun of the UV-wing barrier checks passes byte-identically; independent clean-room recheck 42/42; minor quadratic Wick ratio erratum corrected (6/5, not 3/5).
 
 ## See also
 
