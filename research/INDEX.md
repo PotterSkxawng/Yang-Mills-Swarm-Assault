@@ -214,6 +214,7 @@ the historical working archive and are listed here for provenance only.
 | [CHIEF_REFEREE_C18_C22.md](CHIEF_REFEREE_C18_C22.md) | Referee verdict across C18-C22: sharp C18 band criterion and exact counterexamples; C19 B4 selection/1373 adjudication; C20 CB1 threshold; C21 Gaussian/tilt barriers; C22 nonabelian separators |
 | [EXACT_SERIES_CERTIFIED.md](EXACT_SERIES_CERTIFIED.md) | Independent area-16 support/spin-network re-evaluation; counterexample to old E_c1 series from even-spin faces with nonzero mod-2 boundary; corrected coefficients and combinatorial checks |
 | [ROUTE_MAP_OPEN_PROBLEMS_STATUS_UPDATE.md](ROUTE_MAP_OPEN_PROBLEMS_STATUS_UPDATE.md) | Wave-wide route-map deltas, conflict adjudications, errata, and integrator-ready public-document updates with 669 exact checks |
+| [COST18_BOREL_JET_AND_MOBIUS_NEGATIVE_SUPPORTS.md](COST18_BOREL_JET_AND_MOBIUS_NEGATIVE_SUPPORTS.md) | Exact cost<=18 Borel jet including u^2 log u and Stokes correction; first lattice-embeddable negative connected E_c1 graph supports at area 18; edge-manifold sign audit. |
 
 ## Block averaging, operator inequalities, and obstructions
 
