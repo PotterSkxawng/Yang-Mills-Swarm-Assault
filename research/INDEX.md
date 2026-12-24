@@ -661,6 +661,7 @@ the historical working archive and are listed here for provenance only.
 | [PRINCIPAL_BOX_CHAIN_RG_OBSTRUCTION.md](PRINCIPAL_BOX_CHAIN_RG_OBSTRUCTION.md) | Repairs the shortest-chain reduction and tail step for the principal-box trace limit, and constructs a strictly positive reflection-positive cubic transfer family with nontrivial all-ray coarse limit that fails full trace convergence. |
 | [principal-box-p-s-hankel-variational-4d-benchmarks.md](principal-box-p-s-hankel-variational-4d-benchmarks.md) | Exact Hankel determinant criterion and scaling-window characterization for (P)_s; local 4D finite-group projector counterexample with finite flux atoms; 4D free-Maxwell infinite-atom benchmark; actual SU(2) Wilson remains open. |
 | [FIBRE_OS_TRANSFER_MEMORY_CEILING.md](FIBRE_OS_TRANSFER_MEMORY_CEILING.md) | The exact blocked transfer operator is the L-th power of the fine transfer operator on the fine boundary fibre; for finite abelian gauge in spatial dimension at least two no smaller coarse spatial-link operator can reproduce blocked torus traces, with sharp memory lower bounds and an exact 2+1D Z2 minimal-dimension certificate. |
+| [PRINCIPAL_BOX_REGULARITY_SCHATTEN_HIERARCHY.md](PRINCIPAL_BOX_REGULARITY_SCHATTEN_HIERARCHY.md) | Uniform C^m kernel bounds on a D-torus imply Schatten-p bounds for p>D/m; sharp finite-order gauge-action families have exact threshold 1/(m+1); the repaired fibre/OS route keeps (U)_ray as the minimal open Wilson tail lemma. |
 
 ## Block averaging, operator inequalities, and obstructions
 
