@@ -509,6 +509,7 @@ the historical working archive and are listed here for provenance only.
 | [E4_COARSE_FINE_OBSTRUCTION.md](E4_COARSE_FINE_OBSTRUCTION.md) | A translation-invariant finite Z2 link model with uniform product coarse block law and exterior-determining fine support has E'=0 while averaged winding loops have positive variance, isolating the missing non-degeneracy lemma for 4D SU(2) Wilson. |
 | [Gauge_invariant_Wilson_mixture_covariance_witness_with_exact_2D_Z2_cer.md](Gauge_invariant_Wilson_mixture_covariance_witness_with_exact_2D_Z2_cer.md) | Mixture of Haar and flat-connection Wilson measures gives bounded gauge-invariant plaquette density with E_n/Var <= 128(n/L)^4 -> 0 along the UV wing; exact rational 2D Z2 tables certify identities and barriers. |
 | [UVWING_C16L2_CERTIFIED_CLASS_NOGO.md](UVWING_C16L2_CERTIFIED_CLASS_NOGO.md) | Uniformly Poincare-coercive classes cannot satisfy UV-wing covariance lower bounds, and Gaussian Maxwell forces SVG-W exponent gamma <= 6; exact certificates and corruption tests. |
+| [BOUNDED_DENSITY_RESAMPLING_FINITE_TESTBEDS.md](BOUNDED_DENSITY_RESAMPLING_FINITE_TESTBEDS.md) | Exact finite testbeds certify the bounded-density all-chaos resampling-Poincare barrier, give exact lambda_1=1-eps on a 2-bit parity tilt (a/b not sharp), check a finite-group Z2 gauge sector, and certify the smooth parity+Gaussian covariance counterexample; actual 4D SU(2) Wilson remains open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
