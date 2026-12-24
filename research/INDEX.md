@@ -704,6 +704,7 @@ the historical working archive and are listed here for provenance only.
 | [ALL_T_SEMIGROUP_TWIST_SHARPNESS.md](ALL_T_SEMIGROUP_TWIST_SHARPNESS.md) | Exact algebraic all-T positive-semigroup thresholds for cubic partial-twist classes, strictly below fixed-time LP constants, with proof that the restriction does not transfer to single-time finite-N Wilson thresholds. |
 | [EXACT_4D_Z2_ANISOTROPIC_TWIST_TABLE.md](EXACT_4D_Z2_ANISOTROPIC_TWIST_TABLE.md) | Exact rational 4D Z2 anisotropic transfer tables on 154 certified rows, 46 witness rows where the cubic single-axial threshold fails on S2 boxes, certified crossing times and no-switching/ordering verdict; actual 4D SU(2) Wilson remains open. |
 | [CERTIFIED_BETA1_SU2_SLICE_GAPS.md](CERTIFIED_BETA1_SU2_SLICE_GAPS.md) | Exact-rational interval certificate for the beta=1 truncated 4D SU(2) Wilson 1^3 slice: vacuum ground, weight-gap ordering, single-time trace dominance, X_T<=c for T>=10, independent verifier and 27 corruption controls. |
+| [SHAPE_RESOLVED_LP_ACTUAL_WILSON_BOXES.md](SHAPE_RESOLVED_LP_ACTUAL_WILSON_BOXES.md) | Exact strong-coupling strong/weak classification of shape-resolved LP twist-threshold attainment on actual finite 4D SU(2) Wilson boxes (cubic axial basis K=3/2, S2 short-pair cap/5-set K=1, otherwise strict slack), with cross-shape obstruction, certified finite-beta bracket, 2D Z2 toy separator, and errata. |
 
 ## Block averaging, operator inequalities, and obstructions
 

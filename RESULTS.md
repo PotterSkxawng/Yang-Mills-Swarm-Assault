@@ -658,6 +658,7 @@ of the Yang-Mills mass gap.
 - **Kernel-Checked Rational Core and Independent Certificate for the K=238 Toron Ritz Threshold** Kernel-checked Lean rational core and independent inertia/Taylor certificate for the K=238 toron Ritz intervals and all-beta threshold at a=21/20 and a=1, with one rounding erratum repaired.
 - **Four-torus FVC weighted slack allocation: exact sector-split theorem, measurement-budget frontier, and neutral-purity allowances** Exact four-torus FVC weighted slack-allocation frontier with certified constants and neutral-purity rank-r allowances; actual-Wilson inputs remain open.
 - **Exact 4D Z2 anisotropic twisted-ratio table, cubic-threshold obstruction, and crossing certificates** Exact 4D Z2 anisotropic twisted-ratio table: cubic single-axial threshold fails on S2 box (46 exact witnesses), sharp crossing and sector-ordering certificates.
+- **Shape-resolved LP thresholds on actual finite Wilson boxes: strong-coupling attainment and slackness** Actual finite-box strong-coupling shape-resolved LP attainment classified: cubic {1,2,4} K=3/2 and S2 short-pair {1,2,5,6}/{1,2,4,5,6} K=1 sharp; all other spanning sets strictly slack; cubic single-axial transplant refuted on (1,1,2); checks 51 PASS / 0 FAIL.
 
 ## See also
 
