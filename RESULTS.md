@@ -615,6 +615,7 @@ of the Yang-Mills mass gap.
 - **Bidisc mixed-derivative extremal and non-autonomous moving-CFN classification** bidisc extremal bracket [1.01863921,4/3) with linear class exact 1; non-autonomous moving-CFN classification theorem.
 - **O(4)-equivariant Taylor-order-2 quotient obstruction in C19 OPE subtraction** proves Hom_O4(Sym^2 R4 x R4, V5/DF)=1 at Taylor order 2 with explicit integer witness, sharpening the C19 d_C=5 quotient obstruction beyond B4 symmetry.
 - **All-chaos compressed-SDPI bound kappa <= 1/(2 n'^2) in the product-Gaussian block testbed** proved kappa <= 1/(2 n'^2) for all product-Gaussian block-chaos sectors (sharp asymptotic constant 1/2 via adjacent (1,1) sector); 10489 exact checks PASS.
+- **Certified K=420 full-invariant toron Ritz intervals and all-beta exclusion** Certified K=420 full SO(3)-invariant toron Ritz spectrum with exact rational inertia intervals; B/delta=696.136142, Omega_allow>6.5455, reduced-model all-beta exclusion for beta>=0.0882060.
 
 ## See also
 
