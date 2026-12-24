@@ -747,6 +747,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_C05_C08_Chief_Referee_Triage_Certified_Errata_Replication_and_Regi.md](W38_C05_C08_Chief_Referee_Triage_Certified_Errata_Replication_and_Regi.md) | Triage of campaigns C05-C08 with independent 26-check certification, C07 0.600203 endpoint erratum, C08 KP-budget/basis repairs, and integrator correction ledger |
 | [Chief_Referee_C09_C12_adjudicated_ledger_errata_and_exact_checks.md](Chief_Referee_C09_C12_adjudicated_ledger_errata_and_exact_checks.md) | Triage of C09-C12: exact series/Borel closure, product-Gaussian C=1 proof gap and corrected tables, fibre-margin counterexamples, SDPI errata, and 64 independent checks |
 | [CHIEF_REFEREE_C13_C17.md](CHIEF_REFEREE_C13_C17.md) | Triage of campaigns C13-C17: exact model-class verdicts, Lemmas/erratum corrections, and OPEN actual-Wilson status |
+| [Chief_referee_C23_C25_and_coherence_adjudication_pair_certificate_repa.md](Chief_referee_C23_C25_and_coherence_adjudication_pair_certificate_repa.md) | Product-Gaussian C=1 proved via pair-certificate repair; corrected finite pair and weighted tables; global claim/label/inbox audit; C23-C25 triage |
 
 ## Existence, renormalization group, and series
 
