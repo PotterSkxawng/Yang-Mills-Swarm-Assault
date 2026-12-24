@@ -691,6 +691,7 @@ the historical working archive and are listed here for provenance only.
 | [C22_FORMALIZATION_CERTIFICATES.md](C22_FORMALIZATION_CERTIFICATES.md) | Kernel-checked Lean rational core + 20-group census + exact big-int FT-W counterexample certificates + optimizer erratum + public Lean statement-fidelity audit |
 | [W38_C22_NONABELIAN_REPRO.md](W38_C22_NONABELIAN_REPRO.md) | Independent 187-check C22 reproduction; nonabelian BP_loc proof closure; full-support forward separators for all finite groups; SC-W/Gamma errata |
 | [WALL_BRIDGES_NONFLAT_FINITE_GROUP_OBSTRUCTION.md](WALL_BRIDGES_NONFLAT_FINITE_GROUP_OBSTRUCTION.md) | Exact nonabelian non-flat multi-orbit constrained pure-link separator with H1, H2(1,1,1), full BP and BP_loc all holding yet D=15 log(/G///Z/)>2/137; state map for Campaign C22. |
+| [W38_C23_LEAN_SYNTHESIS.md](W38_C23_LEAN_SYNTHESIS.md) | Clean-room recompile and automatic #print axioms audit of 40 W38 Lean cores (1,695 declarations), public Lean tree certification, coherence-conflict adjudication, and doc/import errata. |
 
 ## Existence, renormalization group, and series
 
