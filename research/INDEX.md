@@ -608,6 +608,7 @@ the historical working archive and are listed here for provenance only.
 | [CHIEF_REFEREE_C13_C16.md](CHIEF_REFEREE_C13_C16.md) | Independent referee audit confirms campaign verdicts and exact constants while isolating and repairing seed errata: C13 trajectory-sharp witness, C14 physical first-order multiplicity 889 and margin sigma=1/kappa<1, C15 exact 1027/1028 boundary and K(w)=1/8 counterexample, C16 model barriers/counterexamples; actual Wilson targets remain open. |
 | [CROSS_CAMPAIGN_REFEREE_AUDIT.md](CROSS_CAMPAIGN_REFEREE_AUDIT.md) | Cross-campaign audit reconciles corrected C17 series and Borel constants, verifies statement fidelity with all actual-Wilson targets open, and issues line-locked errata plus public-submission fixes. |
 | [WALL_CLUSTER_COORDINATION.md](WALL_CLUSTER_COORDINATION.md) | Reproducible census of eight wall-cluster campaigns: all actual-Wilson bottlenecks remain open; flags stale ledger owners, unstaffed decisions, overlap clusters, and cross-campaign hand-offs. |
+| [EXPLOITATION_MOONSHOT_PRIORITY_CARDS.md](EXPLOITATION_MOONSHOT_PRIORITY_CARDS.md) | Coordination audit of the exploitation/moonshot cluster with 12 ranked priority cards, lane-integrity flags, and 19/19 verified source anchors |
 
 ## Block averaging, operator inequalities, and obstructions
 
