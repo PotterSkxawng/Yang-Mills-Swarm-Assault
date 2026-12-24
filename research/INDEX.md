@@ -836,6 +836,7 @@ the historical working archive and are listed here for provenance only.
 | [SHARP_CONSTANTS_APPENDIX.md](SHARP_CONSTANTS_APPENDIX.md) | Exact log-power channel sums, sharp IB-eta extremal constants, adaptive subtraction fractional-part window, cap-1 subtraction no-go, profile criterion, and B4 character certificate |
 | [B4_QUOTIENT_OBSTRUCTION_DC5.md](B4_QUOTIENT_OBSTRUCTION_DC5.md) | Exact B4 character/Molien computation: Hom_{B4}(Sym^2 R4 x R4, V5/DF)=4, exposing a non-total-derivative degree-5 sector missed by the frame-transport representation of K_j and required in exact d_C<=5 coincident subtraction. |
 | [W38_WEIGHTED_I1_OPE_WARD_CHAIN.md](W38_WEIGHTED_I1_OPE_WARD_CHAIN.md) | Exact weighted conditional-expectation norm dictionary, finite-volume Wilson block density bound and kappa=inf obstruction, exact OPE channel threshold and IB-eta endpoint theorem, subtraction lattice, and shortest conditional Ward/F3/Wightman/mass-gap chain. |
+| [COINCIDENT_SUBTRACTION_DISTRIBUTIONAL.md](COINCIDENT_SUBTRACTION_DISTRIBUTIONAL.md) | Exact homogeneous-distribution finite parts/residues for d_C=0,4,5,6,7, pole classification, sharpened d_C<=5 subtraction, 1301 exact checks and DAG audit. |
 
 ## See also
 
