@@ -723,6 +723,7 @@ the historical working archive and are listed here for provenance only.
 | [Actual_SU_2_Wilson_Leading_Order_Cross_A_Gram_and_Failure_of_A_Seam_Or.md](Actual_SU_2_Wilson_Leading_Order_Cross_A_Gram_and_Failure_of_A_Seam_Or.md) | Leading small-coupling actual 4D SU(2) Wilson block leakage for the gauge-invariant coarse-plaquette trial has nonzero cross-cut inner product beta_W^2 n'^4/16 + O(beta_W^3) between disjoint cut sets, refuting old A-seam orthogonality for actual Wilson; all-order coherence remains open. |
 | [COHERENCE_M2_TRANSPORT_CLOSURE_AND_SEAM_OBSTRUCTION.md](COHERENCE_M2_TRANSPORT_CLOSURE_AND_SEAM_OBSTRUCTION.md) | Weighted transport kappa<=2/[n'(n'+3)] closes in the product-Gaussian testbed; SITE/BASE seam offsets are exact geometry only; the cut-overlap seam kernel fails for actual Wilson at leading order beta_W^2, isolating the minimal missing coherence/row-sum and fibre-margin inputs |
 | [WEIGHTED_NON_GAUSSIAN_COHERENCE.md](WEIGHTED_NON_GAUSSIAN_COHERENCE.md) | Exact fine-space certificate of weighted coherence for non-Gaussian product laws, finite-alphabet star8 Lemma L counterexample, and product-Haar weighted degeneracy |
+| [C05_WEIGHTED_COHERENCE_PSD_STURM_CERTIFICATES.md](C05_WEIGHTED_COHERENCE_PSD_STURM_CERTIFICATES.md) | Exact rational PSD/inertia and Sturm interval certificates repair the sharp product-Gaussian weighted constant K_W=2 proof, correct the diagonal-only 4-star erratum, and certify seam and dense-RP common-mode spectra |
 
 ## Block averaging, operator inequalities, and obstructions
 
