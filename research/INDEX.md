@@ -443,6 +443,7 @@ the historical working archive and are listed here for provenance only.
 | [L10_MOVING_CFN_CERTIFIED_BUNDLE.md](L10_MOVING_CFN_CERTIFIED_BUNDLE.md) | Machine-checkable polynomial, orthant, interval and corruption certificates for the moving-CFN residual identity, C_v dominance, B uniqueness and saturated B_eff transient bounds. |
 | [Exact_testbeds_for_the_scalar_reduction_uniformity_is_load_bearing_alt.md](Exact_testbeds_for_the_scalar_reduction_uniformity_is_load_bearing_alt.md) | Exact rational testbeds verify the scalar reduction; model-class counterexamples show uniform contraction and Lipschitz bounds are necessary; rate/forcing frontiers certified. |
 | [MOVING_CFN_WEIGHTED_FORCING_REDTEAM_AUDIT.md](MOVING_CFN_WEIGHTED_FORCING_REDTEAM_AUDIT.md) | Red-team audit: exact identities and weighted thresholds survive with explicit repairs; scalar-criterion quantifier counterexample; actual Wilson step-homogeneity remains open. |
+| [C12_MOVING_CFN_HOSTILE_REFEREE.md](C12_MOVING_CFN_HOSTILE_REFEREE.md) | Independent replication confirms moving-CFN, scalar-reduction, Abel and saturated-transient claims, refutes one tube-uniform necessity clause with an explicit orbit counterexample, and records proof/check errata; actual Wilson targets remain open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
