@@ -902,6 +902,7 @@ the historical working archive and are listed here for provenance only.
 | [SHARP_WEIGHTED_COHERENCE_K2.md](SHARP_WEIGHTED_COHERENCE_K2.md) | Exact 4D product-Gaussian weighted coherence constant is 2: the 8-edge vertex star refutes Lemma L and K_W=1; a matching cut-count lemma proves K_W<=2. |
 | [Product_law_coherence_beyond_Gaussianity_and_non_abelian_character_cha.md](Product_law_coherence_beyond_Gaussianity_and_non_abelian_character_cha.md) | Product-law lift of the sharp C=1 coherence theorem to symmetric iid two-half laws, product-Haar SU(2) character-chaos degeneracy, non-abelian coupled testbeds, and exact rational certification. |
 | [COHERENCE_CONSUMER_CONTRACT_AND_SCOPE.md](COHERENCE_CONSUMER_CONTRACT_AND_SCOPE.md) | Exact scope map, transport constants, budget and price lemma, non-product counterexample, and live weighted-coherence corrections for coherence-based mass-gap transport |
+| [Coherence_and_weighted_coherence_status_exact_correction_and_five_atta.md](Coherence_and_weighted_coherence_status_exact_correction_and_five_atta.md) | Line-locked coherence status map corrected weighted 4-star values and five concrete attacks |
 
 ## Existence, renormalization group, and series
 
