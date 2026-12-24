@@ -570,6 +570,7 @@ the historical working archive and are listed here for provenance only.
 | [Finite_group_2D_lattice_testbed_for_Schwinger_Dyson_IBP_loop_moment_tr.md](Finite_group_2D_lattice_testbed_for_Schwinger_Dyson_IBP_loop_moment_tr.md) | Exact 2D Z2 lattice gauge computation: the full IBP hierarchy determines all loop expectations, while finite-length truncated loop+IBP bootstraps admit explicit positive spurious measures. |
 | [YANG_MILLS_MODEL_CLASS_OBSTRUCTIONS_AUDIT.md](YANG_MILLS_MODEL_CLASS_OBSTRUCTIONS_AUDIT.md) | Independent exact audit confirms exact-RG and constructive-route model-class obstructions, corrects a character-rank sum and seam-tensor index pairing, and flags a live certificate failure; actual 4D SU(2) Wilson remains open. |
 | [Independent_referee_audit_of_alternate_framework_moonshot_results.md](Independent_referee_audit_of_alternate_framework_moonshot_results.md) | From-scratch replication of 15 certificates (13963 checks) and 199 independent exact checks with 0 failures, eight precision errata; actual 4D Wilson mass gap remains open |
+| [TRACE_BOUNDARY_FIXED_DIMENSION.md](TRACE_BOUNDARY_FIXED_DIMENSION.md) | Newton identities fix the trace-bootstrap threshold at dimension d=K+1 (d=K+2 if the Perron eigenvalue is known), with exact strictly positive rational counterexample pairs at the sharp boundary; actual 4D SU(2) Wilson remains open. |
 
 ## Block averaging, operator inequalities, and obstructions
 

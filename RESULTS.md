@@ -643,6 +643,7 @@ of the Yang-Mills mass gap.
 - **Corrected series scope, public errata register, and consumer constants card** Corrected connected-odd cost<=16 series and Borel jet (Q0=-10477264, Q1=-457158936, Q2=-4768567617); public errata register for old-support full beta^18 claims; consumer scope card (actual 4D SU(2) Wilson E/mass gap/H2/O4c OPEN).
 - **Exact cross-A Gram erratum for weighted coherence** Corrected exact R_coh and R_w closed forms for the four-star and perpendicular shared-vertex supports by restoring cross-cut-set Gram terms; multi-edge exact values revised, qualitative K_W>=1 and K_W!=1/4 survive.
 - **Sharp weighted coherence K_W=2 and refutation of the 1/n' lemma** Weighted coherence constant in the product-Gaussian testbed is exactly 2, refuting the claimed 1.
+- **Sharp fixed-dimension boundary and counterexamples for transfer-matrix trace bootstraps** Exact rational minimal-dimension trace-bootstrap counterexamples sharpen the finite-volume transfer-matrix obstruction.
 
 ## See also
 
