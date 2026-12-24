@@ -222,6 +222,7 @@ the historical working archive and are listed here for provenance only.
 | [Product_Gaussian_coherence_C_1_proved_via_signed_tag_frequency.md](Product_Gaussian_coherence_C_1_proved_via_signed_tag_frequency.md) | Exact all-chaos proof R_coh <= n'^3 with sharp constant 1, plus certified checks and cross-A audit |
 | [Product_Gaussian_coherence_vertex_reduction_and_exact_two_path_closure.md](Product_Gaussian_coherence_vertex_reduction_and_exact_two_path_closure.md) | Concavity vertex reduction, exact /S/≤2 closure of R_coh≤n'^3, and certified 4-edge <1 check |
 | [TORON_K238_CERTIFIED.md](TORON_K238_CERTIFIED.md) | Exact SO(2) weight-block certification gives Omega_allow(238)>6.528 in the constant-mode toron model and corrects a float reference. |
+| [K210_TORON_RITZ_CERT.md](K210_TORON_RITZ_CERT.md) | Exact rational K=210 constant-mode toron certificate: lambda_1<4.804967, B/delta>680.71, Omega_allow>6.523, (B-degree) fails for beta>=0.0883 in local-chart model |
 
 ## Block averaging, operator inequalities, and obstructions
 
