@@ -726,6 +726,7 @@ the historical working archive and are listed here for provenance only.
 | [Certified_computation_replication_engine_and_Lean_kernel_audit.md](Certified_computation_replication_engine_and_Lean_kernel_audit.md) | Independent exact replication (100 PASS/0 FAIL), 23-theorem kernel-checked rational core, and public/W38 Lean axiom/sorry audit |
 | [Certified_computation_and_interval_replication_engine_C24_F2.md](Certified_computation_and_interval_replication_engine_C24_F2.md) | Independent pure-stdlib exact/interval engine, 61-check battery, 25-slot isolated replay, and cross-campaign dependency/artifact audit |
 | [Campaign_C25_moonshot_alternate_framework_theorems_and_obstructions.md](Campaign_C25_moonshot_alternate_framework_theorems_and_obstructions.md) | Exact transfer-matrix bootstrap no-go, 2D exact-RG non-closure, loop-moment counterexample, heat-bath gap; 4D Wilson OPEN. |
+| [SHARP_1D_ALLCHAOS_SDPI_EXTREMUM.md](SHARP_1D_ALLCHAOS_SDPI_EXTREMUM.md) | Exact proof of the sharp finite-n all-chaos product-Gaussian compressed-SDPI constant and residual path/cycle lemma closure |
 
 ## Existence, renormalization group, and series
 
