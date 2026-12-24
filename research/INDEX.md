@@ -398,6 +398,7 @@ the historical working archive and are listed here for provenance only.
 | [CONSTRUCTIVE_RG_C10_VERDICT.md](CONSTRUCTIVE_RG_C10_VERDICT.md) | Finite-group, SU(2), spectral and wrapping layers resolved with exact constants and counterexamples; all actual-Wilson targets remain open. |
 | [CONSTRUCTIVE_RG_LEDGER_AUDIT.md](CONSTRUCTIVE_RG_LEDGER_AUDIT.md) | Ledger-officer reconciliation of 20 lanes, 37 exact seed checks, errata and overlap register; closed-support positivity refuted at area 30/32, actual-Wilson targets remain open. |
 | [ANNULAR_2D_SU2_STRIP_MULTILOOP.md](ANNULAR_2D_SU2_STRIP_MULTILOOP.md) | Exact annular-strip decimation formula, positivity, and obstruction to additive single-boundary closure, with exact two-loop coefficients and S3/Q8 brute-force checks; 2D model class only |
+| [CLOSED_SUPPORT_NEGATIVITY.md](CLOSED_SUPPORT_NEGATIVITY.md) | Exhaustive pair-gluing census of 128 negative area-18 Mobius bands yields 176 canonical closed supports; exactly two have exact amplitude -2^-31 at area 32, refuting closed-support positivity for nonmanifold lattice 2-cycles. |
 
 ## Block averaging, operator inequalities, and obstructions
 
