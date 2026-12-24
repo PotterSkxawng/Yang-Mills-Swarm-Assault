@@ -809,6 +809,7 @@ the historical working archive and are listed here for provenance only.
 | [L10_CFN_REDTEAM.md](L10_CFN_REDTEAM.md) | X1 red-team: repaired moving-coboundary CFN definition and uniqueness; quantifier collapse of fixed-functional asymptotic (SI+); explicit C_e factor erratum in a prior report; sharp scalar sequence classification and exact checks (86 PASS). |
 | [C17_X2_independent_replication_and_verdict_card_for_L10_E1_SI_CFN.md](C17_X2_independent_replication_and_verdict_card_for_L10_E1_SI_CFN.md) | Independent 83-check replication; new sign errata in earlier CFN identities, uniqueness/alternating-F adjudications, barrier table erratum; all actual Wilson inputs remain OPEN |
 | [TWO_SCALE_MOVING_CFN_L10.md](TWO_SCALE_MOVING_CFN_L10.md) | X3: removes b_k=A_L lock via bounded straight shift, repairs W37 moving-coboundary normalization/uniqueness, proves sharp leading-drift and slow-forcing frontiers, and gives minimal L_min++ for literal L10/(E1); actual Wilson remains OPEN. |
+| [L10_CFN_CONSUMER_BRIDGE.md](L10_CFN_CONSUMER_BRIDGE.md) | Corrected moving-CFN theorem, exact weighted-drift and dyadic-lag containment criteria, strict heterogeneity hierarchy witnesses, certified 67-check log, and mass-gap and block-averaging route consumer DAG orthogonality. |
 
 ## See also
 
