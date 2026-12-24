@@ -322,6 +322,7 @@ the historical working archive and are listed here for provenance only.
 | [Coherence_to_M2_Transport_Seam_Offsets_and_an_Asymmetric_Fibre_Obstruc.md](Coherence_to_M2_Transport_Seam_Offsets_and_an_Asymmetric_Fibre_Obstruc.md) | Exact operator closure of the coherence-to-M2 transport bound, sharp 16-offset seam row sums, and an exact asymmetric-fibre RP Gaussian obstruction to coherence and transport. |
 | [WEIGHTED_COHERENCE_SHARP_KW2.md](WEIGHTED_COHERENCE_SHARP_KW2.md) | Exact K_W=2 in the 4D product-Gaussian testbed; 8-edge star refutes Lemma L/K_W=1; certified seam spectrum. |
 | [PRODUCT_GAUSSIAN_COHERENCE_GRAM_SATURATION.md](PRODUCT_GAUSSIAN_COHERENCE_GRAM_SATURATION.md) | Exact certification of the cross-A Gram zero pattern and sign-block spectrum, plus a proved saturation characterization and wrapping-torus boundary for sharp product-Gaussian coherence C=1. |
+| [Coherence_to_M2_transport_and_base_in_cube_seam_offset_audit.md](Coherence_to_M2_transport_and_base_in_cube_seam_offset_audit.md) | Conditional transport audit, BASE seam row sum 96n'^3 vs SITE 64n'^3, and non-lift of product-Gaussian C=1 to Wilson |
 
 ## Block averaging, operator inequalities, and obstructions
 
