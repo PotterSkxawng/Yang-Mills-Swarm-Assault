@@ -588,6 +588,7 @@ the historical working archive and are listed here for provenance only.
 | [C20_4D_WILSON_SIX_PLAQUETTE_STAR_FUSION_NONCLOSURE.md](C20_4D_WILSON_SIX_PLAQUETTE_STAR_FUSION_NONCLOSURE.md) | Exact 4D SU(2) Wilson single-link star fusion generates connected 2-, 4- and 6-plaquette couplings (leading 320 x^6) and is certified non-factorizable at beta_W=1,2,4. |
 | [AF_Z2_FINITE_TORUS_TESTBED.md](AF_Z2_FINITE_TORUS_TESTBED.md) | Finite-group landscape enumeration and local heat-bath gap certificates with toy-to-Wilson scope audit |
 | [HOSTILE_AUDIT_CONSTRUCTIVE_QFT.md](HOSTILE_AUDIT_CONSTRUCTIVE_QFT.md) | Independent adversarial audit of the exact model theorems and live constructive-QFT and single-link decimation reports, with explicit errata and confirmed survivals |
+| [Independent_Referee_Replication_Seed_Moonshot_Theorems_and_Live_Single.md](Independent_Referee_Replication_Seed_Moonshot_Theorems_and_Live_Single.md) | Independent from-scratch replication confirms the seed moonshot theorems and live campaign results, records a dimension off-by-one erratum (2^K not 2^(K+1)), and confirms actual 4D SU(2) Wilson continuum and mass gap remain open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
