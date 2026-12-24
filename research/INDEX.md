@@ -494,6 +494,7 @@ the historical working archive and are listed here for provenance only.
 | [C15_TOWER_REDTEAM_AUDIT.md](C15_TOWER_REDTEAM_AUDIT.md) | Certified source errata on two-state pressure, tower realization, log-envelope constant and absolute-log normalization; survival of core C15-L4 theorems and OPEN verdict on C15-L1 |
 | [DILATION_DEFECT_INDEPENDENT_REPLICATION.md](DILATION_DEFECT_INDEPENDENT_REPLICATION.md) | Clean-room exact replication, referee verdicts, and certified errata for the dilation-defect, tower, bridge, and 1027/1028 boundary results |
 | [CB0_CB1_UCA_BOUNDARY.md](CB0_CB1_UCA_BOUNDARY.md) | Exact CB1 psi/X feasibility boundaries, gap-without-multiplicity counterexample, sharpened (CB0) box-support criterion, and seed errata; actual-Wilson bridges remain open. |
+| [C15_TWO_WALL_CONSUMER_DAG.md](C15_TWO_WALL_CONSUMER_DAG.md) | Exact consumer hypergraph for the dilation-defect and positive-tower results, a two-box adjacent-step bridge to the fixed-box seed, and a source-line erratum. |
 
 ## Block averaging, operator inequalities, and obstructions
 
