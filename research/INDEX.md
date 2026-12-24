@@ -456,6 +456,7 @@ the historical working archive and are listed here for provenance only.
 | [DYADIC_DOUBLING_EXACT_OPTIMUM.md](DYADIC_DOUBLING_EXACT_OPTIMUM.md) | Exact rational optimum at seed 2/137, sharp self-consistent seed threshold bracket, and improved certified gap rate 29/6250 |
 | [STEP_INVARIANCE_SECOND_MOMENT.md](STEP_INVARIANCE_SECOND_MOMENT.md) | Exact 4D rational PSD and rescaling certificates, line-level Smith TeX/Lean audit, and a model-class step-dependence separator for the second-moment constants. |
 | [C13_L3_BAND_LOCKS_CERTIFICATION.md](C13_L3_BAND_LOCKS_CERTIFICATION.md) | Exact L3 certificates: corrected 14-site/12-file Lean lock register, sharp Smith-admissible band criterion with rational witness and R1/R2 erratum, CRE page-image audit, and finite-state plus 4D finite-box defect testbeds; actual Wilson remains open. |
+| [Trajectory_sharp_UV_transfer_red_team_all_pairs_threshold_corrected_nu.md](Trajectory_sharp_UV_transfer_red_team_all_pairs_threshold_corrected_nu.md) | Exact band counterexample refutes the all-pairs terminal-h trajectory threshold; proves sharp replacement D'/(h-rho)<=R1; confirms nu>2, sharp n0, last-window counterexample, and flags the conditional UV-OS frontier. |
 
 ## Block averaging, operator inequalities, and obstructions
 
