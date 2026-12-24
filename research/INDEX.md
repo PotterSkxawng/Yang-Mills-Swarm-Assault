@@ -410,6 +410,7 @@ the historical working archive and are listed here for provenance only.
 | [wall-interface-cutset.md](wall-interface-cutset.md) | A 79-node, 19-rule interface graph with 126 passing exact checks maps accepted constructive-RG and spin-network results onto the crossover, block-averaging, and Smith-existence consumer routes; every actual-Wilson target remains blocked by named open hypotheses. |
 | [CONSUMER_BRIDGE.md](CONSUMER_BRIDGE.md) | Actual-Wilson scope audit: exact E/mass-gap/H2 theorem cards, certified 50-node consumer DAG (68 PASS), and line-locked errata; all actual-Wilson targets remain open. |
 | [FINITE_GROUP_NORM_WRAPPING_TERMINAL_CORE.md](FINITE_GROUP_NORM_WRAPPING_TERMINAL_CORE.md) | Init-only Lean formalization plus independent exact certificate for the Q8 character-norm obstruction, weighted contraction, sharp 17-vs-32 wrapping lemma, and terminal-landing envelope algebra. |
+| [independent_rerun_c10.md](independent_rerun_c10.md) | Pure-stdlib independent rerun certifies constructive-RG and spin-network constants, sharp Q8 norms, Mobius amplitudes, and landed campaign certificates; actual Wilson remains open |
 
 ## Block averaging, operator inequalities, and obstructions
 
