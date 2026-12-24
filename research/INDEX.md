@@ -706,6 +706,7 @@ the historical working archive and are listed here for provenance only.
 | [LEAN_CORE_AXIOM_AUDIT_CI.md](LEAN_CORE_AXIOM_AUDIT_CI.md) | 27 Lean theorems (seam row-sum overcount, sharp /4 threshold counterexample, exact beta16/cost16 arithmetic), complete axiom audit, and 49-check independent CI gate |
 | [W38_SHARP_GRAM_LEAN_CI.md](W38_SHARP_GRAM_LEAN_CI.md) | Init-only Lean sharp R9 Gram closure/converse, threshold and sector erratum certificates, plus public-tree verification CI |
 | [W38_LEAN_RATIONAL_CORE.md](W38_LEAN_RATIONAL_CORE.md) | Lean 4 Init-only 40-theorem rational/Wick core, standard-axiom audit, and read-only public fidelity CI |
+| [RERUN.md](RERUN.md) | Pure-stdlib rerun manifest auditing 101 public Lean files, certifying W32D exact rational identities, kernel-checking 7 Init-only cores, and flagging incomplete external replays. |
 
 ## Existence, renormalization group, and series
 
