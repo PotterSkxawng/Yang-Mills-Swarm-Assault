@@ -749,6 +749,7 @@ the historical working archive and are listed here for provenance only.
 | [CHIEF_REFEREE_C13_C17.md](CHIEF_REFEREE_C13_C17.md) | Triage of campaigns C13-C17: exact model-class verdicts, Lemmas/erratum corrections, and OPEN actual-Wilson status |
 | [Chief_referee_C23_C25_and_coherence_adjudication_pair_certificate_repa.md](Chief_referee_C23_C25_and_coherence_adjudication_pair_certificate_repa.md) | Product-Gaussian C=1 proved via pair-certificate repair; corrected finite pair and weighted tables; global claim/label/inbox audit; C23-C25 triage |
 | [Certified_Lean_4_sharp_SDPIGram_closure_and_dyadic_tower_bounds.md](Certified_Lean_4_sharp_SDPIGram_closure_and_dyadic_tower_bounds.md) | Kernel-checked scalar sharp W38 Gram closure, sharpness, and rational dyadic product bounds (46 theorems, standard axioms only) |
+| [EXTERNAL_LEAN_REPLAY_W38.md](EXTERNAL_LEAN_REPLAY_W38.md) | Public-only audit of licensed external Lean: OpenAI 9507-file hash/tokenizer/import-graph audit exposes stale PublicTheory hash in verified-sources/joint-check logs; static checks for qed3, bharath area-law, Colin, humanise; Colin Weylchar kernel replay with empty axioms; full builds OPEN. |
 
 ## Existence, renormalization group, and series
 
