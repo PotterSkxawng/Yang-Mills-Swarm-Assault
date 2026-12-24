@@ -630,6 +630,7 @@ the historical working archive and are listed here for provenance only.
 | [SU2_RESPONSE_NORM_COUNTEREXAMPLE.md](SU2_RESPONSE_NORM_COUNTEREXAMPLE.md) | Explicit SU(2) fundamental-character mode refutes the claimed n'-link response norm and per-cube ceiling in layered separators; exact robustness sweep of load-bearing lemmas. |
 | [CERTIFIED_CONSTANTS_RECONCILIATION.md](CERTIFIED_CONSTANTS_RECONCILIATION.md) | Independent audit confirms scheme/kappa/toron-Ritz constants, corrects two n=80 truncation tables, resolves K=210 671.58 vs 680.32 as trial widths a=6/5 vs a=1; model-only, actual Wilson open. |
 | [CROSS_CAMPAIGN_OBSTRUCTION_MAP.md](CROSS_CAMPAIGN_OBSTRUCTION_MAP.md) | Exact 1/8192-vs-1/8194 bridge break, coherence-fibre circularity audit, and minimal campaign-level cuts with all actual-Wilson targets open |
+| [BP_LOC_SIGN_CHARACTER_REPAIR.md](BP_LOC_SIGN_CHARACTER_REPAIR.md) | Crossing-mode audit repairs the layered BP_loc rate to 1-m^2 tanh^2(K_s atanh m), just above 3/4 at legal geometry |
 
 ## Block averaging, operator inequalities, and obstructions
 
