@@ -502,6 +502,7 @@ the historical working archive and are listed here for provenance only.
 | [UV_WING_FINE_FIBRE_VERDICT.md](UV_WING_FINE_FIBRE_VERDICT.md) | Actual Wilson UV-wing covariance targets remain open; Gaussian and bounded-density barriers hold on all chaos and fail outside their classes. |
 | [UVWING_LEDGER_AUDIT_W39.md](UVWING_LEDGER_AUDIT_W39.md) | Independent audit of UV-wing barrier campaign records: lane ownership corrected, check counts reconciled, exact-arithmetic check harness defects diagnosed and repaired, all actual-Wilson targets open |
 | [TWO_SPIKE_BOUNDED_DENSITY_BARRIER.md](TWO_SPIKE_BOUNDED_DENSITY_BARRIER.md) | A sparse two-spike density with fixed positive lower bound and unbounded upper density drives the single-site resampling-Poincare ratio to zero, proving both density bounds are individually essential. |
+| [TILTED_PARITY_RP_SPECTRUM.md](TILTED_PARITY_RP_SPECTRUM.md) | Exact tilted-parity spectrum shows the bounded-density barrier constant a/b is approached only near uniform density, and an exact 3-site density gives lambda_1=71/1152 < a=2/25, refuting the naive lambda_1>=a sharpening. |
 
 ## Block averaging, operator inequalities, and obstructions
 
