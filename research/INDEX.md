@@ -941,6 +941,7 @@ the historical working archive and are listed here for provenance only.
 | [SDPI_GRAM_N2_MARGIN_PHASE_TRANSITION.md](SDPI_GRAM_N2_MARGIN_PHASE_TRANSITION.md) | Exact n^-2 margin envelope, critical-margin c/n phase transition, and certified product-optimizer boundary thresholds |
 | [SDPI_COR102_CHAIN_DAG_AND_SHARP_CONSTANTS.md](SDPI_COR102_CHAIN_DAG_AND_SHARP_CONSTANTS.md) | Exact rational certificates, proof-carrying dependency DAG, finite-horizon sharpening, and the minimal open Wilson Gram package. |
 | [WILSON_FEASIBLE_SDPI_PRODUCT_OPTIMIZER.md](WILSON_FEASIBLE_SDPI_PRODUCT_OPTIMIZER.md) | Independent PSD/LDL, Sturm and rational-interval certificates for the sharp SDPI Gram product optimizer, corruption tests, constant/erratum audit, and a product-Haar lower-bound restriction m<=a on Wilson margins |
+| [SDPI_GRAM_CLEANROOM_REPRO_PACKAGE.md](SDPI_GRAM_CLEANROOM_REPRO_PACKAGE.md) | Independent stdlib rerun (78/78 checks) and SHA-256 dependency manifest for SDPI Gram/optimizer/Cor. 102 arithmetic; actual Wilson inputs remain open. |
 
 ## Existence, renormalization group, and series
 
