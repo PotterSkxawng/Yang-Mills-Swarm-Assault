@@ -1269,6 +1269,7 @@ the historical working archive and are listed here for provenance only.
 | [SHARP_HISTORY_THRESHOLD.md](SHARP_HISTORY_THRESHOLD.md) | Sharp weighted-harmonic criterion showing total contraction controls only the log slope, not O_h(1) history constants; slow-divergence counterexample and critical p_n~n^-2 l2 cascade boundary. |
 | [C11_FORMAL_CORE.md](C11_FORMAL_CORE.md) | Machine-checked Wick census (23/463/271, 9+6, row-sum 15/30), p0=24 witness, symbolic scheme covariance B'=B and C'=C+B*c0-A*c1, total-contraction core, affine-tail straddle, and certified constants; actual-Wilson analytic roots remain open. |
 | [C12_CONSUMER_INTERFACE.md](C12_CONSUMER_INTERFACE.md) | Interface contract from L10/E1/CFN results to the constructive-existence shooting interface, with no edges to the mass-gap or block-averaging routes, a complete open-root cut-set, and a corrected averaged-bound constant. |
+| [L10_MOVING_CFN_REMAINDER_FRONTIER.md](L10_MOVING_CFN_REMAINDER_FRONTIER.md) | Moving-CFN coarse window depends only on accumulated intrinsic residual: sharp alpha>1 coarse vs alpha>=2 pointwise frontier, explicit Fatou constants, and model-class counterexamples |
 
 ## See also
 
