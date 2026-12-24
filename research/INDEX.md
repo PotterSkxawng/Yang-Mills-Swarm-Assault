@@ -366,6 +366,7 @@ the historical working archive and are listed here for provenance only.
 | [LAYERED_CLASS_FUNCTION_SEPARATORS_SU2.md](LAYERED_CLASS_FUNCTION_SEPARATORS_SU2.md) | Corrected latent-posterior phase rule, Peter-Weyl BP_loc rate, general real-class forward separator, and finite-beta plaquette property excluding actual Wilson |
 | [GAUGE_COMPRESSION_FULL_VS_INVARIANT_H2_UNIVERSAL_BOUNDS.md](GAUGE_COMPRESSION_FULL_VS_INVARIANT_H2_UNIVERSAL_BOUNDS.md) | Exact four-sector reconciliation, counterexample to the natural full-space zero-block claim, and two-sided universal lambda_min_perp bounds including a sharpened small-beta 4D Wilson estimate. |
 | [SU2_WILSON_FULLSPACE_FLOOR.md](SU2_WILSON_FULLSPACE_FLOOR.md) | The full-space H2 compression floor is strictly above 1 at every positive coupling, with exact small-coupling coefficient 3/(8 n-prime). |
+| [BPLOC_GAUGE_INVARIANT_CERTIFICATES.md](BPLOC_GAUGE_INVARIANT_CERTIFICATES.md) | Exact rational PSD/Sturm certificates for gauge-invariant local BP_loc quotient; erratum per-cube witness isolated; finite toy sharp quotient 1 |
 
 ## Block averaging, operator inequalities, and obstructions
 
