@@ -738,6 +738,7 @@ the historical working archive and are listed here for provenance only.
 | [Weak_coupling_drop_of_the_full_space_single_link_D_block_mode_in_4D_SU.md](Weak_coupling_drop_of_the_full_space_single_link_D_block_mode_in_4D_SU.md) | On finite 4D SU(2) Wilson tori the full-space single-link fibre mode has exact Rayleigh quotient 1 - 3/(16 n') beta_W^2 + O(beta_W^3), dropping below 1 at small coupling; combined with the ordered-phase drop this gives a two-sided full-space window below 1. |
 | [FIBRE_MARGIN_ENDPOINTS_AND_BLOCKING.md](FIBRE_MARGIN_ENDPOINTS_AND_BLOCKING.md) | Exact full-tower SU(2) Wilson fibre margin 1 at zero coupling, audited flat-limit 1/8 endpoint, finite-torus coupling continuity, and a blocking non-inheritance obstruction |
 | [C06_sharp_effective_margin_and_schur_ceiling.md](C06_sharp_effective_margin_and_schur_ceiling.md) | Exact block-class theorems: optimal effective margin rho=//(P_R D^{-1}P_R)/_R// with kappa<=rho W/n'^2, corrected (W)=>M2 criterion, exact Schur-bracket equality, and sharp attainable ceiling sup alpha_SDPI=a0/(1-a0 K_W/n'^2) when a0 K_W<n'^2 with unboundedness at threshold. |
+| [FIBRE_MARGIN_FULL_CHAOS_COUNTEREXAMPLE_SCOPE.md](FIBRE_MARGIN_FULL_CHAOS_COUNTEREXAMPLE_SCOPE.md) | Exact all-chaos proof that the dense reflection-positive common-mode Gaussian has a uniform full-space fibre margin (alpha_D <= 46 at block fraction 1/16) while weighted coherence and M2 still fail, sharpening the fibre-margin obstruction classification and hidden-layer scope. |
 
 ## Block averaging, operator inequalities, and obstructions
 
