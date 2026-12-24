@@ -961,6 +961,7 @@ the historical working archive and are listed here for provenance only.
 | [EXTERNAL_LEAN_REPO_AUDIT.md](EXTERNAL_LEAN_REPO_AUDIT.md) | Pinned external Lean/repo audit (static checks, Balaban hash match, erratum, in-window arhancanli conditional Lean + SO(3) plateau) |
 | [Independent_Audit_and_Replay_of_the_Yi_Yu_SU_3_Plaquette_Certificate_P.md](Independent_Audit_and_Replay_of_the_Yi_Yu_SU_3_Plaquette_Certificate_P.md) | Final non-conditional replay: 244/244 audit checks, scans 6/6, selfchecks 12/12, verify.py 10/10 (6 cubic + 2 baseline + 2 skew) PASS; only six conditional verify jobs (4-6.5 h each) not re-run. |
 | [External_Watch_4_Fresh_Delta_Licence_Ledger_SO_3_Count_Replay.md](External_Watch_4_Fresh_Delta_Licence_Ledger_SO_3_Count_Replay.md) | Primary-source watch 10:40-11:32Z, credit/licence ledger, and independent stdlib replay of the d-torus Z2 topological count. |
+| [STATEMENT_FIDELITY_W38_LEAN_AUDIT.md](STATEMENT_FIDELITY_W38_LEAN_AUDIT.md) | Certified public Lean/doc audit (41 PASS/0 FAIL): 101 files, 3 sorry in 2 files, 0 code axioms; exact WP0 mismatch ledger D1-D6 and patches; legacy /16 vs sharp earlier /4. |
 
 ## See also
 
