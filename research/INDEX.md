@@ -305,6 +305,7 @@ the historical working archive and are listed here for provenance only.
 | [BETA1_SLICE_SECTOR_GAP_CERTIFICATE.md](BETA1_SLICE_SECTOR_GAP_CERTIFICATE.md) | Exact rational-interval certificate for beta=1 sector gaps and strict weight-1 < weight-2 < neutral < weight-3 ordering on the truncated 4D SU(2) Wilson 1^3 slice, with PSD/Sturm witnesses and corruption tests |
 | [shape_resolved_lp_thresholds_and_exact_finite_box_testbeds.md](shape_resolved_lp_thresholds_and_exact_finite_box_testbeds.md) | Exact rational LP certificates and finite-group testbeds applying cubic, rectangular and generic shape-resolved flux/twist thresholds, with sharpness/slack and toy-to-Wilson scope audit |
 | [ADVERSARIAL_TWIST_RATIO_AUDIT.md](ADVERSARIAL_TWIST_RATIO_AUDIT.md) | Finite-N twisted-ratio LP thresholds survive; two errata corrected; 64-vertex multi-defect cover catalogue; actual-Wilson values remain open |
+| [FLUX_TWIST_INDEPENDENT_REFEREE.md](FLUX_TWIST_INDEPENDENT_REFEREE.md) | Exact replication and adversarial audit of flux/twist budgets, shape thresholds, partial-twist blindness, anisotropic switching, and 2+1D Z2 tables, with five errata and locked scope verdicts |
 
 ## Block averaging, operator inequalities, and obstructions
 
