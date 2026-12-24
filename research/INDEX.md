@@ -216,6 +216,7 @@ the historical working archive and are listed here for provenance only.
 | [ROUTE_MAP_OPEN_PROBLEMS_STATUS_UPDATE.md](ROUTE_MAP_OPEN_PROBLEMS_STATUS_UPDATE.md) | Wave-wide route-map deltas, conflict adjudications, errata, and integrator-ready public-document updates with 669 exact checks |
 | [COST18_BOREL_JET_AND_MOBIUS_NEGATIVE_SUPPORTS.md](COST18_BOREL_JET_AND_MOBIUS_NEGATIVE_SUPPORTS.md) | Exact cost<=18 Borel jet including u^2 log u and Stokes correction; first lattice-embeddable negative connected E_c1 graph supports at area 18; edge-manifold sign audit. |
 | [FINAL_SYNTHESIS_AND_NEXT_WAVE_LEDGER.md](FINAL_SYNTHESIS_AND_NEXT_WAVE_LEDGER.md) | Consolidated exact results, constants, obstructions, errata, and open-problem targets |
+| [W39_Opening_Ledger_W38_Results_Errata_and_Backlog.md](W39_Opening_Ledger_W38_Results_Errata_and_Backlog.md) | Live W38 synthesis into 27 W39 openings plus late-W37 backlog, verdicts, retired routes, and 102 exact checks. |
 
 ## Block averaging, operator inequalities, and obstructions
 
