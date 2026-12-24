@@ -718,6 +718,7 @@ the historical working archive and are listed here for provenance only.
 | [EXACT_REPLICATION_AUDIT.md](EXACT_REPLICATION_AUDIT.md) | 100/100 exact-rational checks; two certified earlier table errata (7 overstated N_min entries, 7 non-upper displayed ceilings). |
 | [CERTIFIED_REPLICATION_ENGINE_2.md](CERTIFIED_REPLICATION_ENGINE_2.md) | Exact rational + rigorous interval engine; 97 certified checks, earlier M_eff erratum, earlier rounding errata |
 | [Certified_replication_engine_v2_and_independent_W38_constant_series_au.md](Certified_replication_engine_v2_and_independent_W38_constant_series_au.md) | Pure-stdlib interval engine; 120/120 independent checks across W38 constants, series through beta^16, 2D/free-gas benchmarks, and confirmed errata. |
+| [CERTIFIED_REPLICATION_AND_REDTEAM_AUDIT.md](CERTIFIED_REPLICATION_AND_REDTEAM_AUDIT.md) | Independent pure-stdlib exact/interval replication of 10 W38 reports (96 PASS/0 FAIL/6 display-rounding errata), statement-fidelity scan of 372 reports |
 
 ## Existence, renormalization group, and series
 
