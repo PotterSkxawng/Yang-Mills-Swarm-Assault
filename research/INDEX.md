@@ -211,6 +211,7 @@ the historical working archive and are listed here for provenance only.
 | [MOONSHOT_MOMENT_TENSOR_OBSTRUCTIONS.md](MOONSHOT_MOMENT_TENSOR_OBSTRUCTIONS.md) | Exact rational reflection-positive transfer counterexample for finite-moment gap bootstraps; exact SU(2) Wilson plaquette Schmidt spectrum and certified finite-rank lower bounds (D>=78,136,202 at beta=2.2) |
 | [MOMENT_BOOTSTRAP_NOGO_AND_CONSUMER_BRIDGE.md](MOMENT_BOOTSTRAP_NOGO_AND_CONSUMER_BRIDGE.md) | Exact same-rank moment-bootstrap counterexamples (K=2,3), sharp one-moment gap constants, rank/tail Newton-Weyl interface, and acyclic consumer DAG. |
 | [External_primary_sources_Dec_19_23_SU_3_Griffiths_counterexample_and_v.md](External_primary_sources_Dec_19_23_SU_3_Griffiths_counterexample_and_v.md) | W38 external papers: new Hexagon counterexample/formalizations, independent Z2 certificate replay, monitoring deltas and W38 implications |
+| [CHIEF_REFEREE_C18_C22.md](CHIEF_REFEREE_C18_C22.md) | Referee verdict across C18-C22: sharp C18 band criterion and exact counterexamples; C19 B4 selection/1373 adjudication; C20 CB1 threshold; C21 Gaussian/tilt barriers; C22 nonabelian separators |
 
 ## Block averaging, operator inequalities, and obstructions
 
