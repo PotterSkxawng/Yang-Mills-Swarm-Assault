@@ -758,6 +758,7 @@ the historical working archive and are listed here for provenance only.
 | [SESSION_LEDGER_QUEUE_AUDIT.md](SESSION_LEDGER_QUEUE_AUDIT.md) | Certified snapshot audit of session log, index, report coverage, and queue starvation |
 | [QUEUE_OPS_CENSUS.md](QUEUE_OPS_CENSUS.md) | Timestamped census of slot completion, duplicate uploads, malformed packages, queue starvation bound, and bookkeeping liveness. |
 | [QUEUE_AUDIT.md](QUEUE_AUDIT.md) | Certified queue snapshot, FIFO starvation proof, orphan and duplicate load, gate preflight, and apply deadlock |
+| [Operations_audit_disk_hotspot_publication_tree_cache_incident_and_subm.md](Operations_audit_disk_hotspot_publication_tree_cache_incident_and_subm.md) | Resource and safety audit: 5.8 GB runaway log, transient publication-tree build cache, and certified submission-path traversal plus row-injection counterexamples |
 
 ## Existence, renormalization group, and series
 
