@@ -745,6 +745,7 @@ the historical working archive and are listed here for provenance only.
 | [CHIEF_REFEREE_C01_C04_TRIAGE.md](CHIEF_REFEREE_C01_C04_TRIAGE.md) | Certified triage of C01-C04 with parity/K=112 corrections, rho_N=3 erratum, earlier coarse-transfer counterexample, earlier blind LP correction, and cross-checks (59 PASS/0 FAIL). |
 | [W38_C05_C08_Chief_Referee_Triage_Certified_Errata_Replication_and_Regi.md](W38_C05_C08_Chief_Referee_Triage_Certified_Errata_Replication_and_Regi.md) | Triage of campaigns C05-C08 with independent 26-check certification, C07 0.600203 endpoint erratum, C08 KP-budget/basis repairs, and integrator correction ledger |
 | [Chief_Referee_C09_C12_adjudicated_ledger_errata_and_exact_checks.md](Chief_Referee_C09_C12_adjudicated_ledger_errata_and_exact_checks.md) | Triage of C09-C12: exact series/Borel closure, product-Gaussian C=1 proof gap and corrected tables, fibre-margin counterexamples, SDPI errata, and 64 independent checks |
+| [CHIEF_REFEREE_C13_C17.md](CHIEF_REFEREE_C13_C17.md) | Triage of campaigns C13-C17: exact model-class verdicts, Lemmas/erratum corrections, and OPEN actual-Wilson status |
 
 ## Existence, renormalization group, and series
 
