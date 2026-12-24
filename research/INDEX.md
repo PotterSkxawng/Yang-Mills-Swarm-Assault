@@ -238,6 +238,7 @@ the historical working archive and are listed here for provenance only.
 | [WILSON_TWO_SIDED_TAIL_BOUND.md](WILSON_TWO_SIDED_TAIL_BOUND.md) | Exact two-sided spectral bound on the Wilson commutator weight strictly improves the sharp norm-only character-truncation tail at every finite box. |
 | [PSD_INDEX_TCERT_SLICE.md](PSD_INDEX_TCERT_SLICE.md) | Sharpened all-time trace thresholds T_cert(3/2)=16 and T_cert(2)=27 with exact rational tail intervals and the sharp nmax=4 bottleneck mu*>0.507840 for T=26 |
 | [PINNED_TUNED_BOX_STRICT_MARGIN_AND_FAILING_LEMMA.md](PINNED_TUNED_BOX_STRICT_MARGIN_AND_FAILING_LEMMA.md) | Exact floor-free reduction to a uniform strict multiplicity-gap margin plus the precise failing lemma and norm-tail ceiling |
+| [TUNED_ENTROPIC_OBSTRUCTION.md](TUNED_ENTROPIC_OBSTRUCTION.md) | Exact entropic duality for q_T - log M_eff >= a_*, sharp boundary non-liftability, harmonic-profile obstruction, and exact missing inputs for principal-box Wilson transfer |
 
 ## Block averaging, operator inequalities, and obstructions
 
