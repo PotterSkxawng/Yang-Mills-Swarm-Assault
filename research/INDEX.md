@@ -298,6 +298,7 @@ the historical working archive and are listed here for provenance only.
 | [PARTIAL_TWIST_IDENTIFIABILITY.md](PARTIAL_TWIST_IDENTIFIABILITY.md) | Exact partial-twist identifiability dichotomy with six-twist erratum, heterogeneous twist-budget LP, neutral trace invariance, and positive-kernel order-blindness witnesses |
 | [FVC_FOUR_TORUS_SLACK_ALLOCATION.md](FVC_FOUR_TORUS_SLACK_ALLOCATION.md) | Sector-split FVC four-torus allocation with neutral purity; exhaustive proof that all-seven twists on all four tori uniquely maximize uniform twist-defect threshold; certified constants and prism p_flux erratum |
 | [CUBIC_PRINCIPAL_TWIST_RATIOS.md](CUBIC_PRINCIPAL_TWIST_RATIOS.md) | Exact cubic principal-box reduction of twisted ratios and neutral trace, a same-full-spectrum obstruction forcing sector-resolved convergence, and a corrected fixed-z sharpness kernel. |
+| [FLUX_VACUUM_ORDERING_OBSTRUCTION.md](FLUX_VACUUM_ORDERING_OBSTRUCTION.md) | Strict finite-N zero-flux ground-state ordering; cubic weight-gap order counterexamples; exact beta_eff=1 min-max route obstruction |
 
 ## Block averaging, operator inequalities, and obstructions
 
