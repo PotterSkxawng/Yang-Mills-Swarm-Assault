@@ -697,6 +697,7 @@ the historical working archive and are listed here for provenance only.
 | [SHARP_R9_LEAN_AND_AUDIT.md](SHARP_R9_LEAN_AND_AUDIT.md) | Kernel-checked sharp scalar Gram closure, /4 threshold counterexample, and public Lean/doc statement-fidelity audit |
 | [LEAN_TOWER_CI.md](LEAN_TOWER_CI.md) | Kernel-checked sharp dyadic Gram tower theorem (30 declarations), exact pair-certificate/coherence C=2 refutation, and 25-check Lean CI gate with earlier native_decide finding. |
 | [BETA18_LEAN_CERT.md](BETA18_LEAN_CERT.md) | Exact rational recomputation and Lean 4 kernel certificates for the complete beta^18 coarse-activity coefficient, Borel ledger, CI gate, and public-doc fidelity flags |
+| [LEAN_SERIES_CERT_W38.md](LEAN_SERIES_CERT_W38.md) | Init-only Lean module computing and certifying the corrected beta^4..beta^16 series table with mixed-spin decomposition, axiom audit, and corruption-tested verification gate. |
 
 ## Existence, renormalization group, and series
 
