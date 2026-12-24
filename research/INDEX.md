@@ -596,6 +596,7 @@ the historical working archive and are listed here for provenance only.
 | [C20_CLEAN_RERUN.md](C20_CLEAN_RERUN.md) | Hash-pinned isolated twice-run tamper-tested reproduction of four C20 check suites: 1277/1277 PASS, zero non-stdlib dependencies. |
 | [EXTERNAL_PROOF_CLAIM_TRIAGE_AND_FIVE_ATTACKS.md](EXTERNAL_PROOF_CLAIM_TRIAGE_AND_FIVE_ATTACKS.md) | Primary-pinned triage of the newest finite-torus proof claim, SO(3) log-8 sector count, real-trace rate vanishing, nonabelian Griffiths disproof and Z2 Knabe obstructions, with exact credits and falsification tests. |
 | [Refutation_of_the_Schur_complement_DtN_gap_persistence_lemma.md](Refutation_of_the_Schur_complement_DtN_gap_persistence_lemma.md) | Exact rational 2x2 and 3x3 counterexamples to Schur-complement gap persistence plus the sharp scalar 2x2 threshold |
+| [EXTERNAL_LEAN_4Y_M_AUDIT_W39.md](EXTERNAL_LEAN_4Y_M_AUDIT_W39.md) | Static-clean MIT Lean library at 6cc48089ce (693/693 axioms consistent) with exact rational StarCert replay; mass-gap and box-certificate claims are conditional reductions, README counts stale, kernel replay open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
