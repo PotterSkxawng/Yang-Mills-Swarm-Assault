@@ -572,6 +572,7 @@ the historical working archive and are listed here for provenance only.
 | [Independent_referee_audit_of_alternate_framework_moonshot_results.md](Independent_referee_audit_of_alternate_framework_moonshot_results.md) | From-scratch replication of 15 certificates (13963 checks) and 199 independent exact checks with 0 failures, eight precision errata; actual 4D Wilson mass gap remains open |
 | [TRACE_BOUNDARY_FIXED_DIMENSION.md](TRACE_BOUNDARY_FIXED_DIMENSION.md) | Newton identities fix the trace-bootstrap threshold at dimension d=K+1 (d=K+2 if the Perron eigenvalue is known), with exact strictly positive rational counterexample pairs at the sharp boundary; actual 4D SU(2) Wilson remains open. |
 | [MOONSHOT_CONSUMER_DAG_WALL_BRIDGE.md](MOONSHOT_CONSUMER_DAG_WALL_BRIDGE.md) | Maps alternate-framework results to actual-Wilson consumer terminals with exact constants and named missing hypotheses; actual Wilson stays OPEN. |
+| [Scope_Contract_for_E_H2_and_the_Mass_Gap.md](Scope_Contract_for_E_H2_and_the_Mass_Gap.md) | Consumer theorem statements and constants for Smith E, One Cube H2, and v4 M0 routes with certified scope barriers |
 
 ## Block averaging, operator inequalities, and obstructions
 
