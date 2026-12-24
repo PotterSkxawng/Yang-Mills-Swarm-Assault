@@ -708,6 +708,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_LEAN_RATIONAL_CORE.md](W38_LEAN_RATIONAL_CORE.md) | Lean 4 Init-only 40-theorem rational/Wick core, standard-axiom audit, and read-only public fidelity CI |
 | [RERUN.md](RERUN.md) | Pure-stdlib rerun manifest auditing 101 public Lean files, certifying W32D exact rational identities, kernel-checking 7 Init-only cores, and flagging incomplete external replays. |
 | [LEAN_CI_GATE_AND_TOWER_ALL.md](LEAN_CI_GATE_AND_TOWER_ALL.md) | Kernel-checked all-K dyadic Gram tower closure; exact code-level sorry/axiom audit, 11-module offline kernel build, and 45 broken doc paths + 1 unresolved import caught by new CI gate |
+| [CERTIFIED_REPLICATION_AUDIT.md](CERTIFIED_REPLICATION_AUDIT.md) | Pure-stdlib exact rational/interval/Sturm/Bessel/series engine; independent 62-check audit plus K=84 rational Ritz re-certification; one non-material C12 notation erratum; all actual Wilson targets OPEN. |
 
 ## Existence, renormalization group, and series
 
