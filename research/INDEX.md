@@ -282,6 +282,7 @@ the historical working archive and are listed here for provenance only.
 | [TORON_EXTENSION_OBSTRUCTION_LIFT_DETERMINANTS.md](TORON_EXTENSION_OBSTRUCTION_LIFT_DETERMINANTS.md) | No C1 SO(3)-invariant extension of the toron one-loop remainder exists; Lipschitz extensions are non-unique; flat-chart noncommuting one-loop determinants have exact unbounded lift dependence and heat coefficient a2=-(16/3)W(V). |
 | [TORON_THRESHOLD_CONTROL_MATRIX.md](TORON_THRESHOLD_CONTROL_MATRIX.md) | Conditional box-level B0 control, escape-window necessity only for (B_tun)/E, non-control countermodels, and erratum |
 | [TORON_K420_CERTIFIED.md](TORON_K420_CERTIFIED.md) | Exact rational K=420 even+odd degree-4 Ritz interval certificate, B/delta=696.136142, Omega_allow>6.5455, all-beta failure beta>=0.0882060 |
+| [V_NZ_GLOBAL_SIGN_CERTIFICATE.md](V_NZ_GLOBAL_SIGN_CERTIFICATE.md) | Exact interval certificate proves V_nz <= 0 on the fundamental Voronoi cube, with boundary-chart gluing checks and compact-transfer audit |
 
 ## Block averaging, operator inequalities, and obstructions
 
