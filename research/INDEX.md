@@ -371,6 +371,7 @@ the historical working archive and are listed here for provenance only.
 | [REFEREE_PURE_LINK_BPLOC_SEPARATORS.md](REFEREE_PURE_LINK_BPLOC_SEPARATORS.md) | Independent reruns and exact from-scratch checks confirm constrained pure-link BP_loc, separator, defect, and gauge-compression results; actual 4D SU(2) Wilson targets remain open. |
 | [XAVG_BL_BOUNDARY_AUDIT.md](XAVG_BL_BOUNDARY_AUDIT.md) | Exact errata, corner-island strict C_sec bound, (LD)/(X_avg) without (SC) counterexample, extended linear-hidden certificates, and multi-wall Fourier non-amplification; actual Wilson OPEN. |
 | [BRIDGE_CONSUMER_DAG_WALLS_EXISTENCE.md](BRIDGE_CONSUMER_DAG_WALLS_EXISTENCE.md) | Exact consumer DAG: seven missing-input gap bundles, unique existence pack, constant audit, separator-blocked shortcuts. |
+| [WILSON_CONSUMER_STATEMENTS_AND_BPLOC_CORRECTION.md](WILSON_CONSUMER_STATEMENTS_AND_BPLOC_CORRECTION.md) | Corrects layered BP_loc from 1-m^4 to 1-m^2 and gives consumer-ready E/mass-gap/H2 statements and cuts. |
 
 ## Block averaging, operator inequalities, and obstructions
 
