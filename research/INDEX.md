@@ -943,6 +943,7 @@ the historical working archive and are listed here for provenance only.
 | [WILSON_FEASIBLE_SDPI_PRODUCT_OPTIMIZER.md](WILSON_FEASIBLE_SDPI_PRODUCT_OPTIMIZER.md) | Independent PSD/LDL, Sturm and rational-interval certificates for the sharp SDPI Gram product optimizer, corruption tests, constant/erratum audit, and a product-Haar lower-bound restriction m<=a on Wilson margins |
 | [SDPI_GRAM_CLEANROOM_REPRO_PACKAGE.md](SDPI_GRAM_CLEANROOM_REPRO_PACKAGE.md) | Independent stdlib rerun (78/78 checks) and SHA-256 dependency manifest for SDPI Gram/optimizer/Cor. 102 arithmetic; actual Wilson inputs remain open. |
 | [SDPI_GRAM_COR102_ATTACK_REGISTER.md](SDPI_GRAM_COR102_ATTACK_REGISTER.md) | Line-locked Cor. 102 dependency DAG, reconciled sharp constants, quantifier locks, and five concrete proof-or-refutation attacks with exact source credits |
+| [INTERMEDIATE_SDP_GRAM_SUMMABILITY_AND_BUDGET_OPTIMIZER.md](INTERMEDIATE_SDP_GRAM_SUMMABILITY_AND_BUDGET_OPTIMIZER.md) | Exact summability characterization of intermediate-law SDPI towers, rational counterexample towers separating power-law uniformity from termwise decay, and the exact budgeted leakage optimizer with phase transition |
 
 ## Existence, renormalization group, and series
 
