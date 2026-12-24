@@ -247,6 +247,7 @@ the historical working archive and are listed here for provenance only.
 | [FINITE_SLICE_TRACE_CEILING.md](FINITE_SLICE_TRACE_CEILING.md) | Red-team audit of 4D SU(2) Wilson compression-tail bounds: sharp two-block theorem survives, stale seed ceiling corrected, greedy majorization improves finite-slice T_cert to 27 at beta=2 and 16 at beta=1.5. |
 | [C01_REPLICATION_REFEREE.md](C01_REPLICATION_REFEREE.md) | Clean-room interval reproduction of compression-tail, tuned-box, rotor, positivity and consumer constants with two erratum notes |
 | [WILSON_NORM_ONLY_TAIL_REDTEAM.md](WILSON_NORM_ONLY_TAIL_REDTEAM.md) | Red-team verdict on C01-L5: the sharp norm-only tail is never attained by the actual Wilson transfer operator; exact centre-sector and positivity-shift ceilings quantified |
+| [CONSUMER_DAG_TUNED_BOX.md](CONSUMER_DAG_TUNED_BOX.md) | Acyclic consumer map from tuned-box transfer bounds to mass-gap and constructive-existence routes with exact constants and every missing Wilson hypothesis named |
 
 ## Block averaging, operator inequalities, and obstructions
 
