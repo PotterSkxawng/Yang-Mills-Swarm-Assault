@@ -206,6 +206,7 @@ the historical working archive and are listed here for provenance only.
 | [SPIN_NETWORK_SIGN_OBSTRUCTION_SU2_WILSON.md](SPIN_NETWORK_SIGN_OBSTRUCTION_SU2_WILSON.md) | Exact K5 degree-2 nonorientable counterexample (-1/256), cubical clique-3 non-embeddability, certified positive small lattice supports, and class-qualified spin-channel/loop-gas no-go. |
 | [Sharp_product_Gaussian_coherence_C_1_via_m_occurrence_variance_lemma.md](Sharp_product_Gaussian_coherence_C_1_via_m_occurrence_variance_lemma.md) | Exact proof of product-Gaussian coherence R_coh<=n'^3 (sharp C=1) with 84 exact checks and C25 synthesis |
 | [SU2_STRIP_RG_DECIMATION.md](SU2_STRIP_RG_DECIMATION.md) | Exact character-convolution decimation of n-plaquette SU(2) Wilson strips; all n>=2 generate nonzero higher-spin couplings with exact leading coefficient D_n. |
+| [MOMENT_BOOTSTRAP_OBSTRUCTION.md](MOMENT_BOOTSTRAP_OBSTRUCTION.md) | Certified finite-moment no-go, PTE spectra for K<=6, truncated moment-cone minors, and 2D SU(2) interval benchmarks |
 
 ## Block averaging, operator inequalities, and obstructions
 
