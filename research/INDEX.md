@@ -671,6 +671,7 @@ the historical working archive and are listed here for provenance only.
 | [PRINCIPAL_BOX_BRIDGE_MARGIN_RATE_V2.md](PRINCIPAL_BOX_BRIDGE_MARGIN_RATE_V2.md) | Exact inverse margin-rate tradeoff, certified sensitivity of the dyadic gap rate to single-box strict margin, and an updated machine-checked consumer bridge from principal-box trace limits to Smith E and the mass gap, with all actual-Wilson inputs explicitly open. |
 | [PRINCIPAL_BOX_CONSUMER_CONTRACT_V2.md](PRINCIPAL_BOX_CONSUMER_CONTRACT_V2.md) | Consumer-ready theorem cards, certified constants, Wave-40 floor and limsup corrections, and scope firewalls for the principal-box bridge to Smith E, the mass-gap rate, and H2, with all actual 4D SU(2) Wilson targets explicitly OPEN. |
 | [PRINCIPAL_BOX_FINITE_CORE.md](PRINCIPAL_BOX_FINITE_CORE.md) | Self-contained Lean 4 rational core for sector block traces, tightness/PTE, variable-block floor chains, eventual-exactness L-smooth theorem with erratum witness, rational constants, and conditional 2D threshold separation; actual 4D Wilson limits remain open. |
+| [PRINCIPAL_BOX_CLEAN_RERUN_W40.md](PRINCIPAL_BOX_CLEAN_RERUN_W40.md) | One-command pure-stdlib clean rerun reproduces 48 constant, floor-arithmetic, 2D-benchmark, finite-group and bridge-DAG checks with pinned manifest, deterministic output and negative controls. |
 
 ## Block averaging, operator inequalities, and obstructions
 
