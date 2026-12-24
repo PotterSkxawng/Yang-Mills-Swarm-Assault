@@ -471,6 +471,7 @@ the historical working archive and are listed here for provenance only.
 | [Weight_6_B4_multiplicity_correction_and_exact_d_C_5_subtraction.md](Weight_6_B4_multiplicity_correction_and_exact_d_C_5_subtraction.md) | Ambient 1373 is an overcount; actual first-order multiplicity lies in [1,1048], and exact d_C<=5 subtraction requires the full 142-dimensional space including the 36-dimensional quotient |
 | [FIRST_ORDER_D6_CHANNEL_TAIL_SUMMABILITY.md](FIRST_ORDER_D6_CHANNEL_TAIL_SUMMABILITY.md) | Explicit nonzero weight-6 channel map in the actual dictionary; exact sum c_d L^{-d} tail boundary; sharp subtraction ceiling and minor endpoint-sign erratum |
 | [WARD_F3_GAP_CLUSTERING_RECONSTRUCTION.md](WARD_F3_GAP_CLUSTERING_RECONSTRUCTION.md) | Exact (IB_eta) window robustness across d_C=6 scenarios, minimal hypothesis cut sets, and finite countermodels isolating (I2) and E as the open inputs |
+| [FINITE_VOLUME_WILSON_BLOCK_DENSITY_CONSTANTS.md](FINITE_VOLUME_WILSON_BLOCK_DENSITY_CONSTANTS.md) | Exact 4D torus plaquette counts sharpen the finite-volume Wilson block-density floor to exp(-12 beta n2(n+1)2) for cubes and exp(-48 beta n4) for arbitrary blocks, preserving the kappa=infinity positivity obstruction. |
 
 ## Block averaging, operator inequalities, and obstructions
 
