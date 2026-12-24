@@ -1246,6 +1246,7 @@ the historical working archive and are listed here for provenance only.
 | [Exact_channel_tail_summability_theorem_and_coefficient_growth_truncati.md](Exact_channel_tail_summability_theorem_and_coefficient_growth_truncati.md) | Sharp iff criterion for OPE channel-tail summability, geometric/critical/supercritical phase diagram with certified Erdos-Borwein constant, sharpened uniform tail hypothesis, and erratum to earlier Remark 3.2 general-epsilon bound. |
 | [SHARP_WRAPPING_CUMULANT_NORM_UNIFORM_STEP.md](SHARP_WRAPPING_CUMULANT_NORM_UNIFORM_STEP.md) | Exact-sharp-wrapping-envelope-cumulant-activity-conversion-and-uniform-step-criteria |
 | [SHARP_HISTORY_THRESHOLD.md](SHARP_HISTORY_THRESHOLD.md) | Sharp weighted-harmonic criterion showing total contraction controls only the log slope, not O_h(1) history constants; slow-divergence counterexample and critical p_n~n^-2 l2 cascade boundary. |
+| [C11_FORMAL_CORE.md](C11_FORMAL_CORE.md) | Machine-checked Wick census (23/463/271, 9+6, row-sum 15/30), p0=24 witness, symbolic scheme covariance B'=B and C'=C+B*c0-A*c1, total-contraction core, affine-tail straddle, and certified constants; actual-Wilson analytic roots remain open. |
 
 ## See also
 
