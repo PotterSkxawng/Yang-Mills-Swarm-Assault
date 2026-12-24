@@ -411,6 +411,7 @@ the historical working archive and are listed here for provenance only.
 | [CONSUMER_BRIDGE.md](CONSUMER_BRIDGE.md) | Actual-Wilson scope audit: exact E/mass-gap/H2 theorem cards, certified 50-node consumer DAG (68 PASS), and line-locked errata; all actual-Wilson targets remain open. |
 | [FINITE_GROUP_NORM_WRAPPING_TERMINAL_CORE.md](FINITE_GROUP_NORM_WRAPPING_TERMINAL_CORE.md) | Init-only Lean formalization plus independent exact certificate for the Q8 character-norm obstruction, weighted contraction, sharp 17-vs-32 wrapping lemma, and terminal-landing envelope algebra. |
 | [independent_rerun_c10.md](independent_rerun_c10.md) | Pure-stdlib independent rerun certifies constructive-RG and spin-network constants, sharp Q8 norms, Mobius amplitudes, and landed campaign certificates; actual Wilson remains open |
+| [Constructive_RG_spin_network_positivity_and_terminal_landing_five_conc.md](Constructive_RG_spin_network_positivity_and_terminal_landing_five_conc.md) | Source-locked top-five attack list for constructive RG and spin-network positivity: 2D blocking nonclosure, terminal two-plaquette reference, all-spin adjacent seams, adjoint log-8 sector, and StarDecimation audit |
 
 ## Block averaging, operator inequalities, and obstructions
 
