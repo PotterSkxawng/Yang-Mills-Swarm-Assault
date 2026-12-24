@@ -311,6 +311,7 @@ the historical working archive and are listed here for provenance only.
 | [FLUX_TWIST_CONSUMER_CARDS.md](FLUX_TWIST_CONSUMER_CARDS.md) | Consumer-ready theorem cards, exact constants, and overclaim corrections bridging finite-volume flux/twist sector algebra to E, the mass gap, and H2. |
 | [C04_FINITE_WALSH_LEAN_CORE.md](C04_FINITE_WALSH_LEAN_CORE.md) | Lean 4 kernel proof of Walsh identities, all-127-subset sharp LP constants, rational threshold, sharpness, blind obstruction, and partial-twist certificate core |
 | [FLUX_TWIST_CLEAN_RERUN_PACKAGE.md](FLUX_TWIST_CLEAN_RERUN_PACKAGE.md) | Independent 63-check clean-room rerun and byte-identical replay of six flux/twist logs with pinned manifest and corruption controls |
+| [FLUX_TWIST_OPENINGS_ATTACKS.md](FLUX_TWIST_OPENINGS_ATTACKS.md) | Line-locked map of newest flux/twist results and five credit-tagged attacks on FVC slack, twisted-ratio extraction, semigroup sharpness, 4D Z2 separators, and centre sensitivity |
 
 ## Block averaging, operator inequalities, and obstructions
 
