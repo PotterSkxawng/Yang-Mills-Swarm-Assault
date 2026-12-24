@@ -703,6 +703,7 @@ the historical working archive and are listed here for provenance only.
 | [STRONG_COUPLING_SHAPE_LP_WILSON.md](STRONG_COUPLING_SHAPE_LP_WILSON.md) | Exact strong-coupling attainment and ceiling tables applying cubic S3, rectangular S2 and generic shape-resolved LP thresholds to actual finite SU(2) Wilson boxes, plus an S2 formula erratum. |
 | [ALL_T_SEMIGROUP_TWIST_SHARPNESS.md](ALL_T_SEMIGROUP_TWIST_SHARPNESS.md) | Exact algebraic all-T positive-semigroup thresholds for cubic partial-twist classes, strictly below fixed-time LP constants, with proof that the restriction does not transfer to single-time finite-N Wilson thresholds. |
 | [EXACT_4D_Z2_ANISOTROPIC_TWIST_TABLE.md](EXACT_4D_Z2_ANISOTROPIC_TWIST_TABLE.md) | Exact rational 4D Z2 anisotropic transfer tables on 154 certified rows, 46 witness rows where the cubic single-axial threshold fails on S2 boxes, certified crossing times and no-switching/ordering verdict; actual 4D SU(2) Wilson remains open. |
+| [CERTIFIED_BETA1_SU2_SLICE_GAPS.md](CERTIFIED_BETA1_SU2_SLICE_GAPS.md) | Exact-rational interval certificate for the beta=1 truncated 4D SU(2) Wilson 1^3 slice: vacuum ground, weight-gap ordering, single-time trace dominance, X_T<=c for T>=10, independent verifier and 27 corruption controls. |
 
 ## Block averaging, operator inequalities, and obstructions
 
