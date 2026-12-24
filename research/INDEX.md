@@ -676,6 +676,7 @@ the historical working archive and are listed here for provenance only.
 | [C21_independent_rerun_package_and_certified_clean_room_checks.md](C21_independent_rerun_package_and_certified_clean_room_checks.md) | F2 clean-room 45-PASS exact PSD certificates, 14-script C21 manifest rerun ALL PASS, and artifact audit flags |
 | [WALL_BRIDGE_BPLOC_LAYERED_SEPARATOR.md](WALL_BRIDGE_BPLOC_LAYERED_SEPARATOR.md) | Proves BP_loc(n',1-m^4) for full-support nonabelian layered finite-group separators and shows even BP_loc does not force (H2)_diag |
 | [WALL_BRIDGES_NONABELIAN_BPLOC_DICHOTOMY_INERT_LABEL.md](WALL_BRIDGES_NONABELIAN_BPLOC_DICHOTOMY_INERT_LABEL.md) | Completes nonabelian BP_loc for arbitrary flat-coarse laws, proves the (H1)<->single-orbit dichotomy, and shows (H1)+(H2)+BP_loc+RP+gap does not imply E in extended PSTS class |
+| [LAYERED_NONABELIAN_SEPARATORS.md](LAYERED_NONABELIAN_SEPARATORS.md) | Proves D=(16-2^(4-d))/T/log(N_d(G)//G/) for nonabelian flat-layer separators, sharp N_4(G)//G/>=8 iff Z_2, and flat-layer H1 obstruction. |
 
 ## Existence, renormalization group, and series
 
