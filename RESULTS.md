@@ -597,6 +597,7 @@ of the Yang-Mills mass gap.
 - **Certified constant certificates for the Smith/Balaban UV-transfer and one-loop chain** Certified UV-transfer feasible region, defect/twist constants and Bessel heat-kernel bounds (48 PASS/0 FAIL); no actual-Wilson closure.
 - **C19 certified OPE channel subtraction, damped endpoint window, aggregate bound, B4 parity and dependency DAG** 28256 exact builder checks + 43931 independent verifier checks pass, 22/22 corruption mutations rejected; finite algebra PROVED, Wilson chain PROVED-CONDITIONAL, actual Wilson OPEN.
 - **C19 independent reproducibility package, minimax correction, and audit** Independent C19 verifier 219/0; corrected prior absolute-budget quantifier; minor errata to prior reports; Wilson (I1)/(I2)/E OPEN.
+- **Uniform Polymer Response, Rigorous UPT Bridge, Exact Curved-Log Constants** Uniform KP polymer response theorem closes the wrapping-polymer Lipschitz step in (UPT)=>(R0)=>E with explicit constants; exact curved-log inverse constants and a density-norm counterexample certified by 966 checks.
 
 ## See also
 

@@ -850,6 +850,7 @@ the historical working archive and are listed here for provenance only.
 | [W38_C19_SCOUT_CONTACT_WARD.md](W38_C19_SCOUT_CONTACT_WARD.md) | Exact 10-dim frame contact space, 3-dim canonical orbit, 7-dim noncanonical gap; certified C19 channel/subtraction constants and top attacks |
 | [C20_DILATION_TOWERS_UPT.md](C20_DILATION_TOWERS_UPT.md) | Exact envelope inversion theorem, sharp p=4 one-log amplification, positive tower with vanishing defect ratio and constant residual, log summability threshold b>1, and counterexample to (R_0)=>E. |
 | [LOG_LOSS_TOWER_UNIFORMIZATION.md](LOG_LOSS_TOWER_UNIFORMIZATION.md) | Exact cross-weight theorem for all alpha,beta; sharp tower uniformization; adjacent-step constructive path to E; sharp coexistence towers |
+| [W38_KP_POLYMER_RESPONSE_AND_UPT_BRIDGE.md](W38_KP_POLYMER_RESPONSE_AND_UPT_BRIDGE.md) | Uniform KP polymer response theorem, explicit (UPT)=>(R0)=>E constants, exact curved-log norms, and density-norm counterexample |
 
 ## See also
 
