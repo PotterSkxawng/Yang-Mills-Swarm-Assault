@@ -267,6 +267,7 @@ the historical working archive and are listed here for provenance only.
 | [PRINCIPAL_BOX_X1_AUDIT.md](PRINCIPAL_BOX_X1_AUDIT.md) | Adversarial audit of the conditional (ALIM-mod-C)+(SCH_p) principal-box route with repaired Schatten-tail step, exact analytic-tube hypothesis, strict-positivity counterexample, and floor/ray errata; actual 4D Wilson CTL/P remain open. |
 | [PRINCIPAL_BOX_X2_REPLICATION_REFEREE.md](PRINCIPAL_BOX_X2_REPLICATION_REFEREE.md) | From-scratch independent replication confirms the principal-box seed theorem chain (1115/0 checks, DAG audit 60/0), records two new errata (U(1) critical endpoint; generalized-Z Blaschke condition) and one numerical refinement, and keeps actual 4D Wilson targets open. |
 | [FLOOR_COMPATIBILITY_REDTEAM.md](FLOOR_COMPATIBILITY_REDTEAM.md) | Exact floor-chain classification, floor-time continuity, and an analytic-in-s counterexample showing ray convergence plus tightness does not imply the full principal-floor trace limit. |
+| [PRINCIPAL_BOX_LIMIT_CONSUMER_BRIDGE.md](PRINCIPAL_BOX_LIMIT_CONSUMER_BRIDGE.md) | Machine-checkable bridge from principal-box trace limits to Wall-I (Smith E) with exact constants, three new consumer lemmas, and the minimal missing-hypothesis frontier |
 
 ## Block averaging, operator inequalities, and obstructions
 
