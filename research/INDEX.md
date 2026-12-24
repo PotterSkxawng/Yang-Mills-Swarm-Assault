@@ -393,6 +393,7 @@ the historical working archive and are listed here for provenance only.
 | [C09_BRIDGE_CONSUMER_B2.md](C09_BRIDGE_CONSUMER_B2.md) | Corrected fixed-coupling lattice-gap certificate (margin 8.289342e-6, T0=11608), E-portal and H2/Borel boxes, and seven line-locked overclaim corrections; actual-Wilson E, mass gap, and H2 remain OPEN. |
 | [C09_EXACT_CORE_CERTIFICATE.md](C09_EXACT_CORE_CERTIFICATE.md) | Exact rational certificate and no-sorry Lean 4 core for degree-2 link matching, multi-sheet entropy growth, certified degree-2 tail bound, and 78-cube Sturm data. |
 | [STRONG_COUPLING_RERUN_MANIFEST.md](STRONG_COUPLING_RERUN_MANIFEST.md) | Single-command pure-stdlib rerun bundle reproduces 95 exact strong-coupling polymer/sheet assertions with SHA-256-pinned inputs and 8/8 corruption tests; fixed-coupling only. |
+| [STRONG_COUPLING_OPENINGS_W39.md](STRONG_COUPLING_OPENINGS_W39.md) | Line-locked C09 seed reconciliation (0.55615 margin corrected to 1.009e-6; 0.600203 crossing withdrawn; A20/beta20 task closed) and five concrete unclaimed attack lanes with exact credits. |
 
 ## Block averaging, operator inequalities, and obstructions
 
