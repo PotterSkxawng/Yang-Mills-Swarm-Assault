@@ -253,6 +253,7 @@ the historical working archive and are listed here for provenance only.
 | [C01_CLEAN_RERUN.md](C01_CLEAN_RERUN.md) | Independent manifest-pinned pure-stdlib rerun: 12/12 checks (129 subchecks), 12/12 seed hashes, 12/12 tamper detections, exact dependency record |
 | [TUNED_BOX_ATTACK_TARGETS.md](TUNED_BOX_ATTACK_TARGETS.md) | Exact-credit source map, top-five attack list, constants, and scope corrections for the 4D SU(2) Wilson tuned-box transfer trace |
 | [D_SU2_TUNED_BOX_AND_POTTS.md](D_SU2_TUNED_BOX_AND_POTTS.md) | Exact rational-interval tuned-box transfer trace curve for 2+1D SU(2) single-plaquette Wilson theory and a local Potts-chain benchmark |
+| [PRINCIPAL_BOX_FLOOR_AND_VERDICT.md](PRINCIPAL_BOX_FLOOR_AND_VERDICT.md) | Exact floor-compatibility and defect theorems, a scale-equicontinuity propagation theorem with sharp floor-scale jump counterexample, and a scope-locked verdict on the principal-box limit campaign. |
 
 ## Block averaging, operator inequalities, and obstructions
 
