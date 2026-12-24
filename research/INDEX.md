@@ -405,6 +405,7 @@ the historical working archive and are listed here for provenance only.
 | [TERMINAL_LANDING_CB1_CERTIFIED.md](TERMINAL_LANDING_CB1_CERTIFIED.md) | Rank-aware (CB1) feasibility region with corrigendum; certified 2D SU(2) model counterexample to X<1/8192 => psi<=1/4097; exact all-n 2D strip nonclosure and multi-loop couplings. |
 | [WRAPPING_ENVELOPE_UNIFORM_STEP_SU2_TRUNCATION.md](WRAPPING_ENVELOPE_UNIFORM_STEP_SU2_TRUNCATION.md) | Exact sharp 16(1+u) wrapping envelope, 17-vs-32 threshold repair, dyadic depth-uniform step control, depth-dependent KP budgets, and SU(2) class-function weight/truncation constants (96 exact checks). |
 | [CLOSED_SUPPORT_NEGATIVE_AREA30_REDTEAM.md](CLOSED_SUPPORT_NEGATIVE_AREA30_REDTEAM.md) | Red-team: closed-support positivity refuted at area 30; area-18 Mobius claims certified; Q8 weighted-norm errata; exact recoupling signs |
+| [REFEREE_C10_REPLICATION.md](REFEREE_C10_REPLICATION.md) | Clean-room reruns confirm spectral/wrapping/series/recoupling constants, repair a rank-quantifier and a Q8 Plancherel misprint, confirm sharp finite-group norm and SU(2) sign(cos theta) counterexamples, and independently replicate area-32 closed lattice supports of amplitude -2^-31 refuting unrestricted closed-support positivity. |
 
 ## Block averaging, operator inequalities, and obstructions
 
