@@ -933,6 +933,7 @@ the historical working archive and are listed here for provenance only.
 | [C07_L1_SDPI_GRAM_CHAIN_AND_REFINED_RATES.md](C07_L1_SDPI_GRAM_CHAIN_AND_REFINED_RATES.md) | Complete C07-L1 proof chain with input independence, exact beta_W=0 window, precise open intermediate-rung lemma, and refined 0.11663 conditional rate |
 | [SDPI_GRAM_N2_MARGIN_PHASE_TRANSITION.md](SDPI_GRAM_N2_MARGIN_PHASE_TRANSITION.md) | Exact n^-2 margin envelope, critical-margin c/n phase transition, and certified product-optimizer boundary thresholds |
 | [SDPI_COR102_CHAIN_DAG_AND_SHARP_CONSTANTS.md](SDPI_COR102_CHAIN_DAG_AND_SHARP_CONSTANTS.md) | Exact rational certificates, proof-carrying dependency DAG, finite-horizon sharpening, and the minimal open Wilson Gram package. |
+| [WILSON_FEASIBLE_SDPI_PRODUCT_OPTIMIZER.md](WILSON_FEASIBLE_SDPI_PRODUCT_OPTIMIZER.md) | Independent PSD/LDL, Sturm and rational-interval certificates for the sharp SDPI Gram product optimizer, corruption tests, constant/erratum audit, and a product-Haar lower-bound restriction m<=a on Wilson margins |
 
 ## Existence, renormalization group, and series
 
