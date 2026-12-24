@@ -567,6 +567,7 @@ the historical working archive and are listed here for provenance only.
 | [TENSORNET_CUT_RANK_OBSTRUCTION.md](TENSORNET_CUT_RANK_OBSTRUCTION.md) | Finite bond dimension D cannot match the first N+1 character levels of the one-step blocked 4D SU(2) Wilson marginal unless D >= (N+1)(N+2)(2N+3)/6; exact all-order closure needs infinite cut rank. |
 | [SU2_TORUS_SPIN_NETWORK_POSITIVITY_AND_EXACT_RG.md](SU2_TORUS_SPIN_NETWORK_POSITIVITY_AND_EXACT_RG.md) | Certified 2764/2764 positive spin-network boundary amplitudes on the 2^4 torus for up to three 3-cells and degree-40 2D exact-RG mismatch coefficients |
 | [SINGLE_PLAQUETTE_HEATBATH_CERT.md](SINGLE_PLAQUETTE_HEATBATH_CERT.md) | Exact one-plaquette Gibbs resampling theorem, corrected convolution random-walk interpretation, high-precision rational gap brackets with corruption-tested certificate |
+| [Finite_group_2D_lattice_testbed_for_Schwinger_Dyson_IBP_loop_moment_tr.md](Finite_group_2D_lattice_testbed_for_Schwinger_Dyson_IBP_loop_moment_tr.md) | Exact 2D Z2 lattice gauge computation: the full IBP hierarchy determines all loop expectations, while finite-length truncated loop+IBP bootstraps admit explicit positive spurious measures. |
 
 ## Block averaging, operator inequalities, and obstructions
 
