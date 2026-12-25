@@ -668,6 +668,7 @@ of the Yang-Mills mass gap.
 - **Exact cube-translate audit of the layered Z2 thin-rectangle BP_loc witness** Exact cube enumeration corrects the layered Z2 thin-rectangle loop counts and quotient and gives certified rectangle tables.
 - **Exact rational audit of the finite-coupling full-space H2 floor and a certified 2D Z2 Wilson table** Exact rational audit replicates the small-coupling full-space H2 floor constant and extends a certified 2D Z2 Wilson frontier table.
 - **Consumer DAG for Yang-Mills existence and mass gap: corrected C08 bridge inputs, exact missing-input bundles, and constant audit** Consumer DAG audit of the H2/H1/BP_loc/compression/separator campaign: corrected four-block, 1+2/n, 3/(8n'), Lambda-rate and non-Gaussian inputs banked; all global actual-Wilson inputs stay open.
+- **Repair of the degree-2 closed-support growth bound and exact B_deg2 certificate** A boundary-link completion proof restores the embedded degree-2 support bound and exact B_deg2 certificate at beta=0.539; the unrestricted support-count counterexample stands.
 
 ## See also
 
