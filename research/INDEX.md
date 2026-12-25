@@ -799,6 +799,7 @@ the historical working archive and are listed here for provenance only.
 | [SEAM_LINK_RANK_NOGO.md](SEAM_LINK_RANK_NOGO.md) | Exact SU(2) Wilson seam weights have infinite flattening rank at a degree-3 link, ruling out positive local loop-gas, finite-state, finite-bond-dimension and finite-rank representations and reducing the surviving positive-term sheet polymer gas to one explicit weighted all-order tail lemma. |
 | [SEAM_DEG2_TAIL_REPAIR.md](SEAM_DEG2_TAIL_REPAIR.md) | Exact enumeration repairs the degree-2 multi-sheet support-count gap and cuts the certified bound to 8.68e-9, with an exhaustive exact degree-3/4/6 seam-link table. |
 | [RN11_CORRECTED_STRONG_COUPLING_PROFILE_CEILINGS.md](RN11_CORRECTED_STRONG_COUPLING_PROFILE_CEILINGS.md) | Including the known non-mod-2 n=11 sector withdraws the 0.600203 parity-profile crossing; certifies corrected ceilings [0.60017,0.60018] and [0.55672,0.55673], corrected tail-rate brackets excluding mu=5, and zero-tail finite-low ceiling [0.8999,0.9000], with a 26-case corruption-tested verifier. |
+| [F18-multisheet-cap-shells.md](F18-multisheet-cap-shells.md) | Exact enumeration of F=18 multi-sheet cap sectors gives the complete two-doubled shell (540 pairs including 96 near pairs; aggregate 889904/9), nonzero single-tripled (24 configs; aggregate 121520/27) and three-doubled (32 triples; aggregate 12938000/2187) shells, empty k=4 and k=3+k=2 sectors, and certified Bessel bounds |
 
 ## Block averaging, operator inequalities, and obstructions
 
