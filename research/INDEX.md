@@ -808,6 +808,7 @@ the historical working archive and are listed here for provenance only.
 | [C09_F1_POLYMER_POSITIVITY_CORE.md](C09_F1_POLYMER_POSITIVITY_CORE.md) | A no-sorry Lean 4 core and exact rational/Bessel/Sturm certificate check the seam-ratio positivity theorem, degree-3 matching and re-centered Rouche disks, and bound the F=18 two-doubled tail to re-decide the corrected fixed-coupling margin at 1.007729451e-6 > 0. |
 | [Independent_clean_room_rerun_pinned_manifest_and_fresh_code_re_derivat.md](Independent_clean_room_rerun_pinned_manifest_and_fresh_code_re_derivat.md) | Independent clean-room rerun of 11 pinned C09 checks with SHA-256 manifest, corruption tests, and 56 fresh-code exact re-derivations confirming link, entropy, Bessel-tail, 78-cube Sturm and conditional profile constants. |
 | [STRONG_COUPLING_SCOUT_REGISTER.md](STRONG_COUPLING_SCOUT_REGISTER.md) | Line-locked C09 source register, independent exact-arithmetic replay, and five concrete unoccupied attacks for strong-coupling polymer positivity and crossover |
+| [SU2_TANAKA_ORDER56_NO_GO.md](SU2_TANAKA_ORDER56_NO_GO.md) | The SU(2) Haar integral at the triple-junction seam of the Tanaka three-sheeted SU(3) construction vanishes identically by center parity, so the order-56 negative coefficient does not transfer from SU(3) to SU(2). |
 
 ## Block averaging, operator inequalities, and obstructions
 
