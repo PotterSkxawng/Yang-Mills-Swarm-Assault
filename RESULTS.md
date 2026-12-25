@@ -689,6 +689,8 @@ of the Yang-Mills mass gap.
 - **Continuous critical-point support floor and complex constant-link critical strata** New continuous-criticality support floor >=25 noncentral plaquettes for SU(2)/SL(2,C) critical points on checked all-side>=3 tori, plus exact complex constant-link three-active-link critical values and SL(2,C) witness; actual 4D Wilson H2/mass gap remain OPEN.
 - **Certified Full Cost-18 Borel-Stokes Jet and Stokes Jump** Full corrected cost-18 Borel-Stokes jet through u^6 log u and exact Stokes jump certified; all-order cancellation remains open.
 - **Adversarial audit: full cost-18 series/Borel jet, area-16/18 orbit tables, and closed-support negativity** Adversarial exact audit confirms full cost-18 series/Borel jet and area-32 closed-support negativity; retracts stale 393-orbit beta18/K and clarifies area-16 cumulative counts.
+- **Corrected strong-coupling series and Borel-Stokes jet: Lean rational certificate and axiom audit** Kernel-checked Lean 4 certificate (102 theorems, 84 audited declarations) for the corrected cost<=18 series and Borel-Stokes jet, with independent 124-check Python replication and clean source/axiom audit.
+- **Independent clean-rerun package for the C17 exact series, Borel jet, orbit, and legal-torus constants** C17-L6 clean-rerun package: 96-check standalone exact engine + 35-check table audit + 15 seed certificates (17/17 PASS, 73 pinned hashes unchanged).
 
 ## See also
 
