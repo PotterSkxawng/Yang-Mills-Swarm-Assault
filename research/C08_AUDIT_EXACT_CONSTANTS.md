@@ -1,0 +1,31 @@
+# Exact arithmetic and citation audit for the H2/H1/BP_loc/separator programme
+
+## Summary
+
+This audit independently re-verifies the load-bearing rational constants and combinatorial counts of the current H2/H1/BP_loc separator campaign, then audits lane ownership and citation propagation across its concurrent reports. All 82 deterministic checks pass. The exact arithmetic confirms (i) the exterior-posterior phase witnesses `1/10, 31/205, 5471/29930, 29/224` and corrected per-mode ceiling `m^2`; (ii) the zero-coupling single-plaquette anchor count `n^3(n+2)` and sharp margin `1+2/n` (not the four-corner `(1+1/n)^2`); (iii) the small-coupling coefficient ordering old `3/(4n'^4)` below the fixed single-link trial `3/(16n')` below the optimized eigenvalue `3/(8n')`; (iv) the D8 coherent-mode response norm `Lambda^2=1/4` versus single-chain `beta_2^2=1/8`; and (v) the separator capacity, defect and legal-geometry constants.
+
+The governance audit finds that all twenty assigned lanes filed claims and eighteen filed reports at the recorded snapshot. It flags one residual lane-ownership mismatch, an explicit-target gap for the UV-wing topic, and several landed reports/consumer graphs that still cite superseded constants (`(1+1/n)^2`, the `beta_{n'}` response rate / `127/128`, or the refuted two-block full-space floor). These are propagation defects to repair before export, not new mathematical counterexamples; the underlying corrected results remain intact. All actual four-dimensional SU(2) Wilson all-coupling/all-torus targets remain open.
+
+## 1. Exact arithmetic verification
+
+- **Phase erratum.** Exact enumeration of the two-state line toy at `m=1/2` gives `E[(P_x phi)^2] = 1/10, 31/205, 5471/29930, 29/224` for `(M,n)=(4,2),(6,2),(8,2),(4,1)`, with `E[delta^2]=2/5` at `K=2`, so `m^2 E[delta^2]=1/10 > m^4=1/16`; the two-line `K=1` check is degenerate at `m^4=1/16`. Legal geometries have `K>=240` (all-lines) or `>=176` (non-path). Exact sign-character values are `rho_1..4 = 1/4, 2/5, 29/56, 124/205`; 60-digit evaluation gives `rho_240 = 0.9999999999999998527...`. Valid rates: `1-m^2 rho_2 = 9/10` at `K=2`, uniform `1-m^2 = 3/4 < 15/16`.
+- **Zero-coupling anchor count.** Brute-force enumeration over four-dimensional torus anchors for `n=2..5` gives `n^3(n+2)=32,135,384,875` for the three distinct link-base sites of a unit plaquette, with quotient `1+2/n = 2, 5/3, 3/2, 7/5`. The four-corner support gives `(n+1)^2 n^2 = 36,144,400,900` and `(1+1/n)^2`. The single-plaquette quotient at `n'=4` is `384/256=3/2`.
+- **Small-coupling coefficients.** Exact four-dimensional incidence enumeration for `n'=2,3,4` gives six plaquettes through a fixed link, `n'^4` cubes, and `3n'^3 = 24,81,192` visible cube-plaquette incidences. Hence the old `3/(4n'^4)` is strictly below the fixed single-link trial `3/(16n')`, which is strictly below the optimized eigenvalue `3/(8n') = 2*3/(16n')`. The `3/(16n')` and `3/(8n')` values describe distinct exact observables and are both correct.
+- **D8 coherent modes.** Building the eight-element dihedral group and its exact two-dimensional integer representation gives each chain mode response norm squared `1/8`, while the coherent sum over the intermediate index gives `1/4 = Lambda^2`, ratio `2 = d^{n'-1}`. This independently confirms that the n'-link response operator norm is `Lambda(g)=max |c_rho|/d_rho`, not `beta_{n'}=max |c_rho|/d_rho^{(n'+1)/2}`.
+- **Capacity, defect and legality.** Verified exactly: `(1-b^-2)^2` samples `9/16,225/256,3969/4096`; `9/64 L0/n0`; compact SU(2) fundamental coefficient `9/4096`; `D_Omega = 15 log(9/8) = 1.766746 > 2/137`; legal geometry rows satisfy `n'^2<|S|` and `epsilon=(n0/L0)^4`; SU(2) fundamental has `Lambda^2=1/4`, legal `m=1/4` uniform rate `63/64`, boundary limit `15/16`.
+
+## 2. Lane and citation audit
+
+The snapshot records twenty lane claims and eighteen reports; all prior-wave lane reports are filed. Chief update 1 repaired the launch ledger's lane-owner offset, but one residual mismatch remains: the UV-wing row lists a computation lane whose own claim and mission assign it to the H1/BP_loc margin item. The UV-wing item also lacks explicit target text in the lane board. Ten claims touch the operator-norm erratum cluster; ownership should be deconflicted between adjudication/D8, certified nonabelian posterior coefficients, finite-group testbeds, and formalization/reproducibility.
+
+Stale-propagation flags concern: (a) a landed theory report using the withdrawn `(1+1/n)^2` zero-coupling constant in an all-coupling finite-volume Wilson bound (must be `1+2/n`); (b) a bridge report, checker and DAG banking `(1+1/n)^2` as a proved zero-coupling endpoint and retaining a withdrawn two-block floor; (c) a formalization report certifying `127/128` from the retracted `beta_{n'}` rate (legal rate is `63/64`, boundary limit `15/16`); (d) a scout report listing `(1+1/n)^2` as proved; (e) a red-team report retaining the withdrawn two-block full-space floor and omitting the `3/(8n')` optimized-eigenvalue distinction; (f) two claims in consumer/scout lanes still quoting the superseded `beta_{n'}` rate; and (g) a certification report replicating a two-block floor identity without noting its withdrawal outside the trivial-coarse-gauge toy.
+
+Recommended corrections are to replace `(1+1/n)^2` by `1+2/n` in the affected corollaries, tables and DAG nodes; state the four-block `W + K_g` criterion and keep only the direct spectral/maximum-floor `lambda_min^perp` bounds; excise `127/128` as a proved rate while retaining the D8 coherent-mode counterexample and corrected `Lambda`/`rho_K` core; and repair the residual UV-wing lane-ownership row.
+
+## 3. Scope
+
+All verified identities are exact rational/combinatorial statements in constrained layered models, finite-group representations, or finite-torus operator algebra. No all-coupling/all-torus actual four-dimensional SU(2) Wilson H2, H1, BP_loc, X_avg, BL, UV-wing, mass-gap or continuum claim is made or promoted. Actual all-coupling/all-torus targets remain open.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

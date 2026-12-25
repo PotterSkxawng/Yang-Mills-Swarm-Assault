@@ -771,6 +771,7 @@ the historical working archive and are listed here for provenance only.
 | [SDPI_COR102_OPENINGS_AND_FIVE_ATTACKS.md](SDPI_COR102_OPENINGS_AND_FIVE_ATTACKS.md) | Source-locked map of the newest SDPI Gram/Cor. 102 reports and external watch, with five concrete proof-or-refutation attacks: general-block summability, all-chaos Gaussian coherence, formalization evidence rescue, Wilson channel alignment, and bounded-n_k diagonal limits. |
 | [SDPI_GENUINE_CONDITIONAL_REALIZATION.md](SDPI_GENUINE_CONDITIONAL_REALIZATION.md) | Every rational scalar SDPI block and both intermediate-law separator towers are realized exactly by finite conditional-expectation models, proving scalar constants are sharp in the genuine class and closing the scalar improvement route; actual Wilson inputs remain open. |
 | [COHERENT_SUM_ERRATUM_LAYERED_BPLOC.md](COHERENT_SUM_ERRATUM_LAYERED_BPLOC.md) | Exact D8 counterexample refutes the beta_n-prime operator-norm and m^2 beta^2 cube bound; the true norm is Lambda(g)=max /c_rho//d_rho, giving the valid BP_loc rate 1-m^2 Lambda^2 rho_K >= 1-m^2 Lambda^2 with corrected legal-domain constants and campaign verdict-card adjudication. |
+| [C08_AUDIT_EXACT_CONSTANTS.md](C08_AUDIT_EXACT_CONSTANTS.md) | Independent exact checks confirm phase, anchor-count, small-coupling, operator-norm and capacity constants and flag residual stale citations and one lane-ownership mismatch for repair. |
 
 ## Block averaging, operator inequalities, and obstructions
 
