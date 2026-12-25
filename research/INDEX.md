@@ -776,6 +776,7 @@ the historical working archive and are listed here for provenance only.
 | [LAYERED_Z2_BP_LOC_THIN_RECTANGLE_AUDIT.md](LAYERED_Z2_BP_LOC_THIN_RECTANGLE_AUDIT.md) | Exact cube enumeration corrects the layered Z2 thin-rectangle counts and quotient to 39/16 - rho_240/64, and certifies E/Var >= 3/2 for spatial and temporal thin rectangles |
 | [ACTUAL_WILSON_H2_DIAG_FINITE_TOWER.md](ACTUAL_WILSON_H2_DIAG_FINITE_TOWER.md) | Exact zero-coupling dyadic theorem; every fixed finite tower satisfies actual-Wilson (H2)_diag for small positive coupling with explicit constants; bounded-density radius decays like 16^{-k}; all-beta uniform target isolated as the exact failing tower lemma. |
 | [CORRECTED_WILSON_CUBE_MARGIN_AND_POSITIVE_COUPLING_DEFICIT.md](CORRECTED_WILSON_CUBE_MARGIN_AND_POSITIVE_COUPLING_DEFICIT.md) | The zero-coupling sharp cube-resampling margin for 4D SU(2) Wilson theory is 1+2/n (three plaquette base corners, correcting an n^2 anchor overcount), and at every positive coupling the optimal margin is strictly below 1+2/n via an exact conditional-variance deficit. |
+| [SEPARATORS_SHARP_CEILING_AND_PERTURBATION_COUNTEREXAMPLES.md](SEPARATORS_SHARP_CEILING_AND_PERTURBATION_COUNTEREXAMPLES.md) | Sharp capacity ceiling and corrected SU(2) BP_loc boundary constant, plus skeleton and weak-isotropic perturbation counterexamples. |
 
 ## Block averaging, operator inequalities, and obstructions
 
