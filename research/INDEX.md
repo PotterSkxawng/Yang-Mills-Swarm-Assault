@@ -839,6 +839,7 @@ the historical working archive and are listed here for provenance only.
 | [COMPLEX_B_PRINTLOCK_CERTIFICATES.md](COMPLEX_B_PRINTLOCK_CERTIFICATES.md) | Exact line/character/SHA-256 print-lock certificates and corruption tests for complex-B holomorphy in Balaban RG2 and Smith source, certified interval constants, polydisc-vs-ball extremals, complexification sharpness, and a pinned 2x2 determinant testbed (129 PASS / 0 FAIL) |
 | [ASYMPTOTIC_P0_24_STRICT_CHAIN_WITNESS.md](ASYMPTOTIC_P0_24_STRICT_CHAIN_WITNESS.md) | Proves the accepted six-leg strict-chain lower witness is the exact leading D^24 term of the full tree-localized sum, with an explicit 23-parameter family showing the sharp Theta(D^23) off-chain remainder; finite combinatorial/Gaussian testbed, actual Wilson targets remain open. |
 | [REDTEAM_C11_L4_L1_AUDIT.md](REDTEAM_C11_L4_L1_AUDIT.md) | Red-team audit finds a reversed-sign averaged-coboundary identity and spurious A_L in an inherited finite-depth estimator, repairs a torus-sharpness gap, and confirms residual logic, pinned cancellation algebra, constants, and source locks; actual-Wilson targets remain open. |
+| [INDEPENDENT_REPLICATION_DETERMINANT_CANCELLATION.md](INDEPENDENT_REPLICATION_DETERMINANT_CANCELLATION.md) | Clean-room exact-rational replication confirms single-plaquette determinant tails and residual/cancellation algebra, refutes the reported two-plaquette ladder rationals and ladder cascade straddle, and supplies corrected exact ladder values. |
 
 ## Block averaging, operator inequalities, and obstructions
 
