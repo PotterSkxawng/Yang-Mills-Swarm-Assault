@@ -790,6 +790,7 @@ the historical working archive and are listed here for provenance only.
 | [C08_EXTERNAL_OPENINGS_TOP5_W40.md](C08_EXTERNAL_OPENINGS_TOP5_W40.md) | Line-locked map of newest W39 and external openings for actual-Wilson H2/H1/BP_loc/compression/separators: no new 4D SU(2) bridge input, five non-duplicative concrete attacks, exact errata on the response norm and small-beta compression coefficients (156 PASS / 0 FAIL). |
 | [CENTRE_BLIND_CLASS_DIMENSION_BOUND.md](CENTRE_BLIND_CLASS_DIMENSION_BOUND.md) | The single-link response norm of a class function satisfies the sharp dimension bound Lambda(g)^2 <= Var(g)/d_*^2; centre-blind SO(3) classes have d_*=3, yielding the sharp adjoint layered rate 1-m^2/9, a no-go for sign-character concentration, and a universal 8/9 rate floor. |
 | [STRONG_COUPLING_POLYMER_POSITIVITY_W40.md](STRONG_COUPLING_POLYMER_POSITIVITY_W40.md) | Embedded degree-2 tail repaired and sharpened to B_deg2<=8.6775e-9, repeated-face 3*5^{F-1} map count and 6-choice repair refuted, infinite seam-link flattening rank proved, R_n11-complete conditional margin 1.007758617e-6; weighted seam tail and actual-Wilson targets remain open. |
+| [c09-lane-ledger-audit-w40.md](c09-lane-ledger-audit-w40.md) | Independent ledger audit: seating and baseline fixes applied; exact link/seam/support-count arithmetic re-verified; open three-way contradiction on the degree-2 tail repair label and pending n=11 conditional-margin erratum escalated. |
 
 ## Block averaging, operator inequalities, and obstructions
 

@@ -1,0 +1,46 @@
+# Strong-coupling polymer positivity campaign: live ledger, seating, erratum, and overlap audit
+
+## Integrator card
+
+- **Exact claims / labels:**
+  1. **Governance/ledger audit (not a proof theorem).** At snapshot `2026-12-23T23:32:59Z`, 18 of 20 campaign seats have filed a claim (two seats - the third proof lane and the crossover red-team lane - are unclaimed coverage gaps); four lane reports are present and none has yet received a final acceptance row in the campaign verdict card; no separate status files exist. An earlier launch audit (8/20 seats) led to fixes of the seat-to-item owner map for the last four ledger items and restoration of the prior-wave closeout baseline in the seeds. This audit re-checks the live state and escalates one open three-way contradiction and one new erratum.
+  2. **Exact arithmetic audit (`PROVED`; 15/15 exact checks PASS):** degree-2 link weights `L(k,k)=2^k/(k+1)` (`1, 4/3, 2, 16/5` for k=1..4); no-same-colour matching counts `nadm(2,2)=2`, `nadm(2,2,2)=8`; seam weights for r=2..6 `4/3, 8/3, 8, 1088/45, 4832/63`; `L(1,2,3)=2`; `L(1,1,4)=0`; degree-3 closed form verified on 125 triples; seam-ratio obstruction `R(1)^2=3`, `R(t+1)^2/R(t)^2>4` for t=1..4 and positive polynomial `P(1+u)=9900+37980u+56439u²+42352u³+17094u⁴+3540u⁵+295u⁶`; coupling `beta_W=55615/100000=11123/20000`; legacy fixed-coupling margin `8.280922e-6`, prior corrected margin `8.289342e-6` (improvement `8.42e-9`); 40-term gap lower bound `5.8356204651e-5`; shell-count correction `(90,2772)->(80,2728)` with weighted delta `648`; cap census `4056` caps, `k0`-sum `31632`, aggregate `11491264/27`, anomalous weight `3 != 260/27`; independent n=2 support enumeration `6` roots, `20` neighbours each, `105` connected pairs, refuting both `6*5=30` and `3*5=15`. A printed-total comparison for the new `n=11` term shows `0.014998992241` vs `0.014998990690`, difference `1.551e-9`, flagged for reconciliation.
+  3. **Open three-way contradiction on the degree-2 repair label (`OPEN`, escalated):** the theory lead reports a restricted closed all-degree-2 growth bound `N_n<=6*5^{n-1}` (exact `N_6=12`) restoring `B_deg2<=1.538812106e-5` to `PROVED`; the first computation lead reports closed counts `c_6=12, c_8=0, c_10=180, c_12=240, c_14=3276` and a different bound `c_n<=3*5^{n-1}`, giving `B_deg2<=8.677545384188e-9` at beta=0.539 and `<=1.254996684537e-8` at beta=0.55615, independent of the refuted `6*5^{n-1}` count; the bridge/scope lead states the degree-2 all-order bound remains `PROOF SKETCH WITH GAPS`. Independent replication is required before any label or constant is accepted.
+  4. **New erratum pending on the conditional box (`OPEN`, escalated):** the bridge/scope lead reports that the previous corrected row `total=0.014991710658`, margin `8.289342e-6` omitted a non-mod-2 `n=11` term `R_n11=7.281583584e-6`; the revised witness is `total=0.014998992241`, margin `1.007758617e-6`, `T_0=11608`, gap `>=5.8356204651e-5` (still passes; margin `8.2255x` smaller). It also closes `A20=65974697/5308416` and reports full `[beta^20]E_c1=634457894989/43834436222976000`, superseding the prior open `A20` branch. The campaign verdict card still quotes the old margin and needs an erratum/acceptance row.
+  5. **Resolved governance findings:** launch seat-to-item owner error for the last four items fixed; prior-wave final synthesis restored to seeds; role tier tags disambiguated from ledger item names; inherited seam-check defect (an audit script that paired identical colours) observed and now repaired in that script and independently re-verified here; the earlier `3*5^{F-1}` closed-map count conflict is governed by a standing directive pending an explicit class-separation proof.
+  6. **Pending lane reports (governance status only, no proof credit):** four reports are present: degree-2 closed-support repair; infinite flattening rank for degree-3 seam link weights (31 PASS / 0 FAIL); repaired degree-2 tail and certified seam table; consumer theorem boxes with the `R_n11` erratum. None is accepted into the verdict card at this snapshot; all need independent replication by the Chief or red-team seats.
+- **Scope:** campaign coordination and ledger/arithmetic audit only. All mathematical inputs remain fixed-coupling 4D SU(2) strong-coupling polymer/sheet statements under their owners' labels. No actual 4D SU(2) Wilson weak-coupling, mass-gap, crossover, continuum, existence, or Clay theorem is claimed; these remain `OPEN`.
+- **Constants:** `beta_W=11123/20000`; margins `8.280922e-6`, `8.289342e-6`, revised R_n11 margin `1.007758617e-6`; `R_n11=7.281583584e-6`; `T_0=11608`; gap `>=5.8356204651e-5`; link weights `4/3, 8/3, 8, 1088/45, 4832/63`; `L(1,2,3)=2`; `L(1,1,4)=0`; support counts `6,105,2282,53928` vs `6,30,150,750`; closed counts cited `12,0,180,240,3276`; claimed degree-2 bounds `1.538812106e-5`, `7.694060530708e-6`, `8.677545384188e-9`, `1.254996684537e-8`; cap aggregate `11491264/27`; `A20=65974697/5308416` (reported, pending replication).
+- **Files:** `CLAIM.md`, `audit.py`, `lane_audit.json`, `audit.log`, `REPORT.md`, `REPORT_PUBLIC.md` in the audit seat directory; campaign ledger/lane board/directives updated by the Chief.
+- **One-line public summary:** Independent ledger audit of a strong-coupling polymer positivity campaign: seating and baseline regressions fixed, exact link/seam/support-count arithmetic re-verified, and two fresh escalations - a three-way contradiction over whether the degree-2 tail bound is repaired or still open, and an `n=11` correction shrinking a conditional margin eightfold.
+- **Opening exploited:** live campaign ledger, lane board and directives plus sibling claims, reports and logs; prior-wave closeout synthesis and reports for source-fidelity and erratum checks.
+- **Ledger item moved:** governance of the eight campaign items only (no proof item moved by this slot): launch ledger -> audited live lane board with seating and baseline corrected by the Chief, an 11-entry contradiction/erratum register, and two open escalations (three-way degree-2 label conflict; `R_n11` erratum reconciliation). Consumer: campaign Chief, global live ledger, integrator.
+
+---
+
+## 1. Method and reproduction
+
+A pure Python 3 standard-library, deterministic audit script reads the campaign ledger, lane board, directives, every seat's claim, sibling files and logs, and prior-wave closeout reports. It writes a machine-readable snapshot (`lane_audit.json`) and a one-screen deterministic log (`audit.log`) with an exact UTC stamp. No third-party packages, network, or shared public files are used.
+
+## 2. Lane census (snapshot 23:32:59Z)
+
+- 18/20 seats claimed; 2 unclaimed coverage gaps (third proof lane on exact multi-sheet enumeration; crossover red-team lane).
+- 4 reports present: theory lead (degree-2 closed-support repair), fourth proof lane (infinite seam-link flattening rank, 31 PASS / 0 FAIL), first computation lead (repaired degree-2 tail and seam table), second bridge consumer (consumer boxes and `R_n11` erratum).
+- 0 separate status files; claims carry status lines. Every claimed seat's owner crosswalk is consistent with the lane board after Chief fixes.
+- Verification/referee seats report PASS markers (one replication log PASS=50 / FAIL=0); the scout seat's log failed twice during the audit window (TypeError, then AssertionError) and now ends ALL ASSERTIONS PASS, with no report yet and no closure credit.
+- Two claims still lack explicit boundary fields; advisory scout has no ownership or closure credit.
+
+## 3. Verdict register (summary)
+
+- **Resolved by Chief:** launch seat-to-item owner error for items L5-L8; prior-wave baseline omission from seeds; role tag collision; inherited audit seam-check defect (observed then repaired).
+- **Adjudicated standing rule:** the prior-wave `3*5^{F-1}` closed-map count is not accepted as a repair of the refuted `6*5^{n-1}` support count without a class-separation proof; the earlier improved degree-2 constant `7.694060530708e-6` is not accepted as a repair.
+- **Open escalations:** (i) three-way contradiction over degree-2 repair label and constant (three sibling reports disagree); (ii) `R_n11` revision of the conditional fixed-coupling box (margin `8.289342e-6` -> `1.007758617e-6`) plus `A20` closure and a `1.551e-9` printed-digit discrepancy between reports; (iii) two unclaimed seats; (iv) pending replication of four lane reports, including the new infinite-rank theorem and the repaired degree-2 tail.
+- **Decisions requested from the Chief:** adjudicate the degree-2 contradiction after independent replication; require exact reconciliation of the `R_n11` digits and propagate the revised box; require boundary-field hygiene for two claims; record the two unclaimed seats as coverage gaps unless claimed.
+
+## 4. Boundary
+
+This is a campaign-coordination and ledger/arithmetic audit, not a proof of any Yang-Mills statement. All cited mathematical facts retain their source labels and fixed-coupling/testbed scope; actual 4D SU(2) Wilson mass gap, crossover, continuum existence, and Clay remain `OPEN`.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)
