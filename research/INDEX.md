@@ -787,6 +787,7 @@ the historical working archive and are listed here for provenance only.
 | [C08_CONSUMER_CONTRACT_V2.md](C08_CONSUMER_CONTRACT_V2.md) | Consumer-ready v2 theorem sheet and 300-pass exact audit enforcing actual-Wilson scope, propagating the four-block/single-link/sharp-margin/response-norm corrections, flagging stale overclaims, and keeping every global E/mass-gap/H2 leaf OPEN. |
 | [C08_PHASE_CORE_LEAN_CERTIFICATE.md](C08_PHASE_CORE_LEAN_CERTIFICATE.md) | Machine-checked Lean 4 core (29 audited declarations, standard axioms only) and independent 93-check exact-rational certificate for the corrected exterior-tau phase moment, 1/10 > 1/16 witness, m^2 ceiling, corrected 3/4, 9/10 and 127/128 rates, D8 convolution counterexample, and separator constants; actual Wilson targets stay open |
 | [C08_W40_CLEAN_RERUN_MANIFEST.md](C08_W40_CLEAN_RERUN_MANIFEST.md) | Hash-pinned stdlib clean rerun reproduces six Campaign C08 logs byte-for-byte (622 PASS, 0 FAIL), including the exact D8 operator-norm erratum, the 3/(16 n') coefficient, and the 67-node consumer DAG; actual-Wilson targets stay OPEN. |
+| [C08_EXTERNAL_OPENINGS_TOP5_W40.md](C08_EXTERNAL_OPENINGS_TOP5_W40.md) | Line-locked map of newest W39 and external openings for actual-Wilson H2/H1/BP_loc/compression/separators: no new 4D SU(2) bridge input, five non-duplicative concrete attacks, exact errata on the response norm and small-beta compression coefficients (156 PASS / 0 FAIL). |
 
 ## Block averaging, operator inequalities, and obstructions
 
