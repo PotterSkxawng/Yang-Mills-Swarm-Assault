@@ -779,6 +779,7 @@ the historical working archive and are listed here for provenance only.
 | [SEPARATORS_SHARP_CEILING_AND_PERTURBATION_COUNTEREXAMPLES.md](SEPARATORS_SHARP_CEILING_AND_PERTURBATION_COUNTEREXAMPLES.md) | Sharp capacity ceiling and corrected SU(2) BP_loc boundary constant, plus skeleton and weak-isotropic perturbation counterexamples. |
 | [GAUGE_COMPRESSION_FOUR_BLOCK_LAMBDA_SANDWICH.md](GAUGE_COMPRESSION_FOUR_BLOCK_LAMBDA_SANDWICH.md) | Density-ratio spectral sandwich for lambda_min_perp, exact four-block scalar and Schur thresholds, and W-block dominance in 1D and 2D finite models with uniform fibre floor isolated as the open actual-Wilson lemma |
 | [H2_FULL_SPACE_FLOOR_AND_Z2_WILSON_TABLE.md](H2_FULL_SPACE_FLOOR_AND_Z2_WILSON_TABLE.md) | Independent exact-Fraction replication of the actual-Wilson small-coupling full-space H2 floor constant 3/(8n') plus a 10-point certified 2D Z2 Wilson 2x2->1x1 H2 bracket table. |
+| [CERTIFIED_NONABELIAN_BP_LOC_MARGINS_AND_RESPONSE_NORM_AUDIT.md](CERTIFIED_NONABELIAN_BP_LOC_MARGINS_AND_RESPONSE_NORM_AUDIT.md) | Exact certified nonabelian posterior factors and BP_loc margins for layered class-function models, Gram certificate refuting the single-chain beta response-norm rate, and PSD/Sturm finite S3 torus toy quotient 16379/16384. |
 
 ## Block averaging, operator inequalities, and obstructions
 
