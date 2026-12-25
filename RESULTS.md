@@ -673,6 +673,7 @@ of the Yang-Mills mass gap.
 - **Constructive RG, spin-network positivity, and terminal landing: W40 campaign verdict** W40 constructive-RG verdict: closed-manifold RP2 support -2^-23, signed-cycle sign theorem, support-normalized weighted (CF)_SN repair, c*_RT=1/(Omega C_unw), SU(2) iff-l2, sharp conversion/wrapping/truncation constants; actual Wilson targets open.
 - **Sharp two-box transfer-gap certificates and even-spin correction of the one-step coarse marginal** Sharp two-box gap bracket and corrected one-step RG-map series.
 - **Exact 2D SU(2) square-block RG, higher-spin Wilson nonclosure, and all-T terminal-landing counterexample family** Exact 2D SU(2) square-block RG map and all-T certified counterexample family to naive trace-to-purity terminal landing.
+- **Sharp cumulant-activity norm conversion constants and exact SU(2) weighted character truncation** Sharp cumulant-activity norm conversion constants, exact safe-budget radii, tight witnesses, and exact SU(2) weighted character truncation for sign(cos theta).
 
 ## See also
 
