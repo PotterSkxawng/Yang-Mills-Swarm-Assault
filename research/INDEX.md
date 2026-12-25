@@ -878,6 +878,9 @@ the historical working archive and are listed here for provenance only.
 | [step-invariance-block-spin-exact-certificate.md](step-invariance-block-spin-exact-certificate.md) | Exact rational and spectral certificates give strictly increasing step-dependent second-moment constants in a block-spin hierarchy; source-line locks show b_j=b is still an unprinted homogeneity premise. |
 | [BALABAN_L3_TEXT_AND_FINITE_TESTBED.md](BALABAN_L3_TEXT_AND_FINITE_TESTBED.md) | Publisher-PDF text-layer confirmation of Balaban LF2 pp.355-356,389 and RG1 p.259 (page-image residual OPEN), exact order-lock separator beta_min=sqrt(1+D'G)-1, multi-regime finite-state band counts, and finite-group 2D toy defect; actual 4D SU(2) Wilson remains OPEN. |
 | [uv-transfer-threshold-t2-redteam-audit.md](uv-transfer-threshold-t2-redteam-audit.md) | Red-team audit finds a fixed-h quantifier gap in the optimized D_* threshold, shows T2/nu=2 sharpness witnesses violate the actual DS1 bound, and confirms alternating-b T2, R47 E<3A/8, and seed-E handoff survival. |
+| [UV-OS-consumer-dag-UV-FEAS-redteam-audit.md](UV-OS-consumer-dag-UV-FEAS-redteam-audit.md) | Refutes the merged 48-node exact-frontier consumer DAG: UV_FEAS is absent; corrected 49-node merge changes 16 frontiers, while surviving OCR/TeX/Lean checks pass boundary hardening (54/0). |
+| [E_MASS_GAP_H2_CONSUMER_CONTRACT_W40.md](E_MASS_GAP_H2_CONSUMER_CONTRACT_W40.md) | Consumer-ready E-to-gap and H2-to-gap theorem statements with exact optimal dyadic constants, corrected transfer criteria and frontiers, reflection-positive separators, and a seven-item overclaim register. |
+| [lean-c13-trajectory-sharp-uv-transfer.md](lean-c13-trajectory-sharp-uv-transfer.md) | Self-contained Lean 4 core proving the trajectory floor and sharp comparison criterion, sharpness constructions and counterexamples, Smith-admissible envelope and criterion with exact witnesses and a 159-check axiom audit. |
 
 ## Block averaging, operator inequalities, and obstructions
 
@@ -1723,6 +1726,8 @@ the historical working archive and are listed here for provenance only.
 | [w40-interface-graph-cutset.md](w40-interface-graph-cutset.md) | A deterministic interface graph over 60 accepted facts and 41 interface nodes certifies the five E route families, 10 minimum blocking cuts, exact W40 consumer constants, and named open hypotheses; every actual-Wilson target remains open. |
 | [FINITE_GROUP_OPERATOR_NORM_AND_TERMINAL_LANDING_CORE.md](FINITE_GROUP_OPERATOR_NORM_AND_TERMINAL_LANDING_CORE.md) | Kernel-checked Q8 operator-norm and mean-zero sharp constants, tightened finite-group obstruction core, rank-aware terminal-landing algebra, and 2D strip leading couplings. |
 | [C13_SEED_E_HANDOFF_RECONCILIATION.md](C13_SEED_E_HANDOFF_RECONCILIATION.md) | Exact rational budgets reconcile the 3/274+1/274 one-cutoff split, the sharp two-box 17-epsilon conversion (correct tolerance 1/4658 at reference 3/274), canonical inversion factors, the min(gamma,d/log L) rate conversion, and the positivity/lower-bound gap; all checks pure stdlib, 226 PASS. |
+| [UV_OS_REFEREE_REPLICATION.md](UV_OS_REFEREE_REPLICATION.md) | Clean-room replication confirms UV-transfer and dyadic constants, source locks, and reflection-positive separators; exposes omitted UV_FEAS node (49-node repair changes 16 frontiers) and a page-artifact reproducibility gap; actual Wilson remains open. |
+| [consumer-dag-bridge-constructive-existence.md](consumer-dag-bridge-constructive-existence.md) | A 53-node machine-checked consumer DAG mapping accepted UV-OS, Wall-I, Wall-II and model-separator results to every constructive-existence consumer with exact constants, expanded frontiers and open cut-sets. |
 
 ## See also
 
