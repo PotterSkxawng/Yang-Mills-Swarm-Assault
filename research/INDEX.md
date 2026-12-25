@@ -834,6 +834,7 @@ the historical working archive and are listed here for provenance only.
 | [O4C_LOC2_CORRECTED_CHAIN_CURRENT_SOURCE_AUDIT.md](O4C_LOC2_CORRECTED_CHAIN_CURRENT_SOURCE_AUDIT.md) | Corrected exact absorbed kernel constant at rate delta0/2, Lean-verified torus comparison, and line-locked current-source first failing actual-Wilson lemma (Stage1C) |
 | [COMPLEX_B_HOLOMORPHY.md](COMPLEX_B_HOLOMORPHY.md) | Page images of Balaban (CMP 116, 1988) lock printed complex-B holomorphy for localized activities on the complexified domain (1.34); an independent holomorphic-contraction/contour/Hartogs proof closes the B-dependent contour degeneration; actual Wilson dynamics remain open. |
 | [C11_L3_CHAIN_CLOSED_FORM.md](C11_L3_CHAIN_CLOSED_FORM.md) | Exact inclusion-exclusion gives closed polynomials for the six-leg tree-localization chain witness, proves the 720 ceiling and strict monotonicity for all D, sharpens the asymptotic leading constant, and extends sharp exponent 6d to d active coordinates. |
+| [BEFF_RESIDUAL_COMPENSATION.md](BEFF_RESIDUAL_COMPENSATION.md) | The residual B_eff-B_L=(c_2^0-B_L)+L(V_inf)+Q(V_inf,V_inf) is a single scalar compensation equation, not an iff of two independent zero conditions; exact affine witnesses and two pinned single-plaquette/Gaussian-determinant cancellation roots where both clauses fail isolate the minimal missing lemma. |
 
 ## Block averaging, operator inequalities, and obstructions
 
