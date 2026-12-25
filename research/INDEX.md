@@ -842,6 +842,7 @@ the historical working archive and are listed here for provenance only.
 | [INDEPENDENT_REPLICATION_DETERMINANT_CANCELLATION.md](INDEPENDENT_REPLICATION_DETERMINANT_CANCELLATION.md) | Clean-room exact-rational replication confirms single-plaquette determinant tails and residual/cancellation algebra, refutes the reported two-plaquette ladder rationals and ladder cascade straddle, and supplies corrected exact ladder values. |
 | [weighted_tail_boundary_and_log_dini.md](weighted_tail_boundary_and_log_dini.md) | Boundary audit of weighted tail contraction: repaired defect bound, exact counterexamples, sharp log-Dini threshold, neutral-mode and capacity-contraction boundaries; actual Wilson targets remain open. |
 | [C11_CONSUMER_DAG_BRIDGE.md](C11_CONSUMER_DAG_BRIDGE.md) | C11 refinement in the 56-node gap/existence AND-OR consumer graph leaves every baseline bundle and cut set unchanged, isolates a conditional tuning target with two 7-leaf missing-input bundles and seven cuts, propagates residual/currency/dyadic errata, and keeps all actual-Wilson targets open. |
+| [O4C_CONSUMER_SCOPE_CONTRACT.md](O4C_CONSUMER_SCOPE_CONTRACT.md) | Scope-typed consumer sheet, certified E-gate and H2 constants, sharpened O4c rates, and overclaim corrections. |
 
 ## Block averaging, operator inequalities, and obstructions
 
