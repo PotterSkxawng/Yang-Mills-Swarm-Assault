@@ -676,6 +676,7 @@ of the Yang-Mills mass gap.
 - **Sharp cumulant-activity norm conversion constants and exact SU(2) weighted character truncation** Sharp cumulant-activity norm conversion constants, exact safe-budget radii, tight witnesses, and exact SU(2) weighted character truncation for sign(cos theta).
 - **Adversarial audit of SU(2) weighted spin-network profile normalization and closed-support spin-network signs** Red-team audit: SU(2) l2 profile normalization erratum (pi^2/6-1), Q8/SU(2) norm counterexample survival, fresh-evaluator confirmation of area-32 closed negative supports (nonmanifold), and stale dossier status errata; 47/47 checks; actual-Wilson targets OPEN.
 - **Campaign C11 decisive verdict: O4c/LOC2, c2_infinity = B_L, and B_eff** Campaign C11 final verdict: sharp LOC2* to O4c rates, corrected single-scalar B_eff=B_L residual logic with exact compensation counterexamples, exact two-plaquette determinant tail straddle, H2 Schur threshold correction, and 748-check isolated reproducibility manifest; actual 4D SU(2) Wilson targets remain OPEN.
+- **Adversarial audit of the O4c/LOC2 and B_eff residual chain** Adversarial audit of C11-L4 residual formulas/compensation and C11-L1 sharp constants/source fidelity: two consumer errata, one proof-gap repair, conditional package survives.
 
 ## See also
 
