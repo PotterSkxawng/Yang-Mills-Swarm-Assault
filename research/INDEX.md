@@ -803,6 +803,7 @@ the historical working archive and are listed here for provenance only.
 | [ADVERSARIAL_AUDIT_STRONG_COUPLING_POSITIVITY_AND_MULTI_SHEET_TAIL.md](ADVERSARIAL_AUDIT_STRONG_COUPLING_POSITIVITY_AND_MULTI_SHEET_TAIL.md) | Exact n=2 counterexample refutes the 3*5^(F-1) factor-2 repair of the degree-2 multi-sheet support bound; confirms seam-link/cap arithmetic; scopes the local positive loop-gas obstruction to the fixed 4-fundamental spin-1/2 nonnegative delta/epsilon class. |
 | [C09_X2_CLEANROOM_REPLICATION.md](C09_X2_CLEANROOM_REPLICATION.md) | Clean-room exact replication confirms the infinite-rank seam-link no-go, seam-tensor/6j/TL obstruction, repaired and sharpened degree-2 bounds, and corrected fixed-coupling certificate at margin 1.007758617e-6; flags omitted R_n11 term and minor errata. |
 | [C09_STRONG_COUPLING_TUNING_BOUNDARY_AUDIT.md](C09_STRONG_COUPLING_TUNING_BOUNDARY_AUDIT.md) | Exact tuning-safety bound for asymptotically-free slopes, local-criterion ladder and sensitivity boundary, and interval-coverage erratum for the (H2)_diag comparison. |
+| [STRONG_COUPLING_CONSUMER_DAG.md](STRONG_COUPLING_CONSUMER_DAG.md) | W40 consumer DAG v2 maps accepted strong-coupling results to Wall-I/Wall-II/existence with exact constants, exact minimal cut sets, R_n11/A20/degree-2-repair/local-zero errata, and confirms no actual-Wilson wall closes |
 
 ## Block averaging, operator inequalities, and obstructions
 
