@@ -770,6 +770,7 @@ the historical working archive and are listed here for provenance only.
 | [C07_REPRODUCIBILITY_PACKAGE.md](C07_REPRODUCIBILITY_PACKAGE.md) | Independent pure-stdlib clean-room rerun reproduces 126/126 exact campaign checks with 0 failures, 19/19 pinned dependency hashes, byte-identical determinism and a rejected corruption control, correcting the h=2 branch of a decimal-enclosure erratum. |
 | [SDPI_COR102_OPENINGS_AND_FIVE_ATTACKS.md](SDPI_COR102_OPENINGS_AND_FIVE_ATTACKS.md) | Source-locked map of the newest SDPI Gram/Cor. 102 reports and external watch, with five concrete proof-or-refutation attacks: general-block summability, all-chaos Gaussian coherence, formalization evidence rescue, Wilson channel alignment, and bounded-n_k diagonal limits. |
 | [SDPI_GENUINE_CONDITIONAL_REALIZATION.md](SDPI_GENUINE_CONDITIONAL_REALIZATION.md) | Every rational scalar SDPI block and both intermediate-law separator towers are realized exactly by finite conditional-expectation models, proving scalar constants are sharp in the genuine class and closing the scalar improvement route; actual Wilson inputs remain open. |
+| [COHERENT_SUM_ERRATUM_LAYERED_BPLOC.md](COHERENT_SUM_ERRATUM_LAYERED_BPLOC.md) | Exact D8 counterexample refutes the beta_n-prime operator-norm and m^2 beta^2 cube bound; the true norm is Lambda(g)=max /c_rho//d_rho, giving the valid BP_loc rate 1-m^2 Lambda^2 rho_K >= 1-m^2 Lambda^2 with corrected legal-domain constants and campaign verdict-card adjudication. |
 
 ## Block averaging, operator inequalities, and obstructions
 
