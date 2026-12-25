@@ -781,6 +781,7 @@ the historical working archive and are listed here for provenance only.
 | [H2_FULL_SPACE_FLOOR_AND_Z2_WILSON_TABLE.md](H2_FULL_SPACE_FLOOR_AND_Z2_WILSON_TABLE.md) | Independent exact-Fraction replication of the actual-Wilson small-coupling full-space H2 floor constant 3/(8n') plus a 10-point certified 2D Z2 Wilson 2x2->1x1 H2 bracket table. |
 | [CERTIFIED_NONABELIAN_BP_LOC_MARGINS_AND_RESPONSE_NORM_AUDIT.md](CERTIFIED_NONABELIAN_BP_LOC_MARGINS_AND_RESPONSE_NORM_AUDIT.md) | Exact certified nonabelian posterior factors and BP_loc margins for layered class-function models, Gram certificate refuting the single-chain beta response-norm rate, and PSD/Sturm finite S3 torus toy quotient 16379/16384. |
 | [C08_SEPARATOR_RESPONSE_ERRATUM_RHO_K.md](C08_SEPARATOR_RESPONSE_ERRATUM_RHO_K.md) | Exact finite-group computations refute the claimed response norm and illegal parameter rows in layered nonabelian separators, certify corrected BP_loc rates and exact rho_K for real class functions, and complete 2O/2I SU(2)-subgroup testbeds; actual 4D Wilson targets remain OPEN. |
+| [REDTEAM_H2_SMALL_BETA_COEFFICIENT_AUDIT.md](REDTEAM_H2_SMALL_BETA_COEFFICIENT_AUDIT.md) | Exact SU(2) Weingarten and 4D cube-plaquette incidence recount refutes 's displayed 3/(4 n'^4) coefficient and confirms the sharp 3/(16 n') small-beta drop; the four-block compression criterion, finite-torus small-beta actual-Wilson H2 (with corrected constant), and OPEN uniform H2/H2_diag scope survive. |
 
 ## Block averaging, operator inequalities, and obstructions
 
