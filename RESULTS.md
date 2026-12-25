@@ -687,6 +687,8 @@ of the Yang-Mills mass gap.
 - **Log-Defect-to-E Bridge, Sharp CB1 Margin Allocation, and Two-Wall Consumer Graph v2** A direct quantitative bridge from the absolute-log defect target to the fixed-box seed, sharp CB1 margin allocation, and a two-wall consumer graph with route separations.
 - **UV-wing W40 consumer bridge contract: critical frontier, lane interfaces, and missing hypotheses** W40 UV-wing consumer bridge contract: sharp critical Theorem-64 frontier (r_c=1/6, C_crit), exact lane interfaces and mixture identity; actual 4D SU(2) Wilson targets remain OPEN.
 - **Continuous critical-point support floor and complex constant-link critical strata** New continuous-criticality support floor >=25 noncentral plaquettes for SU(2)/SL(2,C) critical points on checked all-side>=3 tori, plus exact complex constant-link three-active-link critical values and SL(2,C) witness; actual 4D Wilson H2/mass gap remain OPEN.
+- **Certified Full Cost-18 Borel-Stokes Jet and Stokes Jump** Full corrected cost-18 Borel-Stokes jet through u^6 log u and exact Stokes jump certified; all-order cancellation remains open.
+- **Adversarial audit: full cost-18 series/Borel jet, area-16/18 orbit tables, and closed-support negativity** Adversarial exact audit confirms full cost-18 series/Borel jet and area-32 closed-support negativity; retracts stale 393-orbit beta18/K and clarifies area-16 cumulative counts.
 
 ## See also
 
