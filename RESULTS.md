@@ -681,6 +681,7 @@ of the Yang-Mills mass gap.
 - **Literal L10 / (E1) / (SI+): updated opening map, errata, and five concrete attacks** Updated literal-L10/moving-CFN opening map with five concrete attacks, M=20 currency, and audited errata; all actual 4D SU(2) Wilson targets remain open.
 - **UV-OS transfer, constructive continuum, and Balaban-Smith locks: final wave synthesis** Final synthesis of the UV-OS/Balaban-Smith lock campaign with sharpened transfer and R47 thresholds, unified trajectory phase diagram, exact block-spin step-dependence counterexample, unique-vacuum/gapped model separators, and corrected consumer frontiers; actual 4D SU(2) Wilson remains open.
 - **Sharp DS1/DS2 band, improved UV-transfer constants, and the exact E < 3A_L/8 short-window threshold** Sharpened the one-loop/two-loop UV-transfer band and constants for the Wilson existence chain, with exact finite arithmetic certificates.
+- **Red-team audit of UV-transfer trajectory thresholds, T2 sharpness, and the seed-E handoff** Adversarial audit of UV-transfer trajectory thresholds and the seed-E handoff: fixed-h D_* quantifier erratum, DS1 scope erratum for T2/nu=2 sharpness, surviving alternating-b T2 counterexample and E<3A/8 R47 dichotomy.
 
 ## See also
 

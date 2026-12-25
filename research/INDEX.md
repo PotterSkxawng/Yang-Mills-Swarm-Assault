@@ -874,6 +874,10 @@ the historical working archive and are listed here for provenance only.
 | [UV_OS_DS1_SHARP_BAND.md](UV_OS_DS1_SHARP_BAND.md) | Using the exact two-loop allowance C1 phi(gamma) sharpens the UV-transfer constants to A_L+2E and (2E-A_L)_+, corrects inherited sharpness witnesses as inadmissible for DS1, and pinpoints the R47 short-window gap to E >= 3A_L/8. |
 | [STEP_INVARIANCE_4D_BLOCKSPIN.md](STEP_INVARIANCE_4D_BLOCKSPIN.md) | Exact rational 4D quartic block-spin computation gives b0 != b1 despite the dimension-4 rescaling factor being exactly 1; actual Wilson step invariance remains open. |
 | [UV_KAPPA6_ENDPOINT_PDF_TEXT_LOCKS.md](UV_KAPPA6_ENDPOINT_PDF_TEXT_LOCKS.md) | Publisher-PDF text-layer confirmation of residual Balaban quotations (page images remain open) and exact band-system proof that the admissible exponent lock is kappa >= 6 with explicit constant and counterexamples for 2 < kappa < 6; actual Wilson existence remains open. |
+| [UV_TRAJECTORY_PHASE_DIAGRAM.md](UV_TRAJECTORY_PHASE_DIAGRAM.md) | Sharp terminal-h threshold hierarchy U0/U1/I(1/4,3/2)/T2, a non-step-invariant T2 counterexample, and the minimal increment-window lemma for actual-Wilson instantiation. |
+| [step-invariance-block-spin-exact-certificate.md](step-invariance-block-spin-exact-certificate.md) | Exact rational and spectral certificates give strictly increasing step-dependent second-moment constants in a block-spin hierarchy; source-line locks show b_j=b is still an unprinted homogeneity premise. |
+| [BALABAN_L3_TEXT_AND_FINITE_TESTBED.md](BALABAN_L3_TEXT_AND_FINITE_TESTBED.md) | Publisher-PDF text-layer confirmation of Balaban LF2 pp.355-356,389 and RG1 p.259 (page-image residual OPEN), exact order-lock separator beta_min=sqrt(1+D'G)-1, multi-regime finite-state band counts, and finite-group 2D toy defect; actual 4D SU(2) Wilson remains OPEN. |
+| [uv-transfer-threshold-t2-redteam-audit.md](uv-transfer-threshold-t2-redteam-audit.md) | Red-team audit finds a fixed-h quantifier gap in the optimized D_* threshold, shows T2/nu=2 sharpness witnesses violate the actual DS1 bound, and confirms alternating-b T2, R47 E<3A/8, and seed-E handoff survival. |
 
 ## Block averaging, operator inequalities, and obstructions
 
@@ -1718,6 +1722,7 @@ the historical working archive and are listed here for provenance only.
 | [EXTERNAL_RESEARCH_SYNTHESIS.md](EXTERNAL_RESEARCH_SYNTHESIS.md) | Verified external repos, Lean artifacts, papers and licences: no external artifact proves the 4D SU(2) Wilson mass gap; W40 replay recommendations |
 | [w40-interface-graph-cutset.md](w40-interface-graph-cutset.md) | A deterministic interface graph over 60 accepted facts and 41 interface nodes certifies the five E route families, 10 minimum blocking cuts, exact W40 consumer constants, and named open hypotheses; every actual-Wilson target remains open. |
 | [FINITE_GROUP_OPERATOR_NORM_AND_TERMINAL_LANDING_CORE.md](FINITE_GROUP_OPERATOR_NORM_AND_TERMINAL_LANDING_CORE.md) | Kernel-checked Q8 operator-norm and mean-zero sharp constants, tightened finite-group obstruction core, rank-aware terminal-landing algebra, and 2D strip leading couplings. |
+| [C13_SEED_E_HANDOFF_RECONCILIATION.md](C13_SEED_E_HANDOFF_RECONCILIATION.md) | Exact rational budgets reconcile the 3/274+1/274 one-cutoff split, the sharp two-box 17-epsilon conversion (correct tolerance 1/4658 at reference 3/274), canonical inversion factors, the min(gamma,d/log L) rate conversion, and the positivity/lower-bound gap; all checks pure stdlib, 226 PASS. |
 
 ## See also
 
