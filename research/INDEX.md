@@ -774,6 +774,7 @@ the historical working archive and are listed here for provenance only.
 | [C08_AUDIT_EXACT_CONSTANTS.md](C08_AUDIT_EXACT_CONSTANTS.md) | Independent exact checks confirm phase, anchor-count, small-coupling, operator-norm and capacity constants and flag residual stale citations and one lane-ownership mismatch for repair. |
 | [NONGAUSSIAN_DENSITY_BOUNDED_BARRIER.md](NONGAUSSIAN_DENSITY_BOUNDED_BARRIER.md) | Bounded-density Holley-Stroock comparison extends the cube-resampling barrier to non-Gaussian measures of finite relative-density oscillation, a full-support identity-covariance parity-mixture family shows covariance alone fails, and actual 4D SU(2) Wilson theory on every fixed finite torus gets an explicit positive all-coupling BP/BP_loc margin exp(-12 beta_W L^4)(1+1/n)^2. |
 | [LAYERED_Z2_BP_LOC_THIN_RECTANGLE_AUDIT.md](LAYERED_Z2_BP_LOC_THIN_RECTANGLE_AUDIT.md) | Exact cube enumeration corrects the layered Z2 thin-rectangle counts and quotient to 39/16 - rho_240/64, and certifies E/Var >= 3/2 for spatial and temporal thin rectangles |
+| [ACTUAL_WILSON_H2_DIAG_FINITE_TOWER.md](ACTUAL_WILSON_H2_DIAG_FINITE_TOWER.md) | Exact zero-coupling dyadic theorem; every fixed finite tower satisfies actual-Wilson (H2)_diag for small positive coupling with explicit constants; bounded-density radius decays like 16^{-k}; all-beta uniform target isolated as the exact failing tower lemma. |
 
 ## Block averaging, operator inequalities, and obstructions
 
