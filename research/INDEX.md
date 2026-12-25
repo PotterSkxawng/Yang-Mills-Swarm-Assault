@@ -1382,6 +1382,7 @@ the historical working archive and are listed here for provenance only.
 | [COHERENCE_CONSUMER_CONTRACT_V2.md](COHERENCE_CONSUMER_CONTRACT_V2.md) | Corrected actual-Wilson scope contract for coherence-based mass-gap transport: rate-exponent thresholds, coherence-price gap ceiling, weighted-constant downgrade to [2,12/5], and open Wilson inputs |
 | [FIBRE_MARGIN_C06L2_NEARFLAT_RIGIDITY_OBSTRUCTION.md](FIBRE_MARGIN_C06L2_NEARFLAT_RIGIDITY_OBSTRUCTION.md) | Fixed-torus quantitative near-flat rigidity for SU(2) block fields with explicit modulus; an explicit almost-flat noncommuting holonomy family with O(1) Wilson action; and an exact no-go for the direct continuous tube analogue of finite-state flat-lift localization. |
 | [effective-fibre-margin-consumer-dag.md](effective-fibre-margin-consumer-dag.md) | Range-compressed effective fibre margin gives the sharp transport constant, a strict hypothesis hierarchy, and an updated missing-estimate consumer DAG. |
+| [C08_L5_HIDDEN_ISLAND_MULTIWALL.md](C08_L5_HIDDEN_ISLAND_MULTIWALL.md) | Multi-link hidden-island saturation is collective and automatic for n'=4 islands with >=d+1 links; optimized k-wall quotients show the k=4,6 Fourier decay is a test-function artifact while two-wall remains the linear frontier. |
 
 ## Existence, renormalization group, and series
 
