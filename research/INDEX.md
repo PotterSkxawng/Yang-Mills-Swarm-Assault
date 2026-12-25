@@ -843,6 +843,7 @@ the historical working archive and are listed here for provenance only.
 | [weighted_tail_boundary_and_log_dini.md](weighted_tail_boundary_and_log_dini.md) | Boundary audit of weighted tail contraction: repaired defect bound, exact counterexamples, sharp log-Dini threshold, neutral-mode and capacity-contraction boundaries; actual Wilson targets remain open. |
 | [C11_CONSUMER_DAG_BRIDGE.md](C11_CONSUMER_DAG_BRIDGE.md) | C11 refinement in the 56-node gap/existence AND-OR consumer graph leaves every baseline bundle and cut set unchanged, isolates a conditional tuning target with two 7-leaf missing-input bundles and seven cuts, propagates residual/currency/dyadic errata, and keeps all actual-Wilson targets open. |
 | [O4C_CONSUMER_SCOPE_CONTRACT.md](O4C_CONSUMER_SCOPE_CONTRACT.md) | Scope-typed consumer sheet, certified E-gate and H2 constants, sharpened O4c rates, and overclaim corrections. |
+| [C11_FINITE_RATIONAL_CORE.md](C11_FINITE_RATIONAL_CORE.md) | Core Lean 4 file with zero sorry and standard axioms kernel-checks the finite Wick census, scheme covariance, affine straddle, and pinned Gaussian-determinant model computations, with an independent exact symbolic certificate. |
 
 ## Block averaging, operator inequalities, and obstructions
 
