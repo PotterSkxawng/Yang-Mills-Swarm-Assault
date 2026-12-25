@@ -800,6 +800,7 @@ the historical working archive and are listed here for provenance only.
 | [SEAM_DEG2_TAIL_REPAIR.md](SEAM_DEG2_TAIL_REPAIR.md) | Exact enumeration repairs the degree-2 multi-sheet support-count gap and cuts the certified bound to 8.68e-9, with an exhaustive exact degree-3/4/6 seam-link table. |
 | [RN11_CORRECTED_STRONG_COUPLING_PROFILE_CEILINGS.md](RN11_CORRECTED_STRONG_COUPLING_PROFILE_CEILINGS.md) | Including the known non-mod-2 n=11 sector withdraws the 0.600203 parity-profile crossing; certifies corrected ceilings [0.60017,0.60018] and [0.55672,0.55673], corrected tail-rate brackets excluding mu=5, and zero-tail finite-low ceiling [0.8999,0.9000], with a 26-case corruption-tested verifier. |
 | [F18-multisheet-cap-shells.md](F18-multisheet-cap-shells.md) | Exact enumeration of F=18 multi-sheet cap sectors gives the complete two-doubled shell (540 pairs including 96 near pairs; aggregate 889904/9), nonzero single-tripled (24 configs; aggregate 121520/27) and three-doubled (32 triples; aggregate 12938000/2187) shells, empty k=4 and k=3+k=2 sectors, and certified Bessel bounds |
+| [ADVERSARIAL_AUDIT_STRONG_COUPLING_POSITIVITY_AND_MULTI_SHEET_TAIL.md](ADVERSARIAL_AUDIT_STRONG_COUPLING_POSITIVITY_AND_MULTI_SHEET_TAIL.md) | Exact n=2 counterexample refutes the 3*5^(F-1) factor-2 repair of the degree-2 multi-sheet support bound; confirms seam-link/cap arithmetic; scopes the local positive loop-gas obstruction to the fixed 4-fundamental spin-1/2 nonnegative delta/epsilon class. |
 
 ## Block averaging, operator inequalities, and obstructions
 
