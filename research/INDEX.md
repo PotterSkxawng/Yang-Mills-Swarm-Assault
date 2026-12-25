@@ -831,6 +831,7 @@ the historical working archive and are listed here for provenance only.
 | [C11_W40_LANE_AND_CONSTANT_AUDIT.md](C11_W40_LANE_AND_CONSTANT_AUDIT.md) | Deterministic governance and line-lock audit of the C11 renormalization-chain campaign with 82-check fresh re-derivation of constants, errata and gate DAG; actual-Wilson targets remain open. |
 | [TESTBED_SEPARATOR_LAWS_E.md](TESTBED_SEPARATOR_LAWS_E.md) | Transfer-purity and log-MGF monotonicity theorems; exact 2D Z2 gauge, U(1), SU(2) defect laws with certified thresholds; certified 2D Ising critical CFT value and low-temperature gapped separator; actual 4D Wilson separator remains OPEN. |
 | [DETERMINANT_TAIL_LADDER.md](DETERMINANT_TAIL_LADDER.md) | Exact rational determinant-tail audit resolves a single-plaquette discrepancy, computes ladder coefficients with a nonzero shared-link interaction, and certifies a finite-model cascade straddle of the B_L(13) bracket. |
+| [O4C_LOC2_CORRECTED_CHAIN_CURRENT_SOURCE_AUDIT.md](O4C_LOC2_CORRECTED_CHAIN_CURRENT_SOURCE_AUDIT.md) | Corrected exact absorbed kernel constant at rate delta0/2, Lean-verified torus comparison, and line-locked current-source first failing actual-Wilson lemma (Stage1C) |
 
 ## Block averaging, operator inequalities, and obstructions
 
