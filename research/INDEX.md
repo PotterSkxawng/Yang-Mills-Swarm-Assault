@@ -812,6 +812,7 @@ the historical working archive and are listed here for provenance only.
 | [CONSTRUCTIVE_RG_W40_VERDICT.md](CONSTRUCTIVE_RG_W40_VERDICT.md) | W40 certifies a closed RP2 spin-network support with amplitude -2^-23 and a signed-cycle sign theorem, repairs weighted spin-network norms, establishes same-budget Omega C thresholds and the SU(2) l2 criterion, sharpens wrapping/conversion/truncation constants, and leaves all actual 4D SU(2) Wilson targets open. |
 | [CONSTRUCTIVE_RG_LEDGER_AUDIT_W40.md](CONSTRUCTIVE_RG_LEDGER_AUDIT_W40.md) | W40 C10 ledger audit: 20/20 lanes claimed, 10/20 reports landed at snapshot, 49/49 exact checks; LEDGER-LANES shift, even-irrep erratum, six referee-harness failures, area-24 negative supersedes area 30; all actual-Wilson targets OPEN. |
 | [TWO_PLAQUETTE_TERMINAL_REFERENCE.md](TWO_PLAQUETTE_TERMINAL_REFERENCE.md) | All single-plaquette terminal references are obstructed exactly; minimal two-plaquette matched reference constructed through beta^12; truncated crossover evaluation violates REF_KP. |
+| [AREA24_CLOSED_SUPPORT.md](AREA24_CLOSED_SUPPORT.md) | Explicit 24-plaquette closed edge- and vertex-manifold nonorientable spin-network support in Z^4 with exact amplitude -2^-23; area-30 and flagged area-32 supports independently confirmed; closed-support positivity refuted in the closed lattice-manifold class. |
 
 ## Block averaging, operator inequalities, and obstructions
 
