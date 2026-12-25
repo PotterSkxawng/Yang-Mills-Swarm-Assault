@@ -773,6 +773,7 @@ the historical working archive and are listed here for provenance only.
 | [COHERENT_SUM_ERRATUM_LAYERED_BPLOC.md](COHERENT_SUM_ERRATUM_LAYERED_BPLOC.md) | Exact D8 counterexample refutes the beta_n-prime operator-norm and m^2 beta^2 cube bound; the true norm is Lambda(g)=max /c_rho//d_rho, giving the valid BP_loc rate 1-m^2 Lambda^2 rho_K >= 1-m^2 Lambda^2 with corrected legal-domain constants and campaign verdict-card adjudication. |
 | [C08_AUDIT_EXACT_CONSTANTS.md](C08_AUDIT_EXACT_CONSTANTS.md) | Independent exact checks confirm phase, anchor-count, small-coupling, operator-norm and capacity constants and flag residual stale citations and one lane-ownership mismatch for repair. |
 | [NONGAUSSIAN_DENSITY_BOUNDED_BARRIER.md](NONGAUSSIAN_DENSITY_BOUNDED_BARRIER.md) | Bounded-density Holley-Stroock comparison extends the cube-resampling barrier to non-Gaussian measures of finite relative-density oscillation, a full-support identity-covariance parity-mixture family shows covariance alone fails, and actual 4D SU(2) Wilson theory on every fixed finite torus gets an explicit positive all-coupling BP/BP_loc margin exp(-12 beta_W L^4)(1+1/n)^2. |
+| [LAYERED_Z2_BP_LOC_THIN_RECTANGLE_AUDIT.md](LAYERED_Z2_BP_LOC_THIN_RECTANGLE_AUDIT.md) | Exact cube enumeration corrects the layered Z2 thin-rectangle counts and quotient to 39/16 - rho_240/64, and certifies E/Var >= 3/2 for spatial and temporal thin rectangles |
 
 ## Block averaging, operator inequalities, and obstructions
 
