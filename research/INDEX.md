@@ -804,6 +804,7 @@ the historical working archive and are listed here for provenance only.
 | [C09_X2_CLEANROOM_REPLICATION.md](C09_X2_CLEANROOM_REPLICATION.md) | Clean-room exact replication confirms the infinite-rank seam-link no-go, seam-tensor/6j/TL obstruction, repaired and sharpened degree-2 bounds, and corrected fixed-coupling certificate at margin 1.007758617e-6; flags omitted R_n11 term and minor errata. |
 | [C09_STRONG_COUPLING_TUNING_BOUNDARY_AUDIT.md](C09_STRONG_COUPLING_TUNING_BOUNDARY_AUDIT.md) | Exact tuning-safety bound for asymptotically-free slopes, local-criterion ladder and sensitivity boundary, and interval-coverage erratum for the (H2)_diag comparison. |
 | [STRONG_COUPLING_CONSUMER_DAG.md](STRONG_COUPLING_CONSUMER_DAG.md) | W40 consumer DAG v2 maps accepted strong-coupling results to Wall-I/Wall-II/existence with exact constants, exact minimal cut sets, R_n11/A20/degree-2-repair/local-zero errata, and confirms no actual-Wilson wall closes |
+| [strong-coupling-consumer-boxes-scope-w40.md](strong-coupling-consumer-boxes-scope-w40.md) | Restored the omitted non-mod-2 n=11 term to the corrected fixed-coupling lattice-gap witness (margin 1.007758617e-6, T0=11608), completed the cost-20 Borel ledger (A20=65974697/5308416, pi*C_log<=20=-44898160400/81), scoped local-zero to an origin-Taylor radius, and kept all actual-Wilson E/mass-gap/(H2)_diag targets conditional or open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
