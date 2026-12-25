@@ -825,6 +825,7 @@ the historical working archive and are listed here for provenance only.
 | [C10_L5_same_budget_weight_thresholds_and_su2_l2.md](C10_L5_same_budget_weight_thresholds_and_su2_l2.md) | Published uniform character-weight thresholds c*=1/C_unw fail same-budget transfer once the log factor Omega is included; the exact threshold is c*_RT=1/(Omega C_unw), boundary equality is attained, and on SU(2) weighted character contraction is finite iff the weights are in l2. |
 | [constructive-rg-consumer-contract-v2.md](constructive-rg-consumer-contract-v2.md) | Actual-Wilson scope audit: exact re-derived E/mass-gap/H2 cards and constants, 74-node scope-gated implication certificate (77 PASS), independent area-24/30 closed-support re-evaluation (27 PASS), and line-locked errata; all actual-Wilson targets remain open. |
 | [CLEAN_ROOM_C10_REPRO.md](CLEAN_ROOM_C10_REPRO.md) | Pinned pure-stdlib manifest and independent clean-room certificate reproduce 730 exact checks with zero failures and explicit model-class scope. |
+| [constructive-rg-opening-map-refresh.md](constructive-rg-opening-map-refresh.md) | Refreshed source-locked opening map with top-five concrete attacks, W40 overlap flags, and exact constant audit; all actual-Wilson targets remain open |
 
 ## Block averaging, operator inequalities, and obstructions
 
