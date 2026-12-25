@@ -813,6 +813,7 @@ the historical working archive and are listed here for provenance only.
 | [CONSTRUCTIVE_RG_LEDGER_AUDIT_W40.md](CONSTRUCTIVE_RG_LEDGER_AUDIT_W40.md) | W40 C10 ledger audit: 20/20 lanes claimed, 10/20 reports landed at snapshot, 49/49 exact checks; LEDGER-LANES shift, even-irrep erratum, six referee-harness failures, area-24 negative supersedes area 30; all actual-Wilson targets OPEN. |
 | [TWO_PLAQUETTE_TERMINAL_REFERENCE.md](TWO_PLAQUETTE_TERMINAL_REFERENCE.md) | All single-plaquette terminal references are obstructed exactly; minimal two-plaquette matched reference constructed through beta^12; truncated crossover evaluation violates REF_KP. |
 | [AREA24_CLOSED_SUPPORT.md](AREA24_CLOSED_SUPPORT.md) | Explicit 24-plaquette closed edge- and vertex-manifold nonorientable spin-network support in Z^4 with exact amplitude -2^-23; area-30 and flagged area-32 supports independently confirmed; closed-support positivity refuted in the closed lattice-manifold class. |
+| [SPIN_NETWORK_WEIGHTED_SUPPORT_NORMS.md](SPIN_NETWORK_WEIGHTED_SUPPORT_NORMS.md) | Fixed canonical spin-network weights have unbounded weighted-Plancherel constant across connected plaquette-strip supports (C_w(P_k)>=sqrt(k)); support-normalized weights give exact constant-1 repair; inherited SU(2) pi/sqrt(24) constant is corrected for omitted odd irreps. |
 
 ## Block averaging, operator inequalities, and obstructions
 
