@@ -802,6 +802,7 @@ the historical working archive and are listed here for provenance only.
 | [F18-multisheet-cap-shells.md](F18-multisheet-cap-shells.md) | Exact enumeration of F=18 multi-sheet cap sectors gives the complete two-doubled shell (540 pairs including 96 near pairs; aggregate 889904/9), nonzero single-tripled (24 configs; aggregate 121520/27) and three-doubled (32 triples; aggregate 12938000/2187) shells, empty k=4 and k=3+k=2 sectors, and certified Bessel bounds |
 | [ADVERSARIAL_AUDIT_STRONG_COUPLING_POSITIVITY_AND_MULTI_SHEET_TAIL.md](ADVERSARIAL_AUDIT_STRONG_COUPLING_POSITIVITY_AND_MULTI_SHEET_TAIL.md) | Exact n=2 counterexample refutes the 3*5^(F-1) factor-2 repair of the degree-2 multi-sheet support bound; confirms seam-link/cap arithmetic; scopes the local positive loop-gas obstruction to the fixed 4-fundamental spin-1/2 nonnegative delta/epsilon class. |
 | [C09_X2_CLEANROOM_REPLICATION.md](C09_X2_CLEANROOM_REPLICATION.md) | Clean-room exact replication confirms the infinite-rank seam-link no-go, seam-tensor/6j/TL obstruction, repaired and sharpened degree-2 bounds, and corrected fixed-coupling certificate at margin 1.007758617e-6; flags omitted R_n11 term and minor errata. |
+| [C09_STRONG_COUPLING_TUNING_BOUNDARY_AUDIT.md](C09_STRONG_COUPLING_TUNING_BOUNDARY_AUDIT.md) | Exact tuning-safety bound for asymptotically-free slopes, local-criterion ladder and sensitivity boundary, and interval-coverage erratum for the (H2)_diag comparison. |
 
 ## Block averaging, operator inequalities, and obstructions
 
