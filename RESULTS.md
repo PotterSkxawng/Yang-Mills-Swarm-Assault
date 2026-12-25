@@ -667,6 +667,7 @@ of the Yang-Mills mass gap.
 - **Campaign C07 final verdict: SDPI Gram finite-horizon n^-2 optimizer, corrected 19-node Cor. 102 DAG, genuine finite SDPI separators, and Wilson obstruction ledger** Campaign verdict certifies the finite-horizon n^{-2} SDPI Gram optimizer and Theta(4^{-k}) convergence laws, a corrected 19-node non-circular Corollary 102 DAG with exact arbitrary-rate optimizer, genuine finite SDPI separators for intermediate laws, and keeps all actual Wilson inputs open.
 - **Exact cube-translate audit of the layered Z2 thin-rectangle BP_loc witness** Exact cube enumeration corrects the layered Z2 thin-rectangle loop counts and quotient and gives certified rectangle tables.
 - **Exact rational audit of the finite-coupling full-space H2 floor and a certified 2D Z2 Wilson table** Exact rational audit replicates the small-coupling full-space H2 floor constant and extends a certified 2D Z2 Wilson frontier table.
+- **Consumer DAG for Yang-Mills existence and mass gap: corrected C08 bridge inputs, exact missing-input bundles, and constant audit** Consumer DAG audit of the H2/H1/BP_loc/compression/separator campaign: corrected four-block, 1+2/n, 3/(8n'), Lambda-rate and non-Gaussian inputs banked; all global actual-Wilson inputs stay open.
 
 ## See also
 
