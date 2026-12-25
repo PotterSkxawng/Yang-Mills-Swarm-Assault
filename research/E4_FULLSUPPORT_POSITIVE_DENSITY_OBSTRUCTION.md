@@ -1,0 +1,56 @@
+# Full-support positive-density countermodel for averaged winding-loop ratio witnesses, and the bounded-density dichotomy
+
+**Labels (strict):** `PROVED`, `COUNTEREXAMPLE`, `OPEN`. Nothing here is a 4D SU(2) Wilson proof or a Wilson counterexample; the model below is an abstract finite abelian link model, not a Gibbs or Wilson measure.
+
+## 0. Result
+
+1. **Full-support obstruction theorem (`PROVED`; abstract finite `Z_2` link model, not Wilson).** For every even `k>=12`, with `n0=2`, `b=2^k`, `L0=2^{k/2}`, `L=b L0=2^{3k/2}`, `n_k=b n0=2^{k+1}`, `N=4L0^4`, `M=4L^4`, `K=4N`, `d=4n_k^4`, `eps=2^{-10k}`, there exists a translation-invariant probability measure `mu_eps` on 4D `Z_2` link configurations on the fine torus `Lambda_L=(Z/L)^4` such that:
+   - `mu_eps` has **full support**: every configuration has mass at least `eps 2^{-M}>0`. Relative to the uniform product measure `U`, its density `rho=d mu_eps/dU` satisfies `a:=min rho=eps=2^{-10k}` and `b:=max rho <= 2^{M-K}+eps`, so `0 < a/b` with the explicit lower bound `a/b >= 2^{-(M-K+10k)-1} -> 0`;
+   - the straight-path coarse block-variable law is the uniform product law on the `N` coarse link bits, so coarse `BP(n,1)` holds for every cube side `n` (in particular `BP(n0,1)` and `BP(n0,1/2)`);
+   - both averaged winding loops `bar W_{0,k}` (spatial average of temporal winding loops) and `bar W_{1,k}` (fixed-time spatial-winding average) have strictly positive variance, satisfy the inherited bounds `Var(bar W_{0,k}) <= 32*2^{-k}`, `Var(bar W_{1,k}) <= 16*2^{-k/2}`, and obey
+     `E'_{n_k}(bar W_{j,k}) / Var(bar W_{j,k}) <= 2^{-4k} -> 0`, `j=0,1`,
+     where `E'_n(f)=n^{-4} sum_x E_mu Var_mu(f | F_{V_x^c})` is the exterior-conditional cube Dirichlet functional.
+
+2. **Consequence (`COUNTEREXAMPLE` to closure from support/positivity/coarse/variance hypotheses, not to Wilson).** Full support and strictly positive density do not remove the ratio-witness loophole: translation invariance, exact uniform product coarse law, all coset/variance upper bounds, and even a positive density ratio `a/b>0` can coexist with `E'_{n_k}/Var_{mu_eps}(bar W_{j,k}) <= 2^{-4k} -> 0`. The density ratio necessarily degenerates here (`a/b -> 0`).
+
+3. **Strict positivity is not quantitative (`PROVED`, elementary).** For every finite-volume full-support measure `mu` on the link space, `E'_n(bar W_{0,k})>0` and `E'_n(bar W_{1,k})>0` strictly (because every exterior atom has positive conditional mass on all interior configurations and flipping an interior link on a winding loop changes the averaged loop). Yet the model above has the ratio tending to `0` uniformly at rate `2^{-4k}`.
+
+4. **Bounded-density dichotomy (`PROVED` model-class barrier, quoted/combined).** If `nu` is a product measure and `mu<<nu` has density `rho=dmu/dnu` with `0<a<=rho<=b<infty`, then for every real `f`, `E'_n^mu(f) >= (a/b) Var_mu(f)`. Thus any class with a uniform lower density ratio `a/b>=c0>0` is barred from realizing `E'_n/Var -> 0`. The full-support model above has `a>0` but `a/b -> 0`, so it lies exactly at the sharp boundary of that barrier.
+
+5. **Scope and minimal missing lemma (`OPEN` for actual 4D SU(2) Wilson).** The model is singular-free/full-support but is not a Gibbs measure and not SU(2) Wilson. For actual 4D SU(2) Wilson along the UV-wing sequence `beta_k=k+2`, `L0=2^{k/2}`, `L=2^{3k/2}`, `n_k=2^k n0`, the averaged-winding-loop ratio witness `E'_{n_k}(bar W_{j,k})/Var(bar W_{j,k}) -> 0` remains `OPEN`, and so does any positive lower bound. The minimal missing lemma is a **Wilson-specific quantitative conditional-variance lower bound** `E'_{n_k}(bar W_{j,k}) >= c Var(bar W_{j,k})` with uniform `c>0` (or an explicit Wilson ratio witness / structural non-degeneracy estimate implying it). A uniform density-ratio lower bound `a_k/b_k>=c0>0` would suffice, but it fails for Wilson in the UV wing (the Wilson density ratio to product/Gaussian reference degenerates as `beta_k -> infinity` and with the volume); full support and positivity alone are provably insufficient by the theorem above.
+
+6. **Companion sub-lanes (inherited, unchanged).** Averaged winding-loop variance lower-bound route: impossible conditional on the quoted coarse `BP` theorem (`Var(bar W_0)<=32*2^{-k}`, `Var(bar W_1)<=16*2^{-k/2}` at `n0=2`; the required growth `Var>=c_k`, `c_k/2^{-k/2}->infty` cannot hold). Shifted-origin/coset `l1` averages: excluded conditional on the same coarse `BP` via the coarse-oscillation master bound and Cauchy-Schwarz; the `l2/Fourier` boundary is not covered. SPIN/character truncation: strong-coupling windows (`beta<2/9`, `0.3637`, `0.539`) are far below `beta_k=k+2>=14`; fixed-spin fractions decay and exact negative `6j` symbols obstruct termwise-positive recoupling. Random-walk signs: exact SU(2) holonomy `-I` four-cycle cancels (`(P^{2m})_{AB}=0`), so no termwise-positive lower bound. These remain model/class obstructions, not Wilson counterexamples.
+
+## 1. Proof of the full-support obstruction theorem
+
+**Step 1: singular seed.** Start from the finite `Z_2` subspace construction: choose a `K=4N`-dimensional `F_2`-subspace `C` of `F_2^M` satisfying A1 (no nonzero `c in C` of Hamming weight `<=d`), A2 (`B T_t C=F_2^N` for every torus translation `t`), A4 (distinct translates `T_t C`, `T_s C` at distance `>d`), and the loop condition A3+ that one fixed temporal winding loop and one fixed spatial winding loop at every time slice are nonconstant on `C`. For a uniformly random `K`-subspace, each fixed loop fails with probability `(2^{M-K}-1)/(2^M-1)<=2^{-K}`; the union bound over the `L+1` loops is `(L+1)2^{-K}`, whose log2 is at most `3k/2+1-16*2^{2k}<-10` for all even `k>=12`. Adding this to the A1/A2/A4 union bounds still leaves total bad probability `<1/2`, so a good `C` exists. Let `mu_C=Unif(C)` and `mu_s=L^{-4} sum_{t in Lambda} (T_t)_* mu_C`. Then `mu_s` is translation-invariant, its coarse block pushforward is uniform product, the exterior of every `n_k`-cube determines the whole configuration (so `E'_{n_k}=0` on `L^2(mu_s)`), and the coset decomposition plus translation invariance gives
+`Var_{mu_s}(bar W_{0,k}) <= 1/L0^3`, `Var_{mu_s}(bar W_{1,k}) <= 1/L0^2`.
+For lower bounds: `bar W_{0,k}` is torus-translation invariant, so under the translate mixture `Var_{mu_s}(bar W_{0,k}) >= Var_{mu_C}(bar W_{0,k}) >= 1/L^6` (one nonconstant loop character contributes diagonal `1/T^2=1/L^6`; all cross-character expectations under uniform `C` are nonnegative). For `bar W_{1,k}`, at time slice `t0`, translation of `mu_C` gives variance under `mu_C` of the time-`t0` spatial average, which is at least `1/L^4` by A3+; averaging over translates gives `Var_{mu_s}(bar W_{1,k}) >= 1/L^4`.
+
+**Step 2: full-support mixture.** Set `eps=2^{-10k}`, `lambda=1-eps`, `mu_eps=lambda mu_s + eps U`, where `U` is uniform product on `F_2^M`. Every atom has mass at least `eps 2^{-M}>0`. Since each translate of `mu_C` has maximal atom `2^{-K}`, `max mu_s <=2^{-K}`, so the density `rho=d mu_eps/dU=lambda 2^M mu_s+eps` satisfies `a=min rho=eps` and `b=max rho <= lambda 2^{M-K}+eps`; hence `a/b >= eps/(2^{M-K}+eps) >= 2^{-(M-K+10k)-1}`. Both `mu_s` and `U` are translation invariant, and the coarse pushforward of both is uniform product (because `B` is surjective and `B T_t C=F_2^N`), so `mu_eps` has translation invariance and exact uniform product coarse law (`BP(n,1)` for all `n`).
+
+**Step 3: variance and `E'_U`.** For `f=bar W_{j,k}` (`|f|<=1`), `Var_{mu_eps}(f)=lambda Var_s(f)+eps Var_U(f)+lambda eps(E_s f-E_U f)^2 <= Var_s(f)+5eps <= 1/L0^3+5eps` (temporal) or `<=1/L0^2+5eps` (spatial), both bounded by `32*2^{-k}` and `16*2^{-k/2}` for `k>=12`. Also `Var_{mu_eps}(f)>=lambda Var_s(f)>=lambda/L^6` (temporal), `>=lambda/L^4` (spatial). Under `U`, winding loops are link-disjoint: `Var_U(bar W_{0,k})=1/L^3`, `Var_U(bar W_{1,k})=1/L^2`. Given the exterior of a cube, a loop meeting the cube has conditional variance `1` (its inside link bits are iid fair); counting incidences (`n^3` temporal loops per cube for all `L^4` anchors; `n^2` spatial loops for each of the `nL^3` anchors whose cube meets time `0`) gives
+`E'_{n,U}(bar W_{0,k}) = n^{-4} L^4 n^3 / L^6 = 1/(nL^2)`, `E'_{n,U}(bar W_{1,k}) = n^{-4} (nL^3) n^2 / L^4 = 1/(nL)`.
+
+**Step 4: conditional-variance decomposition and error bound.** For an anchor cube `V=V_x`, let `G=F_{V^c}` with atoms `A` (exterior bitstrings), posterior weights `w_s=lambda mu_s(A)/mu_eps(A)`, `w_U=eps U(A)/mu_eps(A)`, and conditional means `m_s,m_U`. Then
+`Var_{mu_eps}(f|A)=w_s Var_s(f|A)+w_U Var_U(f|A)+w_s w_U(m_s-m_U)^2`.
+Averaging with `mu_eps(A)`, the between term is
+`B_x=sum_A lambda eps mu_s(A)U(A)/mu_eps(A) * (m_s-m_U)^2 <= 4eps sum_{A:mu_s(A)>0} U(A)`,
+using `|m_s-m_U|<=2` and `mu_eps(A)>=lambda mu_s(A)`. Only exterior patterns attained on `U_supp=union_t T_t C` contribute; there are at most `L^4 2^K` of them and each exact exterior pattern has `U(A)=2^{-(M-d)}`. Hence `B_x <= 4eps L^4 2^{K+d-M}`. Since `E_s Var_s(f|G)=0` (exterior determination), averaging over `L^4` anchors and dividing by `n^4` yields
+`E'_{n,mu_eps}(f) <= eps E'_{n,U}(f) + 4eps (L^8/n^4) 2^{K+d-M}`.
+
+**Step 5: ratio.** Using the lower bounds on `Var_{mu_eps}`,
+`E'_{n_k,mu_eps}(bar W_{j,k}) / Var_{mu_eps}(bar W_{j,k}) <= [eps L^4/n_k + 4eps (L^8/n_k^4) 2^{K+d-M}]/lambda`.
+With `eps=2^{-10k}`, `n_k=2^{k+1}`, `L=2^{3k/2}`, the first term is `2^{-5k-1}/lambda`. The second has log2 `-2k-2+K+d-M < -(4k+2)` for all even `k>=12` (since `M=4*2^{6k}` dominates `K+d`), and `lambda>1/2`; hence the total is `< 2^{-4k}`. Both averaged winding loops satisfy this, proving the theorem. `square`
+
+## 2. Exact checks and finite surrogate
+
+A pure-stdlib deterministic script (exact `Fraction` arithmetic where finite) verifies: parametric bounds for `k=12,16,20,40` (strengthened A3 union bound, support properness, explicit `a/b`, variance bounds, exact `E'_U` ratios, cross/support term, combined `<2^{-4k}`); exact combinatorial winding-loop counts and `E'_{n,U}` formulas on `(L,n)=(4,2)` and `(5,2)`; and a finite surrogate (`M=20,N=2,K=5,d=3`, cyclic shift group of order 20, seed 2545) together with an exact full-support mixture (`eps=1/64`) verifying positive atom masses, `a=eps>0`, `0<a/b<1`, the exact mixture conditional-variance identity, `0<E'/Var<1`, and the bounded-density bound `E'/Var >= a/b`. The script exits `0` with `93 PASS / 0 FAIL`.
+
+## 3. Credits and scope
+
+Context and inherited class results (cite, no copying): coarse blocked Poincaré and averaged winding-loop variance/coset results (conditional on the unrefereed `Hexagon One Cube 2610.00341v7`, Cor. 166; AI-generated, CC-BY-4.0; all Wilson consequences relying on it remain conditional); the finite `Z_2` singular-support E4 obstruction and its finite surrogate parameters; the bounded-density resampling-Poincaré barrier; the bounded-spectrum Gaussian all-chaos barrier; and inherited Wilson density-ratio degeneracy estimates. Actual 4D SU(2) Wilson `(GC*_1)`, `(CD-poly-W)`, `(CD-subexp-subseq-W)`, `(SVG-W)`, `(H2)`, mass gap and the Clay problem remain `OPEN`.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)
