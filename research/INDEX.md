@@ -794,6 +794,7 @@ the historical working archive and are listed here for provenance only.
 | [DEG2_CLOSED_SUPPORT_GROWTH.md](DEG2_CLOSED_SUPPORT_GROWTH.md) | Canonical boundary-link completion proves the closed all-degree-2 support bound N_n <= 6*5^(n-1), restoring the exact B_deg2 <= 1.538812106e-5 certificate at beta=0.539 while the unrestricted support count remains false. |
 | [C09_F18_FOUR_DOUBLED_SHELL_AND_CERT.md](C09_F18_FOUR_DOUBLED_SHELL_AND_CERT.md) | New exact F=18 four-doubled shell on n=10 bases (96 configs, one orbit) and F=16 two-doubled re-evaluation; shell-complete corrected fixed-coupling margin 1.007627410590e-6 |
 | [multi-sheet-seam-tail-5-choice-obstruction.md](multi-sheet-seam-tail-5-choice-obstruction.md) | Exact finite counterexample and rational failure certificate for the repeated-face 3*5^(F-1) count and the repaired uniform multi-sheet seam tail majorant |
+| [C09_LOCAL_POSITIVITY_OBSTRUCTIONS.md](C09_LOCAL_POSITIVITY_OBSTRUCTIONS.md) | Exact finite-graph certificates show 19,624 induced claws per cube, a two-type nonbacktracking Perron root 77 (type-resolved branching cannot beat 2.14494 < 2.2), and the invalidity of the degree-42 shortcut on the 78-regular cube conflict graph. |
 
 ## Block averaging, operator inequalities, and obstructions
 
