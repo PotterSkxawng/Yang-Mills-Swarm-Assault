@@ -1,0 +1,99 @@
+# earlier report (C10 E1) - Exact weighted character-norm constants for finite subgroups of SU(2), uniform `(UCA*) ⇏ (CF)_SN` certificates, and the exact canonical weight norm of `sign(cos θ)`
+
+**Integrator card**
+
+- **Exact claims/labels:**
+  1. `PROVED` (exact algebraic computation): certified table of the unweighted character-basis norm constant `C_G(1) = sup{Σ_{ρ≠1}|a_ρ(f)| : f class function, |f(g)|≤1}`, exact equal-weight threshold `c*_G = 1/C_G(1)`, and mean-zero sharp constant `M_G = sup{Σ_{ρ≠1}|a_ρ(f)| : |f|≤1, mean f=0}` for the nonabelian finite subgroups `Dic_n` (`n=2..6`, `Dic_2 = Q8`), `2T`, `2O`, `2I` of `SU(2)` (orders 8, 12, 16, 20, 24, 24, 48, 120). All character tables are verified by exact orthonormality; `C_G(1)` is the exact maximum over the `2^k` cube vertices (cross-checked by the dual `2^(m−1)` sign-vector formula for all real-character groups).
+  2. `PROVED` (exact sharpness): `C_G(1)^2 < m−1` strictly for every tabulated group, so the Hilbert-Schmidt constant `√(m−1)` is **not sharp** for any of them; in particular `C_Q8(1)=7/4`, `C_Dic6(1)=31/12`, `C_2O(1)=5/2`, `C_2I(1)=27/10`, giving exact equal-weight thresholds `4/7, 12/31, 2/5, 10/27` instead of `1/2, 1/√8, 1/√7, 1/√8`.
+  3. `PROVED` + `COUNTEREXAMPLE` (finite-subgroup single-site class-function model class): for every one of the eight groups, with its mean-zero extremal `φ_G` (`sup|φ_G|=1`, `Σ|a_ρ(φ_G)|=M_G≥3/2`), the rational datum `a=1, θ_*=1/4=a/4, ε=1/11, f_±=1±(1/11)φ_G, w_±=±(1/11)φ_G` satisfies `(UCA*)` and contradicts unweighted character-basis `(CF)_SN` for at least one parity, uniformly via `743/2750 ≤ ||W_+−W_-||_{CF,1} ≤ 1/(2e) < 12/65`.
+  4. `PROVED` (exact SU(2) identity + certified rational bounds): for `φ=sign(cos θ)` (earlier report) under canonical `SU(2)` weights `w_d=(π²/6−1)^(−1/2)/d`, the weighted norm has the exact closed value `Σ_{d≥2} w_d|a_d| = 2/(π√(π²/6−1)) ∈ (79/100, 80/100)` (≈0.7927), strictly below the Cauchy-Schwarz ceiling `C_w||φ||_2 = 1`.
+- **Scope:** finite-group exact class-function algebra and `SU(2)` one-site class-function Hilbert space only. Actual 4D `SU(2)` lattice Wilson `(CF)_SN`, `(UCA*)`, `(CB0)/(CB1)`, `(UPT)`, seed `E`, closed-support positivity, mass gap, and Clay remain `OPEN`. No toy/model computation is presented as an actual-Wilson theorem.
+- **Constants:** table below; universal certificate `a=1, θ_*=1/4, ε=1/11`, `e/11<1/4`, `LB = 743/2750 > 12/65 > 1/(2e)`; `SU(2)` canonical `W=2/(π√(π²/6−1)) ∈ (0.79,0.80)`; `R_7=268192/45045`; Q8 `7/4, 4/7, 3/2`.
+- **Files:** `the working archive report/checks.py`, `the working archive report/checks.log` (`SUMMARY: PASS=173 FAIL=0`, exit 0, pure Python 3 stdlib, deterministic, no file reads, no network), `the working archive report/CLAIM.md`, `the working archive report/REPORT.md`.
+- **One-line public summary:** Exact character-table computation over all small finite subgroups of `SU(2)` gives sharp weighted norm constants and equal-weight thresholds (`C_G(1)^2<m−1` strictly, e.g. `27/10` for the binary icosahedral group instead of `√8`), a uniform rational `(UCA*) ⇏ (CF)_SN` certificate (`a=1, θ_*=1/4, ε=1/11`), and the exact weighted norm `2/(π√(π²/6−1))` of the `SU(2)` sign-cosine witness under canonical weights.
+- **Opening exploited:** earlier report sharp Q8 dual-norm formula and Q8 constants/certificate; earlier report weighted character-norm theorem; earlier report weighted Plancherel theorem and `SU(2)` `φ=sign(cos θ)` exact series; earlier report/456 sign ledger.
+- **Ledger item moved:** **C10-L1** (weighted spin-network/character norms; Q8/SU(2) counterexample) and **C10-L5** (nonabelian character-basis weight thresholds; exact norm contraction): exact finite-subgroup constants/thresholds extended from Q8 to all eight nonabelian subgroups, with uniform certified counterexample and exact `SU(2)` canonical-weight norm. Actual-Wilson leaves of C10-L1/L5 remain `OPEN`.
+
+---
+
+## 1. Problem and exact method
+
+For a finite group `G` with real characters (or, for real-valued `f`, any finite group), let `f=Σ_ρ a_ρ χ_ρ`, `a_ρ=(1/|G|)Σ_g f(g)\bar χ_ρ(g)`, and define
+`‖f‖_{CF,w}=Σ_{ρ≠1} w_ρ|a_ρ|`. earlier report proved the Hilbert-Schmidt contraction `‖f‖_{CF,w} ≤ (Σ w_ρ²)^{1/2}‖f‖_2 ≤ (Σ w_ρ²)^{1/2}‖f‖_∞`. earlier report proved for real characters the exact dual formula
+`C_G(w)=sup_{|f|≤1}‖f‖_{CF,w}=max_{s∈{±1}^{m−1}} (1/|G|)Σ_{g}|Σ_{ρ≠1} s_ρ w_ρ χ_ρ(g)|`
+and evaluated Q8: `C_Q8(1)=7/4`, `C(α,β)=max(3α/2,5α/4+β/2)`, mean-zero sharp `3/2`, equal-weight `c*=4/7`.
+
+This report computes the exact constants for the full list (through order 120) of nonabelian finite subgroups of `SU(2)`: dicyclic `Dic_n` (`n=2..6`, with `Dic_2=Q8`), binary tetrahedral `2T=SL(2,3)`, binary octahedral `2O=GL(2,3)`-type order 48, binary icosahedral `2I=SL(2,5)`. Each group is presented with its class sizes and character table; `checks.py` verifies **all** `m²` orthonormality relations exactly in the field generated by its characters:
+- `Q(√d)` (`d=1,2,3,5`) for `Q8`, `Dic_4`, `Dic_6`, `2O`, `2I` (all characters real);
+- `Q(ω)` (`ω²+ω+1=0`) for `2T`;
+- rational real/imaginary pairs for the complex 1D characters of odd `Dic_3`, `Dic_5`.
+
+The unweighted constant is computed as the exact maximum over the cube vertices `f∈{−1,1}^k` (the objective `f↦Σ_{ρ≠1}|a_ρ(f)|` is convex; for groups with all-real characters, every complex class function is dominated by its real part, so the cube-vertex maximum equals the full complex supremum and the dual sign-vector maximum as well; `checks.py` verifies both computations agree exactly for the five real-character groups). The mean-zero constant `M_G` is the exact maximum over all vertices of `{f∈[−1,1]^k : Σ_c n_c f_c=0}` (at most one free coordinate; enumerated exactly as `k·2^{k−1}` candidates, deduplicated). All comparisons in number fields/radical sums are exact; sums of square roots are compared by certified rational interval refinement with canonical equality.
+
+## 2. Certified table (`PROVED`, exact)
+
+Classes are listed in the character-table order used in `checks.py`; `φ_G` is a mean-zero extremal attaining `M_G`, `f*` an unweighted extremal attaining `C_G(1)`.
+
+| G | order | m | C_G(1) | c*=1/C_G(1) | c_HS=1/√(m−1) | M_G | φ_G (classes) | f* |
+|---|---:|---:|---|---|---|---:|---|---|
+| `Dic_2=Q8` | 8 | 5 | `7/4` | `4/7` | `1/2` | `3/2` | `[-1,-1,1,0,1]` (`a^0,a^1,a^2,x a^0,x a^1`) | `[1,1,-1,1,-1]` |
+| `Dic_3` | 12 | 6 | `1+√10/3` | `1/(1+√10/3)` | `1/√5` | `1+2√2/3` | `[-1,-1,1,-1,-1/3,1]` | `[1,1,1,-1,1,-1]` |
+| `Dic_4` | 16 | 7 | `3/2+√2/2` | `1/(3/2+√2/2)` | `1/√6` | `3/2+√2/2` | `[-1,-1,1,1,-1,-1,1]` | `[1,1,-1,-1,1,1,-1]` |
+| `Dic_5` | 20 | 8 | `3/2+2√5/5` | `1/(3/2+2√5/5)` | `1/√7` | `2/5+2√5/5+√26/5` | `[-1,-1,1,1,-1,1,-1,1]` | `[1,1,1,-1,-1,1,1,-1]` |
+| `Dic_6` | 24 | 9 | `31/12` | `12/31` | `1/√8` | `5/2` | `[-1,-1,-1,1,1,-1,1,-2/3,1]` | `[1,1,1,-1,-1,1,-1,1,-1]` |
+| `2T` | 24 | 7 | `3/2+√7/3` | `1/(3/2+√7/3)` | `1/√6` | `2/3+√3/2+√19/6` | `[-1,1,-1,1/2,1,1,-1]` | `[1,1,-1,1,1,1,-1]` |
+| `2O` | 48 | 8 | `5/2` | `2/5` | `1/√7` | `5/3+√2/2` | `[-1,1,-2/3,-1,1,1,-1,1]` | `[1,1,1,1,1,-1,-1,-1]` |
+| `2I` | 120 | 9 | `27/10` | `10/27` | `1/√8` | `13/5` | `[-1,-1,1,-1,-2/5,-1,-1,1,1]` | `[1,1,-1,1,1,1,1,-1,-1]` |
+
+Numeric values: `C = 1.75, 2.05409, 2.20711, 2.39443, 2.58333, 2.38192, 2.5, 2.7`; ratios `C/√(m−1) = 0.875, 0.9186, 0.9010, 0.9050, 0.9133, 0.9724, 0.9449, 0.9546` - all strictly below 1. For `Dic_6`, `2O`, `2I`, `Q8` the exact rational inequalities `C^2 < m−1` certify `c*_G > c_HS`. For `2T` the constant `C_{2T}(1)` and `M_{2T}` are exact over real class functions (its character table is complex); the remaining groups have all-real characters, so their constants are full complex class-function constants. In every case `M_G ≥ 3/2` (with equality only at Q8), and `M_G = C_G(1)` for `Dic_4` only.
+
+**Why `C_G(1)` is exact.** For fixed `s`, `f↦(1/|G|)Σ_g f(g)h_s(g)` is maximized over `|f|≤1` by `f=sign(h_s)`, so `sup_f Σ_ρ|a_ρ(f)| = max_s (1/|G|)Σ_g|h_s(g)|`. Conversely the cube-vertex maximum is exact because `Σ_ρ|a_ρ(f)|` is a sum of moduli of linear functionals (convex), so its maximum over `[−1,1]^k` occurs at a vertex; for all-real character tables passing to `Re f` does not decrease the objective. The code evaluates both sides independently for the real-character groups and gets exact agreement.
+
+**Mean-zero vertex enumeration.** `P={f∈[−1,1]^k : Σ_c n_c f_c=0}` has extreme points with all but at most one coordinate at `±1` (the remaining coordinate fixed by the mean-zero equation); `checks.py` enumerates all of them, verifies feasibility exactly, and maximizes the convex objective `Σ_{ρ≠1}|a_ρ(f)|` over them. The tabulated `φ_G` attains the maximum (`M_G`), with `sup|φ_G|=1`, `mean φ_G=0` verified exactly.
+
+## 3. Uniform certified counterexample (`PROVED` / `COUNTEREXAMPLE`, finite-subgroup single-site model)
+
+Fix any group `G` in the table (`m−1 ≤ 8`, hence `√(m−1) ≤ 3`) with its mean-zero extremal `φ=φ_G` from §2, and set
+`ε=1/11`, `a=1`, `θ_*=1/4=a/4`, `f_±=1±ε φ`, `w_±=±ε φ`.
+Then:
+1. **Positivity/normalization:** `|φ|≤1`, so `f_±∈[10/11,12/11]` (strictly positive); `mean φ=0` gives `mean f_±=1`.
+2. **`(UCA*)` KP clause:** `sup|w_±|=ε=1/11`; certified `e<11/4` gives `e^a·sup|w_±|=e/11<1/4=θ_*`.
+3. **Exact log difference:** for any fixed positive reference density `g`, `W_±=−log(f_±/g)` satisfy `W_+−W_-=−log(f_+/f_-)=−2Σ_{k odd} ε^k φ^k/k`.
+4. **Lower bound:** for `k` odd, `|a_ρ(φ^k)|` has `Σ_{ρ≠1}|a_ρ(φ^k)| ≤ √(m−1)(Σ|a_ρ(φ^k)|²)^{1/2}=√(m−1)‖φ^k‖_2 ≤ √(m−1)` (Plancherel, `|φ|≤1`). Therefore
+   `‖W_+−W_-‖_{CF,1} ≥ 2εM_G − √(m−1)[log((1+ε)/(1−ε))−2ε]`.
+   With `M_G≥3/2`, `√(m−1)≤3`, `log(6/5)≤137/750` (alternating Taylor), and `137/750−2/11=7/8250`,
+   `‖W_+−W_-‖_{CF,1} ≥ 2ε·(3/2) − 3·(7/8250) = 3/11 − 7/2750 = 743/2750 ≈ 0.27018`.
+5. **Upper bound under `(CF)_SN`:** if both parities satisfy `e^1‖W_±‖_{CF,1}≤θ_W` with `θ_0+θ_W≤θ_*≤a/4=1/4`, then `θ_W≤1/4` and the triangle inequality gives
+   `‖W_+−W_-‖_{CF,1} ≤ 2θ_W e^{−1} ≤ 1/(2e) < 12/65 ≈ 0.18462` (certified `e>65/24`).
+6. **Contradiction:** `743/2750 ≤ ‖W_+−W_-‖_{CF,1} ≤ 1/(2e) < 12/65` is impossible since `743·65 = 48295 > 33000 = 12·2750`.
+
+Thus for every tabulated finite subgroup of `SU(2)` - including the nonabelian real-character groups `Q8`, `Dic_4`, `Dic_6`, `2O`, `2I` and the complex-character `Dic_3`, `Dic_5`, `2T` (real class functions) - `(UCA*)` fails to imply unweighted character-basis `(CF)_SN` at the rational datum `a=1, θ_*=1/4, ε=1/11`. For Q8 this contains the earlier report certificate (`M=3/2`); the table shows the same datum works uniformly with margin. This is a finite-group single-site model-class statement; no 4D Wilson terminal density is constructed.
+
+## 4. Exact `SU(2)` canonical-weight norm of `φ=sign(cos θ)` (`PROVED`)
+
+earlier report: `φ(θ)=sign(cos θ)` has `sup|φ|=1`, `mean φ=0`, `φ²=1` a.e., and exact character coefficients `a_{2k}=(8/π)(−1)^{k−1}k/(4k²−1)`, `a_d=0` for `d=1` and odd `d≥3`; the unweighted `l¹` norm diverges. With canonical weights `w_d=(π²/6−1)^(−1/2)/d` (`d≥2`, `Σ w_d²=1`, `C_w=1`):
+
+```
+Σ_{d≥2} w_d |a_d| = (π²/6−1)^(−1/2) Σ_{k≥1} (1/(2k)) (8/π) k/(4k²−1)
+                   = (π²/6−1)^(−1/2) (4/π) Σ_{k≥1} 1/(4k²−1)
+                   = (π²/6−1)^(−1/2) (4/π)(1/2)
+                   = 2/(π √(π²/6−1)).
+```
+
+`checks.py` verifies the product-to-sum integral formula and the telescoping identity `Σ_{k=1}^K 1/(4k²−1)=K/(2K+1) → 1/2` exactly, certifies `π∈(3.14159,3.14160)` by Machin's series and `e∈(65/24,11/4)` by Taylor bounds, and certifies
+`79/100 < 2/(π√(π²/6−1)) < 80/100` (≈0.79272) `< 1 = C_w‖φ‖_2`.
+So the explicit unweighted-divergent `SU(2)` witness is strictly contracting under the canonical weights; the Cauchy-Schwarz bound `C_w‖φ‖_2=1` is not attained by it. Also, for rational weights `w_d=1/(2d)`, `C_w²=(π²/6−1)/4<13/80<1/4`, and the weighted norm is `1/π≈0.31831`. Unweighted partial sums already violate contraction at `K=2`: `S_2=56/(15π)>1` certified, matching `l¹` divergence (`R_7=268192/45045` reproduced from earlier report).
+
+## 5. Inherited checks, errata, and ledger change
+
+- earlier report Q8 seed φ=(-1,1,-1,0,1) on classes `({1},{-1},{±i},{±j},{±k})` re-verified exactly: coefficients `[0,-1/2,0,1/2,-1/2]`, `‖φ‖_{CF,1}=3/2`, mean 0, sup 1; Plancherel `mean φ²=3/4` exact (confirms the earlier report prose erratum `1/2`), `C_Q8(1)=7/4`, `M_Q8=3/2`, `c*=4/7` all reproduced by independent group-table construction `Dic_2`.
+- No inherited constant was contradicted. New refinement: `C_G(1)<√(m−1)` strictly for all eight groups; the Hilbert-Schmidt constant `√(m−1)` is nowhere sharp in this list.
+- Recoupling positivity remains refuted by the inherited exact negative `6j`/pairing-basis ledger (earlier report, earlier report); this slot adds no new recoupling claim.
+
+**Opening exploited -> result -> ledger status change.** Opening: earlier report exact Q8 dual-norm constants and earlier report weighted contraction / earlier report `SU(2)` sign-cosine series. Result: exact character-field certified table for `Dic_2..Dic_6, 2T, 2O, 2I` (C_G(1), c*, M_G, extremizers), uniform rational `(UCA*)⇏(CF)_SN` certificate at `a=1, θ_*=1/4, ε=1/11`, and exact `SU(2)` canonical-weight norm `2/(π√(π²/6−1))`. Ledger change: **C10-L1/C10-L5** finite-group/model-class layer sharpened with exact constants and thresholds for all listed finite subgroups; actual-Wilson `(CF)_SN` remains `OPEN` and no finite-group result is upgraded to a 4D Wilson theorem.
+
+**Final labels.** Table/identities/inequalities and exact certificates: `PROVED` (exact finite algebraic computation). `(UCA*) ⇏ unweighted (CF)_SN` for each tabulated finite subgroup: `COUNTEREXAMPLE` (finite-group single-site model class). Actual 4D `SU(2)` Wilson `(CF)_SN`, `(UCA*)`, `(CB0)/(CB1)`, `(UPT)`, `E`, closed-support positivity, mass gap, Clay: `OPEN`.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)
