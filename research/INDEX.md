@@ -809,6 +809,7 @@ the historical working archive and are listed here for provenance only.
 | [Independent_clean_room_rerun_pinned_manifest_and_fresh_code_re_derivat.md](Independent_clean_room_rerun_pinned_manifest_and_fresh_code_re_derivat.md) | Independent clean-room rerun of 11 pinned C09 checks with SHA-256 manifest, corruption tests, and 56 fresh-code exact re-derivations confirming link, entropy, Bessel-tail, 78-cube Sturm and conditional profile constants. |
 | [STRONG_COUPLING_SCOUT_REGISTER.md](STRONG_COUPLING_SCOUT_REGISTER.md) | Line-locked C09 source register, independent exact-arithmetic replay, and five concrete unoccupied attacks for strong-coupling polymer positivity and crossover |
 | [SU2_TANAKA_ORDER56_NO_GO.md](SU2_TANAKA_ORDER56_NO_GO.md) | The SU(2) Haar integral at the triple-junction seam of the Tanaka three-sheeted SU(3) construction vanishes identically by center parity, so the order-56 negative coefficient does not transfer from SU(3) to SU(2). |
+| [CONSTRUCTIVE_RG_W40_VERDICT.md](CONSTRUCTIVE_RG_W40_VERDICT.md) | W40 certifies a closed RP2 spin-network support with amplitude -2^-23 and a signed-cycle sign theorem, repairs weighted spin-network norms, establishes same-budget Omega C thresholds and the SU(2) l2 criterion, sharpens wrapping/conversion/truncation constants, and leaves all actual 4D SU(2) Wilson targets open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
