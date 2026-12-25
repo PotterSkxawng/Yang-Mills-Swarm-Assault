@@ -686,6 +686,7 @@ of the Yang-Mills mass gap.
 - **Campaign C15 deputy ledger-officer audit: lane control and seed errata** Campaign C15 lane-control audit with exact erratum register and reproducible rational checks.
 - **Log-Defect-to-E Bridge, Sharp CB1 Margin Allocation, and Two-Wall Consumer Graph v2** A direct quantitative bridge from the absolute-log defect target to the fixed-box seed, sharp CB1 margin allocation, and a two-wall consumer graph with route separations.
 - **UV-wing W40 consumer bridge contract: critical frontier, lane interfaces, and missing hypotheses** W40 UV-wing consumer bridge contract: sharp critical Theorem-64 frontier (r_c=1/6, C_crit), exact lane interfaces and mixture identity; actual 4D SU(2) Wilson targets remain OPEN.
+- **Continuous critical-point support floor and complex constant-link critical strata** New continuous-criticality support floor >=25 noncentral plaquettes for SU(2)/SL(2,C) critical points on checked all-side>=3 tori, plus exact complex constant-link three-active-link critical values and SL(2,C) witness; actual 4D Wilson H2/mass gap remain OPEN.
 
 ## See also
 
