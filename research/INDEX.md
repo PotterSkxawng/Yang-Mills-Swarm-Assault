@@ -925,6 +925,10 @@ the historical working archive and are listed here for provenance only.
 | [DILATION_DEFECT_GAUSSIAN_RP_SEPARATORS.md](DILATION_DEFECT_GAUSSIAN_RP_SEPARATORS.md) | Unstructured Gaussianity is vacuous for dilation-defect separators; an explicit reflection-positive rank-one Gaussian covariance realizes both (R_0) not-implies E and E plus all p>0 (R_p) not-implies (R_0) |
 | [UV_WING_PARITY_TILT_AND_GAUGE_COMPRESSION_VERDICT.md](UV_WING_PARITY_TILT_AND_GAUGE_COMPRESSION_VERDICT.md) | Actual Wilson UV-wing targets remain open; exact N-bit parity-tilt spectra sharpen the bounded-density gap up to 4, gauge-invariant resampling is the compressed operator norm with a certified strict gap, and singular constrained Gaussians correct the free-Maxwell benchmark. |
 | [UV_WING_LANE_LEDGER_AUDIT.md](UV_WING_LANE_LEDGER_AUDIT.md) | Live ledger-officer audit of the Wave 40 UV-wing campaign: lane-board and ledger drift, inherited scope erosion, overlap and precedence flags, and exact reconciliation of the 2-bit versus 3-bit tilted-parity erratum |
+| [FLAT_TORUS_ND_FLAT_PROOF.md](FLAT_TORUS_ND_FLAT_PROOF.md) | Exact flat-link center cocycle symmetries of the finite-temperature SU(2) Wilson measure act on flat holonomies without fixing any flat gauge class, proving the fixed-torus non-concentration condition and unconditional vanishing of the resampling-Poincare constant as beta goes to infinity; the UV-wing scaling remains open. |
+| [bounded-density-two-bit-sharp-constant.md](bounded-density-two-bit-sharp-constant.md) | Exact two-bit bounded-density constant 2a/(a+b), strictly sharpening the inherited a/b bound and bracketing the dimension-uniform optimum |
+| [SINGULAR_GAUSSIAN_RESAMPLING_BARRIER.md](SINGULAR_GAUSSIAN_RESAMPLING_BARRIER.md) | Constrained divergence-free Gaussians with condition number one have vanishing resampling constant, correcting the free-Maxwell spectral-ratio justification of the UV-wing exponent ceiling. |
+| [RESAMPLING_TENSORIZATION_PAIRS.md](RESAMPLING_TENSORIZATION_PAIRS.md) | The bounded-density resampling-Poincare barrier tensorizes sharply as a minimum over product blocks, leaving an exponentially non-tight a/b ratio on product parity pairs across all cube sizes; exact sharp 2-bit constant 8/9 for [1/2,11/10]. |
 
 ## Block averaging, operator inequalities, and obstructions
 
@@ -1525,6 +1529,7 @@ the historical working archive and are listed here for provenance only.
 | [FIBRE_MARGIN_C06L2_NEARFLAT_RIGIDITY_OBSTRUCTION.md](FIBRE_MARGIN_C06L2_NEARFLAT_RIGIDITY_OBSTRUCTION.md) | Fixed-torus quantitative near-flat rigidity for SU(2) block fields with explicit modulus; an explicit almost-flat noncommuting holonomy family with O(1) Wilson action; and an exact no-go for the direct continuous tube analogue of finite-state flat-lift localization. |
 | [effective-fibre-margin-consumer-dag.md](effective-fibre-margin-consumer-dag.md) | Range-compressed effective fibre margin gives the sharp transport constant, a strict hypothesis hierarchy, and an updated missing-estimate consumer DAG. |
 | [C08_L5_HIDDEN_ISLAND_MULTIWALL.md](C08_L5_HIDDEN_ISLAND_MULTIWALL.md) | Multi-link hidden-island saturation is collective and automatic for n'=4 islands with >=d+1 links; optimized k-wall quotients show the k=4,6 Fourier decay is a test-function artifact while two-wall remains the linear frontier. |
+| [GC_STAR_GAUGE_COMPRESSION.md](GC_STAR_GAUGE_COMPRESSION.md) | The gauge-invariant resampling constant is the compression of the averaged conditional-expectation operator onto gauge-invariant functions; exact 2D Z2 strict gap 2>1 and beta=0 SU(2) Wilson value min(L,3) certify the corrected UV-wing criterion. |
 
 ## Existence, renormalization group, and series
 
