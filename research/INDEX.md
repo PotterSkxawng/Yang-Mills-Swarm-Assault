@@ -797,6 +797,7 @@ the historical working archive and are listed here for provenance only.
 | [C09_LOCAL_POSITIVITY_OBSTRUCTIONS.md](C09_LOCAL_POSITIVITY_OBSTRUCTIONS.md) | Exact finite-graph certificates show 19,624 induced claws per cube, a two-type nonbacktracking Perron root 77 (type-resolved branching cannot beat 2.14494 < 2.2), and the invalidity of the degree-42 shortcut on the 78-regular cube conflict graph. |
 | [F20_EMBEDDED_CAP_SHELL_AND_LINK_ENTROPY.md](F20_EMBEDDED_CAP_SHELL_AND_LINK_ENTROPY.md) | Exact coloured-corner link-matching asymptotics give sharp multi-sheet entropy constants alpha_r=(4(r-1)/r)^(r/2), and a new exact F=20 one-doubled cap census finds 19,428 embedded-base caps including a 288-cap 6+12 bridge class of weight 16/3 that breaks profile-only weight rules at F=20. |
 | [SEAM_LINK_RANK_NOGO.md](SEAM_LINK_RANK_NOGO.md) | Exact SU(2) Wilson seam weights have infinite flattening rank at a degree-3 link, ruling out positive local loop-gas, finite-state, finite-bond-dimension and finite-rank representations and reducing the surviving positive-term sheet polymer gas to one explicit weighted all-order tail lemma. |
+| [SEAM_DEG2_TAIL_REPAIR.md](SEAM_DEG2_TAIL_REPAIR.md) | Exact enumeration repairs the degree-2 multi-sheet support-count gap and cuts the certified bound to 8.68e-9, with an exhaustive exact degree-3/4/6 seam-link table. |
 
 ## Block averaging, operator inequalities, and obstructions
 
