@@ -814,6 +814,7 @@ the historical working archive and are listed here for provenance only.
 | [TWO_PLAQUETTE_TERMINAL_REFERENCE.md](TWO_PLAQUETTE_TERMINAL_REFERENCE.md) | All single-plaquette terminal references are obstructed exactly; minimal two-plaquette matched reference constructed through beta^12; truncated crossover evaluation violates REF_KP. |
 | [AREA24_CLOSED_SUPPORT.md](AREA24_CLOSED_SUPPORT.md) | Explicit 24-plaquette closed edge- and vertex-manifold nonorientable spin-network support in Z^4 with exact amplitude -2^-23; area-30 and flagged area-32 supports independently confirmed; closed-support positivity refuted in the closed lattice-manifold class. |
 | [SPIN_NETWORK_WEIGHTED_SUPPORT_NORMS.md](SPIN_NETWORK_WEIGHTED_SUPPORT_NORMS.md) | Fixed canonical spin-network weights have unbounded weighted-Plancherel constant across connected plaquette-strip supports (C_w(P_k)>=sqrt(k)); support-normalized weights give exact constant-1 repair; inherited SU(2) pi/sqrt(24) constant is corrected for omitted odd irreps. |
+| [TERMINAL_GAP_BRACKET_AND_COARSE_SERIES.md](TERMINAL_GAP_BRACKET_AND_COARSE_SERIES.md) | Sharp two-sided transfer-gap bracket from the two terminal box defects X,Y with exact threshold criteria and sharpness witnesses, plus exact correction of the one-step SU(2) coarse-marginal series from the missing even-spin sector with the beta^8 Wilson mismatch preserved. |
 
 ## Block averaging, operator inequalities, and obstructions
 
