@@ -827,6 +827,7 @@ the historical working archive and are listed here for provenance only.
 | [CLEAN_ROOM_C10_REPRO.md](CLEAN_ROOM_C10_REPRO.md) | Pinned pure-stdlib manifest and independent clean-room certificate reproduce 730 exact checks with zero failures and explicit model-class scope. |
 | [constructive-rg-opening-map-refresh.md](constructive-rg-opening-map-refresh.md) | Refreshed source-locked opening map with top-five concrete attacks, W40 overlap flags, and exact constant audit; all actual-Wilson targets remain open |
 | [RP2_NEGATIVE_SPIN_NETWORK.md](RP2_NEGATIVE_SPIN_NETWORK.md) | A 24-plaquette cubical RP^2 support in Z^4 has exact all-fundamental SU(2) amplitude -2^-23, refuting closed-manifold positivity, with an exact signed-cycle sign theorem for closed edge-manifold supports and a +2^-50 cubical Klein bottle. |
+| [C11_RENORMALIZATION_CHAIN_VERDICT.md](C11_RENORMALIZATION_CHAIN_VERDICT.md) | Existence-side renormalization chain adjudicated: conditional (LOC2*) to (O4c) with sharp rates, single-scalar B_eff=B_L compensation criterion, exact determinant ladder and H2 correction, and certified isolated rerun; all actual 4D SU(2) Wilson targets remain OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
