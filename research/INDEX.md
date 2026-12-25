@@ -835,6 +835,7 @@ the historical working archive and are listed here for provenance only.
 | [COMPLEX_B_HOLOMORPHY.md](COMPLEX_B_HOLOMORPHY.md) | Page images of Balaban (CMP 116, 1988) lock printed complex-B holomorphy for localized activities on the complexified domain (1.34); an independent holomorphic-contraction/contour/Hartogs proof closes the B-dependent contour degeneration; actual Wilson dynamics remain open. |
 | [C11_L3_CHAIN_CLOSED_FORM.md](C11_L3_CHAIN_CLOSED_FORM.md) | Exact inclusion-exclusion gives closed polynomials for the six-leg tree-localization chain witness, proves the 720 ceiling and strict monotonicity for all D, sharpens the asymptotic leading constant, and extends sharp exponent 6d to d active coordinates. |
 | [BEFF_RESIDUAL_COMPENSATION.md](BEFF_RESIDUAL_COMPENSATION.md) | The residual B_eff-B_L=(c_2^0-B_L)+L(V_inf)+Q(V_inf,V_inf) is a single scalar compensation equation, not an iff of two independent zero conditions; exact affine witnesses and two pinned single-plaquette/Gaussian-determinant cancellation roots where both clauses fail isolate the minimal missing lemma. |
+| [EXACT_TOTAL_CONTRACTION_AND_L2_CASCADE_CERTIFICATES.md](EXACT_TOTAL_CONTRACTION_AND_L2_CASCADE_CERTIFICATES.md) | Exact telescoping evaluates the critical total-contraction weighted sum, a sharp diagonal weight criterion replaces heuristic Dini bounds for monotone tails, and certified rational enclosures verify the seed critical sum and both l2 cascade laws while correcting one printed CE-2 formula. |
 
 ## Block averaging, operator inequalities, and obstructions
 
