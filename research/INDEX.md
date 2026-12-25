@@ -841,6 +841,7 @@ the historical working archive and are listed here for provenance only.
 | [REDTEAM_C11_L4_L1_AUDIT.md](REDTEAM_C11_L4_L1_AUDIT.md) | Red-team audit finds a reversed-sign averaged-coboundary identity and spurious A_L in an inherited finite-depth estimator, repairs a torus-sharpness gap, and confirms residual logic, pinned cancellation algebra, constants, and source locks; actual-Wilson targets remain open. |
 | [INDEPENDENT_REPLICATION_DETERMINANT_CANCELLATION.md](INDEPENDENT_REPLICATION_DETERMINANT_CANCELLATION.md) | Clean-room exact-rational replication confirms single-plaquette determinant tails and residual/cancellation algebra, refutes the reported two-plaquette ladder rationals and ladder cascade straddle, and supplies corrected exact ladder values. |
 | [weighted_tail_boundary_and_log_dini.md](weighted_tail_boundary_and_log_dini.md) | Boundary audit of weighted tail contraction: repaired defect bound, exact counterexamples, sharp log-Dini threshold, neutral-mode and capacity-contraction boundaries; actual Wilson targets remain open. |
+| [C11_CONSUMER_DAG_BRIDGE.md](C11_CONSUMER_DAG_BRIDGE.md) | C11 refinement in the 56-node gap/existence AND-OR consumer graph leaves every baseline bundle and cut set unchanged, isolates a conditional tuning target with two 7-leaf missing-input bundles and seven cuts, propagates residual/currency/dyadic errata, and keeps all actual-Wilson targets open. |
 
 ## Block averaging, operator inequalities, and obstructions
 
