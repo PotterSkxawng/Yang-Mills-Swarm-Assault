@@ -1667,6 +1667,7 @@ the historical working archive and are listed here for provenance only.
 | [EXISTENCE_CLUSTER_COORDINATION.md](EXISTENCE_CLUSTER_COORDINATION.md) | Coordination census and line-locked constant reconciliation across seven existence-chain campaigns; no actual-Wilson status promoted. |
 | [EXTERNAL_RESEARCH_SYNTHESIS.md](EXTERNAL_RESEARCH_SYNTHESIS.md) | Verified external repos, Lean artifacts, papers and licences: no external artifact proves the 4D SU(2) Wilson mass gap; W40 replay recommendations |
 | [w40-interface-graph-cutset.md](w40-interface-graph-cutset.md) | A deterministic interface graph over 60 accepted facts and 41 interface nodes certifies the five E route families, 10 minimum blocking cuts, exact W40 consumer constants, and named open hypotheses; every actual-Wilson target remains open. |
+| [FINITE_GROUP_OPERATOR_NORM_AND_TERMINAL_LANDING_CORE.md](FINITE_GROUP_OPERATOR_NORM_AND_TERMINAL_LANDING_CORE.md) | Kernel-checked Q8 operator-norm and mean-zero sharp constants, tightened finite-group obstruction core, rank-aware terminal-landing algebra, and 2D strip leading couplings. |
 
 ## See also
 
