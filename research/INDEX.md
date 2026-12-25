@@ -826,6 +826,7 @@ the historical working archive and are listed here for provenance only.
 | [constructive-rg-consumer-contract-v2.md](constructive-rg-consumer-contract-v2.md) | Actual-Wilson scope audit: exact re-derived E/mass-gap/H2 cards and constants, 74-node scope-gated implication certificate (77 PASS), independent area-24/30 closed-support re-evaluation (27 PASS), and line-locked errata; all actual-Wilson targets remain open. |
 | [CLEAN_ROOM_C10_REPRO.md](CLEAN_ROOM_C10_REPRO.md) | Pinned pure-stdlib manifest and independent clean-room certificate reproduce 730 exact checks with zero failures and explicit model-class scope. |
 | [constructive-rg-opening-map-refresh.md](constructive-rg-opening-map-refresh.md) | Refreshed source-locked opening map with top-five concrete attacks, W40 overlap flags, and exact constant audit; all actual-Wilson targets remain open |
+| [RP2_NEGATIVE_SPIN_NETWORK.md](RP2_NEGATIVE_SPIN_NETWORK.md) | A 24-plaquette cubical RP^2 support in Z^4 has exact all-fundamental SU(2) amplitude -2^-23, refuting closed-manifold positivity, with an exact signed-cycle sign theorem for closed edge-manifold supports and a +2^-50 cubical Klein bottle. |
 
 ## Block averaging, operator inequalities, and obstructions
 
