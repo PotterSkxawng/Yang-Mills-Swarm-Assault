@@ -693,6 +693,7 @@ of the Yang-Mills mass gap.
 - **Independent clean-rerun package for the C17 exact series, Borel jet, orbit, and legal-torus constants** C17-L6 clean-rerun package: 96-check standalone exact engine + 35-check table audit + 15 seed certificates (17/17 PASS, 73 pinned hashes unchanged).
 - **Certified all-coupling toron frontier, escape-window relocation, compact transfer, and 1027/1028 boundary** Exact rational certificates map the K=238 constant-mode toron failure frontier over an added-potential oscillation grid, relocate the witness escape window, extend compact-quotient transfer, and re-certify the 1027/1028 restricted-flat boundary with corruption tests.
 - **Machine-checked coherence core and weighted-coherence star laws** Machine-checked rational core and weighted-coherence star laws for the product-Gaussian testbed, with an exact statement-fidelity certificate.
+- **Nonzero-coupling Schwinger-Dyson truncation ceilings and marked SU(2) loop equations** Single-plaquette nonzero-coupling SD/IBP truncation ceiling certified at x=1 (N=0..4) plus exact marked 4D SU(2) lattice loop equation; actual 4D Wilson existence/mass gap remains open.
 
 ## See also
 
