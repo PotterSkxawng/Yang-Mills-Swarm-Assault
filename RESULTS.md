@@ -680,6 +680,7 @@ of the Yang-Mills mass gap.
 - **Independent replication of determinant-tail and cancellation-locus calculations** Independent replication corrects the two-plaquette ladder determinant-tail rationals and refutes its ladder cascade straddle; single-plaquette values and residual/cancellation algebra survive.
 - **Literal L10 / (E1) / (SI+): updated opening map, errata, and five concrete attacks** Updated literal-L10/moving-CFN opening map with five concrete attacks, M=20 currency, and audited errata; all actual 4D SU(2) Wilson targets remain open.
 - **UV-OS transfer, constructive continuum, and Balaban-Smith locks: final wave synthesis** Final synthesis of the UV-OS/Balaban-Smith lock campaign with sharpened transfer and R47 thresholds, unified trajectory phase diagram, exact block-spin step-dependence counterexample, unique-vacuum/gapped model separators, and corrected consumer frontiers; actual 4D SU(2) Wilson remains open.
+- **Sharp DS1/DS2 band, improved UV-transfer constants, and the exact E < 3A_L/8 short-window threshold** Sharpened the one-loop/two-loop UV-transfer band and constants for the Wilson existence chain, with exact finite arithmetic certificates.
 
 ## See also
 
