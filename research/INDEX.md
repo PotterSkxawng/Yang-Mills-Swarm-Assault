@@ -795,6 +795,7 @@ the historical working archive and are listed here for provenance only.
 | [C09_F18_FOUR_DOUBLED_SHELL_AND_CERT.md](C09_F18_FOUR_DOUBLED_SHELL_AND_CERT.md) | New exact F=18 four-doubled shell on n=10 bases (96 configs, one orbit) and F=16 two-doubled re-evaluation; shell-complete corrected fixed-coupling margin 1.007627410590e-6 |
 | [multi-sheet-seam-tail-5-choice-obstruction.md](multi-sheet-seam-tail-5-choice-obstruction.md) | Exact finite counterexample and rational failure certificate for the repeated-face 3*5^(F-1) count and the repaired uniform multi-sheet seam tail majorant |
 | [C09_LOCAL_POSITIVITY_OBSTRUCTIONS.md](C09_LOCAL_POSITIVITY_OBSTRUCTIONS.md) | Exact finite-graph certificates show 19,624 induced claws per cube, a two-type nonbacktracking Perron root 77 (type-resolved branching cannot beat 2.14494 < 2.2), and the invalidity of the degree-42 shortcut on the 78-regular cube conflict graph. |
+| [F20_EMBEDDED_CAP_SHELL_AND_LINK_ENTROPY.md](F20_EMBEDDED_CAP_SHELL_AND_LINK_ENTROPY.md) | Exact coloured-corner link-matching asymptotics give sharp multi-sheet entropy constants alpha_r=(4(r-1)/r)^(r/2), and a new exact F=20 one-doubled cap census finds 19,428 embedded-base caps including a 288-cap 6+12 bridge class of weight 16/3 that breaks profile-only weight rules at F=20. |
 
 ## Block averaging, operator inequalities, and obstructions
 
