@@ -829,6 +829,7 @@ the historical working archive and are listed here for provenance only.
 | [RP2_NEGATIVE_SPIN_NETWORK.md](RP2_NEGATIVE_SPIN_NETWORK.md) | A 24-plaquette cubical RP^2 support in Z^4 has exact all-fundamental SU(2) amplitude -2^-23, refuting closed-manifold positivity, with an exact signed-cycle sign theorem for closed edge-manifold supports and a +2^-50 cubical Klein bottle. |
 | [C11_RENORMALIZATION_CHAIN_VERDICT.md](C11_RENORMALIZATION_CHAIN_VERDICT.md) | Existence-side renormalization chain adjudicated: conditional (LOC2*) to (O4c) with sharp rates, single-scalar B_eff=B_L compensation criterion, exact determinant ladder and H2 correction, and certified isolated rerun; all actual 4D SU(2) Wilson targets remain OPEN. |
 | [C11_W40_LANE_AND_CONSTANT_AUDIT.md](C11_W40_LANE_AND_CONSTANT_AUDIT.md) | Deterministic governance and line-lock audit of the C11 renormalization-chain campaign with 82-check fresh re-derivation of constants, errata and gate DAG; actual-Wilson targets remain open. |
+| [TESTBED_SEPARATOR_LAWS_E.md](TESTBED_SEPARATOR_LAWS_E.md) | Transfer-purity and log-MGF monotonicity theorems; exact 2D Z2 gauge, U(1), SU(2) defect laws with certified thresholds; certified 2D Ising critical CFT value and low-temperature gapped separator; actual 4D Wilson separator remains OPEN. |
 
 ## Block averaging, operator inequalities, and obstructions
 
