@@ -1665,6 +1665,7 @@ the historical working archive and are listed here for provenance only.
 | [ACTUAL_WILSON_E_MASSGAP_H2_CONTRACT.md](ACTUAL_WILSON_E_MASSGAP_H2_CONTRACT.md) | Consumer-ready theorem cards, exact constants and corrected two-sided E cutoff for the dilation-defect bridge to E, mass gap and H2 |
 | [EXISTENCE_CLUSTER_COORDINATION.md](EXISTENCE_CLUSTER_COORDINATION.md) | Coordination census and line-locked constant reconciliation across seven existence-chain campaigns; no actual-Wilson status promoted. |
 | [EXTERNAL_RESEARCH_SYNTHESIS.md](EXTERNAL_RESEARCH_SYNTHESIS.md) | Verified external repos, Lean artifacts, papers and licences: no external artifact proves the 4D SU(2) Wilson mass gap; W40 replay recommendations |
+| [w40-interface-graph-cutset.md](w40-interface-graph-cutset.md) | A deterministic interface graph over 60 accepted facts and 41 interface nodes certifies the five E route families, 10 minimum blocking cuts, exact W40 consumer constants, and named open hypotheses; every actual-Wilson target remains open. |
 
 ## See also
 
