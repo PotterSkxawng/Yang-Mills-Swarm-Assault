@@ -767,6 +767,7 @@ the historical working archive and are listed here for provenance only.
 | [SDPI_THREE_CONSUMER_BRIDGE.md](SDPI_THREE_CONSUMER_BRIDGE.md) | Certified Theorem 101 rate-budget brackets, corrected p=2 exchange and varpi0 scope, three-consumer Wall-I/Wall-II/constructive-existence DAG, and exact missing Wilson hypotheses |
 | [Consumer_ready_SDPI_Gram_H2_mass_gap_and_E_cards_with_arbitrary_rate_c.md](Consumer_ready_SDPI_Gram_H2_mass_gap_and_E_cards_with_arbitrary_rate_c.md) | Consumer theorem cards for H2, mass gap and E with exact arbitrary coarse-rate, finite-horizon and n^-2 constants; certified overclaim register and actual-Wilson open-root matrix |
 | [SDPI_GRAM_FORMAL_CORE.md](SDPI_GRAM_FORMAL_CORE.md) | Kernel-checked finite-rational core: 29 Lean theorems, 71-check exact certificate, corrected 18-node Cor. 102 DAG, finite-horizon n^-2 and arbitrary-rate constants, plus a saturation-bracket erratum; actual Wilson inputs remain open. |
+| [C07_REPRODUCIBILITY_PACKAGE.md](C07_REPRODUCIBILITY_PACKAGE.md) | Independent pure-stdlib clean-room rerun reproduces 126/126 exact campaign checks with 0 failures, 19/19 pinned dependency hashes, byte-identical determinism and a rejected corruption control, correcting the h=2 branch of a decimal-enclosure erratum. |
 
 ## Block averaging, operator inequalities, and obstructions
 
