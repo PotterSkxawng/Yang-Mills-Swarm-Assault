@@ -684,6 +684,7 @@ of the Yang-Mills mass gap.
 - **Red-team audit of UV-transfer trajectory thresholds, T2 sharpness, and the seed-E handoff** Adversarial audit of UV-transfer trajectory thresholds and the seed-E handoff: fixed-h D_* quantifier erratum, DS1 scope erratum for T2/nu=2 sharpness, surviving alternating-b T2 counterexample and E<3A/8 R47 dichotomy.
 - **Unique-vacuum and gapped-transfer separators for the extensive E_pm route to the seed** Unique-vacuum/gapped-transfer separators show reflection positivity, translation/B4 symmetry, unique vacuum, positive gap and uniform extensive E+/E- still do not force the finite-box seed 2/137.
 - **Campaign C15 deputy ledger-officer audit: lane control and seed errata** Campaign C15 lane-control audit with exact erratum register and reproducible rational checks.
+- **Log-Defect-to-E Bridge, Sharp CB1 Margin Allocation, and Two-Wall Consumer Graph v2** A direct quantitative bridge from the absolute-log defect target to the fixed-box seed, sharp CB1 margin allocation, and a two-wall consumer graph with route separations.
 
 ## See also
 

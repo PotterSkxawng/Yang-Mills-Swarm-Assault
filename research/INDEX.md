@@ -916,6 +916,10 @@ the historical working archive and are listed here for provenance only.
 | [C15_L2_SHARP_DIRECT_E_CUTOFF.md](C15_L2_SHARP_DIRECT_E_CUTOFF.md) | Exact optimal direct-E cutoff x_E(lambda) for the inherited KP envelope, envelope-class sharpness, critical/response/separator certificates, and 44 corruption tests. |
 | [Gaussian_model_dilation_defect_separator.md](Gaussian_model_dilation_defect_separator.md) | Exact solvable Gaussian partition family satisfying (R_p) for every p>0 with explicit constants while (R_0) fails at the p_*=0 endpoint; actual 4D Wilson remains open. |
 | [Admissible_weight_towers_endpoint_errata.md](Admissible_weight_towers_endpoint_errata.md) | Every positive additive dilation tower is uniformized by an orbit-constant admissible weight (K=1/15, sharp constants 1 and 16); two explicit errata in the endpoint-tower report with headline theorems surviving; Gaussian endpoint-separator audit passes; actual-Wilson subquartic-or-log target remains open. |
+| [clean_room_replication_dilation_defect_towers_cb_e_bridge.md](clean_room_replication_dilation_defect_towers_cb_e_bridge.md) | An independent pure-stdlib replication confirms the campaign's operator, tower, Gaussian-separator, CB1/CB0, sharp direct-E cutoff, and log-defect-to-E bridge results with 3166 checks and zero failures, records only display-level errata, and keeps all actual four-dimensional Wilson targets open. |
+| [CB0_CB1_UCA_BOUNDARY_REDTEAM.md](CB0_CB1_UCA_BOUNDARY_REDTEAM.md) | Exact zero-action (CB0) box-support criterion, sharp gap-multiplicity-purity CB1 threshold, mixed-observable CB1 budget, and (UCA) re-audit |
+| [C15_CONSUMER_CONTRACT_V2.md](C15_CONSUMER_CONTRACT_V2.md) | Consumer-ready theorem cards, corrected log-defect and UPT cutoffs, exact constants, and scope verdicts for E, mass gap, and H2. |
+| [C15_FORMAL_CORE_EXT.md](C15_FORMAL_CORE_EXT.md) | New 28-theorem Init-only Lean core (standard axioms only) and 41-check certified rational-interval audit formalizing the finite-horizon defect dichotomy, positive-tower ratio, sharp CB1 margin allocation, log-defect cutoff algebra, and direct-E finite-size boundary, with evidence-bookkeeping errata on the inherited formalization. |
 
 ## Block averaging, operator inequalities, and obstructions
 
@@ -1763,6 +1767,7 @@ the historical working archive and are listed here for provenance only.
 | [C13_SEED_E_HANDOFF_RECONCILIATION.md](C13_SEED_E_HANDOFF_RECONCILIATION.md) | Exact rational budgets reconcile the 3/274+1/274 one-cutoff split, the sharp two-box 17-epsilon conversion (correct tolerance 1/4658 at reference 3/274), canonical inversion factors, the min(gamma,d/log L) rate conversion, and the positivity/lower-bound gap; all checks pure stdlib, 226 PASS. |
 | [UV_OS_REFEREE_REPLICATION.md](UV_OS_REFEREE_REPLICATION.md) | Clean-room replication confirms UV-transfer and dyadic constants, source locks, and reflection-positive separators; exposes omitted UV_FEAS node (49-node repair changes 16 frontiers) and a page-artifact reproducibility gap; actual Wilson remains open. |
 | [consumer-dag-bridge-constructive-existence.md](consumer-dag-bridge-constructive-existence.md) | A 53-node machine-checked consumer DAG mapping accepted UV-OS, Wall-I, Wall-II and model-separator results to every constructive-existence consumer with exact constants, expanded frontiers and open cut-sets. |
+| [C15_LOG_DEFECT_E_BRIDGE.md](C15_LOG_DEFECT_E_BRIDGE.md) | The minimal subquartic/log-defect target feeds Smith's seed directly with an exact cutoff; the CB1 threshold yields an exact margin-budget tradeoff and a certified failure of the old bare-budget edge; a machine-checked two-wall consumer graph includes new route separations and inherited-constant errata. |
 
 ## See also
 

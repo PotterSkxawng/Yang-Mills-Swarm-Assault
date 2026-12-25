@@ -1,0 +1,30 @@
+import Init
+import C15FormalCoreExt
+#print axioms YM.C15FormalExt.pow4_two
+#print axioms YM.C15FormalExt.horizon_step
+#print axioms YM.C15FormalExt.horizon_ratio_zero
+#print axioms YM.C15FormalExt.f1e1_witness
+#print axioms YM.C15FormalExt.tower_residual
+#print axioms YM.C15FormalExt.tower_ratio_sixteenth
+#print axioms YM.C15FormalExt.cb1_margin_identity
+#print axioms YM.C15FormalExt.cb1_margin_lower
+#print axioms YM.C15FormalExt.cb1_margin_attained
+#print axioms YM.C15FormalExt.cb1_margin_unique
+#print axioms YM.C15FormalExt.cb1_margin_symmetric_factor
+#print axioms YM.C15FormalExt.cb1_budget_ceiling
+#print axioms YM.C15FormalExt.cb1_slack_identity
+#print axioms YM.C15FormalExt.stale_budget_witness
+#print axioms YM.C15FormalExt.eps_c_rational_lower
+#print axioms YM.C15FormalExt.le_cutoff_two_sided
+#print axioms YM.C15FormalExt.le_fixed_reference
+#print axioms YM.C15FormalExt.rate_difference_bound
+#print axioms YM.C15FormalExt.le_cutoff_instance
+#print axioms YM.C15FormalExt.constant_family_boundary
+#print axioms YM.C15FormalExt.constant_family_failure
+#print axioms YM.C15FormalExt.finite_size_coeff_iff
+#print axioms YM.C15FormalExt.finite_size_boundary_eq
+#print axioms YM.C15FormalExt.finite_size_17_refuted
+#print axioms YM.C15FormalExt.finite_size_32_bound
+#print axioms YM.C15FormalExt.psi_scale_constants
+#print axioms YM.C15FormalExt.response_stationary
+#print axioms YM.C15FormalExt.coexistence_weight_steps
