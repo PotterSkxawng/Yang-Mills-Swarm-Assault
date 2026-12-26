@@ -694,6 +694,7 @@ of the Yang-Mills mass gap.
 - **Certified all-coupling toron frontier, escape-window relocation, compact transfer, and 1027/1028 boundary** Exact rational certificates map the K=238 constant-mode toron failure frontier over an added-potential oscillation grid, relocate the witness escape window, extend compact-quotient transfer, and re-certify the 1027/1028 restricted-flat boundary with corruption tests.
 - **Machine-checked coherence core and weighted-coherence star laws** Machine-checked rational core and weighted-coherence star laws for the product-Gaussian testbed, with an exact statement-fidelity certificate.
 - **Nonzero-coupling Schwinger-Dyson truncation ceilings and marked SU(2) loop equations** Single-plaquette nonzero-coupling SD/IBP truncation ceiling certified at x=1 (N=0..4) plus exact marked 4D SU(2) lattice loop equation; actual 4D Wilson existence/mass gap remains open.
+- **Exact Order-beta^4 Failure of Pair-Loop Wilson Closure in 4D SU(2) Lattice Gauge Theory** Exact rational x^2/x^4 single-link marginal coefficient table for n=2(d-1) incident plaquettes and a 12-link Fourier witness proving pair-loop closure failure at order beta^4 (finite 4D SU(2) Wilson torus, small nonzero coupling).
 
 ## See also
 
