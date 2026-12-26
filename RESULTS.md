@@ -696,6 +696,8 @@ of the Yang-Mills mass gap.
 - **Nonzero-coupling Schwinger-Dyson truncation ceilings and marked SU(2) loop equations** Single-plaquette nonzero-coupling SD/IBP truncation ceiling certified at x=1 (N=0..4) plus exact marked 4D SU(2) lattice loop equation; actual 4D Wilson existence/mass gap remains open.
 - **Exact Order-beta^4 Failure of Pair-Loop Wilson Closure in 4D SU(2) Lattice Gauge Theory** Exact rational x^2/x^4 single-link marginal coefficient table for n=2(d-1) incident plaquettes and a 12-link Fourier witness proving pair-loop closure failure at order beta^4 (finite 4D SU(2) Wilson torus, small nonzero coupling).
 - **Explicit coupling window and certified Fourier-interval bounds for the 4D SU(2) Wilson single-link closure no-go** Certified exact rational coupling window 0 < |beta| <= 2/25 for the local 4D SU(2) Wilson single-link non-closure theorem.
+- **Coherence, fibre-margin and SDPI bridge lemmas: exact finite-group, Gaussian and character audits** Exact finite-group, Gaussian and character testbeds adjudicate coherence/fibre/SDPI bridge lemmas: M3 redundancy threshold, D8 character-response counterexample, and Gaussian K_W=2 confirmation.
+- **Certified exact-computation sweep across principal-box, toron, transfer and flux bridge lemmas** Exact rational certification suite (67 PASS / 0 FAIL) with finite-box/toy counterexamples across principal-box, toron, transfer and flux bridge lemmas, exact 64-vertex Fano cover census, and a toron ratio/log precision erratum.
 
 ## See also
 
