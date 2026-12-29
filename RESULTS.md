@@ -752,6 +752,7 @@ of the Yang-Mills mass gap.
 - **Consumer scope contract for O4c/LOC2, c2_infinity = B_L and B_eff: exact E/mass-gap/H2 statements, repaired constants, and overclaim audit** Consumer scope contract for the existence-side chain: E-GATE to gap floor and exact H2 feasible-set theorem with rational certificates; actual-Wilson targets remain open.
 - **Pinned Determinant-Cascade Crossing Loci and Top-Five Concrete Attacks for O4c/LOC2, c2_infinity = B_L, and B_eff** Exact determinant-cascade crossing loci for pinned single-plaquette and two-plaquette tails, a line-locked external no-entry verdict, and a credited top-five attack list for the O4c/LOC2/c2/B_eff chain; actual-Wilson targets remain OPEN.
 - **Exact theta-function law and subsequence separator for the 2D SU(2) Wilson lattice torus defect** 2D SU(2) Wilson lattice-gauge torus defect: exact character expansion, shifted theta double-scaling law, certified threshold bracket and subsequence separator; 2D testbed only.
+- **Post-W40 C12 consumer interface: canonical M=20 constants, Wall-I/Wall-II no-edge DAG, and consumer errata** Post-W40 C12 consumer interface: canonical M=20 constants, 58-node Wall-I/Wall-II no-edge DAG, open-hypothesis register, and two new consumer errata.
 
 ## See also
 
