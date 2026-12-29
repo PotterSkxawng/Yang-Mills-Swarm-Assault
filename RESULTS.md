@@ -795,6 +795,8 @@ of the Yang-Mills mass gap.
 - **Exact SU(2) Weyl-integral multiplicities and beta=1 gauge-invariant class envelope** Exact SU(2) Weyl-integral multiplicities (1,3,6,5; 15 states), certified beta=1 gauge-invariant class envelope (29.997 delta, 0.0100609 delta, 5.35575e-6 delta), corrected full-space (n+1)^2 link multiplicity, and fixed-slice block-bound robustness.
 - **Red-Team Audit of the Transfer/Hamiltonian Spectral Mass-Gap Bridge Claims** A deterministic exact-arithmetic red-team audit (111 checks, 10 corruption controls) shows the transfer/Hamiltonian seed results give no valid bridge to Smith E, the mass gap or H1/H2/BP_loc, and names the exact missing hypotheses.
 - **Independent Exact Replay of Statement-Fidelity and Errata Constants, and a Self-Overwriting Public Testbed** Independent exact-arithmetic replay certifies 110 statement-fidelity and errata checks with current headline constants reproduced; one submitted public testbed was found to overwrite itself on first execution, breaking rerun reproducibility.
+- **Wave 53 Opening Ledger: 25 Atom-Direct Campaigns with Kill Tests and Minimal Missing Lemmas** Wave 53 opening ledger proposes 25 one-atom/one-kill-test campaigns and a dead-route register while all actual 4D SU(2) Wilson targets remain OPEN.
+- **Constructive Chain Decision Board: Polymer, Transfer, BP_loc, and UV-OS Scope** Decision board fixes exact scope for strong-coupling polymer control, local-RP separators, sign-character BP_loc and UV-OS claims; every actual-Wilson target remains open.
 
 ## See also
 
