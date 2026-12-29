@@ -711,6 +711,8 @@ of the Yang-Mills mass gap.
 - **Exact counterexample to the layered class-function response norm and SU(2) 127/128 rate** Exact finite-group counterexample correcting the layered class-function response norm and SU(2) local Poincare rate from 127/128 to 15/16.
 - **Six-character refinement of the fixed-box obstruction for the 4D SU(2) Wilson transfer trace** Six-character cubic-symmetry fixed-box threshold V_T^(char) and exact LP ceiling V_T^(star) for the 4D SU(2) Wilson trace; certified tables; principal tuning survives, sub-principal window open.
 - **Unconditional beta=1 finite-slice truncation bound at order 12 and one-scalar reduction of the order-10 certificate** Unconditional order-12 finite-slice truncation certificate at beta=1 (theta_12<delta) and exact reduction of the order-10 certificate to one scalar single-flux top-eigenvalue bound <=1.82; moving principal tuned box remains OPEN.
+- **Independent red-team audit: fixed beta=1 Wilson trace ceilings and truncation/tail bounds** Independent audit of fixed-slice beta=1 Wilson ceilings and truncation/tail bounds.
+- **Independent replication and scope audit of finite-slice Wilson transfer tails, sector optima, Fourier-band tails, and conditional consumer bounds** Independent 117/0 replication confirms finite-slice Wilson transfer ceilings, sector/Fourier-tail improvements, threshold/testbed constants and conditional consumer bounds; three text errata issued; moving-box targets remain open.
 
 ## See also
 
