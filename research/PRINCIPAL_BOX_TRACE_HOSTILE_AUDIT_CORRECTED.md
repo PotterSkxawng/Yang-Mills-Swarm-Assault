@@ -1,0 +1,41 @@
+# Hostile audit of a principal-box trace-bound atom: quantifiers, constants, kill-test witnesses and seed fidelity
+
+**Scope.** This note is an adversarial audit of a single-atom campaign target for four-dimensional SU(2) lattice Wilson theory: the uniform moving-box trace bound `exists s>0 exists N0 forall N>=N0: X_N(s) <= 1/8192 = c` on principal boxes `L_N = 2 T_N`, `T_N = floor(N s)`, along asymptotic-freedom tuned couplings `beta_N -> infinity`. It audits quantifiers, constants, source fidelity, circularity and scope leaks, and supplies exact rational interval certificates and errata. It proves no actual-Wilson theorem on moving principal boxes; the atom and all actual 4D SU(2) Wilson targets (existence/UV-OS, uniqueness, continuum mass gap, H1/H2/BP_loc, Smith E, tuned-box floor, Clay) remain **OPEN**. Labels use `PROVED`, `PROVED-CONDITIONAL`, `COUNTEREXAMPLE`, `NUMERICAL`, `OPEN`.
+
+## 1. What survives at exact scope (`PROVED`, source-fidelity audit)
+
+All nine scope-guard statements in the seed corpus lock in place: fixed-slice ceilings, class-only two-sided extrema, the fixed principal-aspect `T=1` ceiling violation, the off-asymptotic-freedom weak-coupling principal-box pass, and the unique missing shell lemma `(FL_shell)` are each explicitly scoped away from the moving tuned atom. No circularity or toy-to-Wilson promotion was found. The exact minimal open actual-Wilson input remains the uniform shell bound `(FL_shell)`, equivalently `(FL_princ)` at one fixed slope along each tuning sequence, with `(B_tun) <=> (FL_princ) <=> (FL_shell)` conditional on quoted spectral-convergence/time-squaring inputs.
+
+Verified core constants (exact `Fraction` outward intervals, pure standard library): `c = 1/8192`; `delta = e^c - 1` contains `1.220777633837710765e-4`; `a_* = log(1/delta)` contains `9.0108523115021573`; `L = (1/2) log(63/32)` contains `0.338699411795903`; `log(63/32)` contains `0.6773988235918`; `q = 28(e^{27c}-1)` contains `0.092437404720` with rescaling factor `R=5` passing `q^5 < (28c)^2`, `R=4` failing `q^2 > 28c`, and floor-safe `q^12 < (28c)^5`; `u = 32/63` with `u^{15/2}/64 < c` and `u^{7/2}/64 > c`; `1/(e^{2/2055}-1) in (1027,1028)`; `77^77/76^78 = 0.036001918164431`; `B_min = 536666441/1536288768 = 0.349326540803 > 3/20`; `ln(3425/3416)` contains `0.0026311957878651` with `93/20000 > 29/6250 > 23/5000 > ln(3425/3416)`; `Phi_*(c)` contains `2.79425235232249e-5 < 2/137` (ratio `522.4489`); fixed-slice `log(12.643831475/6.279606331)` contains `0.699862173439610 = 5733.2709 c`.
+
+## 2. Stale class constants (`PROVED`, correction)
+
+The frozen kill-test parenthetical and earlier synthesis reports quote pre-correction class constants computed with a withdrawn single-link multiplicity `(2n+1)^2`: `S_2 = 1.558870650`, `A_2 = e^{-12}(S_2^3-1) = 1.713115041e-5 = 0.14033 delta`, and `A_3 = 6.526208059e-9 = 5.346e-5 delta`. The binding corrected SU(2) multiplicity is `(n+1)^2` in `S_T = sum_{n>=0}(n+1)^2 r_n^T`, giving certified values `S_1 = 2.404881925511`, `S_2 = 1.245000694077`, `S_3 = 1.055974999215`, `A_2 = 5.71279250463e-6 = 0.04679634 delta`, `A_3 = 2.703321102e-9 = 2.214425e-5 delta`, and exact gauge-invariant class envelopes `29.997061 delta` (`T=1`), `0.010060933 delta` (`T=2`), `5.3558e-6 delta` (`T=3`). The qualitative conclusion survives and sharpens: the two-sided class infimum is above `c` at `T=1` and below `c` at every `T>=2` (by monotonicity `A_T <= A_2 < delta`). The fixed-slice ceiling `X(1) > 0.699862173 = 5733.27 c` is unaffected.
+
+## 3. The `K=mI` kill-test witness fails for `T>=8`; replacement witness (`PROVED`, exact)
+
+At `beta=1, L=1`, the class element `K=mI` gives `T_D = mD` and `X_T = log(1+Q_T^{GI})` with `Q_T^{GI} = sum_{i>=1}(d_i/d_0)^T` over gauge-invariant `D`-eigenstates. Exact Bessel intervals plus the certified tail `r_n <= e^{1/12} 2^{-n}/(n+1)!` give:
+
+- `Q_7^{GI}` lies in `[1.383862385e-4, 1.383900975e-4]`, which exceeds `delta = 1.220777633837710765e-4`; since `Q_T^{GI}` is nonincreasing in `T`, `K=mI` gives `X_T > c` for `T = 2,...,7`.
+- `Q_8^{GI}` lies in `[3.323717627e-5, 3.323732760e-5]`, strictly below `delta`; hence `K=mI` gives `X_T < c` for every `T >= 8`.
+
+Therefore the unqualified claim that a class-only proof of `X_T <= c` is refuted by `K=mI` because `log(1+Q_T) > c` is false at `T >= 8`. A replacement gauge-invariant class witness works for every `T >= 1`: write the two-sided class bounds generally as `m = e^{-beta P}`, `M = e^{beta P}`; at `beta=1, L=1` the spatial torus has `P=3` plaquettes, so `m = e^{-3}`, `M = e^3`. Let `P_+` be the spectral projection of `D` on `{d_i >= (m/M) d_0 = e^{-6} d_0}` and define `K_boost = m d_0 D^{-1} P_+ + m (I - P_+)`. On `P_+`, `d_i/d_0 >= m/M` gives `d_0/d_i <= M/m`, so the eigenvalues `m d_0/d_i` lie in `[m, M]` (`[e^{-3}, e^3]` at `beta=1,L=1`; the lower bound is `m` since `d_0/d_i >= 1`, and the upper bound is `m(M/m)=M`); off `P_+` the eigenvalue is `m`. Hence `mI <= K_boost <= MI`, and `T_D` has eigenvalue `m d_0` on `P_+` and `< m d_0` off `P_+`. All 15 low-sector gauge-invariant states have `D`-ratios at least `r_1^3 >= 0.013858 > e^{-6} = m/M <= 0.002479`, so `dim P_+ >= 15` and `X_T >= log 15 > c` for every `T >= 1`. (Values below `m=e^{-3}` are not admissible in the class; the earlier draft's `m=e^{-6}, M=e^6` violated `mI <= K` and is corrected here.) Combined with `K_* = mI + (M-m)P_0` (which gives `X_T <= log(1+A_T) < c` for all `T >= 2`), the class straddles `c` at every `T >= 2`; at `T=1` the class infimum itself exceeds `c`.
+
+## 4. Quantifiers, floor convention and kill semantics (`PROVED`, clarification)
+
+The frozen atom omits the tuning sequence and tuning class. The canonical reading is sequence-wise: for every asymptotic-freedom tuning `(beta_N)` with `beta_N -> infinity` and `ell(beta_N) = log N + C(h) + o(1)`, there exist `s>0` and `N0` such that for all `N >= N0`, `X_{beta_N}(floor(N s)) <= c`; it is not `exists s forall tunings` (shifting `C(h)` by `Delta C` rescales the admissible scale `s` to `e^{-Delta C} s`). The floor/ceil convention flips the verdict at a boundary: for the exact two-level spectrum at `a=9`, `1000 a_*/9 in (1001,1002)`, `9*1001/1000 = 9.009 < a_*` (floor fails) while `9*1002/1000 = 9.018 > a_*` (ceil passes). The literal negation of the atom is `forall s>0 forall N0 exists N>=N0: X_N(s) > c` along an admissible tuning sequence, stronger than a fixed-`s` ceiling sequence. The kill condition must be the single atom-refutation branch (explicit admissible actual-Wilson violating box sequence); a proof closing the uniform bound is a closure event, not a kill. The inequality direction is fixed at `<= c`.
+
+## 5. Source-fidelity notes
+
+- Fixed-slice results (`X(1) > 5733.27 c` at a fixed one-site beta=1 slice, and one-site `T=1,2` windows) are lower bounds `X > c` (ceiling violations), not upper bounds `X <= c`; they neither prove nor refute the moving tuned atom.
+- The fixed principal-aspect `L=2, T=1` violation `X_1 > 1.4408 c` on `beta in [3/100, 11/200]` and the off-tuning weak-coupling pass at `beta_T = 2^{-T^2}` (`T >= 10`, `X_T <= c`) are actual-Wilson statements on fixed or off-tuning boxes and are not admissible moving asymptotic-freedom sequences.
+- Constant-registry display fixes for the Wall-I upper endpoint and the `Phi_*`/`Phi_vol` distinction carry no principal-box trace content and must not be cited as support for the atom.
+- The tuned-box floor `Delta >= L/t0` with `L = (1/2)log(63/32)` and the defect criterion `E^+` are consumer consequences, not part of the atom.
+
+## 6. Bottom line
+
+The principal-box trace atom remains **OPEN**; the seed scope guards survive and no toy, fixed-slice, class-only, off-tuning, adjacent-dimension or conditional result promotes it. The hostile audit corrects stale pre-correction class constants, shows the frozen `K=mI` kill-test witness fails for `T>=8` and supplies the exact replacement `K_boost` giving `X_T >= log 15 > c` for every `T>=1`, and records the exact quantifier, floor-convention and kill-predicate clarifications.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

@@ -804,6 +804,7 @@ of the Yang-Mills mass gap.
 - **All-groups lift consumer bridge: exact constants, missing hypotheses and scope lock** Consumer bridge maps the all-groups lift to Smith defect, mass gap, split-inequality, block-Poincare and Osterwalder-Schrader consumers with exact constants and all actual-Wilson targets open.
 - **Clean-room reproducibility core for the all-compact-simple-group lift atom** Clean-room reproducibility core for the all-compact-simple-group lift atom: 48-pin manifest, 7-core deterministic replay, 74-check independent re-derivation, 20 corruption controls, static kernel pin audit; actual-Wilson ALL_G_LIFT remains OPEN.
 - **Machine-Checked Finite/Rational Core for the Averaged Winding-Loop E4 Ratio Statement** Machine-checked finite/rational core for the averaged winding-loop E4 ratio: beta=0 actual SU(2) Wilson torus ratio L/n, finite E4 models, exact constants; actual-Wilson UV-wing E4 ratio OPEN.
+- **Weighted mixed-k sheet enumeration and exact Kotecky-Preiss obstruction in 4D SU(2) strong coupling** Exact Kotecky-Preiss obstruction, F=18 cube-base mixed-k families, and F=20/F=22 mixed-k census for the 4D SU(2) strong-coupling polymer tail; weighted all-order tail and actual-Wilson targets remain open.
 
 ## See also
 
