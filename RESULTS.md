@@ -774,6 +774,7 @@ of the Yang-Mills mass gap.
 - **Symmetric shared-half coupling breaks product-law C=1 coherence: exact 3/2 counterexample** Exact shared-half Gaussian counterexample gives R_coh=(3/2)n'^3 for adjacent collinear paths, showing cross-path independence is load-bearing in the product-law C=1 coherence theorem.
 - **Toron Zero-Mode Collapse of the Gauge-Invariant Single-Link Gibbs/Poincare Route for Actual 4D SU(2) Wilson** earlier report C19-L2 PROVED obstruction: toron zero modes force gauge-invariant single-link Gibbs gap collapse on actual 4D SU(2) Wilson torus; checks 2296 PASS/0 FAIL.
 - **Certified Toron Hessian Rank, Positive-Definiteness and Singular-Toron Scaling for SU(2) Wilson** Certified exact rational toron Hessian rank/PSD certificate and singular-Laplace erratum for the SU(2) Wilson gauge-invariant heat-bath collapse route.
+- **Sharp K=4 trace boundary, determinant and gap boundaries, and PTE transfer-matrix counterexamples** Sharp K=4 trace boundary at dimension 5 with a strictly positive rational SPD pair; determinant-aware boundary d>=K+2 and gap/conditioning robustness counterexamples (finite-dimensional model class; actual 4D Wilson remains open).
 
 ## See also
 
