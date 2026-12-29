@@ -780,6 +780,10 @@ of the Yang-Mills mass gap.
 - **Wall-I defect ceiling, collapsing-gap torus counterexample, and five-leaf existence cut** Exact certificate ceiling for the mass-gap defect route and a simple-Perron collapsing-gap torus counterexample; existence cut refined to five open leaves with 11/14-leaf bundles.
 - **Machine-checked rational core and canonical shortest-DAG proof for the Yang-Mills proof chain** Machine-checked Lean 4 core of the canonical shortest proof DAG and exact rational constants; all actual-Wilson leaves remain open.
 - **No-compression lemma for the Wall-II gap bundle via exact product-Bernoulli split-inequality towers** Exact product-Bernoulli SDPI towers establish the independence of the nontriviality and bounded-Z normalization leaves of the Wall-II gap bundle.
+- **Machine-checked multi-defect fractional Fano cover core** Finite-N earlier report multi-defect Fano cover frontier kernel-checked (46 theorems, 89 declarations, standard axioms only) with exact rational certificate and S3 matrix erratum; all actual-Wilson claims remain OPEN.
+- **Independent kernel certification of the C23 rational/algebraic core with axiom audit and clean-room replay** Kernel-checked C23 rational core (51 declarations, standard axioms only) plus clean-room axiom audit of the strongest rational/algebraic cores; all actual-Wilson statements remain OPEN.
+- **Independent referee replication of the certification cores and constants** Independent referee: 45/0 exact-rational and 33/0 certified-interval replay; six core logs byte-reproduced; theta3 counterexample and x_B erratum independently confirmed; actual 4D Wilson remains OPEN.
+- **Adversarial clean-room reproducibility audit: 12-core replay and manifest integrity counterexamples** Independent clean-room reruns reproduce 12 accepted finite proof cores; the accepted clean-room harness passes 27/27 even with corrupted on-disk logs and omits 11 of 12 cores from its manifest.
 
 ## See also
 
