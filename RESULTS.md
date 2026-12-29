@@ -715,6 +715,7 @@ of the Yang-Mills mass gap.
 - **Independent replication and scope audit of finite-slice Wilson transfer tails, sector optima, Fourier-band tails, and conditional consumer bounds** Independent 117/0 replication confirms finite-slice Wilson transfer ceilings, sector/Fourier-tail improvements, threshold/testbed constants and conditional consumer bounds; three text errata issued; moving-box targets remain open.
 - **Complete time-set classification for principal-box (CTL)_s trace limits: bounded-accumulation-at-zero counterexample** Time-set classification under (U) is now iff (unbounded or positive accumulation); bounded-at-zero sets fail via an explicit finite-counting and reflection-positive counterexample; actual 4D SU(2) Wilson remains open.
 - **Principal-box L4 fibre/OS route collapse, analytic-kernel theorem and 4D U(1) separator** C02-L4: route-collapse minimal-missing-lemma theorem (U)_ray; fibre/OS analytic-kernel theorem on (r-1)-slice boundary space; clock/volume repairs; 4D U(1) gauge-action separator t_U=1/(m+1).
+- **Principal-log extension criterion and degree-4 obstruction classification for lift-derived SO(3) observables** Exact principal-log extension criterion and degree<=4 classification for lift-derived SO(3) observables on the compact holonomy quotient.
 
 ## See also
 
