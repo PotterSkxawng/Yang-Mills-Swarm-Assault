@@ -718,6 +718,9 @@ of the Yang-Mills mass gap.
 - **Principal-log extension criterion and degree-4 obstruction classification for lift-derived SO(3) observables** Exact principal-log extension criterion and degree<=4 classification for lift-derived SO(3) observables on the compact holonomy quotient.
 - **Kernel-Checked Rational Core and Independent Certificate for the Canonical K=420 Toron Ritz Threshold** Kernel-checked Lean rational core and independent 18-block inertia/Taylor certificate for the canonical K=420 a=21/20 toron Ritz certificate, with certified all-beta threshold 0.088182446, Omega in (6.547290, 6.547291), and a display-rounding erratum.
 - **Toron and principal-box scout: refreshed openings, K=420 consumer constants, and five attacks** Scout refresh of toron/principal-box openings with K=420 consumer constants and five attacks.
+- **Joint four-torus FVC frontier: neutral trace, rank purity, twist-measurement budget and spanning defects** Joint four-torus FVC frontier in neutral trace, neutral rank purity, twist-measurement budget and spanning defects, with certified rational brackets and sharp constants; actual-Wilson inputs remain open.
+- **Certified multi-beta sector-gap brackets and neutral/weight-3 crossing on the truncated SU(2) Wilson 1^3 slice** Exact rational-interval certificate: sector-gap brackets at beta=0.5-2.0 and neutral/weight-3 crossing bracket (1.4,1.45) on the truncated 1^3 SU(2) Wilson slice (conditional on stored entries and N5 scheme; quadrature and principal-box/continuum OPEN).
+- **Exact finite-box testbeds for shape-resolved LP thresholds on SU(2) Wilson boxes** 122/122 exact checks pass; C04-L3 strong-coupling faces independently verified and finite-beta strictness/certified enclosures added; continuum inputs remain OPEN.
 
 ## See also
 
