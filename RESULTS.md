@@ -733,6 +733,9 @@ of the Yang-Mills mass gap.
 - **Sharp global layered BP_loc constant 1+2/n** Sharp global BP_loc constant 1+2/n' proved for the sign-character latent-tau layered model; BP_loc(1-m^4) and 1-m^2 are true but not sharp; thin-rectangle quotient corrected.
 - **Concentrated central-noise nonabelian layered separators: exact BP_loc rate, sharp capacity ceiling, and rational witness above 9/64** Central-noise nonabelian layered separator family: exact BP_loc(n',1-Lambda_*(p)^2), capacity coefficient approaching 9/16 at rate near 3/4, exact rational witness 88209/299500 > 9/64; actual 4D SU(2) Wilson targets remain OPEN.
 - **Actual-Wilson small-coupling BP deficit coefficient and nonabelian layered toy spectrum** Exact small-coupling BP deficit coefficient 1/(4n^2) for actual 4D SU(2) Wilson single-plaquette observable; exact nonabelian S3 layered toy sharp quotient 16379/16384<1 with PSD/Sturm certificates.
+- **Clean-room reproducibility package for H2/H1, BP_loc, gauge-compression and separators** Independent clean-room reproducibility package: 23 pinned pure-stdlib jobs, 2400 PASS / 0 FAIL, one stale-log discrepancy isolated; global actual-Wilson targets remain OPEN.
+- **Sharp Local Resampling Margin for Layered Sign-Character Models** Sharp gauge-invariant local BP_loc margin 1+2/n' proved for full-support layered sign-character models (all legal geometries, 0<m<1), restoring a stronger sign-character separator.
+- **C09-L5 strong-coupling threshold-to-crossover boundary card and Chief ledger constant** C09-L5 boundary card and v3 witness constant (margin 1.007628277e-6) certified by 57/0 exact checks.
 
 ## See also
 
