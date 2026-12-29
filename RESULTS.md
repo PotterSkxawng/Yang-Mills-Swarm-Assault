@@ -767,6 +767,7 @@ of the Yang-Mills mass gap.
 - **Exact finite extremals and counterexamples for bounded-density resampling-Poincare constants** Exact finite certificates: lambda_1=a on 2-bit parity tilts, lambda_1=1/3<a=1/2 on a 3-bit antipodal two-level density, and a certified 4-bit bracket [0.6884, 0.688694] for (a,b)=(3/4,3/2); sharp general C(a,b) remains open.
 - **Sharp interface for the UV-wing covariance targets: normalisation-free SVG-W, exact CD-to-SVG transfer below exponent 1/2, and gauge-invariant massive-Gaussian separation** Exact interface for the three UV-wing covariance targets plus a local gauge-invariant Gaussian separation model; actual Wilson remains open.
 - **Sharpened Wilson-mixture covariance bound and non-abelian SU(2)-embedded hidden modes** Exact combinatorial sharpening of the Wilson-mixture covariance witness (constant 128(n/L)^4 -> 4n(n+1)^3/L^4) and non-abelian SU(2)/Q8/2T trace-constrained Wilson-loop hidden modes with exact rational variances.
+- **UV-wing resampling scope cards: Wilson-mixture normalization transfer, Z2 gauge-sector correction, and E/mass-gap/(H2) statements** Consumer scope cards: transfer of the sharpened Wilson-mixture bound to the n^-4 tail-cube operator (4(n+1)^4/L^4), 2x2 Z2 gauge-invariant sector corrected to 32 orbits/31 nonconstant, stale mixture constant updated; E/mass-gap/H2 statements unchanged and actual Wilson open.
 
 ## See also
 
