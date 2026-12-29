@@ -759,6 +759,8 @@ of the Yang-Mills mass gap.
 - **Lean kernel core for the repaired UV-transfer phase diagram and exact dyadic optimum** Machine-checked rational core for the repaired UV-transfer band criteria, sharp n0, and exact dyadic-gap constants (actual Wilson existence remains open).
 - **Taylor-order-resolved weighted channel margin and the first-order dimension-6 obstruction** Taylor-order-resolved OPE channel margin: corrected threshold kappa<2 (sigma=max(1,kappa)) and obstruction to the first-order d_C=6 sigma=0 upgrade.
 - **Continuous O(4) refinement of the weight-6 first-order channel: multiplicity 120** Continuous O(4) refinement: first-order weight-6 dimension-6 channel has multiplicity 120 under O(4) (234 under SO(4), 889 under B4); all actual-Wilson inputs remain open.
+- **Kernel-checked finite/rational core for weighted OPE subtraction (Campaign C14)** Self-contained Lean 4 core certifies B4 OPE multiplicities, exact channel margin and unique minimal {0,4,5} subtraction, finite floor criterion/m=k^2 separator, and plaquette count; only standard axioms; actual 4D SU(2) Wilson inputs remain OPEN.
+- **Wilson OPE credit audit and top-five attack list** Updated credit audit and top-five attack list for the Wilson OPE/weighted-density/Ward/reconstruction chain, reconciling weight-6 multiplicity 889 (actual dictionary), corrected finite-volume floor 48 and boundary repairs.
 
 ## See also
 
