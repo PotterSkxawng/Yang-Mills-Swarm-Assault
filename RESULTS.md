@@ -721,6 +721,9 @@ of the Yang-Mills mass gap.
 - **Joint four-torus FVC frontier: neutral trace, rank purity, twist-measurement budget and spanning defects** Joint four-torus FVC frontier in neutral trace, neutral rank purity, twist-measurement budget and spanning defects, with certified rational brackets and sharp constants; actual-Wilson inputs remain open.
 - **Certified multi-beta sector-gap brackets and neutral/weight-3 crossing on the truncated SU(2) Wilson 1^3 slice** Exact rational-interval certificate: sector-gap brackets at beta=0.5-2.0 and neutral/weight-3 crossing bracket (1.4,1.45) on the truncated 1^3 SU(2) Wilson slice (conditional on stored entries and N5 scheme; quadrature and principal-box/continuum OPEN).
 - **Exact finite-box testbeds for shape-resolved LP thresholds on SU(2) Wilson boxes** 122/122 exact checks pass; C04-L3 strong-coupling faces independently verified and finite-beta strictness/certified enclosures added; continuum inputs remain OPEN.
+- **Refutation of cut-channel factorization for actual Wilson from the leading-order cross-A Gram** Exact leading-order cross-A Gram identity 1/16 refutes signed and unsigned cut-channel factorization for actual 4D SU(2) Wilson at small nonzero coupling; all-order coherence remains OPEN.
+- **Coupled-channel transport closure and actual-Wilson disjoint-seam breach** Conditional coherence-to-M2 transport closes with the sharp coupled-channel margin c_*; the clean disjoint-cut seam-orthogonality route is false for actual SU(2) Wilson at leading coupling.
+- **Exact Rational Certificate for the Leading-Order Wilson Cross-Cut Gram and Seam Counterexample** Exact rational Haar certification confirms the leading small-coupling Wilson cross-cut Gram and 1/16 disjoint-seam inner product, relaxes the boundary to n'=2, and pins the finite-torus no-wrap threshold.
 
 ## See also
 
