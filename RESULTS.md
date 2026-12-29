@@ -728,6 +728,8 @@ of the Yang-Mills mass gap.
 - **Quartic ordered-phase fibre-margin cap, effective-range margin, and corrected consumer constants for 4D SU(2) Wilson block averaging** Quartic SU(2) ordered-phase block spectrum, effective-range margin rho, and corrected consumer constants, with actual-Wilson uniform tower inputs open.
 - **Fibre margin ledger audit: quartic-SDPI consumer correction, Schur-equality erratum, and missing-estimate DAG** Ledger audit of the fibre-margin campaign: quartic+SDPI feasibility, corrected lower Schur equality, errata register, and missing-estimate DAG.
 - **Ordered-phase block rigidity and quartic consumer window for the 4D SU(2) Wilson fibre margin** Exact ordered-limit block rigidity and quartic revision of the 4D SU(2) Wilson fibre-margin consumer window.
+- **Independent replication and referee verdict for SDPI Gram, cross-leakage, thresholds and Corollary 102** Independent referee replication: core Gram/Cor. 102 constants and DAG, genuine conditional-expectation realization/towers and consumer gap laws reproduced; non-load-bearing bracket/edge/scope errata recorded; actual-Wilson targets OPEN.
+- **Product-Haar triviality theorem for the diagonal continuum limit and exact boundary certificates for the finite-torus (H1) corridor** A product-Haar SU(2) Wilson model meets all analytic hypotheses with optimal constants yet admits only trivial bounded-stencil continuum limits; the quoted small-k and diagonal volume-growth boundaries are certified exactly.
 
 ## See also
 
