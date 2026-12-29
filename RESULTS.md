@@ -799,6 +799,9 @@ of the Yang-Mills mass gap.
 - **Constructive Chain Decision Board: Polymer, Transfer, BP_loc, and UV-OS Scope** Decision board fixes exact scope for strong-coupling polymer control, local-RP separators, sign-character BP_loc and UV-OS claims; every actual-Wilson target remains open.
 - **First-order weight-6 channel and the kappa<2 boundary: SO(4) multiplicity, stress coefficient, order-zero weight-7 witness** Continuous SO(4) route (234; B4 889), explicit stress coefficient 240, sparse-jet order-zero weight-7 witness, and first-order-independence theorem for the kappa<2 boundary.
 - **Exact weight-6 stress channel, channel boundary, and consumer bridge for the (I2) increment-birth input** Exact weight-6 channel 889, boundary kappa<2, and consumer bridge certificate (errata E-earlier report/-3/-4 and E-earlier report propagated; public card sanitized); all actual-Wilson targets remain open.
+- **Independent Exact Audit of the All-Groups Lift Step for Four-Dimensional Yang-Mills** Independent exact audit confirms finite graph/constant structure of the all-groups lift atom, certifies the SU(3) six-staple obstruction to verbatim SU(2) transfer, and leaves all actual-Wilson and Clay targets OPEN.
+- **Exact Certificate for the All-Groups Lift Consumer Bridge** Independent exact certificate for the all-groups lift consumer bridge, with exact constants, group/representation tables, Bessel enclosures, missing-hypothesis register, attribution/licences, and corruption controls; all actual-Wilson targets remain open.
+- **All-groups lift consumer bridge: exact constants, missing hypotheses and scope lock** Consumer bridge maps the all-groups lift to Smith defect, mass gap, split-inequality, block-Poincare and Osterwalder-Schrader consumers with exact constants and all actual-Wilson targets open.
 
 ## See also
 
