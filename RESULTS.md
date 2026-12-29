@@ -794,6 +794,7 @@ of the Yang-Mills mass gap.
 - **Kernel-checked rational core and exact certificate for the corrected cost-18 Borel-Stokes jet, Stokes-prefactor Sturm classification, and finite legal-torus arithmetic** Kernel-checked Lean 4 core and 88-check exact certificate cover Q_0..Q_24, beta^4..beta^22, Stokes s_r sign law, Sturm root classification/brackets N=1..24 and certified c_* interval; finite scope only, actual Wilson open.
 - **Exact SU(2) Weyl-integral multiplicities and beta=1 gauge-invariant class envelope** Exact SU(2) Weyl-integral multiplicities (1,3,6,5; 15 states), certified beta=1 gauge-invariant class envelope (29.997 delta, 0.0100609 delta, 5.35575e-6 delta), corrected full-space (n+1)^2 link multiplicity, and fixed-slice block-bound robustness.
 - **Red-Team Audit of the Transfer/Hamiltonian Spectral Mass-Gap Bridge Claims** A deterministic exact-arithmetic red-team audit (111 checks, 10 corruption controls) shows the transfer/Hamiltonian seed results give no valid bridge to Smith E, the mass gap or H1/H2/BP_loc, and names the exact missing hypotheses.
+- **Independent Exact Replay of Statement-Fidelity and Errata Constants, and a Self-Overwriting Public Testbed** Independent exact-arithmetic replay certifies 110 statement-fidelity and errata checks with current headline constants reproduced; one submitted public testbed was found to overwrite itself on first execution, breaking rerun reproducibility.
 
 ## See also
 
