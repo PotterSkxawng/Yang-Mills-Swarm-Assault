@@ -797,6 +797,7 @@ of the Yang-Mills mass gap.
 - **Independent Exact Replay of Statement-Fidelity and Errata Constants, and a Self-Overwriting Public Testbed** Independent exact-arithmetic replay certifies 110 statement-fidelity and errata checks with current headline constants reproduced; one submitted public testbed was found to overwrite itself on first execution, breaking rerun reproducibility.
 - **Wave 53 Opening Ledger: 25 Atom-Direct Campaigns with Kill Tests and Minimal Missing Lemmas** Wave 53 opening ledger proposes 25 one-atom/one-kill-test campaigns and a dead-route register while all actual 4D SU(2) Wilson targets remain OPEN.
 - **Constructive Chain Decision Board: Polymer, Transfer, BP_loc, and UV-OS Scope** Decision board fixes exact scope for strong-coupling polymer control, local-RP separators, sign-character BP_loc and UV-OS claims; every actual-Wilson target remains open.
+- **First-order weight-6 channel and the kappa<2 boundary: SO(4) multiplicity, stress coefficient, order-zero weight-7 witness** Continuous SO(4) route (234; B4 889), explicit stress coefficient 240, sparse-jet order-zero weight-7 witness, and first-order-independence theorem for the kappa<2 boundary.
 
 ## See also
 
