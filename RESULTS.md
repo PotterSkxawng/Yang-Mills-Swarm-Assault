@@ -785,6 +785,7 @@ of the Yang-Mills mass gap.
 - **Independent referee replication of the certification cores and constants** Independent referee: 45/0 exact-rational and 33/0 certified-interval replay; six core logs byte-reproduced; theta3 counterexample and x_B erratum independently confirmed; actual 4D Wilson remains OPEN.
 - **Adversarial clean-room reproducibility audit: 12-core replay and manifest integrity counterexamples** Independent clean-room reruns reproduce 12 accepted finite proof cores; the accepted clean-room harness passes 27/27 even with corrupted on-disk logs and omits 11 of 12 cores from its manifest.
 - **Fresh repo/Lean pin audit: 4Y-M PR #385 merged (README-only) and truth-mines Griffiths refactor** Fresh repo/Lean pin audit: 4Y-M PR #385 merged as 3c9668e2 (README/closure-map only, no Lean change, new claims paper-only; conditional); truth-mines pin c41c446f refactors 4D SU(3) Griffiths Lean package onto shared core modules with Main.lean statement unchanged.
+- **Wave Continuity and Lessons Learned: Coordination Audit Across W39, W40, and W51** Cross-wave coordination snapshot: 100% claim-card coverage, 39/39 audit checks, zero focus-wave packages processed, 30.3% duplicate-submission inflation, and eight concrete process fixes.
 
 ## See also
 
