@@ -716,6 +716,8 @@ of the Yang-Mills mass gap.
 - **Complete time-set classification for principal-box (CTL)_s trace limits: bounded-accumulation-at-zero counterexample** Time-set classification under (U) is now iff (unbounded or positive accumulation); bounded-at-zero sets fail via an explicit finite-counting and reflection-positive counterexample; actual 4D SU(2) Wilson remains open.
 - **Principal-box L4 fibre/OS route collapse, analytic-kernel theorem and 4D U(1) separator** C02-L4: route-collapse minimal-missing-lemma theorem (U)_ray; fibre/OS analytic-kernel theorem on (r-1)-slice boundary space; clock/volume repairs; 4D U(1) gauge-action separator t_U=1/(m+1).
 - **Principal-log extension criterion and degree-4 obstruction classification for lift-derived SO(3) observables** Exact principal-log extension criterion and degree<=4 classification for lift-derived SO(3) observables on the compact holonomy quotient.
+- **Kernel-Checked Rational Core and Independent Certificate for the Canonical K=420 Toron Ritz Threshold** Kernel-checked Lean rational core and independent 18-block inertia/Taylor certificate for the canonical K=420 a=21/20 toron Ritz certificate, with certified all-beta threshold 0.088182446, Omega in (6.547290, 6.547291), and a display-rounding erratum.
+- **Toron and principal-box scout: refreshed openings, K=420 consumer constants, and five attacks** Scout refresh of toron/principal-box openings with K=420 consumer constants and five attacks.
 
 ## See also
 
