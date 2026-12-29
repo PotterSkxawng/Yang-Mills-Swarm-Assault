@@ -821,6 +821,7 @@ of the Yang-Mills mass gap.
 - **Independent clean-room reproduction of headline finite exact checkers and pinned hashes** Reproducibility audit: eight finite exact checkers rerun clean-room at claimed pass counts, 16 pinned hashes verified, pending-candidate packaging and provenance flags recorded; actual Wilson targets remain open.
 - **Lean statement fidelity and canonical module map** Public-tree statement-fidelity and Lean module-map audit: 37/37 checks, canonical 94-group map, two broken imports, ten duplicate qualified declarations, and scoped policy patches; actual 4D Wilson remains OPEN.
 - **Lean public CI audit: public Lean tree and Wave 52 Lean submissions** Independent static CI audit of the public Lean tree and Wave 52 inbox Lean submissions finds five unresolved imports, a duplicated C11 core with partial audit coverage, stale documentation and paths, and four pre-merge submission audit blockers.
+- **Referee Constant Audit and Errata Rulings for Four Wilson-Measure Estimate Campaigns** Independent 105-check referee audit confirms baseline constants and returns numeric and scope errata for four Wilson-measure campaigns; all headline targets remain open.
 
 ## See also
 
