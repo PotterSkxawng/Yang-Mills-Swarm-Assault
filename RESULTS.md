@@ -707,6 +707,7 @@ of the Yang-Mills mass gap.
 - **Chief Referee Audit C17-C20: exact-series constants, coherence checks, consumer contract, and public-claim standards** Referee audit C17-C20 and global standards: full cost-18 beta18/jet confirmed; stale partial vector and two public stale claims flagged; three coherence FAILs traced to a factor-256 test-normalization bug; K=238 a=6/5 printed constant not independently reproduced.
 - **Global W39 Headline-Constant Registry and Conflict Certification** Global constant registry and conflict certification (26 canonical entries, 10 conflict/resolution records, 6 symbol collisions) added.
 - **Lean statement fidelity audit and canonical module map** A statement-fidelity audit of the public Lean tree and docs delivered a canonical module map, stale-threshold and broken-path corrections, and a draft-challenge statement counterexample; actual Wilson targets remain open.
+- **Refreshed consumer DAG, missing-link audit, and landed estimator counterexample** Refreshed consumer DAG (70 nodes/94 edges; 95/95 checks; all 21 actual-Wilson targets OPEN) integrating accepted W39/W40 scoped results, an exact counterexample to a printed finite-depth estimator, and a contract-v2 supersession.
 
 ## See also
 
