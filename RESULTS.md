@@ -724,6 +724,8 @@ of the Yang-Mills mass gap.
 - **Refutation of cut-channel factorization for actual Wilson from the leading-order cross-A Gram** Exact leading-order cross-A Gram identity 1/16 refutes signed and unsigned cut-channel factorization for actual 4D SU(2) Wilson at small nonzero coupling; all-order coherence remains OPEN.
 - **Coupled-channel transport closure and actual-Wilson disjoint-seam breach** Conditional coherence-to-M2 transport closes with the sharp coupled-channel margin c_*; the clean disjoint-cut seam-orthogonality route is false for actual SU(2) Wilson at leading coupling.
 - **Exact Rational Certificate for the Leading-Order Wilson Cross-Cut Gram and Seam Counterexample** Exact rational Haar certification confirms the leading small-coupling Wilson cross-cut Gram and 1/16 disjoint-seam inner product, relaxes the boundary to n'=2, and pins the finite-torus no-wrap threshold.
+- **Actual 4D SU(2) Wilson Second-Order Coherence: Exact First-Order Ratio n'^2 and Second-Order Cumulant Channel** For actual 4D SU(2) Wilson and g=Tr_fund(c_e): R_coh^(1)=n'^2 exactly; linear beta_W correction vanishes by A1-A2 word orthogonality; exact second-order cumulant-channel ratio R_A2=n'^3-3n'^2+6n'-10+14/(n'+1) with R_A2/n'^3->1 and R_A2>3n'^2 for even n'>=6; all-order actual-Wilson coherence remains open.
+- **Quartic ordered-phase fibre-margin cap, effective-range margin, and corrected consumer constants for 4D SU(2) Wilson block averaging** Quartic SU(2) ordered-phase block spectrum, effective-range margin rho, and corrected consumer constants, with actual-Wilson uniform tower inputs open.
 
 ## See also
 

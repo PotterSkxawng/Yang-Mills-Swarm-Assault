@@ -1,0 +1,50 @@
+# Coherence Consumer DAG v3: Separation of Thermal, Block-Spin, and Constructive-Existence Routes with Corrected Edge Constants
+
+## Summary card
+
+- **What this note is:** an exact consumer dependency map from block-average coherence and weighted coherence to the two mass-gap walls and to constructive existence, with every edge constant checked in exact rational arithmetic, a first-order Wilson transport edge added, a leading-order Wilson seam counterexample propagated, and every open actual-Wilson hypothesis named.
+- **Scope:** the graph topology, transport algebra, Gram-closure algebra, seam polynomials, and rational ceiling certificates are exact general or finite arithmetic statements. Positive coherence and weighted-coherence theorems are product-Gaussian or symmetric product-law testbed theorems only. The two actual-Wilson entries are leading-order statements (first order in the Wilson coupling for the coherence bound; leading nonzero order for the cross-cut Gram). No all-order actual 4D SU(2) Wilson coherence, weighted coherence, SDPI/Gram, mass gap, existence, or Clay claim is made.
+- **One-line result:** coherence feeds only the conditional block-spin Wall-II route; it supplies no input to thermal finite-box purity (`E`) or to constructive existence/OS reconstruction, and every actual-Wilson root stays open.
+
+## 1. Branch separation
+
+The consumer graph has 39 nodes and is acyclic. It separates three branches:
+
+1. **Constructive existence / UV / OS reconstruction.** Inputs include the Balaban multiscale bounds, exact-shooting/L10 two-loop control, constructive RG, and nontrivial OS continuum-limit reconstruction. **No coherence node has a path into this branch.** These inputs remain open.
+2. **Wall-I: thermal / finite-box purity (`E`).** The route through `E` (equivalently the finite-volume criterion or tuned-box form, with `D_N(h;ell_0)<=2/137` and the one-box form `X_N<=1/8192`) depends only on thermal/tuned-box inputs. **No coherence node reaches `E`, and there is no implication between Wall-I and Wall-II either way.** These inputs remain open.
+3. **Wall-II: block-spin / SDPI / coherence.** Coherence and weighted coherence enter **only** here, through the transport algebra to the M2 Gram parameter, then to the split SDPI/Gram closure, then to Corollary 102 and the repaired A' gap constant. The final mass-gap statement remains conditional on the open actual-Wilson coherence inputs, level-uniform SDPI data, diagonal-limit existence/regularity, and a nontrivial OS continuum limit from Branch 1.
+
+A reachability check certifies: no coherence/weighted/transport/testbed node reaches any constructive-existence node or `E`; no testbed theorem or leading-order Wilson partial result reaches the all-order Wilson chain; and the blocked row-sum seam route reaches no Wilson conclusion.
+
+## 2. Edge constants
+
+Notation: `n'=2n` is the fine cube side at a dyadic split, `W_op=R_coh L/n'^4`, `R_w=n'^2 W_op=R_coh L/n'^2`, `L in [0,1]` in general, `alpha_D=||D^{-1}||`, and `W_op/tau<=kappa<=alpha_D W_op`.
+
+- **Diagonal transport.** General `R_coh<=C_R n'^3` with `L<=1` gives `kappa<=alpha_D C_R/n'=(alpha_D C_R/2)/n`, i.e. `K_1=alpha_D C_R/2`. In the symmetric product-law testbed the structural bound `L<=1/2` sharpens this to `kappa<=alpha_D C_R/(2n')=(alpha_D C_R/4)/n`, i.e. `K_1=alpha_D C_R/4`; at `C_R=alpha_D=1` this is `kappa<=1/(4n)`. This corrects the earlier testbed row `K_1=1/2, kappa<=1/(2n)`, which is valid via `L<=1` but not sharp; actual Wilson retains only `L<=1`.
+- **Weighted transport.** `(W)_K: R_w<=K` gives `kappa<=alpha_D K/n'^2=(alpha_D K/4)/n^2`, with `K_1^(2)=alpha_D K/4` and tight linear conversion `alpha_D K/8` for `n>=2` (equality at `n=2`). In the product-Gaussian testbed the sharp constant is `K_W^*=2` (supremum, not attained), proved by `D<=C/4`, `T_0>=N_I+C/2`, incidence `C(n'-1)<=8N_I`, hence `L<=2/(n'+3)` and `R_w<=2n'/(n'+3)<2`; the 8-edge two-shell star gives `L=2/(n'+8)`, `R_w=2n'/(n'+8)->2`. With `alpha_D=1`: `K_1^(2)=1/2`, `kappa<=2/n'^2=1/(2n^2)`, tight linear `1/4`. The weighted product-law theorem gives `K_W=8 mu_*(1-mu_*)<=2`, equal to `2` for the Gaussian (`mu_*=1/2`). Older safe bounds `3 alpha_D/5` and `3 alpha_D/(10n)` (from the superseded interval `K_W<=12/5`) remain valid upper bounds but are not sharp. For actual Wilson, only lower bounds `C_R>=1` and `K_W>=1/64` on the `V_2` channel exist; neither is an upper bound.
+- **First-order Wilson transport.** The leading-order actual-Wilson coherence bound `R_coh^(1)<=3n'^2` (base-in-cube) or `5n'^2` (closed-link) for all mean-zero coarse functions, together with `L<=1`, gives `kappa^(1)<=3 alpha_D/n'^2=3 alpha_D/(4n^2)` or `5 alpha_D/(4n^2)`, with tight linear conversions `3 alpha_D/(8n)` or `5 alpha_D/(8n)` for `n>=2`. This already has the quadratic rate at leading order, but it is conditional on a uniform `alpha_D`, is first order only, and does not feed the all-order H2/Corollary 102 chain.
+- **Gram closure and price.** Exact scalar-extremizer closure: `C_B^*(n)=(1+K_0/n)(1+rK_1/(n-K_1))`, `C_B^{**}(n)=(1+K_0/n)(1+rK_1/(n^2-K_1))`, with `r=(1+a+m)/m`. Exact linearized price `K_0+rK_1`; at `a=0` and `K_1=alpha_D C/2` this is `K_0+alpha_D C(1/2+1/(2m))`, with infimum `alpha_D C/2`; exact budget `alpha_D C<=2m(Kbar-K_0)/(m+1+a)`. The looser sufficient closure `C_B=1+K_Gram/n` has `K_Gram=K_0+2k+4u k/m` (`u=1+a+m`), price `K_0+alpha_D C(1+2(1+a+m)/m)>K_0+3 alpha_D C`, and budget `alpha_D C<=m(Kbar-K_0)/(m+2+2a+2m)`. The often-quoted `>3 alpha_D C` price is valid only for this looser closure; the two closures must not be mixed.
+- **Gap constants.** `m_*=16 varpi/(625e^2 ell)` and the repaired improved constant `m_*^imp=varpi/(16e^2 ell)=(625/256)m_*`, with `varpi=min(1/2,1/u)/Gamma`. Exact rational certificate: `8/(625e^2) < 61407/23338112 = 9/3416-(1/2)(9/3416)^2 < log(3425/3416) < 1/(32e^2)` (decimal `1.7323e-3 < 2.6312e-3 < 4.2292e-3`). The literal Corollary 102 ceiling cannot reach the direct thermal target `log(3425/3416)/ell`; the improved constant can.
+- **Seam conventions.** Closed-link SITE: `T_full=64n'^3-216n'^2+248n'-97` (values `47,1535,7439,20831,44783` at `n'=2,4,6,8,10`). Base-in-cube BASE: `D_BASE=96n'^3-312n'^2+344n'-129` (values `79,2399,11439,31807` at `n'=2,4,6,8`). `D_BASE-T_full=32(n'-1)^3`. The row-sum route gives at best `C<=64` (SITE) or `C<=96` (BASE), never sharp `C=1`.
+- **Leading-order Wilson cross-cut Gram.** For the gauge-invariant coarse-plaquette trial, `<W_{x_*}(beta),W_{y_*}(beta)>=beta_W^2/16+O(beta_W^3)` for two anchors with disjoint cut sets, individual norms `1/16`; aggregate cross inner product `beta_W^2 n'^4/16`, single-edge aggregate norm squared `n'^2(n'^2+2)/16`, aggregate correlation `n'^2/(n'^2+2)` (`18/19` at `n'=6`, `8/9` at `n'=4`), and total squared norm `(7n'^4+8n'^2)/16` (`585` at `n'=6`, `120` at `n'=4`). Hence old A-seam/disjoint-cut orthogonality is false for actual Wilson already at leading order: the row-sum seam proof route is blocked (and would only give `C=64/96` anyway), while a weaker replacement seam/common-mode hypothesis remains open.
+- **`V_2` channel.** `R^(2)/n'^3=1-(n'-1)/[n'(2n'-1)]->1^-` forces `C_R>=1`; `q_2=(2n'^2-2n'+1)/[128(n'+1)(n'+3)]<1/64->1/64` gives `K_W>=1/64` on this channel. Both are lower bounds only and cannot be inserted as upper-bound hypotheses.
+- **Corrections recorded.** The old diagonal-only 4-star value `R_w=1048591/1572608` at `n'=4` omits a cross-term `-n'^3/4=-16`; the full-Gram value is `R_w=1044495/1572608` (`R_coh=1044495/16399`), still below `2/3`. The old inequality `L<=1/n'` is false for `n'>8` (the 8-edge star at `n'=10` gives `L=1/9>1/10`, `R_w=10/9>1`); use `L<=2/(n'+3)` or the weighted bound directly.
+
+## 3. Open actual-Wilson inputs on the consumer edges
+
+1. **All-`g`/all-order coherence:** `R_coh<=C_R n'^3` at finite coupling on all dyadic rungs (on the full mean-zero coarse space, or with `kappa` explicitly compressed to the gauge-invariant subspace). Only first-order and testbed all-order bounds exist; `V_2` forces `C_R>=1`.
+2. **Uniform fibre margin:** `alpha_D<=a_0` along the tower. Scalar block examples show `alpha_D` and `tau` cannot be dropped.
+3. **Weighted upper bound:** uniform `(W)_K` for actual Wilson. Only lower bounds `K_W>=1/64` (`V_2`) and the testbed benchmark `K_W=2` exist.
+4. **Level-uniform SDPI data:** the `(M1)-(M4)` inputs along all dyadic rungs and intermediate tower laws.
+5. **Seam / common-mode elimination:** the old disjoint-cut orthogonality is refuted at leading order; the weaker replacement hypothesis remains open.
+6. **All-tori coarse splitting:** the diagonal-tori coarse splitting theorem is quoted; the all-tori variant is open.
+7. **Diagonal limit and regularity:** diagonal-limit existence/nontriviality and uniform bounded `Z`/AC regularity for the improved gap constant.
+8. **Existence and thermal routes:** constructive RG, UV/OS inputs, and thermal/tuned-box inputs remain open; coherence supplies none of them.
+
+## 4. Verification
+
+A deterministic pure-standard-library checker verifies 211 exact rational identities and graph certificates with zero failures: repaired `L<=2/(n'+3)` and `R_w<=2n'/(n'+3)<2` for `n'=2..24`; star8 values and bounds; Lemma L counterexample; 4-star full-vs-diagonal values at `n'=4,6,8`; model weighted constants; testbed/general/first-order transport constants and tightness at `n=2`; exact versus sufficient Gram-closure prices and budgets; the rational `e`/log ceiling certificate; seam polynomials and row-sum constants; leading-order Wilson cross-cut Gram identities; `V_2` formulas; 39-node acyclicity and reachability certificates; and corruption guards rejecting stale sharp constants, old diagonal-only 4-star values, the false `L<=1/n'` bound, the swapped seam convention, the `V_2` lower bound used as an upper bound, the mislabelled closure price, and testbed `C=1` attributed to unconditional Wilson.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)
