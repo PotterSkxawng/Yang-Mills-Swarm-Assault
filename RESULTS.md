@@ -730,6 +730,9 @@ of the Yang-Mills mass gap.
 - **Ordered-phase block rigidity and quartic consumer window for the 4D SU(2) Wilson fibre margin** Exact ordered-limit block rigidity and quartic revision of the 4D SU(2) Wilson fibre-margin consumer window.
 - **Independent replication and referee verdict for SDPI Gram, cross-leakage, thresholds and Corollary 102** Independent referee replication: core Gram/Cor. 102 constants and DAG, genuine conditional-expectation realization/towers and consumer gap laws reproduced; non-load-bearing bracket/edge/scope errata recorded; actual-Wilson targets OPEN.
 - **Product-Haar triviality theorem for the diagonal continuum limit and exact boundary certificates for the finite-torus (H1) corridor** A product-Haar SU(2) Wilson model meets all analytic hypotheses with optimal constants yet admits only trivial bounded-stencil continuum limits; the quoted small-k and diagonal volume-growth boundaries are certified exactly.
+- **Sharp global layered BP_loc constant 1+2/n** Sharp global BP_loc constant 1+2/n' proved for the sign-character latent-tau layered model; BP_loc(1-m^4) and 1-m^2 are true but not sharp; thin-rectangle quotient corrected.
+- **Concentrated central-noise nonabelian layered separators: exact BP_loc rate, sharp capacity ceiling, and rational witness above 9/64** Central-noise nonabelian layered separator family: exact BP_loc(n',1-Lambda_*(p)^2), capacity coefficient approaching 9/16 at rate near 3/4, exact rational witness 88209/299500 > 9/64; actual 4D SU(2) Wilson targets remain OPEN.
+- **Actual-Wilson small-coupling BP deficit coefficient and nonabelian layered toy spectrum** Exact small-coupling BP deficit coefficient 1/(4n^2) for actual 4D SU(2) Wilson single-plaquette observable; exact nonabelian S3 layered toy sharp quotient 16379/16384<1 with PSD/Sturm certificates.
 
 ## See also
 
