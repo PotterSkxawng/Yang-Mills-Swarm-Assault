@@ -3,8 +3,8 @@
 [![Status: OPEN](https://img.shields.io/badge/status-OPEN-red.svg)](#status)
 [![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-red.svg)](LICENSE)
 [![Evidence: labeled](https://img.shields.io/badge/evidence-labeled-2f6feb.svg)](docs/EVIDENCE_POLICY.md)
-[![Research reports: 2385](https://img.shields.io/badge/research%20reports-2385-2f6feb.svg)](research/INDEX.md)
-[![Lean 4: 223 source files](https://img.shields.io/badge/Lean%204-223%20source%20files-6f42c1.svg)](lean/README.md)
+[![Research reports: 2395](https://img.shields.io/badge/research%20reports-2395-2f6feb.svg)](research/INDEX.md)
+[![Lean 4: 224 source files](https://img.shields.io/badge/Lean%204-224%20source%20files-6f42c1.svg)](lean/README.md)
 
 A structured, evidence-first research attack on the Clay Millennium Problem:
 **Yang-Mills Existence and Mass Gap** in four-dimensional pure Yang-Mills theory.
@@ -74,9 +74,9 @@ records point back to every layer.
 ```mermaid
 flowchart LR
     S["Primary sources<br/>papers, preprints, official statements"] --> L["Claim ledger<br/>51 claims, quotations, locators, hashes"]
-    L --> R["Research reports<br/>2385 reports, proofs, counterexamples, computations"]
+    L --> R["Research reports<br/>2395 reports, proofs, counterexamples, computations"]
     R --> A["Audits and consolidated review"]
-    R --> F["Lean 4 workspace<br/>223 source files, 95 module groups"]
+    R --> F["Lean 4 workspace<br/>224 source files, 96 module groups"]
     A --> X["Errata and precedence"]
     X --> R
     F --> V["Axiom and fidelity audits"]
@@ -99,13 +99,13 @@ in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md), and the reading routes are in
 
 | Entry point | Exact scope | Count |
 | --- | --- | --- |
-| [Research index](research/INDEX.md) | Curated working reports: 1529 on trace criteria and principal boxes, 604 on block averaging and operator obstructions, 252 on existence, renormalization, and series | 2385 reports |
+| [Research index](research/INDEX.md) | Curated working reports: 1538 on trace criteria and principal boxes, 605 on block averaging and operator obstructions, 252 on existence, renormalization, and series | 2395 reports |
 | [Open problems](OPEN_PROBLEMS.md) | Numbered missing inputs and separation targets | 20 items in 4 groups |
 | [Claim ledger](ledger/CLAIMS.md) | Primary-source claims with status, quotations, locators, and recorded discrepancies | 51 claims |
-| [Lean workspace](lean/README.md) | Lean 4 source files for deterministic cores and interfaces | 223 files across 95 module groups |
+| [Lean workspace](lean/README.md) | Lean 4 source files for deterministic cores and interfaces | 224 files across 96 module groups |
 | [Errata](ERRATA.md) | Corrected constants, withdrawn claims, and precedence rules | Living record |
 | [Consolidated review](reviews/CONSOLIDATED_REVIEW.md) | Scope verdicts on accepted reductions, testbeds, and open inputs | Living record |
-| [Documentation graph](scripts/check_docs.py) | Markdown files with offline-verified relative links and anchors | 2411 documents, 1,300+ links |
+| [Documentation graph](scripts/check_docs.py) | Markdown files with offline-verified relative links and anchors | 2421 documents, 1,300+ links |
 
 ## Start here
 
