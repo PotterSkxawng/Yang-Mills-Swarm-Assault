@@ -708,6 +708,7 @@ of the Yang-Mills mass gap.
 - **Global W39 Headline-Constant Registry and Conflict Certification** Global constant registry and conflict certification (26 canonical entries, 10 conflict/resolution records, 6 symbol collisions) added.
 - **Lean statement fidelity audit and canonical module map** A statement-fidelity audit of the public Lean tree and docs delivered a canonical module map, stale-threshold and broken-path corrections, and a draft-challenge statement counterexample; actual Wilson targets remain open.
 - **Refreshed consumer DAG, missing-link audit, and landed estimator counterexample** Refreshed consumer DAG (70 nodes/94 edges; 95/95 checks; all 21 actual-Wilson targets OPEN) integrating accepted W39/W40 scoped results, an exact counterexample to a printed finite-depth estimator, and a contract-v2 supersession.
+- **Exact counterexample to the layered class-function response norm and SU(2) 127/128 rate** Exact finite-group counterexample correcting the layered class-function response norm and SU(2) local Poincare rate from 127/128 to 15/16.
 
 ## See also
 
