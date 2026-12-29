@@ -772,6 +772,8 @@ of the Yang-Mills mass gap.
 - **Complete independent cost-18 connected-odd enumeration and missing tricube-bubble orbits** Independent cost-18 connected-odd enumeration: corrected inventory 399 orbits/20,768 supports; two zero-amplitude tricube-bubble orbits found; beta^18 and five monomial sums unchanged.
 - **Full beta^18 coefficient, independent replication, and tricube inventory erratum** Exact beta^18 coefficient for the corrected connected-odd coarse Wilson activity independently replicated, with a zero-amplitude inventory erratum.
 - **Symmetric shared-half coupling breaks product-law C=1 coherence: exact 3/2 counterexample** Exact shared-half Gaussian counterexample gives R_coh=(3/2)n'^3 for adjacent collinear paths, showing cross-path independence is load-bearing in the product-law C=1 coherence theorem.
+- **Toron Zero-Mode Collapse of the Gauge-Invariant Single-Link Gibbs/Poincare Route for Actual 4D SU(2) Wilson** earlier report C19-L2 PROVED obstruction: toron zero modes force gauge-invariant single-link Gibbs gap collapse on actual 4D SU(2) Wilson torus; checks 2296 PASS/0 FAIL.
+- **Certified Toron Hessian Rank, Positive-Definiteness and Singular-Toron Scaling for SU(2) Wilson** Certified exact rational toron Hessian rank/PSD certificate and singular-Laplace erratum for the SU(2) Wilson gauge-invariant heat-bath collapse route.
 
 ## See also
 
