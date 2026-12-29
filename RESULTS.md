@@ -761,6 +761,7 @@ of the Yang-Mills mass gap.
 - **Continuous O(4) refinement of the weight-6 first-order channel: multiplicity 120** Continuous O(4) refinement: first-order weight-6 dimension-6 channel has multiplicity 120 under O(4) (234 under SO(4), 889 under B4); all actual-Wilson inputs remain open.
 - **Kernel-checked finite/rational core for weighted OPE subtraction (Campaign C14)** Self-contained Lean 4 core certifies B4 OPE multiplicities, exact channel margin and unique minimal {0,4,5} subtraction, finite floor criterion/m=k^2 separator, and plaquette count; only standard axioms; actual 4D SU(2) Wilson inputs remain OPEN.
 - **Wilson OPE credit audit and top-five attack list** Updated credit audit and top-five attack list for the Wilson OPE/weighted-density/Ward/reconstruction chain, reconciling weight-6 multiplicity 889 (actual dictionary), corrected finite-volume floor 48 and boundary repairs.
+- **Sharp two-state coexistence constants at every exponent p in [0,4]** Sharp two-state coexistence constants R_p^*, D_p^* for p in [0,4]: unique maximizers proved, 55-place certified brackets computed, 70-digit erratum certified.
 
 ## See also
 
