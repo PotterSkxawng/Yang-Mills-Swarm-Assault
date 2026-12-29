@@ -702,6 +702,8 @@ of the Yang-Mills mass gap.
 - **Machine-checked rational and finite-group counterexample cores and Lean trust audit** Lean-kernel-checked rational and finite-group counterexample cores for layered phase selection, D8 coherent response, and the eight-edge-star Lemma L obstruction, plus a line-locked Lean trust audit.
 - **Optimal Dyadic Propagation Constant and a Wall-I Threshold Ceiling** Exact dyadic propagation optimization: conditional gap floor >0.007264/ell0 (factor 2.761), with a proved s<1/60 ceiling and +0.642% exact class optimum on relaxing the open Wall-I threshold.
 - **Clean-room kernel gate of selected wave-39/wave-40 rational and algebraic Lean cores** Clean-room Lean gate certifies 22 selected wave-39/wave-40 rational/algebraic cores (1,649 declarations, zero nonstandard axioms), reproduces the all-127 flux/twist certificate independently, and flags one heavy series core as a bounded compile timeout.
+- **Final-Synthesis Clean-Rerun Package: Hash-Pinned Manifest, Exact Dependency List and Independent Constant Re-derivation** Clean-room rerun package certifies 15 pinned Wave 40 check scripts (5 final-synthesis, 10 headline exact checks), re-derives 34 constants/invariants in fresh code, and detects 3/3 tamper controls; all actual-Wilson targets stay OPEN.
+- **opening kill threshold: fixed-slice Wilson ceiling mechanism dies at beta_*=(ln 114688)/6, with a sign-flip countermodel** The accepted beta=1 fixed-slice Wilson ceiling mechanism is strictly below 1/8192 for all beta >= (ln 114688)/6 = 1.941661779..., while a finite-dimensional two-sided-class countermodel shows the certificate sign is non-monotone in beta; six kill-tested W41 openings and a no-overclaim actual-Wilson status are recorded.
 
 ## See also
 
