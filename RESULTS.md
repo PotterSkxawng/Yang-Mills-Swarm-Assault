@@ -777,6 +777,7 @@ of the Yang-Mills mass gap.
 - **Sharp K=4 trace boundary, determinant and gap boundaries, and PTE transfer-matrix counterexamples** Sharp K=4 trace boundary at dimension 5 with a strictly positive rational SPD pair; determinant-aware boundary d>=K+2 and gap/conditioning robustness counterexamples (finite-dimensional model class; actual 4D Wilson remains open).
 - **Flux twist-frontier LP boundary counterexamples, toron Lemma T one-way erratum, and transfer/floor sharpness checks** Exact finite-N boundary counterexamples and repairs for the flux twist-frontier LP, with exhaustive 64-vertex/S3/S2 certificates and a toron Lemma T one-way-criterion erratum.
 - **Shortest actual-Wilson proof chain: canonical DAG, exact constants, and final verdict** Shortest actual-Wilson proof chain assembled as an acyclic 41-node proof graph: 6 open leaves for OS plus mass gap, 11 for full Wightman fields plus gap, 4 for the block-averaging gap; all actual-Wilson leaves remain open.
+- **Wall-I defect ceiling, collapsing-gap torus counterexample, and five-leaf existence cut** Exact certificate ceiling for the mass-gap defect route and a simple-Perron collapsing-gap torus counterexample; existence cut refined to five open leaves with 11/14-leaf bundles.
 
 ## See also
 
