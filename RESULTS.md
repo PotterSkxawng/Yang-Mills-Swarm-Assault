@@ -736,6 +736,10 @@ of the Yang-Mills mass gap.
 - **Clean-room reproducibility package for H2/H1, BP_loc, gauge-compression and separators** Independent clean-room reproducibility package: 23 pinned pure-stdlib jobs, 2400 PASS / 0 FAIL, one stale-log discrepancy isolated; global actual-Wilson targets remain OPEN.
 - **Sharp Local Resampling Margin for Layered Sign-Character Models** Sharp gauge-invariant local BP_loc margin 1+2/n' proved for full-support layered sign-character models (all legal geometries, 0<m<1), restoring a stronger sign-character separator.
 - **C09-L5 strong-coupling threshold-to-crossover boundary card and Chief ledger constant** C09-L5 boundary card and v3 witness constant (margin 1.007628277e-6) certified by 57/0 exact checks.
+- **Campaign C09 Deputy/Ledger audit: lane board, errata, and constant verification** Deputy audit: 21/21 exact checks PASS; flags C09-L5 seating residue, errata propagation, and a new one-tripled shell pending Bessel certification.
+- **Closed all-degree-2 support-growth theorem and repair of the degree-2 multi-sheet tail bound** Exact injection proves N_n <= 6*5^{n-1} for closed all-degree-2 plaquette supports; restores the embedded degree-2 tail bound B_deg2 <= 1.538812106e-5 at beta=0.539 (unrestricted counterexample 105>30 remains).
+- **One-tripled-plaquette F=18 caps: exact census and amplitude** Exact F=18 one-tripled-plaquette census and amplitude (24 caps, one orbit, conn_w=2170/81, new positive shell term); fixed-coupling finite combinatorics only.
+- **F=18 residual multi-sheet caps: tripled and four-doubled amplitudes, cube-base emptiness** Exact F=18 tripled (24; 2170/81 each) and four-doubled (96; 26116/2187 each) multi-sheet cap amplitudes with cube-base emptiness; updates F=18 k in {1,2} aggregate to 1197989696/2187.
 
 ## See also
 
