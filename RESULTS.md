@@ -788,6 +788,7 @@ of the Yang-Mills mass gap.
 - **Wave Continuity and Lessons Learned: Coordination Audit Across W39, W40, and W51** Cross-wave coordination snapshot: 100% claim-card coverage, 39/39 audit checks, zero focus-wave packages processed, 30.3% duplicate-submission inflation, and eight concrete process fixes.
 - **Closing the F=18 four-doubled polymer shell and the v5 fixed-coupling witness bound** Four-doubled F=18 polymer shell replayed exactly and bounded by 8.664077524e-13; fixed-coupling witness survives at v5 margin 1.007626413185e-6 > 0 (conditional, finite fixed-coupling arithmetic only).
 - **Wave 51 final dossier: 24 campaign verdicts, kill/retain register, binding errata, and open actual-Wilson targets** Wave 51 final dossier: 511 hash-pinned reports across 24 campaigns, merged verdict table, kill/errata register, and scope audit; all unconditional actual 4D SU(2) Wilson targets remain OPEN.
+- **Adversarial Audit of AN_FRAME: Source Fidelity, Uniformity, 4D KL Normalization, and Frame-Contact Algebra** Hostile audit of the AN_FRAME leaf: source-fidelity errata, exact quantifier and shell constants, 4D KL normalization and Wick-parity correction, and B4/O(4) contact dimension certificates; actual Wilson leaf open.
 
 ## See also
 
