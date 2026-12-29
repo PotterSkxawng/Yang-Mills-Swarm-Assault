@@ -1,0 +1,32 @@
+# Actual-Wilson flat-connection bump ceiling for the transfer trace defect and an exact moving-principal-box obstruction
+
+## Summary
+
+On the finite four-dimensional SU(2) Wilson lattice we study the one-step transfer operator `T = D^{1/2} K D^{1/2}`, `K = prod_p omega(U_p) = exp(beta P - beta S_W)`, `D = otimes_e C_omega` with character eigenvalues `c_n(beta) = 2 I_{n+1}(beta) / beta`, `P = 3 L^3`, and the trace defect `X_T = log(Tr T^T / lambda_max(T)^T)`. The two-sided-range class bound `m I <= K <= M I` (`m = e^{-beta P}`, `M = e^{beta P}`) is dead on the tuned-box/moving-principal route: the exact class extremum `K_* = m I + (M - m) P_0` attains a class infimum below `c = 1/8192` at `T >= 2` (at `beta = 1, L = 1`, the exact gauge-invariant exponent is `e^{-12} G_2 = 0.0100609331 delta_c` with `delta_c = e^c - 1`), while the opposite class-only inequality fails by `K = m I` for `T <= 7` and by admissible class operators (e.g. `K_eq`) for all `T`. Neither class-only inequality decides the actual Wilson `X_T`.
+
+We use the actual multiplication structure of `K` beyond the range bound: `K` is a positive plaquette-product multiplication operator equal to `e^{beta P}` on flat connections, and near the central flat connections all plaquettes are commutators, so the Wilson action is quartic in small link deviations. Four exact lemmas are proved:
+
+1. **Bessel ratio bound.** For all `beta > 0`, `n >= 1`, `r_n = I_{n+1}(beta)/I_1(beta) >= exp(-n(n+3)/beta) >= 1 - n(n+3)/beta`.
+2. **Character/Casimir identity.** For `h_m(g) = cos^{2m}(theta_g/2)`, the character expansion has nonnegative coefficients, and under the normalized weight `w_n = a_n^2 / sum a_j^2` one has `E_w[n(n+2)] = 3 m^2/(4m+1)`. Hence the per-link `D`-expectation is at least `1 - a_m/beta`, `a_m = 3m^2/(4m+1) + sqrt(3m^2/(4m+1)) >= a_1 = 3/5 + sqrt(3/5) = 1.3745966... > 1`.
+3. **`D^{1/2}` localization and tail.** With `rho = a_m/beta <= 1/16`, `C_0 = 3 pi^{5/2}`, `delta^2 = (4/m) log(C_0/rho)`, the normalized single-link measure of `g_m = D_e^{1/2} h_m / sqrt(c_0)` satisfies `mu_g(theta > delta) <= 5 rho`.
+4. **Quaternion commutator and quartic action.** For unit quaternions `p, q`, `Re(p q p^{-1} q^{-1}) = 1 - 2|u x v|^2`, giving `d(I, [p,q]) <= pi d(I,p) d(I,q)`. Hence on the event all link deviations from `U^* = +-I` have angle `<= delta`, `S_W <= P (pi^2/2) delta^4`.
+
+**Theorem (actual four-dimensional SU(2) Wilson finite box, one-site spatial torus `L = 1`, every fixed integer `T >= 1`, weak coupling).** Using the two central flat connections `U^* = +-I` and the gauge-invariant product bumps `f_pm(U) = prod_{j=1}^3 h_m(+-U_j)`, for every fixed `T >= 1` there exists an explicit `beta_0(T)` such that for all `beta >= beta_0(T)` the actual untruncated Wilson transfer operator satisfies
+
+`X_T >= log(1 + (2 c_0(beta) - 2 eta(beta)^2 - 1)_+^T)`,
+
+where `c_0(beta) -> 1` and the normalized overlap `eta(beta) -> 0` as `beta -> infinity`. In particular `liminf_{beta -> infinity} X_T >= log 2 > 1/8192`, so there are actual-Wilson finite boxes with `X_T > 1/8192` at every `T >= 2`. At `beta = 10^20`, exact rational/outward-interval certification gives `X_2 >= 0.12464 = 1021.1 c`, `X_3 >= 0.05686 = 465.8 c`, `X_4 >= 257.2 c`, `X_5 >= 166.3 c`, `X_6 >= 120.2 c`, `X_7 >= 93.7 c`, `X_10 >= 57.2 c`, `X_12 >= 46.2 c`, while the two-sided class infimum at the same boxes obeys `log(1 + A_T) <= log(1 + e^{-3 beta T}) < c`. This is a finite-box ceiling-input theorem only: it does not prove or refute the open fixed-box defect seed `E^+` (`D_N(h;l_0) <= 2/137` for all `N >= K` along exact shooting), does not touch the moving principal box, and does not address the open `T = 2, beta = 1` one-site point.
+
+**Exact moving-principal-box failing lemma.** For moving principal boxes `(2 T_N)^3 x T_N`, `T_N = floor(N s)`, exact shooting gives `beta_N <= 2 log N` for large `N`, while `P_N = 3(2 T_N)^3 ~ 24 s^3 N^3`, so `P_N/beta_N -> infinity`. The certified bump lower bound then obeys `c_0^{est} <= (1 - a_m/beta_N)^{P_N} <= exp(-a_1 P_N/beta_N) -> 0` (or the D-factor is already nonpositive), hence `2 c_0^{est} - 1 < 0` for all large `N` and the estimate yields only `X_T >= 0`. Moreover, for `L >= 2` no nonconstant gauge-invariant product of single-link class functions exists, so the `L = 1` product bump does not lift as an admissible trial state. This is a failure of the estimate, not an actual-Wilson upper bound. The exact remaining sufficient spectral input at the moving principal box is a two-dimensional subspace whose normalized Rayleigh quotients are at least `((1 + delta_c^{1/T_N})/2) U_N` (`U_N = e^{beta_N P_N} d_0(N)`), equivalently a rescaled transfer gap `-T_N log(lambda_1/lambda_0) <= log(1/delta_c) = 9.0108523...`. No accepted actual-Wilson input proves this uniformly; the fixed-box defect seed `E^+` and the principal-box trace bound remain **OPEN**.
+
+## Constants and verification
+
+`c = 1/8192 = 1.220703125e-4`; `delta_c = e^c - 1 in (1.22077763e-4, 1.22077764e-4)`; `log(1/delta_c) = 9.0108523...`; `a_1 = 1.3745966...`; `C_0 = 3 pi^{5/2} = 52.47...`. All inequalities and the explicit `beta = 10^20` certificates are verified by a deterministic pure-standard-library exact-rational checker using outward-rounded rational intervals for `pi`, `exp`, `log`, and `sqrt` (102 checks pass, 0 fail, including six corruption controls: class-only replacement at `beta = 10^20`, inflated threshold `c = 1`, `P`-scaling corruption on the moving box, threshold mutation, and hypothesis-scope control `beta = 1`). No floating-point value enters any assertion.
+
+## Scope and credits
+
+All lemmas and the theorem are statements about the actual untruncated finite-lattice SU(2) Wilson transfer operator on the one-site spatial torus at weak coupling, or exact failures/quantifier statements about the moving-principal-box route. Nothing here proves or refutes the open actual four-dimensional SU(2) Wilson defect seed `E^+`, the existence/Wightman package, a continuum mass gap, or any Clay target; no toy or model-class result is promoted. Smith's exact-shooting formulation and constants (`C_* = 1708/25`, threshold `2/137`; unrefereed preprint, CC-BY-4.0) and prior program results on the actual-Wilson transfer operator and class extremum are credited as read-only inputs. No external code or unlicensed material was copied.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)
