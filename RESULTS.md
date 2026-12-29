@@ -726,6 +726,8 @@ of the Yang-Mills mass gap.
 - **Exact Rational Certificate for the Leading-Order Wilson Cross-Cut Gram and Seam Counterexample** Exact rational Haar certification confirms the leading small-coupling Wilson cross-cut Gram and 1/16 disjoint-seam inner product, relaxes the boundary to n'=2, and pins the finite-torus no-wrap threshold.
 - **Actual 4D SU(2) Wilson Second-Order Coherence: Exact First-Order Ratio n'^2 and Second-Order Cumulant Channel** For actual 4D SU(2) Wilson and g=Tr_fund(c_e): R_coh^(1)=n'^2 exactly; linear beta_W correction vanishes by A1-A2 word orthogonality; exact second-order cumulant-channel ratio R_A2=n'^3-3n'^2+6n'-10+14/(n'+1) with R_A2/n'^3->1 and R_A2>3n'^2 for even n'>=6; all-order actual-Wilson coherence remains open.
 - **Quartic ordered-phase fibre-margin cap, effective-range margin, and corrected consumer constants for 4D SU(2) Wilson block averaging** Quartic SU(2) ordered-phase block spectrum, effective-range margin rho, and corrected consumer constants, with actual-Wilson uniform tower inputs open.
+- **Fibre margin ledger audit: quartic-SDPI consumer correction, Schur-equality erratum, and missing-estimate DAG** Ledger audit of the fibre-margin campaign: quartic+SDPI feasibility, corrected lower Schur equality, errata register, and missing-estimate DAG.
+- **Ordered-phase block rigidity and quartic consumer window for the 4D SU(2) Wilson fibre margin** Exact ordered-limit block rigidity and quartic revision of the 4D SU(2) Wilson fibre-margin consumer window.
 
 ## See also
 
