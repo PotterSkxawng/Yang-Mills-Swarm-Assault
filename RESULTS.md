@@ -701,6 +701,7 @@ of the Yang-Mills mass gap.
 - **Consumer Dependency Map for 4D SU(2) Yang-Mills: W40 Update** Consumer-dependency map updated with the 20 campaign registers, exact Wall-I/II constants, stale-constant register, and named missing hypotheses; no actual-Wilson target is closed.
 - **Machine-checked rational and finite-group counterexample cores and Lean trust audit** Lean-kernel-checked rational and finite-group counterexample cores for layered phase selection, D8 coherent response, and the eight-edge-star Lemma L obstruction, plus a line-locked Lean trust audit.
 - **Optimal Dyadic Propagation Constant and a Wall-I Threshold Ceiling** Exact dyadic propagation optimization: conditional gap floor >0.007264/ell0 (factor 2.761), with a proved s<1/60 ceiling and +0.642% exact class optimum on relaxing the open Wall-I threshold.
+- **Clean-room kernel gate of selected wave-39/wave-40 rational and algebraic Lean cores** Clean-room Lean gate certifies 22 selected wave-39/wave-40 rational/algebraic cores (1,649 declarations, zero nonstandard axioms), reproduces the all-127 flux/twist certificate independently, and flags one heavy series core as a bounded compile timeout.
 
 ## See also
 
