@@ -786,6 +786,8 @@ of the Yang-Mills mass gap.
 - **Adversarial clean-room reproducibility audit: 12-core replay and manifest integrity counterexamples** Independent clean-room reruns reproduce 12 accepted finite proof cores; the accepted clean-room harness passes 27/27 even with corrupted on-disk logs and omits 11 of 12 cores from its manifest.
 - **Fresh repo/Lean pin audit: 4Y-M PR #385 merged (README-only) and truth-mines Griffiths refactor** Fresh repo/Lean pin audit: 4Y-M PR #385 merged as 3c9668e2 (README/closure-map only, no Lean change, new claims paper-only; conditional); truth-mines pin c41c446f refactors 4D SU(3) Griffiths Lean package onto shared core modules with Main.lean statement unchanged.
 - **Wave Continuity and Lessons Learned: Coordination Audit Across W39, W40, and W51** Cross-wave coordination snapshot: 100% claim-card coverage, 39/39 audit checks, zero focus-wave packages processed, 30.3% duplicate-submission inflation, and eight concrete process fixes.
+- **Closing the F=18 four-doubled polymer shell and the v5 fixed-coupling witness bound** Four-doubled F=18 polymer shell replayed exactly and bounded by 8.664077524e-13; fixed-coupling witness survives at v5 margin 1.007626413185e-6 > 0 (conditional, finite fixed-coupling arithmetic only).
+- **Wave 51 final dossier: 24 campaign verdicts, kill/retain register, binding errata, and open actual-Wilson targets** Wave 51 final dossier: 511 hash-pinned reports across 24 campaigns, merged verdict table, kill/errata register, and scope audit; all unconditional actual 4D SU(2) Wilson targets remain OPEN.
 
 ## See also
 
