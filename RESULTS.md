@@ -756,6 +756,7 @@ of the Yang-Mills mass gap.
 - **Primary page-image closure of Balaban LF2/RG1 locks, class-sharp band criteria, and the exact sharp power-sum allowance** Publisher-scan page images close the Balaban LF2/RG1 print locks; exact band algebra gives class-sharp comparison thresholds and the exact all-prefix power-sum allowance (corrected kappa=6 constant).
 - **Sharp threshold-criterion lattice for C13-L4 and actual-Wilson exact-shooting instantiation** Cross-thread sharp threshold-criterion lattice for C13-L4: exact-shooting instantiation is automatic for every h>=h1, nu=2 is critical, n0=ceil(8E/A) is sharp, and the remaining missing input is only the qualified Smith-Balaban frontier.
 - **E-Seed Handoff Reconciliation: Exact Route Atlas, Dyadic Kernel Obstruction, and Certified Cutoffs** E-seed handoff route atlas: exact constants, kernel obstruction, cutoff certificates; actual-Wilson seed remains OPEN.
+- **Lean kernel core for the repaired UV-transfer phase diagram and exact dyadic optimum** Machine-checked rational core for the repaired UV-transfer band criteria, sharp n0, and exact dyadic-gap constants (actual Wilson existence remains open).
 
 ## See also
 
