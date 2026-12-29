@@ -768,6 +768,9 @@ of the Yang-Mills mass gap.
 - **Sharp interface for the UV-wing covariance targets: normalisation-free SVG-W, exact CD-to-SVG transfer below exponent 1/2, and gauge-invariant massive-Gaussian separation** Exact interface for the three UV-wing covariance targets plus a local gauge-invariant Gaussian separation model; actual Wilson remains open.
 - **Sharpened Wilson-mixture covariance bound and non-abelian SU(2)-embedded hidden modes** Exact combinatorial sharpening of the Wilson-mixture covariance witness (constant 128(n/L)^4 -> 4n(n+1)^3/L^4) and non-abelian SU(2)/Q8/2T trace-constrained Wilson-loop hidden modes with exact rational variances.
 - **UV-wing resampling scope cards: Wilson-mixture normalization transfer, Z2 gauge-sector correction, and E/mass-gap/(H2) statements** Consumer scope cards: transfer of the sharpened Wilson-mixture bound to the n^-4 tail-cube operator (4(n+1)^4/L^4), 2x2 Z2 gauge-invariant sector corrected to 32 orbits/31 nonconstant, stale mixture constant updated; E/mass-gap/H2 statements unchanged and actual Wilson open.
+- **C17 ledger-officer audit: corrected cost<=18 baseline reconciliation, lane control, and tricube erratum candidate** Full corrected cost<=18 jet Q0=-38,000,400, Q1=-1,831,151,992, Q2=-21,234,143,413, Q3=-629,276,828,575/6 reconciled; live lane audit and tricube zero-amplitude orbit count erratum candidate recorded; actual 4D SU(2) Wilson targets open.
+- **Complete independent cost-18 connected-odd enumeration and missing tricube-bubble orbits** Independent cost-18 connected-odd enumeration: corrected inventory 399 orbits/20,768 supports; two zero-amplitude tricube-bubble orbits found; beta^18 and five monomial sums unchanged.
+- **Full beta^18 coefficient, independent replication, and tricube inventory erratum** Exact beta^18 coefficient for the corrected connected-odd coarse Wilson activity independently replicated, with a zero-amplitude inventory erratum.
 
 ## See also
 
