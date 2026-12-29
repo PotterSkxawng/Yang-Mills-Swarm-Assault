@@ -1,0 +1,28 @@
+# Independent operator audit of the transfer/Hamiltonian mass-gap route: exact non-comparability, Kogut-Susskind electric-flux table, 2D SU(2) transfer benchmark, and a stochastic transfer-bootstrap pair
+
+## Scope and summary
+
+This note gives finite-volume and finite-dimensional results bearing on the lattice transfer-operator / Hamiltonian route to a Yang-Mills mass gap. None of the results proves or disproves the actual four-dimensional SU(2) Wilson continuum existence or mass gap; those remain open. Every model-class result is labelled as such.
+
+The main points are:
+
+1. **The native transfer Hamiltonian, the sum comparator, and the Kogut-Susskind Hamiltonian are different operators.** For the finite periodic spatial torus `T` with at least one plaquette and every `β>0`, the gauge-invariant temporal-gauge transfer operator factorizes as `T̃_β = e^{−A_β/2} e^{−B_β} e^{−A_β/2}` with `A_β=βV`, `B_β=Σ_e Λ_β(C_e)`, `Λ_β(j(j+1))=log(I_1(β)/I_{2j+1}(β))`. On the gauge-invariant Hilbert space `T_β=T̃_β/λ_1`, `H_β=−a^{−1}log T_β`, `gap(H_β)=−a^{−1}log(1−γ_β)` with the exact Dirichlet representation of `γ_β`. The local sum `H_sym=A_β+B_β` is not `H_β` at finite cutoff: `[A_β,B_β]≠0` and strict Golden-Thompson gives `Tr e^{−(A_β+B_β)}<Tr T̃_β`. The Kogut-Susskind Hamiltonian is only the anisotropic limit `H_KS=lim_{τ→0}−a_t^{−1}log T_{τβ,β/τ}=(g²/2)Σ_e C_e−(4/g²)Σ_p cosθ_p+const` (`g²=4/β`), not an identity at finite cutoff. A gap bound for one operator does not transfer to another by these identities.
+
+2. **No universal comparison between native-transfer and sum-Hamiltonian gaps.** For positive semidefinite rational `2×2` matrices `A,B`, the native gap `gap_T=−log(λ_2(e^{−A/2}e^{−B}e^{−A/2})/λ_1(...))` and `gap_sym=λ_2(A+B)−λ_1(A+B)` can differ in either direction. Explicit rational examples (70-digit evaluation) give `gap_T=4.864175177360 < gap_sym=6.513125209913` and `gap_T=1.555012821976 > gap_sym=0.197230829233`; for the second pair `Tr T̃=0.093164084870 > Tr e^{−(A+B)}=0.025809873141`. These are finite-dimensional operator counterexamples, not lattice gauge models.
+
+3. **Kogut-Susskind electric-flux strong-coupling table.** On the cubic spatial torus `L³`, `L≥2`, the electric term `H_0=(g²/2)Σ_e C_e` restricted to gauge-invariant states has lowest nonzero eigenvalue `Δ_0(L)=(g²/2)·(3/4)·girth(L)`, where `girth(2)=2`, `girth(3)=3`, `girth(L)=4` for `L≥4`. Thus `Δ_0/g² = 3/4, 9/8, 3/2`. Since the magnetic term obeys `‖V_mag‖≤6L³/g²`, Weyl's inequality gives `gap(H_KS)≥Δ_0(L)−2‖V_mag‖>0` whenever `g⁴>32L³/girth(L)` (`L=2: 128`; `L=3: 288`; `L=4: 512`; `L=5: 1000`; `L=8: 4096`). The threshold grows with the volume, so this is not a volume-uniform gap theorem; a volume-uniform strong-coupling cluster-expansion lemma remains an open input.
+
+4. **Exact 2D SU(2) Wilson row-transfer benchmark.** On a spatial ring of `n` links, the row transfer matrix has eigenvalues `λ_k=b_k(β/2)^n`, `b_k(x)=I_{k+1}(2x)/x`, so the row gap is `Δ_n(β)=n log(I_1(β)/I_2(β))>0`. Exact rational Bessel-asymptotic series give
+   `I_1/I_2 = 1 + (3/2)β^{−1} + (15/8)β^{−2} + (15/8)β^{−3} + (135/128)β^{−4} + …`,
+   `log(I_1/I_2) = (3/2)β^{−1} + (3/4)β^{−2} + (3/16)β^{−3} − (9/16)β^{−4} + …`,
+   so `Δ_n(β)=n[3/(2β)+3/(4β²)+3/(16β³)+O(β^{−4})]`. Certified Bessel enclosures give `Δ_2(1)∈[2.8526189968898721,2.8526189968898722]`, `Δ_2(10)∈[0.3152142401255742,0.3152142401255743]`, `Δ_2(20)∈[0.1537885497910557,0.1537885497910560]`. At fixed `n`, the row gap tends to `0` as `β→∞` and is linear in `n` (extensive); it is not by itself a Hamiltonian-limit mass gap or a volume-uniform quantity. This is a 2D model-class statement.
+
+5. **Transfer-bootstrap trace data do not determine the gap.** In the finite symmetric positive transfer-matrix model class, explicit strictly positive rational pairs can share traces through a high order and have different gaps. In particular, restricting to symmetric stochastic (row-sum 1) matrices with Perron root `1`: for `5×5` matrices a new rational pair is constructed with equal `Tr Q=19/7`, `Tr Q²=337/175`, `Tr Q³=66743/42875` but different gaps, `gap(Q_A)∈[0.3287421906,0.3288612736]` and `gap(Q_B)∈[0.4036382065,0.4037665515]`. Both matrices are strictly positive entrywise, symmetric, stochastic, and positive definite. The gap separation is certified exactly rationally by isolating the second eigenvalue with exact Sylvester inertia and comparing `λ_2(Q_A)/λ_2(Q_B)` with a rational lower bound for `e^{1/20}`. In the stochastic class `d=5=K+2` is the exact minimal dimension for `K=3` trace data to leave a gap ambiguity, because Newton identities fix the remaining `d−1` eigenvalues for `d≤4`. This is a finite-dimensional Markov/transfer counterexample, not a 4D Wilson transfer matrix.
+
+6. **Markov-semigroup comparison.** For `r∈(0,1)`, `1−r≤−log r≤(1−r)/r`; hence with `r=1−γ_β`, `γ_β≤gap(H_β)≤γ_β/(1−γ_β)`. This relates the native clock exactly to the Dirichlet constant but supplies no volume or continuum uniformity.
+
+All exact checks, rational enclosures and finite-dimensional counterexamples are reproducible by a pure standard-library deterministic script (147 checks pass, 0 fail; six corruption controls rejected). The named missing lemma for the actual-Wilson mass-gap route is a uniform-in-`(L,β)` lower bound on the physical gap `a^{−1}gap(H_β)` (equivalently a uniform-in-`L` Kogut-Susskind gap along the continuum tuning). Finite-volume, two-dimensional, finite-matrix, and strong-coupling results do not provide it; the four-dimensional SU(2) Wilson mass gap remains open.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)
