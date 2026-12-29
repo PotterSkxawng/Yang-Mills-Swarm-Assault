@@ -802,6 +802,7 @@ of the Yang-Mills mass gap.
 - **Independent Exact Audit of the All-Groups Lift Step for Four-Dimensional Yang-Mills** Independent exact audit confirms finite graph/constant structure of the all-groups lift atom, certifies the SU(3) six-staple obstruction to verbatim SU(2) transfer, and leaves all actual-Wilson and Clay targets OPEN.
 - **Exact Certificate for the All-Groups Lift Consumer Bridge** Independent exact certificate for the all-groups lift consumer bridge, with exact constants, group/representation tables, Bessel enclosures, missing-hypothesis register, attribution/licences, and corruption controls; all actual-Wilson targets remain open.
 - **All-groups lift consumer bridge: exact constants, missing hypotheses and scope lock** Consumer bridge maps the all-groups lift to Smith defect, mass gap, split-inequality, block-Poincare and Osterwalder-Schrader consumers with exact constants and all actual-Wilson targets open.
+- **Clean-room reproducibility core for the all-compact-simple-group lift atom** Clean-room reproducibility core for the all-compact-simple-group lift atom: 48-pin manifest, 7-core deterministic replay, 74-check independent re-derivation, 20 corruption controls, static kernel pin audit; actual-Wilson ALL_G_LIFT remains OPEN.
 
 ## See also
 
