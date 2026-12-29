@@ -762,6 +762,7 @@ of the Yang-Mills mass gap.
 - **Kernel-checked finite/rational core for weighted OPE subtraction (Campaign C14)** Self-contained Lean 4 core certifies B4 OPE multiplicities, exact channel margin and unique minimal {0,4,5} subtraction, finite floor criterion/m=k^2 separator, and plaquette count; only standard axioms; actual 4D SU(2) Wilson inputs remain OPEN.
 - **Wilson OPE credit audit and top-five attack list** Updated credit audit and top-five attack list for the Wilson OPE/weighted-density/Ward/reconstruction chain, reconciling weight-6 multiplicity 889 (actual dictionary), corrected finite-volume floor 48 and boundary repairs.
 - **Sharp two-state coexistence constants at every exponent p in [0,4]** Sharp two-state coexistence constants R_p^*, D_p^* for p in [0,4]: unique maximizers proved, 55-place certified brackets computed, 70-digit erratum certified.
+- **Second-generation Lean core and statement-fidelity audit for dilation-defect and sharp CB1 constants** Post-W39 C15 rational/finite core machine-checked (105 Lean declarations, 131 exact certificate checks), including universal finite-horizon envelope inversion, all-K tower ratio, quotient/weight constants, sharp CB1 threshold enclosures, and certified two-state bracket/erratum checks.
 
 ## See also
 
