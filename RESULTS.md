@@ -740,6 +740,8 @@ of the Yang-Mills mass gap.
 - **Closed all-degree-2 support-growth theorem and repair of the degree-2 multi-sheet tail bound** Exact injection proves N_n <= 6*5^{n-1} for closed all-degree-2 plaquette supports; restores the embedded degree-2 tail bound B_deg2 <= 1.538812106e-5 at beta=0.539 (unrestricted counterexample 105>30 remains).
 - **One-tripled-plaquette F=18 caps: exact census and amplitude** Exact F=18 one-tripled-plaquette census and amplitude (24 caps, one orbit, conn_w=2170/81, new positive shell term); fixed-coupling finite combinatorics only.
 - **F=18 residual multi-sheet caps: tripled and four-doubled amplitudes, cube-base emptiness** Exact F=18 tripled (24; 2170/81 each) and four-doubled (96; 26116/2187 each) multi-sheet cap amplitudes with cube-base emptiness; updates F=18 k in {1,2} aggregate to 1197989696/2187.
+- **Adversarial audit of strong-coupling representation and weighted multi-sheet tail claims** Independent adversarial audit confirms the strong-coupling representation and tail constants (70/70 exact checks), repairs one loop-gas proof-architecture gap and registers errata on a stale certificate row, an inherited cube-count comparison and a sibling tail-ratio line.
+- **Strong-coupling consumer boxes for E, lattice mass gap, and (H2)_diag (v3 all-known-low-shell certificate)** Consumer-ready v3 strong-coupling boxes: corrected all-known-low-shell lattice-gap margin 1.007628277e-6 (T0=11608, gap 5.8356e-5), E-portal n_crit=783, exact cost-20 A20/Borel ledger, and actual-Wilson scope wall OPEN with 20 line-locked errata.
 
 ## See also
 
