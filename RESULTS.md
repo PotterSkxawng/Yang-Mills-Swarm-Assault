@@ -819,6 +819,8 @@ of the Yang-Mills mass gap.
 - **Exploitation Priority Cards - C16-C20 Moonshot Cluster** C16-C20 exploitation priority pack: 100 slots / 40 ledger items classified, 20 decision cards, 16/16 W53 locks verified, C16 finite-scope ledger terminal with G53-16 OPEN, C17-C20 all OPEN.
 - **Independent rerun and audit of strongest C01-C05 exact and spectral computations** earlier report independent computation audit: 90/90 from-scratch exact checks; errata table for C01-C05; actual-Wilson ledger rows unchanged.
 - **Independent clean-room reproduction of headline finite exact checkers and pinned hashes** Reproducibility audit: eight finite exact checkers rerun clean-room at claimed pass counts, 16 pinned hashes verified, pending-candidate packaging and provenance flags recorded; actual Wilson targets remain open.
+- **Lean statement fidelity and canonical module map** Public-tree statement-fidelity and Lean module-map audit: 37/37 checks, canonical 94-group map, two broken imports, ten duplicate qualified declarations, and scoped policy patches; actual 4D Wilson remains OPEN.
+- **Lean public CI audit: public Lean tree and Wave 52 Lean submissions** Independent static CI audit of the public Lean tree and Wave 52 inbox Lean submissions finds five unresolved imports, a duplicated C11 core with partial audit coverage, stale documentation and paths, and four pre-merge submission audit blockers.
 
 ## See also
 
