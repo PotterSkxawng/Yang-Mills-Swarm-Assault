@@ -713,6 +713,8 @@ of the Yang-Mills mass gap.
 - **Unconditional beta=1 finite-slice truncation bound at order 12 and one-scalar reduction of the order-10 certificate** Unconditional order-12 finite-slice truncation certificate at beta=1 (theta_12<delta) and exact reduction of the order-10 certificate to one scalar single-flux top-eigenvalue bound <=1.82; moving principal tuned box remains OPEN.
 - **Independent red-team audit: fixed beta=1 Wilson trace ceilings and truncation/tail bounds** Independent audit of fixed-slice beta=1 Wilson ceilings and truncation/tail bounds.
 - **Independent replication and scope audit of finite-slice Wilson transfer tails, sector optima, Fourier-band tails, and conditional consumer bounds** Independent 117/0 replication confirms finite-slice Wilson transfer ceilings, sector/Fourier-tail improvements, threshold/testbed constants and conditional consumer bounds; three text errata issued; moving-box targets remain open.
+- **Complete time-set classification for principal-box (CTL)_s trace limits: bounded-accumulation-at-zero counterexample** Time-set classification under (U) is now iff (unbounded or positive accumulation); bounded-at-zero sets fail via an explicit finite-counting and reflection-positive counterexample; actual 4D SU(2) Wilson remains open.
+- **Principal-box L4 fibre/OS route collapse, analytic-kernel theorem and 4D U(1) separator** C02-L4: route-collapse minimal-missing-lemma theorem (U)_ray; fibre/OS analytic-kernel theorem on (r-1)-slice boundary space; clock/volume repairs; 4D U(1) gauge-action separator t_U=1/(m+1).
 
 ## See also
 
