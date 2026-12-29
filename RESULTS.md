@@ -748,6 +748,10 @@ of the Yang-Mills mass gap.
 - **Compressing the actual-Wilson O4c/LOC2 chain: added-family discharge, complex-background operator localization, and exact constants** Conditional O4c/LOC2 chain compressed to printed Balaban inputs with the added-family gap discharged; 78/78 exact checks pass; self-contained actual-Wilson O4c remains OPEN.
 - **Complex-B holomorphy in Balaban's Renormalization Group II: page-locked print verdict and independent proof** Page-locked print verdict and independent proof of complex-B holomorphy of Balaban RG2 Lemmas 1-2 (source-level; actual-Wilson targets remain open).
 - **Certified two-sided improvement of the inner-bidisc Cauchy-min constant** The inner-bidisc Cauchy-min constant bracket is improved to 1.010 < kappa_* <= 1.283 with certified interval arithmetic and an explicit polynomial witness.
+- **Weighted-Dini dichotomy for neutral cascades, signed-noise boundary, and eigenvalue-one visibility corrections** Boundary red-team: signed alternating noise removes the positive p=1 threshold; weighted-Dini iff for pure-neutral cascades (rate log N/log log N not sharp); corrected eigenvalue-one visibility theorem and counterexamples.
+- **Consumer scope contract for O4c/LOC2, c2_infinity = B_L and B_eff: exact E/mass-gap/H2 statements, repaired constants, and overclaim audit** Consumer scope contract for the existence-side chain: E-GATE to gap floor and exact H2 feasible-set theorem with rational certificates; actual-Wilson targets remain open.
+- **Pinned Determinant-Cascade Crossing Loci and Top-Five Concrete Attacks for O4c/LOC2, c2_infinity = B_L, and B_eff** Exact determinant-cascade crossing loci for pinned single-plaquette and two-plaquette tails, a line-locked external no-entry verdict, and a credited top-five attack list for the O4c/LOC2/c2/B_eff chain; actual-Wilson targets remain OPEN.
+- **Exact theta-function law and subsequence separator for the 2D SU(2) Wilson lattice torus defect** 2D SU(2) Wilson lattice-gauge torus defect: exact character expansion, shifted theta double-scaling law, certified threshold bracket and subsequence separator; 2D testbed only.
 
 ## See also
 
