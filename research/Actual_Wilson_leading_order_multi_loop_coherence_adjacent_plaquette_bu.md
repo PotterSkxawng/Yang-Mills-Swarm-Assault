@@ -1,0 +1,30 @@
+# Actual-Wilson leading-order coherence for adjacent multi-loop coarse observables
+
+## Summary
+
+Exact leading-order (order `beta_W`) calculations in actual four-dimensional SU(2) Wilson lattice gauge theory are performed for two gauge-invariant multi-loop coarse observables built from two adjacent coarse plaquettes sharing one coarse link: the multi-trace butterfly product and the linear superposition of their fundamental character traces. At cube sides `n'=4,6` the butterfly has exactly `17` leakage types on `5 n'^2` anchors and reproduces the single-coarse-plaquette 17-type Gram matrix and coherence ratio `R_coh^(1)=n'(7n'^2+8)/(5n'+8)` (`120/7` at `n'=4`, `780/19` at `n'=6`). The superposition has `34` types on `10 n'^2` anchors and is the orthogonal direct sum of two single-plaquette systems, with the same coherence ratio. Strict nested cut-state pairs have zero aggregate inner product at `O(beta_W^2)` for both observables. The exact union cube-touch count gives leading weighted coefficients `L/beta_W^2=(5n'+8)/[16 n'(n'^2+6n'+7)]`, `W/beta_W^2=(7n'^2+8)/[16 n'^2(n'^2+6n'+7)]`, strictly below the corrected single-plaquette values; no weighted counterexample growth from the product-Gaussian testbed is realized.
+
+## Claims and labels
+
+- **PROVED (exact finite rational/design computation, actual 4D SU(2) Wilson, leading order `beta_W`, finite no-wrap torus, `n'=4,6`):**
+  1. Butterfly `g_B = chi_{1/2}(V_P1) chi_{1/2}(V_P2)` with `P1=[0,2]^2`, `P2=[2,4]x[0,2]`, sharing coarse link `(2,0)-(2,2)`: nonzero at `80` anchors (`n'=4`) and `180` anchors (`n'=6`), `17` exact Q-types, type counts `n'^2` (one corner type) plus four single-edge blocks `(n'-1)^2, n'-1, n'-1, 1`; five cut states with aggregate Gram one corner diagonal `n'^4/16`, four single-edge diagonals `n'^2(n'^2+2)/16`, and one nonzero cross-state entry `n'^4/16` (top-P2 vs right-P2 half-state at the NE corner of P2). No strict nested cut-state pair exists.
+  2. `D=n'(5n'+8)/16`, `N=n'^2(7n'^2+8)/16`, `R_coh^(1)=N/D=n'(7n'^2+8)/(5n'+8)`. Exact values: `n'=4: D=7, N=120, R=120/7`, state diagonals `(16,18,18,18,18)`, cross `16`; `n'=6: D=57/4, N=585, R=780/19`, diagonals `(81,171/2,171/2,171/2,171/2)`, cross `81`.
+  3. Superposition `g_S = chi_{1/2}(V_P1) + chi_{1/2}(V_P2)`: `160` anchors (`n'=4`), `360` (`n'=6`), `34` types forming the orthogonal direct sum of the two single-loop 17-type systems; all cross-loop aggregate inner products vanish at `n'=4,6`; `D=2D_single`, `N=2N_single`, same `R_coh^(1)`; all strict nested union-support cut-state pairs have zero aggregate inner product at `n'=4,6`.
+  4. Exact norms `||g_B||^2=1`, `||g_S||^2=2`; support base lists have `7` sites (single) and `12` sites (union). Exact union cube-touch polynomial `N_touch^union(n')=n'^2(n'^2+6n'+7)` (`92,306,752,1550,2844,4802,7616` for `n'=2..8`, direct brute-force agreement at `n'=4,6`); corrected single-plaquette BASE count `n'^2(n'+1)(n'+3)` (`560` at `n'=4`, `2268` at `n'=6`).
+  5. Leading weighted coefficients for both `g_B` and `g_S`: `L/beta_W^2=(5n'+8)/[16 n'(n'^2+6n'+7)]`, `W/beta_W^2=(7n'^2+8)/[16 n'^2(n'^2+6n'+7)]` (`n'=4: 7/752, 15/1504`; `n'=6: 19/3792, 65/11376`; `n'=8: 3/952, 57/15232`), with exact `W=R_coh L/n'^2`. Limits `n'^2 L/beta_W^2 -> 5/16`, `n'^2 W/beta_W^2 -> 7/16`; values strictly below the corrected single-plaquette coefficients (`n'=4: 1/80, 3/224`; `n'=6: 19/3024, 65/9072`).
+- **PROVED-CONDITIONAL / scope:** general even-`n'` polynomial formulas follow from the same local 17-type classification; the certified exact tables here are at `n'=4,6`. All-order actual-Wilson `R_coh<=C n'^3`, all-order weighted coherence, seam/common-mode summability, uniform fibre margin, transport, mass gap and continuum limits remain `OPEN`.
+- **Testbed comparisons only (not actual Wilson):** product-Gaussian sharp `C=1`; corrected 4-star weighted numerator `1044495/1572608` (`<2/3<` superseded diagonal-only `1048591/1572608`, gap `16/6143`); star8 weighted values `2/3,6/7,1,10/9,6/5` at `n'=4,6,8,10,12` with supremum `2`; dense reflection-positive Gaussian `R_coh(16,1,16)=720/47` and weighted common mode `W=Theta(n'^2)`. None is lifted to actual Wilson. In particular the actual-Wilson leading weighted coefficient `15/1504` at `n'=4` is far below the testbed constant `2`, and vanishes as `beta_W^2/n'^2`; it neither proves nor refutes a uniform finite-coupling weighted constant.
+
+## Exact checks and constants
+
+- The 120-element binary-icosahedral 11-design SU(2) moment engine is exact for all link degrees `<=11`; all Q-type coefficients and Gram entries are computed as exact `Fraction`s; inner products reduce to exact rationals and agree with the inherited 17x17 table (`/16` integers).
+- Stale vertex-touch single-plaquette count `n'^2(n'+2)^2` (`576` at `n'=4`, `2304` at `n'=6`) differs from the correct BASE base-site count `n'^2(n'+1)(n'+3)` (`560`, `2268`); weighted values using the stale count (`7/576`) are rejected by the checks.
+- Reproducible check suite: pure Python 3 standard library, deterministic, exact `Fraction`; output `TOTAL PASS=69 FAIL=0`, `ALL MULTILOOP WILSON CHECKS PASSED`. It includes corruption controls that reject an injected nested inner product `1/16`, the stale vertex-touch `7/576`, a mutated coherence ratio `121/7`, and the old diagonal-only 4-star value.
+
+## Scope
+
+Every positive mathematical statement concerns actual four-dimensional SU(2) Wilson lattice gauge theory on a finite no-wrap periodic torus only at the leading nonvanishing order in the convergent character expansion `beta_W -> 0`. It is not an all-order or all-observable coherence theorem, not a statement at moderate or large coupling, and does not address existence of a continuum limit, mass gap, or any Clay problem claim. Testbed/model-class entries are explicitly separated and never presented as Wilson proofs.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)

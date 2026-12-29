@@ -771,6 +771,7 @@ of the Yang-Mills mass gap.
 - **C17 ledger-officer audit: corrected cost<=18 baseline reconciliation, lane control, and tricube erratum candidate** Full corrected cost<=18 jet Q0=-38,000,400, Q1=-1,831,151,992, Q2=-21,234,143,413, Q3=-629,276,828,575/6 reconciled; live lane audit and tricube zero-amplitude orbit count erratum candidate recorded; actual 4D SU(2) Wilson targets open.
 - **Complete independent cost-18 connected-odd enumeration and missing tricube-bubble orbits** Independent cost-18 connected-odd enumeration: corrected inventory 399 orbits/20,768 supports; two zero-amplitude tricube-bubble orbits found; beta^18 and five monomial sums unchanged.
 - **Full beta^18 coefficient, independent replication, and tricube inventory erratum** Exact beta^18 coefficient for the corrected connected-odd coarse Wilson activity independently replicated, with a zero-amplitude inventory erratum.
+- **Symmetric shared-half coupling breaks product-law C=1 coherence: exact 3/2 counterexample** Exact shared-half Gaussian counterexample gives R_coh=(3/2)n'^3 for adjacent collinear paths, showing cross-path independence is load-bearing in the product-law C=1 coherence theorem.
 
 ## See also
 
