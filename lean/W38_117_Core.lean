@@ -1,7 +1,11 @@
 -- report-117 (C07 F1) machine-checkable finite arithmetic core (core Lean 4, no Mathlib).
 -- These theorems certify the finite integer identities used in the campaign's
--- multi-sheet counterexamples and degree-2 link-matching table.  They are
--- checked by the Lean kernel (decide) or compiler (native_decide).
+-- multi-sheet counterexamples and degree-2 link-matching table.
+--
+-- Kernel-only repair: the three theorems that previously used `native_decide`
+-- (and hence depended on generated compiler-trust axioms) are now proved by
+-- the kernel `decide` tactic; all theorems in this file are axiom-free or use
+-- only standard axioms.  The theorem names and statements are unchanged.
 
 def fact : Nat → Nat
   | 0 => 1
@@ -17,18 +21,18 @@ theorem doubled_cube_counterexample :
 /-- Tripled unit cube counterexample B count from report-101: 12*(6*3*2^5)*6^12. -/
 theorem tripled_cube_counterexample_B :
     12 * (6 * 3 * 2 ^ 5) * 6 ^ 12 = 15045919506432 ∧
-    15045919506432 > 3 * 5 ^ 17 := by native_decide
+    15045919506432 > 3 * 5 ^ 17 := by decide
 
 /-- The all-k-cycle family beats the old 3*5^(6k-1) bound for k=4. -/
 theorem cubeFamily_k4 :
     cubeFamily 4 = 20446719959719867318272 ∧
-    cubeFamily 4 > 3 * 5 ^ 23 := by native_decide
+    cubeFamily 4 > 3 * 5 ^ 23 := by decide
 
-/-- ... and for k=5,6,7 (native_decide handles the large powers). -/
+/-- ... and for k=5,6,7 (kernel `decide` handles the large powers; no compiler trust). -/
 theorem cubeFamily_k5_k7 :
     cubeFamily 5 > 3 * 5 ^ 29 ∧
     cubeFamily 6 > 3 * 5 ^ 35 ∧
-    cubeFamily 7 > 3 * 5 ^ 41 := by native_decide
+    cubeFamily 7 > 3 * 5 ^ 41 := by decide
 
 /-- Exact degree-2 link weights L(k,k)=2^k/(k+1) at k=1..4 (cross-multiplied). -/
 def Lnum (k : Nat) : Nat := 2 ^ k
@@ -61,4 +65,5 @@ theorem cubeFamily_F_even (k : Nat) : (6 * k) % 2 = 0 := by omega
 #print axioms cubeFamily_k4
 #print axioms cubeFamily_k5_k7
 #print axioms Ldeg2_values
+#print axioms link_cube_count_12
 #print axioms cubeFamily_F_even

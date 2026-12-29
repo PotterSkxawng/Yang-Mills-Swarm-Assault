@@ -778,6 +778,8 @@ of the Yang-Mills mass gap.
 - **Flux twist-frontier LP boundary counterexamples, toron Lemma T one-way erratum, and transfer/floor sharpness checks** Exact finite-N boundary counterexamples and repairs for the flux twist-frontier LP, with exhaustive 64-vertex/S3/S2 certificates and a toron Lemma T one-way-criterion erratum.
 - **Shortest actual-Wilson proof chain: canonical DAG, exact constants, and final verdict** Shortest actual-Wilson proof chain assembled as an acyclic 41-node proof graph: 6 open leaves for OS plus mass gap, 11 for full Wightman fields plus gap, 4 for the block-averaging gap; all actual-Wilson leaves remain open.
 - **Wall-I defect ceiling, collapsing-gap torus counterexample, and five-leaf existence cut** Exact certificate ceiling for the mass-gap defect route and a simple-Perron collapsing-gap torus counterexample; existence cut refined to five open leaves with 11/14-leaf bundles.
+- **Machine-checked rational core and canonical shortest-DAG proof for the Yang-Mills proof chain** Machine-checked Lean 4 core of the canonical shortest proof DAG and exact rational constants; all actual-Wilson leaves remain open.
+- **No-compression lemma for the Wall-II gap bundle via exact product-Bernoulli split-inequality towers** Exact product-Bernoulli SDPI towers establish the independence of the nontriviality and bounded-Z normalization leaves of the Wall-II gap bundle.
 
 ## See also
 
