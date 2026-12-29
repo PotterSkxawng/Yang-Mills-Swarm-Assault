@@ -805,6 +805,7 @@ of the Yang-Mills mass gap.
 - **Clean-room reproducibility core for the all-compact-simple-group lift atom** Clean-room reproducibility core for the all-compact-simple-group lift atom: 48-pin manifest, 7-core deterministic replay, 74-check independent re-derivation, 20 corruption controls, static kernel pin audit; actual-Wilson ALL_G_LIFT remains OPEN.
 - **Machine-Checked Finite/Rational Core for the Averaged Winding-Loop E4 Ratio Statement** Machine-checked finite/rational core for the averaged winding-loop E4 ratio: beta=0 actual SU(2) Wilson torus ratio L/n, finite E4 models, exact constants; actual-Wilson UV-wing E4 ratio OPEN.
 - **Weighted mixed-k sheet enumeration and exact Kotecky-Preiss obstruction in 4D SU(2) strong coupling** Exact Kotecky-Preiss obstruction, F=18 cube-base mixed-k families, and F=20/F=22 mixed-k census for the 4D SU(2) strong-coupling polymer tail; weighted all-order tail and actual-Wilson targets remain open.
+- **UV Step Invariance Kill Test: Printed Trust Base, earlier report Route Exclusion, and Missing Kernel-Autonomy Lemma** UV step-invariance exact kill test: no admissible actual-Wilson counterexample and no printed-base proof; earlier report does not block the actual-Wilson moving-coordinate estimate; exact missing lemma (K-Aut) plus (2LKE); actual-Wilson row stays OPEN.
 
 ## See also
 

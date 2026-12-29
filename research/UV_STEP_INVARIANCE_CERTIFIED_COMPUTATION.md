@@ -1,0 +1,46 @@
+# Certified Computation for Actual-Wilson UV Step Invariance: Printed Trust Base, Moving-Threshold Witness Exclusion, and Exact Repair Table
+
+## Summary card
+
+- **Main claims and labels.**
+  1. `PROVED` (source line-lock, 27 exact tokens at a pinned TeX SHA-256): the printed trust base gives only coupling-increment estimates (DS1) `|β^B_{j+1}(g_0,…,g_j)−b_j| ≤ C_1 g_j²(1+\log(1/g_j))^{20}` with step-indexed, coupling-independent `b_j`, and (DS2) `B_n=Σ_{j<n}b_j`, `|B_n−c_G n\log L|≤E`; the two-loop proposition identifies `b_k=\lim_{g→0+}β(g)` with the Gaussian `\log Z^{(k)}` coefficient alone (independent of coupling, depth, torus, but still step-indexed); the second-moment lemma prints `b_j=c[\log Z^{(j)}]`; the one-loop theorem prints only the cumulative bound; the band lemma and the `u>e^{18}` monotonicity lemma are conditional consequences; `(B4)` is a coupling comparison reading, not a step equality. No printed line states `b_j≡b`, `b_j=A_L`, or a cross-step equality of `\log Z^{(j)}`.
+  2. `PROVED` (exact rational replay; abstract two-scale moving-CFN class only, not 4D Wilson): the `M=32` witness `A=10^{-8}`, `U_*=1`, `C_r=A/(8·2^{32})=1/3435973836800000000`, `u_0=3269017`, `r_0=3u_0/5` satisfies every printed hypothesis of the abstract two-scale theorem (`max` threshold `=1=U_*`, general `C_v=A/2`, `U_*`-only margin equality, exact `\ln u_0∈[14.9999998819556,14.9999998883709]`, residual cap lower bound `9,267,340.84>r_0=1,961,410.2`), yet violates the displayed step bounds: `u_1/u_0=2/5<1/2` and `|u_0−u_1|/(A+C_r)=1.9614102×10^{14}`.
+  3. `PROVED` (exact rational repair exclusion and printed-domain collar): the witness lies below the peak `e^{15}∈[3269017.29586,3269017.37299]` of `u^{-2}(1+\ln u)^{32}`; the uniform margin fails by `C_vΦ_{32}/A=2^{93}/e^{30}=1.5921170×10^{25}≫1`. Since `γ≤e^{-10}` implies `u_k≥γ^{-2}≥e^{20}`, with exact bounds `e^{15}<e^{18}<e^{20}` and `e^{20}/2>e^{15}`, the peak mechanism is impossible on the printed domain (`M=20` peak `e^9`, `M=32` peak `e^{15}`). Hence the witness does **not** block the moving-coordinate absorbing estimate on the printed trust base; it refutes only the imported `U_*`-only threshold, repaired by `U_*≥e^{M/2−1}` or `Φ(U_*)=sup_{u≥U_*}u^{-2}(1+\ln u)^M`.
+  4. `PROVED` (certified `Φ` table, exact `A_L(13)=0.952906917896`, `B_L(13)=0.149213105998`): allowed `C_v≤A_L/(2Φ(U_*))` is `5.48×10^{-26}` at the printed floor `U_*=e^{20}` (M=32), `0.1213` at `10^{29}`, `2.0469-2.0471` at the route-numerical `10^{29.8}`, and `4.1639` at `10^{30}`; at `U_*=1` the margin is violated by `1.592×10^{25}`. The quantitative margin at the actual `U_*` remains an independent actual-Wilson analytic input.
+  5. `PROVED` (exact structure and testbed): `b_j≡b` plus the cumulative bound forces `b=A_L` exactly; the cumulative bound alone does not (`b_j=A_L+(−1)^j` satisfies it with `E=1` but is nonconstant). An exact rational 8-step stationary moving-CFN orbit (`A=1, B=3/5, ρ=1/2, C_r=10^{-40}, U_*=10^{31}, u_0=10^{32}, M=32`) satisfies the exact residual identity `e_k=B(1/v_k−1/u_{k+1})+(a_k+c_k)(1/u_{k+1}−1/u_k)−r_k`, all margin/step bounds (`C_a=23/60, C_c=33/40, L_a=31/30, C_v≤28.24166667`, margin `0.0909309≤1/2`), and `max|e_k|=1.5833×10^{-65}`. Model-class only.
+  6. `OPEN`: the kill test does not fire. No exact admissible actual-Wilson counterexample to a displayed step bound exists on the printed trust base, and `b_j=A_L`/`(SI+)` is not proved there. Exact missing inputs: kernel autonomy `(K-Aut)` (`F_2^{(k)}=F_2^{(0)}`, weaker scalar form `b_k≡b`), the two-loop kernel expansion `(2LKE)` (`|β^B_{j+1}−b_j−c_{2,j}g_j²|≤C g_j^4(1+\log(1/g_j))^M`, not extractable from the printed `g²(1+\log(1/g))^{20}` estimate), and the quantitative margin at the actual `U_*`.
+- **Scope:** exact rational/interval computation, source line-locking, and abstract/model-class difference-equation algebra only. No actual 4D SU(2) Wilson theorem, counterexample, continuum, or mass-gap claim; no row promotion; actual-Wilson step invariance remains `OPEN`.
+- **Constants:** `c_G=11/(3π²)`, `A_L=c_G\log L`, `A_L(13)=0.952906917896`, `B_L(13)=0.149213105998`; `e^9=8103.083928`, `e^{15}∈[3269017.29586,3269017.37299]`, `e^{18}∈[65659817.9,65659971.0]`, `e^{20}∈[485152859,485165409]`; `Φ_{32}(1)=16^{32}e^{-30}=3.1842341×10^{25}`; `Φ_{32}(10^{29.8})∈[0.232747,0.232771]`; `C_r=1/3435973836800000000`, `C_v=1/200000000`, `r_0=1961410.2`, `|du|/K=1.9614102×10^{14}`; `C_c=33/40`, `C_a=23/60`, `L_a=31/30`; block-spin `17/72`, `3624365/3258288`, `1362750495/305166356`.
+- **One-line public summary:** A 108-check exact rational certificate line-locks Smith's printed trust base, replays the `M=32` moving-threshold witness, proves it is excluded by the printed domain `u≥e^{20}>e^{15}` (so it does not block the moving-coordinate absorbing estimate), tabulates the repaired `Φ(U_*)` margin, verifies an exact rational moving-CFN orbit, and confirms the kill test does not fire because `b_j=A_L`/`(SI+)` need the unprinted kernel-autonomy `(K-Aut)` and two-loop `(2LKE)` inputs.
+
+## 1. Printed trust base
+
+| Object | Printed source (`sec03.tex`) | Content / role |
+|---|---|---|
+| Coupling increments (DS1)/(DS2) | Prop. 4.9, L719-736 | `|β^B_{j+1}(g_0,…,g_j)−b_j| ≤ C_1 g_j²(1+\log(1/g_j))^{20}`, `b_j` coupling-independent and step-indexed; `B_n=Σ_{j<n}b_j`, `|B_n−c_G n\log L|≤E`. |
+| Two-loop remainder | Prop. 4.15, L1161-1168 | `b_k=\lim_{g→0+}β(g)` equals the coefficient of `\log Z^{(k)}` alone; independent of coupling, depth, torus; **not** of step index. |
+| Second moment / constant curvature | Lemma 4.14, L1339-1340, L1412-1423 | `b_j=c[\log Z^{(j)}]` in units of step `j+1`; `B_n=c[Φ_n]`. |
+| One-loop coefficient | Thm 4.24, L2465-2470 | Cumulative `|B_n−c_G n\log L|≤E` for every `n≥0`; no individual-step statement. |
+| Gamma constraint | eq. (4.7), L606-611 | `0<γ≤\min(γ_B,e^{-10})`, `4Eγ²≤1`, `C_1γ²(1+\log(1/γ))^{20}≤½A_L` ⇒ admitted `u=g^{-2}≥γ^{-2}≥e^{20}`. |
+| Window band | Lemma 4.25, L2495-2517 | `½A_L(n−k)−2E≤u_k−u_n≤(3/2)A_L(n−k)+2E`; uses DS1+DS2, no sign of individual increments. |
+| Monotonicity | Lemma 4.26, L2519-2543 | `f(x)=x^{-1}(1+½\log x)^{20}` decreasing for `\log x>18`; `u≥½γ^{-2}≥½e^{20}>e^{18}`. |
+| Coupling hypothesis `(B4)` | L213-228, Remark 4.7 L558-598 | large-field / two-sided coupling comparison reading, not a `b_j` formula. |
+
+No line in the printed source states `b_j=b`, `b_j≡b`, `b_j=A_L`, or `C^{(k)}=C`.
+
+## 2. The `M=32` witness and why it does not block the actual-Wilson estimate
+
+The function `φ_M(u)=u^{-2}(1+\ln u)^M` has derivative sign factor `M−2(1+\ln u)`: it increases up to `u=e^{M/2−1}` (`e^{15}` for M=32, `e^9` for M=20) and decreases afterwards. The exact rational witness at `U_*=1` (`u_0=3269017<e^{15}`, `r_0=3u_0/5`, `C_r=1/3435973836800000000`) satisfies all `U_*`-only inequalities and the residual bound, yet gives `u_1/u_0=2/5<1/2` and `|u_0−u_1|/(A+C_r)=1.9614102×10^{14}`. It is therefore an exact counterexample in the abstract two-scale class, but not admissible for actual Wilson: the printed `γ≤e^{-10}` forces `u_k≥e^{20}`, and `e^{20}/2>e^{15}>e^9`; on `[e^{20},∞)` the function is strictly decreasing, so the `U_*`-only margin is equivalent to the uniform margin. Replacing the margin by `C_vΦ(U_*)≤A/2` with `Φ(U_*)=sup_{u≥U_*}φ_M(u)` (or adding `U_*≥e^{M/2−1}`) repairs the abstract theorem and rejects the witness by `1.592×10^{25}`. At the route-numerical scale `U_*~10^{29.8}` the allowable `C_v` is about `2.05`; at the printed floor `e^{20}` it is `5.48×10^{-26}` (M=32), so the quantitative margin at the actual `U_*` remains a genuine actual-Wilson analytic input.
+
+## 3. Structure, kill-test verdict, and missing lemmas
+
+- `b_j≡b` plus the cumulative bound gives `|n(b−A_L)|≤E` for all `n`, forcing `b=A_L`; conversely `b_j≡A_L` gives `B_n=nA_L`. But the cumulative bound alone does not imply it: `b_j=A_L+(−1)^j` satisfies it with `E=1` and is nonconstant. The printed source keeps the step index in `b_j=c[\log Z^{(j)}]`; the exact block-spin model shows `b_0<b_1<b_2` (`17/72`, `3624365/3258288`, `1362750495/305166356`), model-class only.
+- Kill test: no exact admissible actual-Wilson counterexample to a displayed step bound; no printed-base proof of `b_j=A_L`/`(SI+)`. The missing inputs are **`(K-Aut)`** (step independence of `(C^{(k)},V^{(k)},W_1^{old,(k)},W_2^{old,(k)})`, weaker scalar form `b_k≡b`), **`(2LKE)`** (`|β^B_{j+1}−b_j−c_{2,j}g_j²|≤C g_j^4(1+\log(1/g_j))^M`, not extractable from the printed `O(g²(1+\log(1/g))^{20})` bound), and the quantitative margin at the actual `U_*`.
+
+## 4. Reproduction
+
+A deterministic pure standard-library Python script (108 checks, 0 failures, 9 corruption controls) runs in a few seconds of CPU, reads the named local TeX snapshot read-only, and uses exact rational `Fraction` interval arithmetic throughout: atanh/Taylor series with geometric tails for `\ln` and `e^x`, Machin's formula for `π`, integer powers for `\log Z^{(j)}`-free constants, and exact rational orbit arithmetic. No floating-point value decides any inequality; decimal displays are informative only.
+
+---
+
+**Archive context:** [README](../README.md) | [Research index](INDEX.md) | [Attack map](../docs/ATTACK_MAP.md) | [Evidence policy](../docs/EVIDENCE_POLICY.md) | [Errata](../ERRATA.md)
