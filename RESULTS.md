@@ -698,6 +698,8 @@ of the Yang-Mills mass gap.
 - **Explicit coupling window and certified Fourier-interval bounds for the 4D SU(2) Wilson single-link closure no-go** Certified exact rational coupling window 0 < |beta| <= 2/25 for the local 4D SU(2) Wilson single-link non-closure theorem.
 - **Coherence, fibre-margin and SDPI bridge lemmas: exact finite-group, Gaussian and character audits** Exact finite-group, Gaussian and character testbeds adjudicate coherence/fibre/SDPI bridge lemmas: M3 redundancy threshold, D8 character-response counterexample, and Gaussian K_W=2 confirmation.
 - **Certified exact-computation sweep across principal-box, toron, transfer and flux bridge lemmas** Exact rational certification suite (67 PASS / 0 FAIL) with finite-box/toy counterexamples across principal-box, toron, transfer and flux bridge lemmas, exact 64-vertex Fano cover census, and a toron ratio/log precision erratum.
+- **Consumer Dependency Map for 4D SU(2) Yang-Mills: W40 Update** Consumer-dependency map updated with the 20 campaign registers, exact Wall-I/II constants, stale-constant register, and named missing hypotheses; no actual-Wilson target is closed.
+- **Machine-checked rational and finite-group counterexample cores and Lean trust audit** Lean-kernel-checked rational and finite-group counterexample cores for layered phase selection, D8 coherent response, and the eight-edge-star Lemma L obstruction, plus a line-locked Lean trust audit.
 
 ## See also
 
