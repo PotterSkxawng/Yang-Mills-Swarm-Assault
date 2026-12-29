@@ -705,6 +705,8 @@ of the Yang-Mills mass gap.
 - **Final-Synthesis Clean-Rerun Package: Hash-Pinned Manifest, Exact Dependency List and Independent Constant Re-derivation** Clean-room rerun package certifies 15 pinned Wave 40 check scripts (5 final-synthesis, 10 headline exact checks), re-derives 34 constants/invariants in fresh code, and detects 3/3 tamper controls; all actual-Wilson targets stay OPEN.
 - **opening kill threshold: fixed-slice Wilson ceiling mechanism dies at beta_*=(ln 114688)/6, with a sign-flip countermodel** The accepted beta=1 fixed-slice Wilson ceiling mechanism is strictly below 1/8192 for all beta >= (ln 114688)/6 = 1.941661779..., while a finite-dimensional two-sided-class countermodel shows the certificate sign is non-monotone in beta; six kill-tested W41 openings and a no-overclaim actual-Wilson status are recorded.
 - **Chief Referee Audit C17-C20: exact-series constants, coherence checks, consumer contract, and public-claim standards** Referee audit C17-C20 and global standards: full cost-18 beta18/jet confirmed; stale partial vector and two public stale claims flagged; three coherence FAILs traced to a factor-256 test-normalization bug; K=238 a=6/5 printed constant not independently reproduced.
+- **Global W39 Headline-Constant Registry and Conflict Certification** Global constant registry and conflict certification (26 canonical entries, 10 conflict/resolution records, 6 symbol collisions) added.
+- **Lean statement fidelity audit and canonical module map** A statement-fidelity audit of the public Lean tree and docs delivered a canonical module map, stale-threshold and broken-path corrections, and a draft-challenge statement counterexample; actual Wilson targets remain open.
 
 ## See also
 
