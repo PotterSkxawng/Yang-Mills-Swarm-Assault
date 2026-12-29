@@ -757,6 +757,8 @@ of the Yang-Mills mass gap.
 - **Sharp threshold-criterion lattice for C13-L4 and actual-Wilson exact-shooting instantiation** Cross-thread sharp threshold-criterion lattice for C13-L4: exact-shooting instantiation is automatic for every h>=h1, nu=2 is critical, n0=ceil(8E/A) is sharp, and the remaining missing input is only the qualified Smith-Balaban frontier.
 - **E-Seed Handoff Reconciliation: Exact Route Atlas, Dyadic Kernel Obstruction, and Certified Cutoffs** E-seed handoff route atlas: exact constants, kernel obstruction, cutoff certificates; actual-Wilson seed remains OPEN.
 - **Lean kernel core for the repaired UV-transfer phase diagram and exact dyadic optimum** Machine-checked rational core for the repaired UV-transfer band criteria, sharp n0, and exact dyadic-gap constants (actual Wilson existence remains open).
+- **Taylor-order-resolved weighted channel margin and the first-order dimension-6 obstruction** Taylor-order-resolved OPE channel margin: corrected threshold kappa<2 (sigma=max(1,kappa)) and obstruction to the first-order d_C=6 sigma=0 upgrade.
+- **Continuous O(4) refinement of the weight-6 first-order channel: multiplicity 120** Continuous O(4) refinement: first-order weight-6 dimension-6 channel has multiplicity 120 under O(4) (234 under SO(4), 889 under B4); all actual-Wilson inputs remain open.
 
 ## See also
 
