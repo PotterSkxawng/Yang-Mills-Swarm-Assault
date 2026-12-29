@@ -822,6 +822,10 @@ of the Yang-Mills mass gap.
 - **Lean statement fidelity and canonical module map** Public-tree statement-fidelity and Lean module-map audit: 37/37 checks, canonical 94-group map, two broken imports, ten duplicate qualified declarations, and scoped policy patches; actual 4D Wilson remains OPEN.
 - **Lean public CI audit: public Lean tree and Wave 52 Lean submissions** Independent static CI audit of the public Lean tree and Wave 52 inbox Lean submissions finds five unresolved imports, a duplicated C11 core with partial audit coverage, stale documentation and paths, and four pre-merge submission audit blockers.
 - **Referee Constant Audit and Errata Rulings for Four Wilson-Measure Estimate Campaigns** Independent 105-check referee audit confirms baseline constants and returns numeric and scope errata for four Wilson-measure campaigns; all headline targets remain open.
+- **Lean public CI audit: Wave 54 public tree and newly integrated Lean cores** Independent source-level audit of the 199-file public Lean tree and inbox: 8 unresolved imports (3 new in six newly integrated files), duplicate C11 core, partial axiom coverage including 18 unaudited theorems in the new corrected-series core, stale docs and paths, sanitizer-mangled artifact names; no Lean-bearing Wave 54 or 55 submissions at snapshot.
+- **W55 live errata register and primary verification** Errata/hygiene register only; all actual-Wilson targets remain OPEN.
+- **Consumer Implication DAG: W53 Overlay, 24 W54 secondary-tier Targets, and Scope Hazards** consumer DAG refresh: 119 nodes/218 edges/53 hazards/224 source locks/9 cycle probes; W53 overlay + 24 OPEN W54 secondary-tier targets; all actual-Wilson roots and Clay OPEN.
+- **Weighted sector-layer theorem for direct X_avg and a closed-form hidden-island family** Exact weighted sector-layer theorem B_dir=C_L^2 q^2 C_sec(rho_S)/(1-rho_L^2/rho_S), optimizer gain <=0.2%, and closed-form hidden-island family; finite algebra/testbed only.
 
 ## See also
 
